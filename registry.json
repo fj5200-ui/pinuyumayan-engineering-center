@@ -1039,6 +1039,82 @@
         "W1/Z1備份、VPS遷移與部署鎖實時核對，不自行切換DNS、遷移服務、中止現有任務、修改正式憑證",
         "全部服務真實測試及量測、增量和全量驗收、備份與回滾、正式複驗；禁止MVP、展示及部分通過"
       ]
+    },
+    {
+      "id": "INF-V2",
+      "name": "基礎設施全面升級重構工程",
+      "version": "2.0",
+      "priority": 17,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "INF-R01–INF-R120",
+      "tasks_total": 120,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 30,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "INF01–INF15 舊遷移工程維持暫停，原文與證據待INF-R04核對",
+        "REBUILD V2、W1/Z1重置前備份工程（查驗獨立可還原證據，不重複啟動）",
+        "PDS V5及後續、RIF、NAD01–NAD28",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "SOC-VNext",
+        "NPM-V1.0",
+        "CII-V2",
+        "SSU-V1.0",
+        "ADM-V9",
+        "ESI-V1",
+        "原生App、資料庫、資安及CI/CD後續工程"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/INF-V2/PLAN.md",
+      "tasks": "projects/INF-V2/tasks.json",
+      "acceptance": "projects/INF-V2/ACCEPTANCE.md",
+      "status_file": "projects/INF-V2/STATUS.md",
+      "references": [
+        "projects/ADM-V9/references/bob.today_元件指令大全 (1).md",
+        "projects/ADM-V9/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/INF-V2/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
+      "next_phase": "B01 INF-R01–11 現況盤點、原工程及重置前安全關卡；同步61–68必要重置備份/還原、101/107基線、113/114鎖及安全前置",
+      "execution_authorized": false,
+      "deployment_authorized": false,
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩，與原生App工程分列；Android實測仍需記錄"
+        }
+      ],
+      "requirements": [
+        "完整22節、120原工號、12類、9批、30原驗收及全部散列規格、兩份原附件不可縮減",
+        "正式產品、非MVP或展示版，禁止部分通過視為完工",
+        "W1/Z1僅備份完整且實際獨立還原並獲授權後重置；L1/S3/Android不重置；舊INF01–15維持暫停；禁止自行切DNS",
+        "五主機過渡分工待實測定案，資料庫位置未定；現有資源最大化、免費優先、不新增未核准付費或VPS",
+        "Docker Compose初始建議、服務隔離、PG/PostGIS、WAL/PITR、邏輯備份、快取/佇列及物件權限與文化原始資產完整",
+        "獨立加密備份、故障域、保留版本、RPO/RTO實際演練、每批安全釋放空間",
+        "安全基線、SSO/RBAC/敏感操作、憑證治理及CVE；禁止秘密提交公開repo",
+        "真實監控、4類訊號、6健康狀態、7工作狀態、不偽造數據/百分比，控制台沿用DSU/SCF/ADM/NAD",
+        "4資源預算、6組復原目標、8告警門檻、20組選型、10圖表、11動效、10風險操作、18整併候選、13效能目標、15跨工程責任完整保留；建議值先核定基線",
+        "整併先查引用與備援，完成遷移、備份、回歸及授權才清理",
+        "實查既有備份及全域部署鎖，資料同步/最終水位/可執行回滾、正式切換與全量複驗；L1退役另行授權；登錄不啟動新排程或施工"
+      ]
     }
   ]
 }
