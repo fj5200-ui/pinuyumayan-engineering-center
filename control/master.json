@@ -611,7 +611,8 @@
       "rolling ETA by active batch, stage, active project, production release and final acceptance",
       "previous ETA delta, assumptions, confidence and blockers",
       "verified next scheduled run time",
-      "L1 upgrade mode status, actual activation time, public route gate verification, real admin entry/CMS verification, expected reopening time range and recovery/blockers"
+      "L1 upgrade mode status, actual activation time, public route gate verification, real admin entry/CMS verification, expected reopening time range and recovery/blockers",
+      "four-VPS per-host role, actual utilization and remaining headroom; distinguish L1 transitional host"
     ],
     "privacy": "Public repository: sanitized evidence only. Never write credentials, private user data, private logs, host secrets or backup locations.",
     "eta": {
@@ -647,5 +648,57 @@
       "persist": true,
       "release_vs_long_term_observation_separate": true
     }
+  },
+  "infrastructure_topology": {
+    "policy": "REBUILD_V2_FOUR_VPS_RESOURCE_MAXIMIZATION",
+    "status": "TARGET_ROLES_CONFIRMED_PHYSICAL_PLACEMENT_PENDING",
+    "precedence": "Latest accepted REBUILD V2 target roles override conflicting provisional topology suggestions in NSR-V1.0 PLAN section on VPS roles. Preserve original plan and record reconciliation; do not implement conflicting W1 production ingress. INF-V2 PLAN and live inventory guide physical service placement.",
+    "target": [
+      {
+        "host": "Z1",
+        "role": "Production",
+        "scope": "Production Web, CMS, API and core services; final database/cache/worker placement based on inventory, IOPS, latency, capacity, isolation and recovery tests."
+      },
+      {
+        "host": "W1",
+        "role": "Engineering development",
+        "scope": "Development, CI/CD, builds, QA, Beta, isolated validation; production traffic must not be directed to W1 as default."
+      },
+      {
+        "host": "S3 VPS",
+        "role": "Object storage",
+        "scope": "Media, images, language audio and independent backup copy."
+      },
+      {
+        "host": "Android/backup VPS",
+        "role": "Android and offsite recovery",
+        "scope": "Android builds/emulator testing, database/corpus backup archive and independent restore validation; separate resource budgets for builds, emulation and backup."
+      }
+    ],
+    "transition": {
+      "L1": "Separate temporary existing production host, not counted among target four. Keep management and required dependencies functional; apply authorized L1 upgrade mode at start; never retire/reset before new Z1 verified and separately authorized cutover/retirement.",
+      "reset": "Only W1/Z1 after complete database, corpus, audio and strictly necessary restore configuration/access credentials have verified independent restoration; no bulk old development artifacts, node_modules, QA trees, old images or build cache; secrets private.",
+      "cutover": "Verify production gates, backup, final data consistency, writer fencing, authorized DNS switching and rollback. No uncoordinated dual writers."
+    },
+    "resource_budget": {
+      "status": "PROPOSED_BASELINE_NOT_MEASURED",
+      "cpu_sustained_pct": 70,
+      "ram_working_set_pct": 75,
+      "disk_normal_pct": 70,
+      "production_workload_capacity_pct": 70,
+      "rule": "Adjust by live inventory and load testing; maximize useful utilization while preserving headroom. Per-host CPU/RAM/disk/IOPS/network and service separation; report before/after and safe cleanup only, never delete needed data or backups."
+    },
+    "required_before_dispatch": [
+      "Live VPS identity and inventory",
+      "Resolve physical DB/cache/worker placement and service dependencies",
+      "Verify independent restoration and reset authorization",
+      "Verify production and migration locks",
+      "Confirm safe resource budgets and failure domains"
+    ],
+    "sources": [
+      "projects/INF-V2/PLAN.md",
+      "projects/NSR-V1.0/PLAN.md",
+      "control/L1-UPGRADE-MODE.md"
+    ]
   }
 }

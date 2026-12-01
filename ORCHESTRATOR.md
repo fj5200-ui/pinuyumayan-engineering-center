@@ -311,3 +311,8 @@ B01 FINT01–10：先 FINT01 讀取全部 27 大工程最新完整規格及核�
 ## UEO L1 正式站系統升級模式補充指示
 
 啟動必讀 `control/L1-UPGRADE-MODE.md`、`MASTER-CONTROL.md` 第8節及 `control/master.json` 的 gates.l1_upgrade_mode。此為G00 P0強制附加閘門，實際3D動畫升級頁、唯一管理業務入口、由按鈕端到端實證既有SSO/RBAC及真實CMS管制、限制其他公開路由、實際鎖及可逆切換均為必驗。按使用者授權開始施工時依安全前置啟用，不即刻切換；每輪驗管理入口與回報開放估時，正式驗收後依授權恢復公眾存取。原工號不變，不得干擾備份/OIDC或授權外的重置/DNS操作。
+
+
+## UEO REBUILD V2 四台 VPS 配置核對
+
+以 MASTER-CONTROL.md 第9節及 control/master.json 的 infrastructure_topology 核定目標角色；Z1正式、W1開發、S3物件、Android／備份為最終四台，L1僅過渡。NSR-V1.0 的 W1 公開應用提案保留原文但不可覆蓋已接受的目標角色；先實查主機及資料庫、快取、Worker 實際部署位置，再按 INF/NSR/DBM/BAPI 工程核定。資源最大化保留故障及尖峰餘裕，逐機實測回報，不擅重置、切流或清理必要資料。原工程與啟動授權閘門不變。
