@@ -1,0 +1,29 @@
+{
+  "project_id": "DBM-V1.0",
+  "status": "PENDING",
+  "total": 72,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_total": 14,
+  "acceptance_verified": 0,
+  "metrics_verified": 0,
+  "backup_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "reset_authorized": false,
+  "cutover_authorized": false,
+  "retirement_authorized": false,
+  "locks": {
+    "deployment": null,
+    "schema": null,
+    "migration": null
+  },
+  "locks_verified": false,
+  "next_phase": "B01 DBM01–08，協同現行備份、LSI/INF、安全與效能前置",
+  "blockers": [
+    "實際舊資料庫、來源清冊、備份及效能基線尚未核實",
+    "第20項架構工程登錄及契約待核對",
+    "尚未取得本工程施工及正式切換授權"
+  ],
+  "evidence": []
+}

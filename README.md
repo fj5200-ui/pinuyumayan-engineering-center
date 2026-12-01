@@ -211,3 +211,12 @@ HP 先從 HP01–02 開始，依 DSU、SCF 與各業務模組契約整合，不�
 - `projects/NSR-V1.0/STATUS.md`、`projects/NSR-V1.0/references.json`、`projects/NSR-V1.0/references/`：真實進度、交接、兩份完整原附件及雜湊；DSU共用索引僅定位。
 
 NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備份獨立還原與重置閘門，協同INF-V2及LSI-V1.0、NSR01–08及資料/整併盤點，依原0–9階段與真實相依，保留前19項原規格與單一責任。模組化核心、Worker、Gateway為建議，先查舊程式與實際資源。原圖形與互動示意文字化，全部數字為規劃目標非實測。登錄不等同施工、重置、切DNS、正式發布、退役或新增排程授權。
+
+
+## DBM V1.0｜（21）資料庫重構與資料遷移（P0 前置）
+- `projects/DBM-V1.0/PLAN.md`：原十五節、DBM01–DBM72、9類／7批、12核心目標、21邏輯Schema、8關聯節點、4摘要/5資料領域、12 CMS頁、10視覺、10動效、12遷移步驟、18類資料、15整併候選、14技術項、6效能目標、9備份規格、14原驗收及完整示意文字化。
+- `projects/DBM-V1.0/tasks.json`：72項原工號及原規格、初始相依、進度、逐項驗收及證據。
+- `projects/DBM-V1.0/ACCEPTANCE.md`、`projects/DBM-V1.0/acceptance.json`：14原驗收、6效能、9備份及原散列規格、資料對帳與逐項驗收。
+- `projects/DBM-V1.0/STATUS.md`、`projects/DBM-V1.0/execution-state.json`：實作與正式複驗0/72、限制及接續。
+- 同目錄 requirements/dependencies/performance-budget/references JSON、遷移/品質/安全/備份/切換/回滾政策及資料字典/Schema/映射/報告/證據入口。
+先DBM01–08，協同LSI/INF及現行備份，安全與效能前置，P0不等於第21順位。第20項架構契約待核對；無新增附件，共用設計依DSU/SCF/ADM。保全原始資料、增量同步、S=M+D+E+Q、Q歸零、全量驗收、資料回滾、保留期及正式複驗。登錄不授權施工、重置、正式部署、切DNS或新增排程。

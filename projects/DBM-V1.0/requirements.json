@@ -1,0 +1,44 @@
+{
+  "project_id": "DBM-V1.0",
+  "authoritative": "PLAN.md",
+  "original_sections": 15,
+  "task_range": "DBM01–DBM72",
+  "tasks_total": 72,
+  "categories": 9,
+  "batches": 7,
+  "scope_counts": {
+    "core_goals": 12,
+    "logical_schemas": 21,
+    "relation_nodes": 8,
+    "cms_summary_cards": 4,
+    "cms_domains": 5,
+    "cms_pages": 12,
+    "visual_rules": 10,
+    "motion_rules": 10,
+    "migration_steps": 12,
+    "data_types": 18,
+    "deduplication_candidates": 15,
+    "technical_choices": 14,
+    "performance_targets": 6,
+    "backup_requirements": 9,
+    "original_acceptance": 14
+  },
+  "requirements": [
+    "原十五節與所有原工號不可縮減",
+    "完整正式產品，不接受MVP/展示/骨架/部分通過",
+    "單一權威資料來源與跨端共用，不重複建服務",
+    "保留有效正式資料及功能，重建結構及關聯",
+    "文化、個資、權限及媒體授權保全",
+    "七批、九類、全部散列規格及原示意文字化",
+    "P0底層前置；全量遷移、驗收、正式發布及回滾"
+  ],
+  "gates": [
+    "重置前：與已授權 W1/Z1 備份工程及 LSI/INF 共用來源清冊、雜湊、獨立還原、實際容量及授權證據；不得把 Git 登錄視為備份成功。保留 L1 正式服務、S3、Android/備份主機。",
+    "資料保全：原始備份不可任意修改；不可直接寫入唯一正式來源；新舊 ID、映射版本、批次檢查點、例外、審核及 S=M+D+E+Q 可稽核；Q=0，目標轉換、關聯、權限另驗。",
+    "權限與文化：密碼保持安全雜湊；個資、私訊、金鑰、文化敏感資料、授權、保留及刪除狀態全量保護；不以相似名稱合併不同文化或方言；公開 repo 只存去識別化規格及證據。",
+    "正式前：全量演練、增量新增修改刪除、Schema/Sequence 核對、最新寫入水位、實際壓測、各平台及前後台回歸、有效備份與 PITR、實際回滾演練、全域部署鎖/Schema 鎖/遷移鎖及明確授權。",
+    "切換：停止舊端寫入、最終同步、無已確認寫入遺失、正式切換後全量複驗；不能僅以 DNS 或應用回滾取代資料回滾；舊端仍在保留期可恢復，新端已寫入需保全及核對。",
+    "退役：獨立保留期（原建議至少30日且符合保存及隱私政策）、無依賴證據、正式複驗、復原驗收、必要授權，才可退役；禁止先刪再遷移。",
+    "實際證據：全部72項逐項驗收、14條原驗收、6項效能目標、9項備份復原要求與各節散列規格；未驗證、失敗與阻塞分列，Android實際建置/資料驗收，iOS既定暫緩分列NOT_VERIFIED，不以部分通過冒稱正式完成。"
+  ]
+}

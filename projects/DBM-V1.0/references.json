@@ -1,0 +1,30 @@
+{
+  "project_id": "DBM-V1.0",
+  "new_attachments": [],
+  "shared_project_references": [
+    "projects/DSU-V1.0/references/",
+    "projects/DSU-V1.0/bob-catalog-index.json",
+    "projects/SCF-V1.0/PLAN.md",
+    "projects/ADM-V9/PLAN.md",
+    "projects/INF-V2/PLAN.md",
+    "projects/LSI-V1.0/PLAN.md"
+  ],
+  "note": "本對話無新附件；共用設計規範沿用既有工程，原引用為規劃中的技術說明，不冒稱本次已查證。以下官方文件入口供依實際版本核對。",
+  "technical_references": [
+    {
+      "url": "https://www.postgresql.org/docs/current/logical-replication-restrictions.html",
+      "topic": "Schema 與 Sequence 邏輯複寫限制",
+      "status": "PENDING_VERSION_VERIFICATION"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+      "topic": "模糊與相似字串檢索",
+      "status": "PENDING_VERSION_VERIFICATION"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/continuous-archiving.html",
+      "topic": "基礎備份、WAL 與 PITR",
+      "status": "PENDING_VERSION_VERIFICATION"
+    }
+  ]
+}

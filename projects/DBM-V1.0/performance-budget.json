@@ -1,0 +1,116 @@
+{
+  "project_id": "DBM-V1.0",
+  "status": "NOT_VERIFIED",
+  "metrics": [
+    {
+      "metric": "核心索引查詢 P95",
+      "target": "≤ 100 ms",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "一般讀取 API P95",
+      "target": "≤ 300 ms",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "有效正式資料核對",
+      "target": "100%",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "未解決完整性錯誤",
+      "target": "0 筆",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "磁碟預留空間",
+      "target": "≥ 30%",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "必要功能回歸驗收",
+      "target": "100%",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "backup_targets": [
+    {
+      "metric": "每日備份",
+      "target": "自動執行完整或差異備份",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "WAL 歸檔",
+      "target": "持續歸檔並監控積壓",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "異地備份",
+      "target": "S3 與獨立備份主機",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "每週驗證",
+      "target": "自動完整性及可讀性檢查",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "每月演練",
+      "target": "獨立環境實際還原",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "日常 RPO",
+      "target": "初始目標不超過 5 分鐘",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "日常 RTO",
+      "target": "初始目標不超過 60 分鐘",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "正式遷移",
+      "target": "凍結寫入及最終同步後達成零已確認寫入遺失",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "舊資料保存",
+      "target": "正式切換後至少保留 30 日，須符合保存及隱私政策",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "baseline": null,
+  "conditions": "依資料量、查詢類型、硬體、併發及環境校準，不省略權限或功能。",
+  "authoritative": "PLAN.md §十、十一"
+}

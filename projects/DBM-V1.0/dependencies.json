@@ -1,0 +1,34 @@
+{
+  "project_id": "DBM-V1.0",
+  "policy": "第21項為登錄分類，P0底層前置；原九類七批完整保留，逐號 depends_on 為匯出建議。第20項架構契約依賴保留，待核對登錄；不得假造其ID或通過狀態。DBM01–08及必要備份、安全、效能基線、版本治理前置先協同 LSI/INF；備份/權限/文化及個資保護不可等第五批才開始。所有正式切換、退役等高風險操作另需授權及有效鎖。DBM71 的建議相依為 DBM70/72 的正式複驗證據加保留期、退役批准（DBM72 先完成正式複驗部分，退役後再更新最終交接；不得讓 DBM71 與 DBM72 形成循環阻塞）。",
+  "related_projects": [
+    "DSU-V1.0",
+    "SCF-V1.0",
+    "HP-V8.0",
+    "CE-R-V1.0",
+    "TMAP-V1.0",
+    "AV-V6.0",
+    "LL-V8.0",
+    "EV-V7.0",
+    "NEWS-V1.0",
+    "IAM-VNext",
+    "SOC-VNext",
+    "NPM-V1.0",
+    "CII-V2",
+    "SSU-V1.0",
+    "ADM-V9",
+    "ESI-V1",
+    "INF-V2",
+    "APP-V1.0",
+    "LSI-V1.0"
+  ],
+  "architecture_dependency": {
+    "original_number": 20,
+    "name": "新一代系統架構重建",
+    "status": "PENDING_REGISTRY_VERIFICATION",
+    "required_contracts": "領域服務與資料庫架構契約"
+  },
+  "per_task": "tasks.json",
+  "cross_project_authoritative": "PLAN.md §十三",
+  "retirement_gate": "DBM70+正式環境複驗證據+保留期+授權；DBM72 最終交接需包含退役結果或明確待退役狀態，不能提前宣告完成"
+}

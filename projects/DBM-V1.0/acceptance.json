@@ -1,0 +1,250 @@
+{
+  "project_id": "DBM-V1.0",
+  "status": "PENDING",
+  "original_total": 14,
+  "original_verified": 0,
+  "checks": [
+    {
+      "category": "來源資料追蹤",
+      "description": "每筆正式資料均有處理紀錄",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "資料映射",
+      "description": "新舊 ID 可追溯",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "外鍵完整性",
+      "description": "無非預期孤立資料",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "媒體完整性",
+      "description": "有效媒體引用及物件一致",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "會員認證",
+      "description": "相容帳號可正常登入，例外有明確處理方案",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "權限安全",
+      "description": "無越權及未授權內容公開",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "族語資料",
+      "description": "方言、語料、翻譯、音檔正確對應",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "內容關聯",
+      "description": "所有正式關聯正確建立",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "舊網址相容",
+      "description": "有效舊網址保留或正確重新導向",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "增量同步",
+      "description": "無未處理的正式資料異動",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "重複執行",
+      "description": "不造成非預期重複資料",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "備份還原",
+      "description": "實際完成獨立還原",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "回滾能力",
+      "description": "完成切換失敗與新端寫入復原演練",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "正式環境",
+      "description": "所有必要功能全量驗收通過",
+      "status": "PENDING",
+      "evidence": []
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "核心索引查詢 P95",
+      "target": "≤ 100 ms",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "一般讀取 API P95",
+      "target": "≤ 300 ms",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "有效正式資料核對",
+      "target": "100%",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "未解決完整性錯誤",
+      "target": "0 筆",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "磁碟預留空間",
+      "target": "≥ 30%",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "必要功能回歸驗收",
+      "target": "100%",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "backup_requirements": [
+    {
+      "metric": "每日備份",
+      "target": "自動執行完整或差異備份",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "WAL 歸檔",
+      "target": "持續歸檔並監控積壓",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "異地備份",
+      "target": "S3 與獨立備份主機",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "每週驗證",
+      "target": "自動完整性及可讀性檢查",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "每月演練",
+      "target": "獨立環境實際還原",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "日常 RPO",
+      "target": "初始目標不超過 5 分鐘",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "日常 RTO",
+      "target": "初始目標不超過 60 分鐘",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "正式遷移",
+      "target": "凍結寫入及最終同步後達成零已確認寫入遺失",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "metric": "舊資料保存",
+      "target": "正式切換後至少保留 30 日，須符合保存及隱私政策",
+      "actual": null,
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "source_reconciliation": {
+    "formula": "S=M+D+E+Q",
+    "mutually_exclusive": true,
+    "grain": "source_record",
+    "unresolved_q_required": 0,
+    "actual": null,
+    "status": "NOT_VERIFIED",
+    "target_integrity_separately_required": true
+  },
+  "gates": [
+    {
+      "description": "重置前：與已授權 W1/Z1 備份工程及 LSI/INF 共用來源清冊、雜湊、獨立還原、實際容量及授權證據；不得把 Git 登錄視為備份成功。保留 L1 正式服務、S3、Android/備份主機。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "資料保全：原始備份不可任意修改；不可直接寫入唯一正式來源；新舊 ID、映射版本、批次檢查點、例外、審核及 S=M+D+E+Q 可稽核；Q=0，目標轉換、關聯、權限另驗。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "權限與文化：密碼保持安全雜湊；個資、私訊、金鑰、文化敏感資料、授權、保留及刪除狀態全量保護；不以相似名稱合併不同文化或方言；公開 repo 只存去識別化規格及證據。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "正式前：全量演練、增量新增修改刪除、Schema/Sequence 核對、最新寫入水位、實際壓測、各平台及前後台回歸、有效備份與 PITR、實際回滾演練、全域部署鎖/Schema 鎖/遷移鎖及明確授權。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "切換：停止舊端寫入、最終同步、無已確認寫入遺失、正式切換後全量複驗；不能僅以 DNS 或應用回滾取代資料回滾；舊端仍在保留期可恢復，新端已寫入需保全及核對。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "退役：獨立保留期（原建議至少30日且符合保存及隱私政策）、無依賴證據、正式複驗、復原驗收、必要授權，才可退役；禁止先刪再遷移。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "實際證據：全部72項逐項驗收、14條原驗收、6項效能目標、9項備份復原要求與各節散列規格；未驗證、失敗與阻塞分列，Android實際建置/資料驗收，iOS既定暫緩分列NOT_VERIFIED，不以部分通過冒稱正式完成。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "per_task": "tasks.json",
+  "additional": "ACCEPTANCE.md",
+  "authoritative": "PLAN.md"
+}
