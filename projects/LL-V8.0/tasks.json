@@ -1,0 +1,3136 @@
+{
+  "project_id": "LL-V8.0",
+  "total": 100,
+  "phase_count": 10,
+  "batch_count": 9,
+  "priority": 7,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "完整 PLAN、ACCEPTANCE、STATUS、references 必讀。初始細部依賴為匯出建議，非固定核准執行順序；B01 前置盤點不另編 LLU；各批是主相依順序，可依真實底層依賴提前及隔離平行。效能、無障礙、備份、CMS 模型及播放器基礎提前。舊 LL01–36 原文待核實。",
+  "batches": [
+    {
+      "batch": "B01",
+      "name": "現況盤點與基線",
+      "range": "前置盤點（無新增工程編號）",
+      "scope": "舊工程、路由、元件、資料模型及效能；未另編原工程號，為所有施工前置閘門",
+      "task_ids": [],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B02",
+      "name": "語料及音檔基礎治理",
+      "range": "LLU51–LLU60",
+      "scope": "語料及音檔基礎治理",
+      "task_ids": [
+        "LLU51",
+        "LLU52",
+        "LLU53",
+        "LLU54",
+        "LLU55",
+        "LLU56",
+        "LLU57",
+        "LLU58",
+        "LLU59",
+        "LLU60"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B03",
+      "name": "共用元件與架構整合",
+      "range": "LLU81–LLU90",
+      "scope": "共用元件與架構整合",
+      "task_ids": [
+        "LLU81",
+        "LLU82",
+        "LLU83",
+        "LLU84",
+        "LLU85",
+        "LLU86",
+        "LLU87",
+        "LLU88",
+        "LLU89",
+        "LLU90"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B04",
+      "name": "視覺及動效升級",
+      "range": "LLU01–LLU20",
+      "scope": "視覺及動效升級",
+      "task_ids": [
+        "LLU01",
+        "LLU02",
+        "LLU03",
+        "LLU04",
+        "LLU05",
+        "LLU06",
+        "LLU07",
+        "LLU08",
+        "LLU09",
+        "LLU10",
+        "LLU11",
+        "LLU12",
+        "LLU13",
+        "LLU14",
+        "LLU15",
+        "LLU16",
+        "LLU17",
+        "LLU18",
+        "LLU19",
+        "LLU20"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B05",
+      "name": "操作與學習系統",
+      "range": "LLU21–LLU40",
+      "scope": "操作與學習系統",
+      "task_ids": [
+        "LLU21",
+        "LLU22",
+        "LLU23",
+        "LLU24",
+        "LLU25",
+        "LLU26",
+        "LLU27",
+        "LLU28",
+        "LLU29",
+        "LLU30",
+        "LLU31",
+        "LLU32",
+        "LLU33",
+        "LLU34",
+        "LLU35",
+        "LLU36",
+        "LLU37",
+        "LLU38",
+        "LLU39",
+        "LLU40"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B06",
+      "name": "播放器及語音工程",
+      "range": "LLU41–LLU50",
+      "scope": "播放器及語音工程",
+      "task_ids": [
+        "LLU41",
+        "LLU42",
+        "LLU43",
+        "LLU44",
+        "LLU45",
+        "LLU46",
+        "LLU47",
+        "LLU48",
+        "LLU49",
+        "LLU50"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B07",
+      "name": "CMS 管理中心",
+      "range": "LLU61–LLU70",
+      "scope": "CMS 管理中心",
+      "task_ids": [
+        "LLU61",
+        "LLU62",
+        "LLU63",
+        "LLU64",
+        "LLU65",
+        "LLU66",
+        "LLU67",
+        "LLU68",
+        "LLU69",
+        "LLU70"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B08",
+      "name": "全量效能優化",
+      "range": "LLU71–LLU80",
+      "scope": "全量效能優化",
+      "task_ids": [
+        "LLU71",
+        "LLU72",
+        "LLU73",
+        "LLU74",
+        "LLU75",
+        "LLU76",
+        "LLU77",
+        "LLU78",
+        "LLU79",
+        "LLU80"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "batch": "B09",
+      "name": "整合、正式發布及複驗",
+      "range": "LLU91–LLU100",
+      "scope": "整合、正式發布及複驗",
+      "task_ids": [
+        "LLU91",
+        "LLU92",
+        "LLU93",
+        "LLU94",
+        "LLU95",
+        "LLU96",
+        "LLU97",
+        "LLU98",
+        "LLU99",
+        "LLU100"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "LLU01",
+      "title": "主頁全面重構",
+      "name": "主頁全面重構",
+      "specification": "縮減首屏高度，優先呈現方言、搜尋、學習入口",
+      "requirements": [
+        "縮減首屏高度，優先呈現方言、搜尋、學習入口",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU21",
+        "LLU82",
+        "LLU84"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU02",
+      "title": "方言頁差異化",
+      "name": "方言頁差異化",
+      "specification": "同一版型架構，依各方言實際語料與文化素材展示",
+      "requirements": [
+        "同一版型架構，依各方言實際語料與文化素材展示",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU54",
+        "LLU82"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU03",
+      "title": "詞典列表重構",
+      "name": "詞典列表重構",
+      "specification": "採緊湊詞彙卡片，提供高密度清單 variant",
+      "requirements": [
+        "採緊湊詞彙卡片，提供高密度清單 variant",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU53",
+        "LLU71",
+        "LLU84"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU04",
+      "title": "詞條詳細頁",
+      "name": "詞條詳細頁",
+      "specification": "族語原文優先，依序呈現詞性、詞義、發音、例句與來源",
+      "requirements": [
+        "族語原文優先，依序呈現詞性、詞義、發音、例句與來源",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU53",
+        "LLU50"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU05",
+      "title": "課程版型",
+      "name": "課程版型",
+      "specification": "區分課程列表、課程介紹及實際學習工作區",
+      "requirements": [
+        "區分課程列表、課程介紹及實際學習工作區",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU31",
+        "LLU67"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU06",
+      "title": "情境對話版型",
+      "name": "情境對話版型",
+      "specification": "依說話者與句子排列，不套用一般社群聊天模板",
+      "requirements": [
+        "依說話者與句子排列，不套用一般社群聊天模板",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU34"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU07",
+      "title": "練習介面",
+      "name": "練習介面",
+      "specification": "每次聚焦一項學習任務，減少干擾資訊",
+      "requirements": [
+        "每次聚焦一項學習任務，減少干擾資訊",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU35",
+        "LLU36"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU08",
+      "title": "學習進度版型",
+      "name": "學習進度版型",
+      "specification": "緊湊進度條、單元狀態及實際複習紀錄",
+      "requirements": [
+        "緊湊進度條、單元狀態及實際複習紀錄",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU40"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU09",
+      "title": "字體與色彩",
+      "name": "字體與色彩",
+      "specification": "統一族語羅馬字、中英混排、深淺色及語意色",
+      "requirements": [
+        "統一族語羅馬字、中英混排、深淺色及語意色",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU10",
+      "title": "文化素材與 CMS",
+      "name": "文化素材與 CMS",
+      "specification": "背景、封面、比例、裁切、遮罩及圖說可管理",
+      "requirements": [
+        "背景、封面、比例、裁切、遮罩及圖說可管理",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "視覺設計升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU69"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU11",
+      "title": "全站動畫管理機制接入",
+      "name": "全站動畫管理機制接入",
+      "specification": "UI A1–A14",
+      "requirements": [
+        "UI A1–A14",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU12",
+      "title": "方言切換滑動指示",
+      "name": "方言切換滑動指示",
+      "specification": "UI 42、43",
+      "requirements": [
+        "UI 42、43",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11",
+        "LLU82"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU13",
+      "title": "播放／暫停圖示形變",
+      "name": "播放／暫停圖示形變",
+      "specification": "UI 12",
+      "requirements": [
+        "UI 12",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11",
+        "LLU41"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU14",
+      "title": "播放進度平滑更新",
+      "name": "播放進度平滑更新",
+      "specification": "UI A1",
+      "requirements": [
+        "UI A1",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11",
+        "LLU41"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU15",
+      "title": "詞條收藏微互動",
+      "name": "詞條收藏微互動",
+      "specification": "UI 16",
+      "requirements": [
+        "UI 16",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11",
+        "LLU86"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU16",
+      "title": "篩選結果平滑重排",
+      "name": "篩選結果平滑重排",
+      "specification": "UI E2",
+      "requirements": [
+        "UI E2",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11",
+        "LLU83"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU17",
+      "title": "課程與詞條頁面轉場",
+      "name": "課程與詞條頁面轉場",
+      "specification": "UI 47、E1",
+      "requirements": [
+        "UI 47、E1",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU18",
+      "title": "手機篩選底部面板",
+      "name": "手機篩選底部面板",
+      "specification": "UI E3",
+      "requirements": [
+        "UI E3",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11",
+        "LLU83"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU19",
+      "title": "骨架屏與局部錯誤回饋",
+      "name": "骨架屏與局部錯誤回饋",
+      "specification": "UI 36、H2",
+      "requirements": [
+        "UI 36、H2",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11",
+        "LLU85"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU20",
+      "title": "練習完成與降低動效",
+      "name": "練習完成與降低動效",
+      "specification": "UI E9、37 的精簡回饋",
+      "requirements": [
+        "UI E9、37 的精簡回饋",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "動態效果升級",
+      "batch": "B04",
+      "dependencies": [
+        "LLU11"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU21",
+      "title": "方言自動載入",
+      "name": "方言自動載入",
+      "specification": "優先載入會員偏好、上次使用方言或 CMS 預設方言",
+      "requirements": [
+        "優先載入會員偏好、上次使用方言或 CMS 預設方言",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU54",
+        "LLU82"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU22",
+      "title": "四方言快速切換",
+      "name": "四方言快速切換",
+      "specification": "切換後立即更新資料、搜尋範圍及播放器",
+      "requirements": [
+        "切換後立即更新資料、搜尋範圍及播放器",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU21",
+        "LLU54",
+        "LLU82"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU23",
+      "title": "統一搜尋入口",
+      "name": "統一搜尋入口",
+      "specification": "詞典、例句、課程、主題及相關詞彙",
+      "requirements": [
+        "詞典、例句、課程、主題及相關詞彙",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU53",
+        "LLU83",
+        "LLU71"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU24",
+      "title": "搜尋建議",
+      "name": "搜尋建議",
+      "specification": "中文、族語、已核實別名及最近搜尋",
+      "requirements": [
+        "中文、族語、已核實別名及最近搜尋",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU23"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU25",
+      "title": "複合篩選",
+      "name": "複合篩選",
+      "specification": "方言、詞性、主題、資料來源、錄音可用狀態",
+      "requirements": [
+        "方言、詞性、主題、資料來源、錄音可用狀態",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU23"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU26",
+      "title": "排序與載入",
+      "name": "排序與載入",
+      "specification": "相關程度、字母順序、適用的更新或學習順序",
+      "requirements": [
+        "相關程度、字母順序、適用的更新或學習順序",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU23"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU27",
+      "title": "列表密度調整",
+      "name": "列表密度調整",
+      "specification": "卡片／緊湊清單共用同一資料來源",
+      "requirements": [
+        "卡片／緊湊清單共用同一資料來源",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU84"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU28",
+      "title": "詳情返回還原",
+      "name": "詳情返回還原",
+      "specification": "保留方言、搜尋、篩選、頁數與捲動位置",
+      "requirements": [
+        "保留方言、搜尋、篩選、頁數與捲動位置",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU23"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU29",
+      "title": "工具列整合",
+      "name": "工具列整合",
+      "specification": "播放、收藏、跟讀、分享、勘誤等操作合理分層",
+      "requirements": [
+        "播放、收藏、跟讀、分享、勘誤等操作合理分層",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU86"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU30",
+      "title": "訪客與學習續接",
+      "name": "訪客與學習續接",
+      "specification": "免登入查詢及聆聽，登入後依規格同步學習紀錄",
+      "requirements": [
+        "免登入查詢及聆聽，登入後依規格同步學習紀錄",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "操作介面優化",
+      "batch": "B05",
+      "dependencies": [
+        "LLU86"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU31",
+      "title": "學習路徑",
+      "name": "學習路徑",
+      "specification": "依方言及教材內容建立循序漸進的學習路徑",
+      "requirements": [
+        "依方言及教材內容建立循序漸進的學習路徑",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU53"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU32",
+      "title": "主題式詞彙",
+      "name": "主題式詞彙",
+      "specification": "家庭、生活、飲食、自然環境、部落文化等",
+      "requirements": [
+        "家庭、生活、飲食、自然環境、部落文化等",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU53"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU33",
+      "title": "發音教學",
+      "name": "發音教學",
+      "specification": "各方言字母、音節、發音規則及真人示範",
+      "requirements": [
+        "各方言字母、音節、發音規則及真人示範",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU55",
+        "LLU50"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU34",
+      "title": "情境對話",
+      "name": "情境對話",
+      "specification": "說話者、句子、翻譯、個別錄音完整關聯",
+      "requirements": [
+        "說話者、句子、翻譯、個別錄音完整關聯",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU53",
+        "LLU43"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU35",
+      "title": "聽力練習",
+      "name": "聽力練習",
+      "specification": "聆聽發音後選擇對應詞彙或詞義",
+      "requirements": [
+        "聆聽發音後選擇對應詞彙或詞義",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU50"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU36",
+      "title": "詞彙與拼寫練習",
+      "name": "詞彙與拼寫練習",
+      "specification": "詞義配對、填空、拼寫及經審核的答案變體",
+      "requirements": [
+        "詞義配對、填空、拼寫及經審核的答案變體",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU55"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU37",
+      "title": "跟讀練習",
+      "name": "跟讀練習",
+      "specification": "聽取示範、私人錄音、播放比較與自評",
+      "requirements": [
+        "聽取示範、私人錄音、播放比較與自評",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU43",
+        "LLU49"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU38",
+      "title": "間隔複習系統",
+      "name": "間隔複習系統",
+      "specification": "依答題紀錄、熟悉程度及到期時間安排複習",
+      "requirements": [
+        "依答題紀錄、熟悉程度及到期時間安排複習",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU36",
+        "LLU86"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU39",
+      "title": "每日族語整合",
+      "name": "每日族語整合",
+      "specification": "首頁與族語學習共用每日族語 API",
+      "requirements": [
+        "首頁與族語學習共用每日族語 API",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU54",
+        "LLU82"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU40",
+      "title": "個人學習中心",
+      "name": "個人學習中心",
+      "specification": "學習紀錄、完成單元、待複習、錯題及進度",
+      "requirements": [
+        "學習紀錄、完成單元、待複習、錯題及進度",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "學習功能升級",
+      "batch": "B05",
+      "dependencies": [
+        "LLU86"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU41",
+      "title": "共用播放引擎",
+      "name": "共用播放引擎",
+      "specification": "首頁、族語學習、影音典藏共用播放協調機制",
+      "requirements": [
+        "首頁、族語學習、影音典藏共用播放協調機制",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU81"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU42",
+      "title": "精簡播放器 UI",
+      "name": "精簡播放器 UI",
+      "specification": "播放／暫停、進度、速度及重播模式",
+      "requirements": [
+        "播放／暫停、進度、速度及重播模式",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU41"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU43",
+      "title": "逐句播放器",
+      "name": "逐句播放器",
+      "specification": "每個句子與唯一語料 UID、對應音檔綁定",
+      "requirements": [
+        "每個句子與唯一語料 UID、對應音檔綁定",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU41",
+        "LLU53",
+        "LLU50"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU44",
+      "title": "連續播放",
+      "name": "連續播放",
+      "specification": "依實際單元順序自動切換下一段",
+      "requirements": [
+        "依實際單元順序自動切換下一段",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU43",
+        "LLU47"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU45",
+      "title": "下一段預載",
+      "name": "下一段預載",
+      "specification": "播放當前句時，依網路及資料節省設定預載下一句",
+      "requirements": [
+        "播放當前句時，依網路及資料節省設定預載下一句",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU44",
+        "LLU76"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU46",
+      "title": "播放速度",
+      "name": "播放速度",
+      "specification": "保留 0.75×、1×、1.25×，維持可理解的音高",
+      "requirements": [
+        "保留 0.75×、1×、1.25×，維持可理解的音高",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU41"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU47",
+      "title": "播放互斥控制",
+      "name": "播放互斥控制",
+      "specification": "同一時間只允許一個主要音源播放",
+      "requirements": [
+        "同一時間只允許一個主要音源播放",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU41"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU48",
+      "title": "播放失敗修復",
+      "name": "播放失敗修復",
+      "specification": "處理失效網址、格式錯誤、逾時、解碼及重試",
+      "requirements": [
+        "處理失效網址、格式錯誤、逾時、解碼及重試",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU41",
+        "LLU57"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU49",
+      "title": "私人錄音治理",
+      "name": "私人錄音治理",
+      "specification": "麥克風權限、錄音回放、儲存、刪除及保留期限",
+      "requirements": [
+        "麥克風權限、錄音回放、儲存、刪除及保留期限",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU41"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU50",
+      "title": "多錄音版本管理",
+      "name": "多錄音版本管理",
+      "specification": "區分真人原始、補充、語境及經審核合成發音",
+      "requirements": [
+        "區分真人原始、補充、語境及經審核合成發音",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "播放器及語音",
+      "batch": "B06",
+      "dependencies": [
+        "LLU53",
+        "LLU57",
+        "LLU60"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU51",
+      "title": "Kakarayan API 整合",
+      "name": "Kakarayan API 整合",
+      "specification": "核對語料總數、欄位、來源、方言及授權",
+      "requirements": [
+        "核對語料總數、欄位、來源、方言及授權",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU52",
+      "title": "舊語料遷移治理",
+      "name": "舊語料遷移治理",
+      "specification": "核對舊資料與新 API，完成備份、映射及切換後清理",
+      "requirements": [
+        "核對舊資料與新 API，完成備份、映射及切換後清理",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU51",
+        "LLU53",
+        "LLU98"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU53",
+      "title": "語料正規化",
+      "name": "語料正規化",
+      "specification": "建立穩定 UID、詞條、例句、詞義、詞性及來源關係",
+      "requirements": [
+        "建立穩定 UID、詞條、例句、詞義、詞性及來源關係",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU51"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU54",
+      "title": "方言隔離",
+      "name": "方言隔離",
+      "specification": "防止跨方言錯誤配對、搜尋及播放",
+      "requirements": [
+        "防止跨方言錯誤配對、搜尋及播放",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU53"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU55",
+      "title": "正字法管理",
+      "name": "正字法管理",
+      "specification": "保留原始文字、正字法版本及已審核的拼寫變體",
+      "requirements": [
+        "保留原始文字、正字法版本及已審核的拼寫變體",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU53"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU56",
+      "title": "跨方言詞彙對照",
+      "name": "跨方言詞彙對照",
+      "specification": "僅顯示經確認具有對應關係的詞彙及例句",
+      "requirements": [
+        "僅顯示經確認具有對應關係的詞彙及例句",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU54",
+        "LLU55"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU57",
+      "title": "音檔完整性掃描",
+      "name": "音檔完整性掃描",
+      "specification": "檢查不存在、損毀、空檔、錯誤映射及重複檔案",
+      "requirements": [
+        "檢查不存在、損毀、空檔、錯誤映射及重複檔案",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU53",
+        "LLU54"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU58",
+      "title": "缺漏發音補齊",
+      "name": "缺漏發音補齊",
+      "specification": "建立真人補錄或既有 TTS 補齊及人工審核佇列",
+      "requirements": [
+        "建立真人補錄或既有 TTS 補齊及人工審核佇列",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU57",
+        "LLU60"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU59",
+      "title": "物件儲存整合",
+      "name": "物件儲存整合",
+      "specification": "音檔集中於物件儲存 VPS，避免散落其他主機",
+      "requirements": [
+        "音檔集中於物件儲存 VPS，避免散落其他主機",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU57",
+        "LLU60"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU60",
+      "title": "語料版本及授權",
+      "name": "語料版本及授權",
+      "specification": "管理來源、授權、提供者、審核狀態與歷史版本",
+      "requirements": [
+        "管理來源、授權、提供者、審核狀態與歷史版本",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "語料與音檔治理",
+      "batch": "B02",
+      "dependencies": [
+        "LLU51"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU61",
+      "title": "後台資訊架構",
+      "name": "後台資訊架構",
+      "specification": "依語料、音檔、教學及營運分組",
+      "requirements": [
+        "依語料、音檔、教學及營運分組",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU62",
+      "title": "大量語料管理",
+      "name": "大量語料管理",
+      "specification": "伺服器端分頁、搜尋、篩選、排序及批次操作",
+      "requirements": [
+        "伺服器端分頁、搜尋、篩選、排序及批次操作",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU53",
+        "LLU61"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU63",
+      "title": "詞條編輯器",
+      "name": "詞條編輯器",
+      "specification": "方言、詞義、詞性、變體、來源、例句及音檔關聯",
+      "requirements": [
+        "方言、詞義、詞性、變體、來源、例句及音檔關聯",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU53",
+        "LLU61"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU64",
+      "title": "音檔管理中心",
+      "name": "音檔管理中心",
+      "specification": "音檔即時試聽、來源、格式、大小及可用狀態",
+      "requirements": [
+        "音檔即時試聽、來源、格式、大小及可用狀態",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU50",
+        "LLU59",
+        "LLU61"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU65",
+      "title": "語料匯入匯出",
+      "name": "語料匯入匯出",
+      "specification": "CSV、JSON 等既有或核准格式，支援欄位驗證、預覽、差異及錯誤報告",
+      "requirements": [
+        "CSV、JSON 等既有或核准格式，支援欄位驗證、預覽、差異及錯誤報告",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU53",
+        "LLU61"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU66",
+      "title": "批次修復與補齊",
+      "name": "批次修復與補齊",
+      "specification": "缺漏錄音、失效連結、錯誤方言及合成審核",
+      "requirements": [
+        "缺漏錄音、失效連結、錯誤方言及合成審核",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU57",
+        "LLU58",
+        "LLU64"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU67",
+      "title": "課程及題庫編輯器",
+      "name": "課程及題庫編輯器",
+      "specification": "課程、單元、題目、解答、排序及版本管理",
+      "requirements": [
+        "課程、單元、題目、解答、排序及版本管理",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU53",
+        "LLU61"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU68",
+      "title": "內容審核流程",
+      "name": "內容審核流程",
+      "specification": "草稿、待審核、已發布、取消發布、歷史版本",
+      "requirements": [
+        "草稿、待審核、已發布、取消發布、歷史版本",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU60",
+        "LLU61"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU69",
+      "title": "前台設計管理",
+      "name": "前台設計管理",
+      "specification": "首頁區塊、背景圖片、遮罩、推薦及預覽",
+      "requirements": [
+        "首頁區塊、背景圖片、遮罩、推薦及預覽",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU61"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU70",
+      "title": "營運與資料品質統計",
+      "name": "營運與資料品質統計",
+      "specification": "語料完整率、錄音缺漏、錯誤率及學習使用情況",
+      "requirements": [
+        "語料完整率、錄音缺漏、錯誤率及學習使用情況",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "CMS 後台重構",
+      "batch": "B07",
+      "dependencies": [
+        "LLU57",
+        "LLU61",
+        "LLU62"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU71",
+      "title": "搜尋索引最佳化",
+      "name": "搜尋索引最佳化",
+      "specification": "方言、原文、中文釋義、別名及例句建立適當索引",
+      "requirements": [
+        "方言、原文、中文釋義、別名及例句建立適當索引",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU53"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU72",
+      "title": "搜尋請求治理",
+      "name": "搜尋請求治理",
+      "specification": "Debounce、請求取消、競態處理及重複請求合併",
+      "requirements": [
+        "Debounce、請求取消、競態處理及重複請求合併",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU83"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU73",
+      "title": "大量列表渲染",
+      "name": "大量列表渲染",
+      "specification": "游標分頁或適當分頁，必要時使用虛擬列表",
+      "requirements": [
+        "游標分頁或適當分頁，必要時使用虛擬列表",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU83"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU74",
+      "title": "API 查詢最佳化",
+      "name": "API 查詢最佳化",
+      "specification": "移除 N+1 查詢、過量欄位及重複 API 呼叫",
+      "requirements": [
+        "移除 N+1 查詢、過量欄位及重複 API 呼叫",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU53"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU75",
+      "title": "多層快取",
+      "name": "多層快取",
+      "specification": "前端、服務端及適用的 Cloudflare 快取整合",
+      "requirements": [
+        "前端、服務端及適用的 Cloudflare 快取整合",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU53",
+        "LLU59"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU76",
+      "title": "音檔傳輸效能",
+      "name": "音檔傳輸效能",
+      "specification": "按需載入、HTTP Range、合理快取及格式相容",
+      "requirements": [
+        "按需載入、HTTP Range、合理快取及格式相容",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU59"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU77",
+      "title": "JS／CSS 最佳化",
+      "name": "JS／CSS 最佳化",
+      "specification": "路由分割、延遲載入及清理失效依賴",
+      "requirements": [
+        "路由分割、延遲載入及清理失效依賴",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU78",
+      "title": "字型載入最佳化",
+      "name": "字型載入最佳化",
+      "specification": "字型子集、Fallback 及必要族語字元完整支援",
+      "requirements": [
+        "字型子集、Fallback 及必要族語字元完整支援",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU55"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU79",
+      "title": "記憶體及資源回收",
+      "name": "記憶體及資源回收",
+      "specification": "清理 Audio Context、Blob URL、事件、錄音串流及請求",
+      "requirements": [
+        "清理 Audio Context、Blob URL、事件、錄音串流及請求",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [
+        "LLU41",
+        "LLU49"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU80",
+      "title": "系統監控",
+      "name": "系統監控",
+      "specification": "搜尋延遲、音檔失敗率、API 異常、儲存及任務佇列監控",
+      "requirements": [
+        "搜尋延遲、音檔失敗率、API 異常、儲存及任務佇列監控",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "系統效能優化",
+      "batch": "B08",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU81",
+      "title": "播放器去重",
+      "name": "播放器去重",
+      "specification": "合併不同頁面的播放引擎及播放狀態管理",
+      "requirements": [
+        "合併不同頁面的播放引擎及播放狀態管理",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU82",
+      "title": "方言選擇器去重",
+      "name": "方言選擇器去重",
+      "specification": "首頁、詞典、課程及每日族語共用方言控制基礎",
+      "requirements": [
+        "首頁、詞典、課程及每日族語共用方言控制基礎",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [
+        "LLU54"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU83",
+      "title": "搜尋及篩選去重",
+      "name": "搜尋及篩選去重",
+      "specification": "共用搜尋核心、輸入元件、條件及查詢狀態",
+      "requirements": [
+        "共用搜尋核心、輸入元件、條件及查詢狀態",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [
+        "LLU53"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU84",
+      "title": "卡片元件整合",
+      "name": "卡片元件整合",
+      "specification": "詞條、例句及課程採合理 variant，不重複製作基礎元件",
+      "requirements": [
+        "詞條、例句及課程採合理 variant，不重複製作基礎元件",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU85",
+      "title": "載入及錯誤狀態去重",
+      "name": "載入及錯誤狀態去重",
+      "specification": "全站統一 Skeleton、Empty State、Error State",
+      "requirements": [
+        "全站統一 Skeleton、Empty State、Error State",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU86",
+      "title": "收藏與學習紀錄整合",
+      "name": "收藏與學習紀錄整合",
+      "specification": "共用會員服務，區分收藏、錯題及學習進度的業務語意",
+      "requirements": [
+        "共用會員服務，區分收藏、錯題及學習進度的業務語意",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU87",
+      "title": "CMS 重複功能清理",
+      "name": "CMS 重複功能清理",
+      "specification": "共用 CRUD、媒體庫、匯入匯出、審核及批次操作",
+      "requirements": [
+        "共用 CRUD、媒體庫、匯入匯出、審核及批次操作",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU88",
+      "title": "跨模組內容關聯",
+      "name": "跨模組內容關聯",
+      "specification": "串接部落、文化探索、影音典藏及相關教材",
+      "requirements": [
+        "串接部落、文化探索、影音典藏及相關教材",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [
+        "LLU53",
+        "LLU60"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU89",
+      "title": "個人化推薦整合",
+      "name": "個人化推薦整合",
+      "specification": "沿用全站偏好演算法，依方言及學習程度推薦",
+      "requirements": [
+        "沿用全站偏好演算法，依方言及學習程度推薦",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [
+        "LLU54",
+        "LLU88",
+        "LLU86"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU90",
+      "title": "舊程式及無效資源清理",
+      "name": "舊程式及無效資源清理",
+      "specification": "完成引用遷移後，移除無效路由、元件、樣式及測試資料",
+      "requirements": [
+        "完成引用遷移後，移除無效路由、元件、樣式及測試資料",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "元件去重及系統整合",
+      "batch": "B03",
+      "dependencies": [
+        "LLU01",
+        "LLU02",
+        "LLU03",
+        "LLU04",
+        "LLU05",
+        "LLU06",
+        "LLU07",
+        "LLU08",
+        "LLU09",
+        "LLU10",
+        "LLU11",
+        "LLU12",
+        "LLU13",
+        "LLU14",
+        "LLU15",
+        "LLU16",
+        "LLU17",
+        "LLU18",
+        "LLU19",
+        "LLU20",
+        "LLU21",
+        "LLU22",
+        "LLU23",
+        "LLU24",
+        "LLU25",
+        "LLU26",
+        "LLU27",
+        "LLU28",
+        "LLU29",
+        "LLU30",
+        "LLU31",
+        "LLU32",
+        "LLU33",
+        "LLU34",
+        "LLU35",
+        "LLU36",
+        "LLU37",
+        "LLU38",
+        "LLU39",
+        "LLU40",
+        "LLU41",
+        "LLU42",
+        "LLU43",
+        "LLU44",
+        "LLU45",
+        "LLU46",
+        "LLU47",
+        "LLU48",
+        "LLU49",
+        "LLU50",
+        "LLU51",
+        "LLU53",
+        "LLU54",
+        "LLU55",
+        "LLU56",
+        "LLU57",
+        "LLU58",
+        "LLU59",
+        "LLU60",
+        "LLU61",
+        "LLU62",
+        "LLU63",
+        "LLU64",
+        "LLU65",
+        "LLU66",
+        "LLU67",
+        "LLU68",
+        "LLU69",
+        "LLU70",
+        "LLU71",
+        "LLU72",
+        "LLU73",
+        "LLU74",
+        "LLU75",
+        "LLU76",
+        "LLU77",
+        "LLU78",
+        "LLU79",
+        "LLU80",
+        "LLU81",
+        "LLU82",
+        "LLU83",
+        "LLU84",
+        "LLU85",
+        "LLU86",
+        "LLU87",
+        "LLU88",
+        "LLU89"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": "整併盤點可先行，實際刪除須等全部引用遷移和回歸證據"
+    },
+    {
+      "id": "LLU91",
+      "title": "完整響應式驗收",
+      "name": "完整響應式驗收",
+      "specification": "桌機、平板、手機及極端文字長度",
+      "requirements": [
+        "桌機、平板、手機及極端文字長度",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU01",
+        "LLU02",
+        "LLU03",
+        "LLU04",
+        "LLU05",
+        "LLU06",
+        "LLU07",
+        "LLU08",
+        "LLU09",
+        "LLU10",
+        "LLU11",
+        "LLU12",
+        "LLU13",
+        "LLU14",
+        "LLU15",
+        "LLU16",
+        "LLU17",
+        "LLU18",
+        "LLU19",
+        "LLU20"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU92",
+      "title": "深淺色及多語驗收",
+      "name": "深淺色及多語驗收",
+      "specification": "全頁面、族語拼寫、介面翻譯與色彩對比",
+      "requirements": [
+        "全頁面、族語拼寫、介面翻譯與色彩對比",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU09",
+        "LLU55",
+        "LLU78"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU93",
+      "title": "無障礙工程",
+      "name": "無障礙工程",
+      "specification": "鍵盤、焦點、報讀、觸控、對比及降低動效",
+      "requirements": [
+        "鍵盤、焦點、報讀、觸控、對比及降低動效",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU09",
+        "LLU11",
+        "LLU19"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU94",
+      "title": "Android 原生 App 同步",
+      "name": "Android 原生 App 同步",
+      "specification": "詞典、課程、播放器、錄音、收藏及進度",
+      "requirements": [
+        "詞典、課程、播放器、錄音、收藏及進度",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU21",
+        "LLU41",
+        "LLU49",
+        "LLU86"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU95",
+      "title": "iOS 相容規格保留",
+      "name": "iOS 相容規格保留",
+      "specification": "暫不進行實際建置及裝置驗證",
+      "requirements": [
+        "暫不進行實際建置及裝置驗證",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU09",
+        "LLU41"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": "僅保留相容設計規格；建置及實機 NOT_VERIFIED，不計入已驗收數量"
+    },
+    {
+      "id": "LLU96",
+      "title": "隱私與安全驗收",
+      "name": "隱私與安全驗收",
+      "specification": "私人錄音、API 權限、資料隔離、稽核及刪除",
+      "requirements": [
+        "私人錄音、API 權限、資料隔離、稽核及刪除",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU49",
+        "LLU59",
+        "LLU60",
+        "LLU68"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU97",
+      "title": "全量自動化測試",
+      "name": "全量自動化測試",
+      "specification": "單元、整合、E2E、視覺及大資料量測試",
+      "requirements": [
+        "單元、整合、E2E、視覺及大資料量測試",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU01",
+        "LLU02",
+        "LLU03",
+        "LLU04",
+        "LLU05",
+        "LLU06",
+        "LLU07",
+        "LLU08",
+        "LLU09",
+        "LLU10",
+        "LLU11",
+        "LLU12",
+        "LLU13",
+        "LLU14",
+        "LLU15",
+        "LLU16",
+        "LLU17",
+        "LLU18",
+        "LLU19",
+        "LLU20",
+        "LLU21",
+        "LLU22",
+        "LLU23",
+        "LLU24",
+        "LLU25",
+        "LLU26",
+        "LLU27",
+        "LLU28",
+        "LLU29",
+        "LLU30",
+        "LLU31",
+        "LLU32",
+        "LLU33",
+        "LLU34",
+        "LLU35",
+        "LLU36",
+        "LLU37",
+        "LLU38",
+        "LLU39",
+        "LLU40",
+        "LLU41",
+        "LLU42",
+        "LLU43",
+        "LLU44",
+        "LLU45",
+        "LLU46",
+        "LLU47",
+        "LLU48",
+        "LLU49",
+        "LLU50",
+        "LLU51",
+        "LLU52",
+        "LLU53",
+        "LLU54",
+        "LLU55",
+        "LLU56",
+        "LLU57",
+        "LLU58",
+        "LLU59",
+        "LLU60",
+        "LLU61",
+        "LLU62",
+        "LLU63",
+        "LLU64",
+        "LLU65",
+        "LLU66",
+        "LLU67",
+        "LLU68",
+        "LLU69",
+        "LLU70",
+        "LLU71",
+        "LLU72",
+        "LLU73",
+        "LLU74",
+        "LLU75",
+        "LLU76",
+        "LLU77",
+        "LLU78",
+        "LLU79",
+        "LLU80",
+        "LLU81",
+        "LLU82",
+        "LLU83",
+        "LLU84",
+        "LLU85",
+        "LLU86",
+        "LLU87",
+        "LLU88",
+        "LLU89",
+        "LLU90",
+        "LLU91",
+        "LLU92",
+        "LLU93",
+        "LLU94",
+        "LLU96"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU98",
+      "title": "資料遷移與備份",
+      "name": "資料遷移與備份",
+      "specification": "語料、音檔、課程、會員紀錄及回滾驗證",
+      "requirements": [
+        "語料、音檔、課程、會員紀錄及回滾驗證",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": "備份與資料回滾基礎必須提前執行，完成全量驗證在 B09"
+    },
+    {
+      "id": "LLU99",
+      "title": "正式部署",
+      "name": "正式部署",
+      "specification": "配合統一工程總控、VPS 遷移及發布鎖",
+      "requirements": [
+        "配合統一工程總控、VPS 遷移及發布鎖",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU97",
+        "LLU98"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "LLU100",
+      "title": "正式站全量複驗",
+      "name": "正式站全量複驗",
+      "specification": "所有路由、功能、API、效能及實際資料驗收",
+      "requirements": [
+        "所有路由、功能、API、效能及實際資料驗收",
+        "完整 PLAN.md 對應章節及散列規格、原附件與原核准既有工程均必讀"
+      ],
+      "category": "全量驗收與發布",
+      "batch": "B09",
+      "dependencies": [
+        "LLU99"
+      ],
+      "preconditions": [
+        "B01 現況及舊工程核對、基線、已取得的實作授權；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    }
+  ]
+}

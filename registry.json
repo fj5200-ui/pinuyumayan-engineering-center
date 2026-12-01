@@ -342,6 +342,71 @@
         "VPS 遷移與正式發布互斥鎖須實時核對",
         "實測、正式複驗與回滾證據必須分開記錄"
       ]
+    },
+    {
+      "id": "LL-V8.0",
+      "name": "族語學習全面升級工程",
+      "version": "8.0",
+      "priority": 7,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "LLU01–LLU100",
+      "tasks_total": 100,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 41,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "LL01–LL36 及歷次補充（完整原文待 B01 核對）",
+        "PDS V5 及後續版本",
+        "RIF",
+        "NAD01–NAD10、NAD15、NAD25–NAD28",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "ADM 後台工程",
+        "全站整合驗收、會員及原生 App、VPS 遷移"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/LL-V8.0/PLAN.md",
+      "tasks": "projects/LL-V8.0/tasks.json",
+      "acceptance": "projects/LL-V8.0/ACCEPTANCE.md",
+      "status_file": "projects/LL-V8.0/STATUS.md",
+      "references": [
+        "projects/LL-V8.0/references/bob.today_元件指令大全 (1).md",
+        "projects/LL-V8.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/LL-V8.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; LL applicability separately verified",
+      "next_phase": "B01 現況盤點與基線（不另編 LLU）；依核實相依接續 LLU51–60",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；LLU95 保留相容規格，分開記錄，不計已驗收數量"
+        }
+      ],
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔與完整規格優先於索引",
+        "唯一共用播放引擎、逐句播放器與連播預載、非 FX193／大型波形",
+        "四方言語料、Kakarayan API、物件儲存、缺漏音檔實際補齊及審核",
+        "幕後 AI、合成發音來源揭露、真人優先及私人錄音隔離",
+        "跨工程共用契約、單一責任、禁止重複施工",
+        "VPS 遷移與正式發布互斥鎖須實時核對",
+        "Android 實際建置及驗收；iOS 暫緩分列",
+        "實測、正式複驗與回滾證據必須分開記錄"
+      ]
     }
   ]
 }
