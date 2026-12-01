@@ -1,0 +1,119 @@
+{
+  "project_id": "BAPI-V1.0",
+  "note": "第22項為登錄序號，P0 基礎後端前置，非第22順位；BAPI01–02依第19 LSI，BAPI03–12依第20 NSR與第21 DBM 實際架構/資料契約，非等整體工程全部正式完成才可開工。與INF及既有備份協同；安全、監控、效能基線及測試從首批開始。逐號 depends_on、P0/P1 為匯出建議，不得取代真實依賴。BAPI92 可先盤點及完成低風險安全清理、遷移準備，實際舊API/服務退役必須相容遷移、引用查驗、正式複驗、獨立核准及回滾能力；BAPI95 後先執行 BAPI96 的 PRODUCTION_REVERIFIED 子里程碑，僅證據不標 PASS，BAPI92 退役後 BAPI96 最終全量複驗與驗收，避免循環。",
+  "related_projects": [
+    {
+      "original_number": 1,
+      "id": "DSU-V1.0",
+      "plan": "projects/DSU-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供共用 UI、Token、動效"
+    },
+    {
+      "original_number": 2,
+      "id": "SCF-V1.0",
+      "plan": "projects/SCF-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供前端框架與共用 API Client"
+    },
+    {
+      "original_number": 10,
+      "id": "IAM-VNext",
+      "plan": "projects/IAM-VNext/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "SSO、OIDC、會員權限"
+    },
+    {
+      "original_number": 11,
+      "id": "SOC-VNext",
+      "plan": "projects/SOC-VNext/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "社群業務功能"
+    },
+    {
+      "original_number": 12,
+      "id": "NPM-V1.0",
+      "plan": "projects/NPM-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "即時通知及通訊功能"
+    },
+    {
+      "original_number": 13,
+      "id": "CII-V2",
+      "plan": "projects/CII-V2/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "內容關聯、搜尋、個人化"
+    },
+    {
+      "original_number": 15,
+      "id": "ADM-V9",
+      "plan": "projects/ADM-V9/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "管理操作與介面整合"
+    },
+    {
+      "original_number": 16,
+      "id": "ESI-V1",
+      "plan": "projects/ESI-V1/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "外部供應商管理"
+    },
+    {
+      "original_number": 17,
+      "id": "INF-V2",
+      "plan": "projects/INF-V2/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "主機、網路、容器與資源配置"
+    },
+    {
+      "original_number": 18,
+      "id": "APP-V1.0",
+      "plan": "projects/APP-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "行動端 API 串接"
+    },
+    {
+      "original_number": 19,
+      "id": "LSI-V1.0",
+      "plan": "projects/LSI-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "功能繼承與舊系統清冊"
+    },
+    {
+      "original_number": 20,
+      "id": "NSR-V1.0",
+      "plan": "projects/NSR-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "整體技術架構及部署拓撲"
+    },
+    {
+      "original_number": 21,
+      "id": "DBM-V1.0",
+      "plan": "projects/DBM-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "資料模型、索引與資料遷移"
+    }
+  ],
+  "other_business_projects": [
+    "HP-V8.0",
+    "CE-R-V1.0",
+    "TMAP-V1.0",
+    "AV-V6.0",
+    "LL-V8.0",
+    "EV-V7.0",
+    "NEWS-V1.0",
+    "SSU-V1.0"
+  ],
+  "milestones": [
+    {
+      "id": "PRODUCTION_REVERIFIED",
+      "owner_task": "BAPI96",
+      "start_after": [
+        "BAPI95"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "先完成正式環境全量複驗，作為BAPI92高風險退役前置證據，尚不代表BAPI96 PASS；退役後再完整複驗。"
+    }
+  ]
+}

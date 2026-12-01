@@ -220,3 +220,14 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/DBM-V1.0/STATUS.md`、`projects/DBM-V1.0/execution-state.json`：實作與正式複驗0/72、限制及接續。
 - 同目錄 requirements/dependencies/performance-budget/references JSON、遷移/品質/安全/備份/切換/回滾政策及資料字典/Schema/映射/報告/證據入口。
 先DBM01–08，協同LSI/INF及現行備份，安全與效能前置，P0不等於第21順位。第20項 NSR-V1.0 已登錄、架構契約待核對；無新增附件，共用設計依DSU/SCF/ADM。保全原始資料、增量同步、S=M+D+E+Q、Q歸零、全量驗收、資料回滾、保留期及正式複驗。登錄不授權施工、重置、正式部署、切DNS或新增排程。
+
+## BAPI V1.0｜（22）後端服務與 API 架構全面升級方案（P0 基礎）
+
+- `projects/BAPI-V1.0/PLAN.md`：原十一節、BAPI01–96、8類／8批、24服務、17管理頁、23路徑、9繼承、6協議、8權限、5快取層、6效能、27九站對照、10動效、6示意狀態、11監控、26整併候選、16請求最佳化、14跨工程責任、12總控欄位、35原驗收、全部圖形及互動示意文字化。
+- `projects/BAPI-V1.0/tasks.json`：96原工號、原執行規格、逐項驗收、依賴及進度。
+- `projects/BAPI-V1.0/ACCEPTANCE.md`、`projects/BAPI-V1.0/acceptance.json`：35原驗收、6效能、全部散列閘門與96逐項驗收。
+- `projects/BAPI-V1.0/STATUS.md`、`projects/BAPI-V1.0/execution-state.json`：0/96實作及正式驗收、限制、交接及真實狀態。
+- `projects/BAPI-V1.0/specifications.json`、`projects/BAPI-V1.0/dependencies.json`：完整表格規格、角色、路徑、動效、狀態、整併、責任及相依的機器可讀映射。
+- `projects/BAPI-V1.0/references.json`、`projects/BAPI-V1.0/references/`：兩份原附件完整 blob 核對一致；共用九站索引定位。
+
+第22項為登錄序號，P0 基礎後端前置，非第22順位；BAPI01–02依第19 LSI，BAPI03–12依第20 NSR與第21 DBM 實際架構/資料契約，非等整體工程全部正式完成才可開工。與INF及既有備份協同；安全、監控、效能基線及測試從首批開始。逐號 depends_on、P0/P1 為匯出建議，不得取代真實依賴。BAPI92 可先盤點及完成低風險安全清理、遷移準備，實際舊API/服務退役必須相容遷移、引用查驗、正式複驗、獨立核准及回滾能力；BAPI95 後先執行 BAPI96 的 PRODUCTION_REVERIFIED 子里程碑，僅證據不標 PASS，BAPI92 退役後 BAPI96 最終全量複驗與驗收，避免循環。 不重複施工，不新增正式部署、主機重置、退役或排程授權。

@@ -1,0 +1,1189 @@
+{
+  "project_id": "BAPI-V1.0",
+  "original_total": 35,
+  "verified": 0,
+  "status": "NOT_VERIFIED",
+  "original": [
+    {
+      "id": "BAPI-AC01",
+      "category": "後端架構",
+      "requirement": "全部原有功能完成繼承",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC02",
+      "category": "後端架構",
+      "requirement": "領域模組責任清楚",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC03",
+      "category": "後端架構",
+      "requirement": "無未處理的循環依賴",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC04",
+      "category": "後端架構",
+      "requirement": "服務健康檢查及故障隔離正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC05",
+      "category": "後端架構",
+      "requirement": "無重複或失效的背景服務",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC06",
+      "category": "API 契約",
+      "requirement": "全部使用中 API 納入契約管理",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC07",
+      "category": "API 契約",
+      "requirement": "Web、CMS、App 回應格式相容",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC08",
+      "category": "API 契約",
+      "requirement": "錯誤、分頁、篩選及排序正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC09",
+      "category": "API 契約",
+      "requirement": "冪等性及併發衝突測試通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC10",
+      "category": "API 契約",
+      "requirement": "舊 API 退役具有完整證據",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC11",
+      "category": "業務功能",
+      "requirement": "文化、部落、影音、族語 API 正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC12",
+      "category": "業務功能",
+      "requirement": "四方言與音檔服務正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC13",
+      "category": "業務功能",
+      "requirement": "活動、消息及 CMS 發布正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC14",
+      "category": "業務功能",
+      "requirement": "社群、收藏、搜尋及推薦正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC15",
+      "category": "業務功能",
+      "requirement": "通知、私人訊息及即時通訊正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC16",
+      "category": "安全",
+      "requirement": "SSO、OIDC 與權限矩陣正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC17",
+      "category": "安全",
+      "requirement": "資源層級及欄位層級越權測試通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC18",
+      "category": "安全",
+      "requirement": "限流、Token 撤銷及金鑰管理正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC19",
+      "category": "安全",
+      "requirement": "私密資料不會進入公開快取",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC20",
+      "category": "安全",
+      "requirement": "無未處理的發布阻斷級安全問題",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC21",
+      "category": "效能與穩定性",
+      "requirement": "完成新舊效能基線比較",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC22",
+      "category": "效能與穩定性",
+      "requirement": "核心 API 延遲及錯誤率符合核准目標",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC23",
+      "category": "效能與穩定性",
+      "requirement": "背景任務重試、取消、續作正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC24",
+      "category": "效能與穩定性",
+      "requirement": "外部服務故障降級正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC25",
+      "category": "效能與穩定性",
+      "requirement": "壓力及長時間負載測試通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC26",
+      "category": "管理介面",
+      "requirement": "CMS 所有服務管理頁面正常",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC27",
+      "category": "管理介面",
+      "requirement": "監控圖表使用真實資料",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC28",
+      "category": "管理介面",
+      "requirement": "完整載入、錯誤及權限狀態",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC29",
+      "category": "管理介面",
+      "requirement": "深淺色、響應式及無障礙驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC30",
+      "category": "管理介面",
+      "requirement": "動效及去除 AI 感規格通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC31",
+      "category": "正式發布",
+      "requirement": "備份與還原演練通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC32",
+      "category": "正式發布",
+      "requirement": "資料庫與 API 版本相容",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC33",
+      "category": "正式發布",
+      "requirement": "正式部署及回滾驗證",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC34",
+      "category": "正式發布",
+      "requirement": "正式站及 Android 實際複驗",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI-AC35",
+      "category": "正式發布",
+      "requirement": "所有證據已納入工程總控",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "一般讀取 API P95",
+      "target": "≤ 250 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "一般寫入 API P95",
+      "target": "≤ 500 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "核心 API 月可用率目標",
+      "target": "99.9%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "非預期伺服器錯誤率",
+      "target": "≤ 0.1%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "全站搜尋 API P95",
+      "target": "≤ 500 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "管理介面操作回饋",
+      "target": "≤ 100 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    }
+  ],
+  "mandatory_gates": [
+    "原十一節、BAPI01–96及全部散列規格、原35驗收、6指標、10動效、24服務、17管理頁、23路徑、26整併候選、16請求最佳化、圖形/互動文字化均保留",
+    "完整正式產品，不接受MVP、展示、骨架、部分通過",
+    "先確認舊程式、API、VPS與原功能；不擅自刪除、重置、DNS切換、干擾既有備份及OIDC輪替",
+    "W1/Z1重置前獨立可還原備份與明確授權；L1、S3、Android/備份主機維持服務",
+    "既有SSO/OIDC、權限矩陣、敏感操作驗證授權一小時（非OTP有效期）；未設定SMTP依既定政策停驗證，不偽造驗證",
+    "保留文化與媒體授權、四方言、新語料、原始/合成音檔區分、共用播放器、取消字幕工程、既有FB授權限制、CMS配置與內容關聯",
+    "推薦先權限過濾，保留其他部落曝光；AI幕後免費優先付費預設停用",
+    "非同步任務持久化、有限重試、冪等、事件補送，正式指標與圖表真實",
+    "私密資料禁公開快取，撤回同步快取索引；不得在公開 repo 存秘密或私人資料",
+    "所有九站與NAD原文依共用索引核對適用性；不新建重複UI或服務",
+    "效能數字為原建議，按實際環境與NSR/DBM契約校準，不把示意當實測；Android實測，iOS既定缺環境獨立NOT_VERIFIED",
+    "所有正式發布前確認明確授權、可還原備份、相容性、部署鎖、演練與回滾，正式環境完整複驗；不可只用測試環境冒稱完成"
+  ],
+  "task_mapping": [
+    {
+      "id": "BAPI01",
+      "criteria": [
+        "路由、API、服務、容器、依賴與呼叫方清冊對照實際版本及證據",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI02",
+      "criteria": [
+        "全部原功能及客戶端有一對一映射，取消項及缺口明列",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI03",
+      "criteria": [
+        "服務所有權、邊界與依賴圖獲核定",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI04",
+      "criteria": [
+        "統一入口路由、驗證、限流、追蹤和旁路阻擋測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI05",
+      "criteria": [
+        "分層責任與禁止跨層依賴的架構測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI06",
+      "criteria": [
+        "資料存取與交易提交／回滾測試、無重複連線治理",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI07",
+      "criteria": [
+        "依賴掃描、循環偵測及移除前後回歸",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI08",
+      "criteria": [
+        "共用驗證、錯誤、日期、權限、資料轉換跨模組一致",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI09",
+      "criteria": [
+        "環境隔離、錯誤設定拒絕及設定版本回滾",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI10",
+      "criteria": [
+        "存活／就緒檢查與優雅關閉，未完成請求妥善處置",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI11",
+      "criteria": [
+        "依賴圖與故障傳播／隔離測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI12",
+      "criteria": [
+        "使用中舊端點相容，退役前確認客戶端遷移及正式證據",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI13",
+      "criteria": [
+        "路徑與方法命名檢查、OIDC 標準端點保留",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI14",
+      "criteria": [
+        "版本相容、棄用通知與退役紀錄",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI15",
+      "criteria": [
+        "使用中 API 全量契約、Schema、安全定義與 CI 驗證",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI16",
+      "criteria": [
+        "成功、分頁、Metadata 及檔案／串流／204例外測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI17",
+      "criteria": [
+        "RFC9457與追蹤編號、錯誤不洩密",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI18",
+      "criteria": [
+        "不合格型別／格式／長度／業務值遭拒",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI19",
+      "criteria": [
+        "游標穩定、末頁、空資料及必要頁碼分頁",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI20",
+      "criteria": [
+        "白名單排序、複合篩選、同值穩定性",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI21",
+      "criteria": [
+        "重複提交不產生重複副作用",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI22",
+      "criteria": [
+        "並行寫入衝突被偵測而非靜默覆蓋",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI23",
+      "criteria": [
+        "四端 SDK 契約生成或同步與相容測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI24",
+      "criteria": [
+        "CI 檢出破壞性變更，舊客戶端相容",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI25",
+      "criteria": [
+        "文化資料、分類、人物、祭典及公開狀態一致",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI26",
+      "criteria": [
+        "全公開部落、中文族語別名、視野空間查詢及授權",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI27",
+      "criteria": [
+        "作品／收錄清單／授權／媒體入口完整，不新增字幕",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI28",
+      "criteria": [
+        "四方言、新語料、例句、音檔來源及學習進度；S3與逐句播放契約",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI29",
+      "criteria": [
+        "活動時區、日期、排程狀態一致",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI30",
+      "criteria": [
+        "公告排程、發布與取消發布、橫幅到期",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI31",
+      "criteria": [
+        "公開檔案、私密設定及偏好權限正確",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI32",
+      "criteria": [
+        "貼文、留言、追蹤、限時動態及到期授權正常",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI33",
+      "criteria": [
+        "跨模組收藏一致、重複操作冪等",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI34",
+      "criteria": [
+        "複合搜尋、撤回同步、偏好及推薦多樣性",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI35",
+      "criteria": [
+        "關聯完整、雙向查詢與發布權限正確",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI36",
+      "criteria": [
+        "草稿預覽發布回饋檢舉工單，角色權限與稽核",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI37",
+      "criteria": [
+        "持久佇列、優先級與重啟不遺失任務",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI38",
+      "criteria": [
+        "併發上限、資源隔離及工作執行證據",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI39",
+      "criteria": [
+        "合法狀態轉移、真實進度與終態",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI40",
+      "criteria": [
+        "有限退避與抖動、永久錯誤不無限重試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI41",
+      "criteria": [
+        "死信原因、授權重送與冪等",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI42",
+      "criteria": [
+        "租約過期、中斷續作、取消及檢查點",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI43",
+      "criteria": [
+        "排程去重與鎖競爭，無重複副作用",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI44",
+      "criteria": [
+        "事件名稱、版本、來源及 payload Schema",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI45",
+      "criteria": [
+        "資料提交與 outbox 原子性、重送消費去重",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI46",
+      "criteria": [
+        "WS重連驗權、SSE事件ID／續傳、連線限制及補送",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI47",
+      "criteria": [
+        "簽章校驗、過期／重放拒絕、投遞紀錄",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI48",
+      "criteria": [
+        "供應商故障隔離、免費優先、配額與付費開關",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI49",
+      "criteria": [
+        "網站／CMS／App 共用 SSO，既有 OIDC 相容",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI50",
+      "criteria": [
+        "Token 驗證、撤銷、更新、輪替及舊公鑰保留政策",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI51",
+      "criteria": [
+        "映射原矩陣、預設拒絕及資源層授權",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI52",
+      "criteria": [
+        "服務身分隔離、scope 最小化",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI53",
+      "criteria": [
+        "物件與欄位越權、所有者／編輯／發布測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI54",
+      "criteria": [
+        "分級限流、429及濫用測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI55",
+      "criteria": [
+        "注入、批量賦值、SSRF 等負面測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI56",
+      "criteria": [
+        "CORS、CSRF、Cookie、可信來源驗證",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI57",
+      "criteria": [
+        "秘密不入 Git／日誌、加密遮罩及授權輪替",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI58",
+      "criteria": [
+        "敏感操作、設定與權限異動可追溯",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI59",
+      "criteria": [
+        "個資最小化、遮罩、留存與刪除驗證",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI60",
+      "criteria": [
+        "SAST、SCA、動態API及發布阻斷問題關閉",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI61",
+      "criteria": [
+        "真實新舊基線含併發、冷熱快取、資料量、期間、區域與資源",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI62",
+      "criteria": [
+        "查詢數、慢查詢、N+1及無限制查詢回歸",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI63",
+      "criteria": [
+        "連線上限、耗盡、回收與跨服務連線預算",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI64",
+      "criteria": [
+        "快取策略、私密排除與各層命中驗證",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI65",
+      "criteria": [
+        "取消發布、撤權、文化限制變更後快取索引一致",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI66",
+      "criteria": [
+        "同鍵請求合併且不跨權限洩漏",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI67",
+      "criteria": [
+        "欄位裁減、分頁、壓縮、條件請求及契約相容",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI68",
+      "criteria": [
+        "S3/CDN、簽署授權、Range與撤權驗證",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI69",
+      "criteria": [
+        "逾時、取消、資源釋放與安全重試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI70",
+      "criteria": [
+        "外部服務斷線／超時降級與半開恢復",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI71",
+      "criteria": [
+        "CPU/RAM、併發與佇列配額下核心API不被耗盡",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI72",
+      "criteria": [
+        "尖峰、持續、故障負載與六項核准效能指標",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI73",
+      "criteria": [
+        "既有 CMS 內管理分類，17管理頁及7入口整合",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI74",
+      "criteria": [
+        "資料表搜尋、篩選、排序、版本、權限、分頁",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI75",
+      "criteria": [
+        "契約、參數、例、錯誤、統計與權限",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI76",
+      "criteria": [
+        "真實依賴及故障影響、可讀與非3D替代",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI77",
+      "criteria": [
+        "真實 P50/P95/P99、流量、錯誤、單位、時間、缺測",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI78",
+      "criteria": [
+        "真實 Worker 進度、重試、取消及安全重送",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI79",
+      "criteria": [
+        "Trace ID、關聯請求、遮罩與授權",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI80",
+      "criteria": [
+        "所有 Loading/Empty/Error/Offline/Denied 及六種原示意狀態",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI81",
+      "criteria": [
+        "10動效規格、統一Motion Tokens、減少動效及無阻塞",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI82",
+      "criteria": [
+        "驗證、差異預覽、衝突、復原及敏感確認",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI83",
+      "criteria": [
+        "代表性寬度、深淺色、鍵盤、報讀、WCAG2.2 AA",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI84",
+      "criteria": [
+        "NAD01–28及原九站選型，無假資料、裝飾冗餘或假功能",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI85",
+      "criteria": [
+        "結構化日誌及敏感資訊遮罩、留存",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI86",
+      "criteria": [
+        "11類監控及 RED/USE 指標真實可核對",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI87",
+      "criteria": [
+        "跨服務 Trace ID 串接與取樣治理",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI88",
+      "criteria": [
+        "告警分級去重抑制、復原通知測試",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI89",
+      "criteria": [
+        "單元、整合、API、E2E及各端必要回歸",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI90",
+      "criteria": [
+        "資料庫／快取／外部／Worker故障注入及恢復",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI91",
+      "criteria": [
+        "新舊欄位、功能、權限、結果、客戶端相容比對",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI92",
+      "criteria": [
+        "26類候選核對，先遷移、回歸與批准，舊相容層依正式證據退役",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI93",
+      "criteria": [
+        "CI契約、安全、品質及測試閘門拒絕失敗版本",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI94",
+      "criteria": [
+        "可還原備份、資料與API相容、部署鎖與演練",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI95",
+      "criteria": [
+        "漸進發布、版本、資料相容與回滾演練及授權",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "BAPI96",
+      "criteria": [
+        "35項原驗收、全部適用散列閘門及正式站、CMS、Android、API、資安與效能複驗，iOS獨立未驗證",
+        "完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "milestones": [
+    {
+      "id": "PRODUCTION_REVERIFIED",
+      "owner_task": "BAPI96",
+      "start_after": [
+        "BAPI95"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "先完成正式環境全量複驗，作為BAPI92高風險退役前置證據，尚不代表BAPI96 PASS；退役後再完整複驗。"
+    }
+  ]
+}

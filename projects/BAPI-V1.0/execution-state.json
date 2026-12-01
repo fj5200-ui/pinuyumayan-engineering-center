@@ -1,0 +1,51 @@
+{
+  "project_id": "BAPI-V1.0",
+  "status": "PENDING",
+  "planning_status": "PLANNED",
+  "total": 96,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_total": 35,
+  "acceptance_verified": 0,
+  "metrics_total": 6,
+  "metrics_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "reset_authorized": false,
+  "retirement_authorized": false,
+  "schedule_created": false,
+  "locks_verified": false,
+  "locks": {
+    "deployment": null,
+    "scope": null,
+    "migration": null
+  },
+  "next_phase": "B01 BAPI01–02；同步核對備份、資安、監控與效能前置",
+  "blockers": [
+    "尚未實際稽核完整原始碼、正式 API 清冊與 VPS 資源／效能基線",
+    "第19、20、21項已登錄但實際功能繼承、架構、資料庫契約仍待核實",
+    "W1/Z1 重置前備份與獨立復原、現行部署及遷移鎖須實際核對",
+    "尚未取得本工程新增施工或正式部署授權",
+    "iOS 缺乏實際裝置驗證環境，保留契約及待補驗"
+  ],
+  "evidence": [],
+  "milestones": [
+    {
+      "id": "PRODUCTION_REVERIFIED",
+      "owner_task": "BAPI96",
+      "start_after": [
+        "BAPI95"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "先完成正式環境全量複驗，作為BAPI92高風險退役前置證據，尚不代表BAPI96 PASS；退役後再完整複驗。"
+    }
+  ],
+  "platforms": {
+    "web": "NOT_VERIFIED",
+    "cms": "NOT_VERIFIED",
+    "android": "NOT_VERIFIED",
+    "ios": "NOT_VERIFIED"
+  },
+  "note": "第22項為登錄序號，P0 基礎後端前置，非第22順位；BAPI01–02依第19 LSI，BAPI03–12依第20 NSR與第21 DBM 實際架構/資料契約，非等整體工程全部正式完成才可開工。與INF及既有備份協同；安全、監控、效能基線及測試從首批開始。逐號 depends_on、P0/P1 為匯出建議，不得取代真實依賴。BAPI92 可先盤點及完成低風險安全清理、遷移準備，實際舊API/服務退役必須相容遷移、引用查驗、正式複驗、獨立核准及回滾能力；BAPI95 後先執行 BAPI96 的 PRODUCTION_REVERIFIED 子里程碑，僅證據不標 PASS，BAPI92 退役後 BAPI96 最終全量複驗與驗收，避免循環。"
+}

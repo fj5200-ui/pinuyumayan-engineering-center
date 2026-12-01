@@ -1,0 +1,1293 @@
+{
+  "project_id": "BAPI-V1.0",
+  "source": "PLAN.md",
+  "status": "PLANNED",
+  "all_values_are_proposed": true,
+  "domains": [
+    [
+      "Identity Service",
+      "SSO、OIDC、工作階段、身分驗證"
+    ],
+    [
+      "Member Service",
+      "會員資料、公開檔案、偏好設定"
+    ],
+    [
+      "Authorization Service",
+      "權限矩陣與資源授權"
+    ],
+    [
+      "Content Service",
+      "文化內容、文章及發布狀態"
+    ],
+    [
+      "Tribe Service",
+      "部落資訊、地理資料與景點"
+    ],
+    [
+      "Archive Service",
+      "影音典藏、作品與收錄清單"
+    ],
+    [
+      "Media Service",
+      "圖片、音檔、影片、縮圖、物件儲存"
+    ],
+    [
+      "Language Service",
+      "四方言、詞彙、例句、學習紀錄"
+    ],
+    [
+      "Event Service",
+      "活動消息、日曆及活動狀態"
+    ],
+    [
+      "News Service",
+      "最新消息、公告及發布排程"
+    ],
+    [
+      "Social Service",
+      "貼文、留言、追蹤、限時動態"
+    ],
+    [
+      "Messaging Service",
+      "私人訊息、對話、已讀狀態"
+    ],
+    [
+      "Notification Service",
+      "站內通知、郵件及 App 推播"
+    ],
+    [
+      "Collection Service",
+      "跨模組收藏"
+    ],
+    [
+      "Search Service",
+      "全站搜尋及索引"
+    ],
+    [
+      "Recommendation Service",
+      "偏好及內容推薦演算法"
+    ],
+    [
+      "Relation Service",
+      "跨模組內容關聯"
+    ],
+    [
+      "CMS Service",
+      "內容管理、預覽及發布工作流程"
+    ],
+    [
+      "Configuration Service",
+      "全站設定、功能開關"
+    ],
+    [
+      "Integration Service",
+      "外部 API、SMTP、AI、翻譯及 TTS"
+    ],
+    [
+      "Job Service",
+      "背景任務、批次作業及排程"
+    ],
+    [
+      "Audit Service",
+      "管理員操作及安全稽核"
+    ],
+    [
+      "Support Service",
+      "聯絡、回饋、檢舉與服務支援"
+    ],
+    [
+      "Observability Service",
+      "健康檢查、效能、日誌及追蹤"
+    ]
+  ],
+  "management_pages": [
+    [
+      "服務總覽",
+      "全部後端服務狀態"
+    ],
+    [
+      "API 端點管理",
+      "Method、Path、權限、版本、使用狀況"
+    ],
+    [
+      "API 文件",
+      "OpenAPI 契約及請求範例"
+    ],
+    [
+      "API 請求分析",
+      "成功率、錯誤率、延遲"
+    ],
+    [
+      "服務依賴拓撲",
+      "服務與資料來源關聯"
+    ],
+    [
+      "背景任務中心",
+      "執行進度、重試、取消"
+    ],
+    [
+      "失敗任務管理",
+      "Dead Letter Queue"
+    ],
+    [
+      "即時通訊管理",
+      "WebSocket、SSE 狀態"
+    ],
+    [
+      "Webhook 管理",
+      "訂閱、投遞、簽章驗證"
+    ],
+    [
+      "快取管理",
+      "命中率、容量、精準失效"
+    ],
+    [
+      "流量與限流管理",
+      "限制政策及用量"
+    ],
+    [
+      "功能開關管理",
+      "Feature Flags"
+    ],
+    [
+      "安全事件管理",
+      "異常請求及權限拒絕"
+    ],
+    [
+      "稽核紀錄",
+      "操作者、變更內容、時間"
+    ],
+    [
+      "版本與相容性",
+      "Web、CMS、App API 支援版本"
+    ],
+    [
+      "系統錯誤追蹤",
+      "錯誤分類及 Trace ID"
+    ],
+    [
+      "服務設定",
+      "已核准且允許動態調整的服務參數"
+    ]
+  ],
+  "api_paths": [
+    [
+      "/api/v1/members",
+      "會員"
+    ],
+    [
+      "/api/v1/me",
+      "目前登入者"
+    ],
+    [
+      "/api/v1/culture",
+      "文化探索"
+    ],
+    [
+      "/api/v1/tribes",
+      "部落資料"
+    ],
+    [
+      "/api/v1/places",
+      "地圖與景點"
+    ],
+    [
+      "/api/v1/archives",
+      "影音典藏"
+    ],
+    [
+      "/api/v1/media",
+      "媒體資源"
+    ],
+    [
+      "/api/v1/language",
+      "族語學習"
+    ],
+    [
+      "/api/v1/events",
+      "活動"
+    ],
+    [
+      "/api/v1/news",
+      "最新消息"
+    ],
+    [
+      "/api/v1/social",
+      "社群"
+    ],
+    [
+      "/api/v1/messages",
+      "私人訊息"
+    ],
+    [
+      "/api/v1/notifications",
+      "通知"
+    ],
+    [
+      "/api/v1/collections",
+      "收藏"
+    ],
+    [
+      "/api/v1/search",
+      "全站搜尋"
+    ],
+    [
+      "/api/v1/recommendations",
+      "個人化推薦"
+    ],
+    [
+      "/api/v1/relations",
+      "內容關聯"
+    ],
+    [
+      "/api/v1/support",
+      "服務與支援"
+    ],
+    [
+      "/api/v1/admin/*",
+      "CMS 管理 API"
+    ],
+    [
+      "/api/v1/internal/*",
+      "受網路及服務身分限制的內部 API"
+    ],
+    [
+      "/api/v1/webhooks/*",
+      "外部事件接收"
+    ],
+    [
+      "/health/live",
+      "程序存活檢查"
+    ],
+    [
+      "/health/ready",
+      "服務就緒檢查"
+    ]
+  ],
+  "inherited_requirements": [
+    [
+      "文化探索",
+      "真實文化資料與跨內容關聯"
+    ],
+    [
+      "部落地圖",
+      "所有已公開部落、中文／族語／別名搜尋"
+    ],
+    [
+      "影音典藏",
+      "獨立 CMS、共用播放器、收錄清單，不新增已取消的字幕工程"
+    ],
+    [
+      "族語學習",
+      "南王、知本、建和、西群四方言"
+    ],
+    [
+      "語料來源",
+      "延續已選定的 Kakarayan 新語料 API 與遷移政策"
+    ],
+    [
+      "音檔",
+      "S3 物件儲存、原始音檔與合成音檔來源區分"
+    ],
+    [
+      "CMS",
+      "所有已核准內容欄位與發布控制"
+    ],
+    [
+      "個人化",
+      "例如經常瀏覽南王內容，可適度提高南王內容排序"
+    ],
+    [
+      "AI",
+      "僅幕後使用，不額外新增前台 AI 入口"
+    ]
+  ],
+  "realtime_protocols": [
+    [
+      "REST API",
+      "一般查詢、建立、編輯、刪除"
+    ],
+    [
+      "WebSocket",
+      "私人訊息、雙向即時互動"
+    ],
+    [
+      "SSE",
+      "通知、監控更新、任務進度"
+    ],
+    [
+      "Webhook",
+      "外部服務事件"
+    ],
+    [
+      "Push Notification",
+      "App 背景通知"
+    ],
+    [
+      "Polling",
+      "即時連線不可用時的受控替代機制"
+    ]
+  ],
+  "access_levels": [
+    [
+      "PUBLIC",
+      "已公開文化內容、活動、消息"
+    ],
+    [
+      "MEMBER",
+      "收藏、學習紀錄、個人偏好"
+    ],
+    [
+      "RESOURCE_OWNER",
+      "本人的私人資料及授權資源"
+    ],
+    [
+      "CMS_EDITOR",
+      "核准範圍內的內容編輯"
+    ],
+    [
+      "CMS_PUBLISHER",
+      "核准範圍內的內容發布"
+    ],
+    [
+      "CMS_ADMIN",
+      "授權的管理功能"
+    ],
+    [
+      "SYSTEM_ADMIN",
+      "授權的系統設定與服務治理"
+    ],
+    [
+      "SERVICE_IDENTITY",
+      "特定內部服務操作"
+    ]
+  ],
+  "cache_layers": [
+    [
+      "L1",
+      "Cloudflare Edge",
+      "公開內容、靜態資源與媒體"
+    ],
+    [
+      "L2",
+      "客戶端快取",
+      "Web／App 已載入資料"
+    ],
+    [
+      "L3",
+      "API 回應快取",
+      "公開且符合快取政策的查詢"
+    ],
+    [
+      "L4",
+      "Redis 資料快取",
+      "熱門內容、短期計算結果"
+    ],
+    [
+      "L5",
+      "PostgreSQL／PostGIS",
+      "正式資料來源"
+    ]
+  ],
+  "metrics": [
+    {
+      "metric": "一般讀取 API P95",
+      "target": "≤ 250 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "一般寫入 API P95",
+      "target": "≤ 500 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "核心 API 月可用率目標",
+      "target": "99.9%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "非預期伺服器錯誤率",
+      "target": "≤ 0.1%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "全站搜尋 API P95",
+      "target": "≤ 500 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "管理介面操作回饋",
+      "target": "≤ 100 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    }
+  ],
+  "bob_selection": [
+    [
+      "Layout",
+      "H1、H4、H22、H25",
+      "儀表板、主從式詳情、管理清單、API 文件"
+    ],
+    [
+      "Layout",
+      "A3、B15、I14",
+      "可收合側欄、後台資訊密度"
+    ],
+    [
+      "Layout",
+      "G8、D22",
+      "資料表格、請求詳細資料"
+    ],
+    [
+      "Layout",
+      "D14、E2",
+      "程式碼顯示、詳情抽屜"
+    ],
+    [
+      "Layout",
+      "D20、E7、E8",
+      "骨架屏、提示、異常橫幅"
+    ],
+    [
+      "Layout",
+      "F11、F12、F14",
+      "按鈕層級、驗證及設定分組"
+    ],
+    [
+      "UI",
+      "05、07、08、25",
+      "操作載入、進度、提示、焦點"
+    ],
+    [
+      "UI",
+      "23、36、42、43",
+      "展開、骨架、切換及分頁"
+    ],
+    [
+      "UI",
+      "51、60、64",
+      "複製回饋、圖表轉換、時間範圍"
+    ],
+    [
+      "UI",
+      "E7、E9",
+      "指令面板、多步驟流程"
+    ],
+    [
+      "Style",
+      "A1、D1、D11",
+      "扁平、深色模式、專業管理介面"
+    ],
+    [
+      "Style",
+      "D14",
+      "反向使用，避免模板式 AI 視覺"
+    ],
+    [
+      "Type",
+      "A8、A10、B11",
+      "等寬字體、系統字體、等寬數字"
+    ],
+    [
+      "Type",
+      "F4、F10、G2、G4",
+      "語意色、Token、對比、狀態辨識"
+    ],
+    [
+      "Flow",
+      "A01–A14",
+      "完整元件互動狀態"
+    ],
+    [
+      "Flow",
+      "B01–B14",
+      "完整資料及異常狀態"
+    ],
+    [
+      "Flow",
+      "C03–C17",
+      "重試、快取、即時更新、取消與競態"
+    ],
+    [
+      "Flow",
+      "D01–D11",
+      "表單與設定流程"
+    ],
+    [
+      "Flow",
+      "F04、F08、F11",
+      "批次操作、背景工作、破壞性操作"
+    ],
+    [
+      "Chart",
+      "B1、B2、D1",
+      "API 趨勢、延遲比較、延遲分布"
+    ],
+    [
+      "Chart",
+      "A16、E4",
+      "錯誤柏拉圖、熱力圖"
+    ],
+    [
+      "Chart",
+      "F3、F6",
+      "服務拓撲、工作流程"
+    ],
+    [
+      "Chart",
+      "H3、H4、H5",
+      "KPI、進度、表格內嵌數據"
+    ],
+    [
+      "Copy",
+      "D1–D12",
+      "具體且可處理的錯誤訊息"
+    ],
+    [
+      "Copy",
+      "F1–F14",
+      "確認、警告、通知及維護文案"
+    ],
+    [
+      "Feel",
+      "F3",
+      "降低操作回饋延遲"
+    ],
+    [
+      "3D",
+      "不預設導入",
+      "避免無必要的 3D 渲染及 GPU 消耗"
+    ]
+  ],
+  "motion": [
+    [
+      "按鈕操作回饋",
+      "80–120 ms"
+    ],
+    [
+      "Hover／Focus",
+      "120–150 ms"
+    ],
+    [
+      "分頁切換",
+      "150–200 ms"
+    ],
+    [
+      "清單展開",
+      "180–220 ms"
+    ],
+    [
+      "詳情抽屜",
+      "220–280 ms"
+    ],
+    [
+      "對話框",
+      "180–240 ms"
+    ],
+    [
+      "圖表更新",
+      "180–250 ms"
+    ],
+    [
+      "骨架屏",
+      "對應實際資料版型"
+    ],
+    [
+      "即時狀態更新",
+      "局部更新，不重新載入整頁"
+    ],
+    [
+      "降低動效",
+      "支援系統設定，取消非必要轉場"
+    ]
+  ],
+  "states": [
+    [
+      "載入中",
+      "資料尚未取得",
+      "4 列骨架；圖示方塊、兩行文字骨架、右側狀態骨架"
+    ],
+    [
+      "正常",
+      "資料取得成功",
+      "會員與認證、文化內容、族語學習、影音典藏各列顯示正常"
+    ],
+    [
+      "部分失敗",
+      "單一服務故障",
+      "警示「族語服務連線異常，其他服務仍可使用。」族語服務連線異常，其餘正常"
+    ],
+    [
+      "權限不足",
+      "未取得管理權限",
+      "鎖頭、「沒有服務管理權限」、「請由具備系統管理權限的帳號操作。」"
+    ],
+    [
+      "連線中斷",
+      "保留上次有效資料",
+      "「目前離線，以下為上次取得的狀態。」各列待更新"
+    ],
+    [
+      "工作執行中",
+      "背景任務處理中",
+      "搜尋索引重建，已處理 640／1,000 筆（示意），64% 進度條；工作進度須由 Worker 回傳，而非前端計時模擬"
+    ]
+  ],
+  "observability": [
+    [
+      "API",
+      "RPS、P50、P95、P99、4xx、5xx"
+    ],
+    [
+      "CPU",
+      "使用率、負載、容器節流"
+    ],
+    [
+      "RAM",
+      "使用量、記憶體壓力、OOM"
+    ],
+    [
+      "資料庫",
+      "連線池、慢查詢、鎖定、交易"
+    ],
+    [
+      "Redis",
+      "命中率、容量、淘汰、延遲"
+    ],
+    [
+      "S3",
+      "請求錯誤、儲存量、傳輸量"
+    ],
+    [
+      "Worker",
+      "等待數、最舊任務等待時間、失敗率"
+    ],
+    [
+      "即時通訊",
+      "活躍連線、重連率、事件積壓"
+    ],
+    [
+      "外部服務",
+      "可用性、配額、錯誤率、成本"
+    ],
+    [
+      "安全",
+      "權限拒絕、限流、異常行為"
+    ],
+    [
+      "發布",
+      "版本、部署時間、變更內容、回滾紀錄"
+    ]
+  ],
+  "consolidation_candidates": [
+    {
+      "candidate": "多套 API Gateway",
+      "replacement": "單一邏輯入口",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "多套 HTTP Client",
+      "replacement": "統一客戶端請求基礎",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "多套登入 API",
+      "replacement": "既有統一 SSO／OIDC",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複權限判斷",
+      "replacement": "統一授權政策",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複資料驗證",
+      "replacement": "統一 Schema 與驗證層",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複錯誤處理",
+      "replacement": "統一錯誤契約",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複資料庫連線",
+      "replacement": "統一連線池治理",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複查詢工具",
+      "replacement": "共用資料存取基礎",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "各模組獨立收藏",
+      "replacement": "共用收藏服務",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "各模組獨立搜尋索引邏輯",
+      "replacement": "全站搜尋服務",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複內容關聯模型",
+      "replacement": "共用內容關聯服務",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複日期與活動狀態",
+      "replacement": "共用日期及日曆基礎",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複檔案上傳",
+      "replacement": "共用媒體服務",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複圖片處理",
+      "replacement": "統一媒體處理管線",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複音檔下載",
+      "replacement": "共用音檔授權及播放來源",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "多套郵件寄送程式",
+      "replacement": "SMTP 統一轉接層",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "多套 AI API Client",
+      "replacement": "統一 AI Gateway",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "各自建立的背景工作",
+      "replacement": "共用 Job Service",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複 Cron 工作",
+      "replacement": "統一排程及去重",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複 WebSocket 連線",
+      "replacement": "共用即時連線管理",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "多套日誌系統",
+      "replacement": "統一可觀測性入口",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複服務監控頁",
+      "replacement": "CMS 共用服務管理入口",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "失效測試 API",
+      "replacement": "驗證後移除",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "無使用紀錄的舊套件",
+      "replacement": "驗證依賴後移除",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "舊版 API 相容程式",
+      "replacement": "完成客戶端遷移後退役",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    },
+    {
+      "candidate": "重複容器及映像",
+      "replacement": "確認無依賴後清理",
+      "status": "PENDING_VERIFICATION",
+      "original_location": null,
+      "consumers": [],
+      "migration": null,
+      "test_evidence": [],
+      "rollback": null
+    }
+  ],
+  "request_optimization": [
+    [
+      "首頁",
+      "聚合必要首屏資料，避免大量獨立請求"
+    ],
+    [
+      "文化探索",
+      "分頁、封面資料批次取得"
+    ],
+    [
+      "部落地圖",
+      "依地圖視野查詢、空間索引、聚合"
+    ],
+    [
+      "影音典藏",
+      "中繼資料與媒體傳輸分離"
+    ],
+    [
+      "族語學習",
+      "方言索引、搜尋防抖、音檔預載"
+    ],
+    [
+      "活動消息",
+      "依時間範圍取得活動"
+    ],
+    [
+      "最新消息",
+      "Cursor Pagination 與公開內容快取"
+    ],
+    [
+      "會員系統",
+      "避免各頁重複驗證或查詢完整會員資料"
+    ],
+    [
+      "社群",
+      "Feed 分頁、互動批次查詢"
+    ],
+    [
+      "限時動態",
+      "依發布與到期時間查詢"
+    ],
+    [
+      "私人訊息",
+      "增量同步、歷史訊息分頁"
+    ],
+    [
+      "通知中心",
+      "增量事件、集中未讀統計"
+    ],
+    [
+      "全站搜尋",
+      "統一搜尋入口及取消過期請求"
+    ],
+    [
+      "收藏中心",
+      "批次取得相關內容"
+    ],
+    [
+      "CMS",
+      "伺服器端搜尋、排序及大型資料分頁"
+    ],
+    [
+      "原生 App",
+      "增量同步、條件式請求、離線快取"
+    ]
+  ],
+  "related_responsibilities": [
+    [
+      "01 全站設計系統",
+      "提供共用 UI、Token、動效"
+    ],
+    [
+      "02 全站共用框架",
+      "提供前端框架與共用 API Client"
+    ],
+    [
+      "10 會員與身分認證",
+      "SSO、OIDC、會員權限"
+    ],
+    [
+      "11 社群系統",
+      "社群業務功能"
+    ],
+    [
+      "12 通知與私人訊息",
+      "即時通知及通訊功能"
+    ],
+    [
+      "13 內容與資訊整合",
+      "內容關聯、搜尋、個人化"
+    ],
+    [
+      "15 全後台 CMS",
+      "管理操作與介面整合"
+    ],
+    [
+      "16 外部服務整合",
+      "外部供應商管理"
+    ],
+    [
+      "17 基礎設施",
+      "主機、網路、容器與資源配置"
+    ],
+    [
+      "18 原生 App",
+      "行動端 API 串接"
+    ],
+    [
+      "19 舊系統盤點",
+      "功能繼承與舊系統清冊"
+    ],
+    [
+      "20 系統架構重建",
+      "整體技術架構及部署拓撲"
+    ],
+    [
+      "21 資料庫重構",
+      "資料模型、索引與資料遷移"
+    ],
+    [
+      "22 後端與 API",
+      "服務實作、API 契約、執行機制及服務治理"
+    ]
+  ],
+  "management_fields": [
+    [
+      "task_id",
+      "原始工程編號"
+    ],
+    [
+      "dependencies",
+      "前置工程"
+    ],
+    [
+      "priority",
+      "工程優先順序"
+    ],
+    [
+      "status",
+      "真實施工狀態"
+    ],
+    [
+      "acceptance_criteria",
+      "完整驗收條件"
+    ],
+    [
+      "affected_services",
+      "受影響服務"
+    ],
+    [
+      "branch",
+      "隔離施工分支"
+    ],
+    [
+      "commit_sha",
+      "實際提交版本"
+    ],
+    [
+      "test_evidence",
+      "測試及驗收證據"
+    ],
+    [
+      "deployment_version",
+      "正式部署版本"
+    ],
+    [
+      "rollback_plan",
+      "回滾方式"
+    ],
+    [
+      "blockers",
+      "阻塞原因"
+    ]
+  ],
+  "stages": [
+    {
+      "id": "B01",
+      "name": "舊系統盤點與備份",
+      "tasks": [
+        "BAPI01",
+        "BAPI02"
+      ]
+    },
+    {
+      "id": "B02",
+      "name": "後端核心與技術架構",
+      "tasks": [
+        "BAPI03",
+        "BAPI04",
+        "BAPI05",
+        "BAPI06",
+        "BAPI07",
+        "BAPI08",
+        "BAPI09",
+        "BAPI10",
+        "BAPI11",
+        "BAPI12"
+      ]
+    },
+    {
+      "id": "B03",
+      "name": "API 契約與業務服務",
+      "tasks": [
+        "BAPI13",
+        "BAPI14",
+        "BAPI15",
+        "BAPI16",
+        "BAPI17",
+        "BAPI18",
+        "BAPI19",
+        "BAPI20",
+        "BAPI21",
+        "BAPI22",
+        "BAPI23",
+        "BAPI24",
+        "BAPI25",
+        "BAPI26",
+        "BAPI27",
+        "BAPI28",
+        "BAPI29",
+        "BAPI30",
+        "BAPI31",
+        "BAPI32",
+        "BAPI33",
+        "BAPI34",
+        "BAPI35",
+        "BAPI36"
+      ]
+    },
+    {
+      "id": "B04",
+      "name": "背景工作及即時通訊",
+      "tasks": [
+        "BAPI37",
+        "BAPI38",
+        "BAPI39",
+        "BAPI40",
+        "BAPI41",
+        "BAPI42",
+        "BAPI43",
+        "BAPI44",
+        "BAPI45",
+        "BAPI46",
+        "BAPI47",
+        "BAPI48"
+      ]
+    },
+    {
+      "id": "B05",
+      "name": "資安與效能治理",
+      "tasks": [
+        "BAPI49",
+        "BAPI50",
+        "BAPI51",
+        "BAPI52",
+        "BAPI53",
+        "BAPI54",
+        "BAPI55",
+        "BAPI56",
+        "BAPI57",
+        "BAPI58",
+        "BAPI59",
+        "BAPI60",
+        "BAPI61",
+        "BAPI62",
+        "BAPI63",
+        "BAPI64",
+        "BAPI65",
+        "BAPI66",
+        "BAPI67",
+        "BAPI68",
+        "BAPI69",
+        "BAPI70",
+        "BAPI71",
+        "BAPI72"
+      ]
+    },
+    {
+      "id": "B06",
+      "name": "CMS 服務管理介面",
+      "tasks": [
+        "BAPI73",
+        "BAPI74",
+        "BAPI75",
+        "BAPI76",
+        "BAPI77",
+        "BAPI78",
+        "BAPI79",
+        "BAPI80",
+        "BAPI81",
+        "BAPI82",
+        "BAPI83",
+        "BAPI84"
+      ]
+    },
+    {
+      "id": "B07",
+      "name": "監控、測試及舊程式清理",
+      "tasks": [
+        "BAPI85",
+        "BAPI86",
+        "BAPI87",
+        "BAPI88",
+        "BAPI89",
+        "BAPI90",
+        "BAPI91",
+        "BAPI92",
+        "BAPI93"
+      ]
+    },
+    {
+      "id": "B08",
+      "name": "正式部署及全量驗收",
+      "tasks": [
+        "BAPI94",
+        "BAPI95",
+        "BAPI96"
+      ]
+    }
+  ],
+  "original_success_response": {
+    "data": [],
+    "meta": {
+      "nextCursor": null,
+      "hasMore": false,
+      "requestId": "req_example"
+    }
+  },
+  "original_error_response": {
+    "type": "urn:problem:resource-not-found",
+    "title": "找不到指定內容",
+    "status": 404,
+    "detail": "內容可能已移除或不再公開。",
+    "code": "RESOURCE_NOT_FOUND",
+    "requestId": "req_example"
+  },
+  "example_content_type": "application/problem+json"
+}

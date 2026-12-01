@@ -1,0 +1,47 @@
+{
+  "project_id": "BAPI-V1.0",
+  "source_attachments": [
+    {
+      "filename": "bob.today_元件指令大全 (1).md",
+      "path": "projects/BAPI-V1.0/references/bob.today_元件指令大全 (1).md",
+      "bytes": 224830,
+      "sha256": "f56e90ecbfcacaeababc92cc3f4a441bd72c2e0f6475c9ee4ea7646f2b93ca11",
+      "git_blob_sha": "33f2b6002785ee9a87b4d245aebb0a6bfc6a591e",
+      "catalog_items": 1028,
+      "verified": "MATCH_LOCAL_UPLOAD"
+    },
+    {
+      "filename": "去除AI感指令(1).md",
+      "path": "projects/BAPI-V1.0/references/去除AI感指令(1).md",
+      "bytes": 20305,
+      "sha256": "cdeeaa3bc36991917011a1ff4c25e9464f3f85664d5f40e3609e469df0679580",
+      "git_blob_sha": "159153650d345faed56c499bfd37953f7a1e9122",
+      "task_range": "NAD01–NAD28",
+      "verified": "MATCH_LOCAL_UPLOAD"
+    }
+  ],
+  "shared_catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+  "technical_references": [
+    {
+      "url": "https://spec.openapis.org/oas/",
+      "topic": "OpenAPI 契約",
+      "status": "PENDING_VERSION_VERIFICATION"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9457",
+      "topic": "Problem Details",
+      "status": "PENDING_VERSION_VERIFICATION"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9700",
+      "topic": "OAuth 2.0 Security BCP",
+      "status": "PENDING_VERSION_VERIFICATION"
+    },
+    {
+      "url": "https://owasp.org/API-Security/",
+      "topic": "OWASP API Security Top 10",
+      "status": "PENDING_VERSION_VERIFICATION"
+    }
+  ],
+  "note": "本輪上傳附件的本機位元組、Git blob SHA與既有原始附件完全相同，重用 blob 不縮減原文。九站適用性須施工核對；技術文件入口為版本查核待辦。"
+}
