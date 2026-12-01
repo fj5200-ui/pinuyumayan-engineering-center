@@ -265,3 +265,14 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/CICD-V1.0/specifications.json`、`projects/CICD-V1.0/requirements.json`、`projects/CICD-V1.0/dependencies.json`、`projects/CICD-V1.0/artifact-map.json`、`projects/CICD-V1.0/USER-INSTRUCTIONS.md`、`projects/CICD-V1.0/references.json`：機器可讀規格、原指示、原目錄映射及共用規範定位；本對話無新附件。
 
 第25項為登錄序號，並非固定第25順位。P0 CI/CD與工程總控前置是匯出時建議；先 CICD17、25 等清冊、完整規格讀取及跨工程契約核對，依六批與實際依賴施工。權限、隔離、備份、部署鎖、正式驗收和回滾必須從首次真實發布前具備，不能等第六批才有安全控制。具體逐號依賴與逐項測試證據為匯出補充索引，不縮減原規格。CICD78 可先盤點，實際退役前須新機制正式複驗、引用與回滾核對及必要核准；CICD80 先產生退役前正式複驗子里程碑，不記 PASS，退役後再全量複驗。iOS 缺環境 NOT_VERIFIED，不冒稱全量通過；條件式部署策略依實際能力判定並記錄。 不啟動新排程或正式發布；禁止擅切 DNS、重置主機、干擾現行 L1/S3/Android 及既有備份工作。
+
+
+## SEO V1.0｜（26）SEO 與網站對外資訊曝光全面升級工程
+
+- `projects/SEO-V1.0/PLAN.md`：完整原19節、SEO01–SEO120、12類／7批、7方向、11組Schema、8渠道、13效能指標、8編號整併及10類歸屬、21索引政策、10服務、9資料表、7發布步驟、17跨工程責任、原19驗收、架構／分享／CMS／核對表及進度示意文字化，全部散列規格保留。
+- `projects/SEO-V1.0/tasks.json`：120項逐項原規格、初始相依、原七批、逐項驗收與證據欄位。
+- `projects/SEO-V1.0/ACCEPTANCE.md`、`projects/SEO-V1.0/acceptance.json`：原19驗收、13指標、120逐項映射及全部散列閘門。
+- `projects/SEO-V1.0/STATUS.md`、`projects/SEO-V1.0/execution-state.json`：真實進度0%、限制及接續。
+- `projects/SEO-V1.0/requirements.json`、`projects/SEO-V1.0/specifications.json`、`projects/SEO-V1.0/dependencies.json`、`projects/SEO-V1.0/USER-INSTRUCTIONS.md`、`projects/SEO-V1.0/references.json`、`projects/SEO-V1.0/artifact-map.json`：原使用者指示、完整技術資料、跨工程契約、歷史引用與檔案契約；本對話無新附件。
+
+先 SEO113 保存舊站 SEO 資料，協同 SEO01/04/08 核對核心、公開權限及基線，依原七批與真實相依施工；相對優先26為登錄建議。統一 Metadata、Sitemap、Canonical、轉址、JSON-LD、多語／四方言、分享、RSS、搜尋與 AI 曝光、CMS 與監控；不另建共用功能、不保證收錄與排名、不恢復未授權 Facebook 抓取、AI 僅幕後。登錄不等同施工、正式部署或新排程授權。

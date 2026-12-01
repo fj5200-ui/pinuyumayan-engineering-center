@@ -1,0 +1,22 @@
+{
+  "project_id": "SEO-V1.0",
+  "canonical_root": "projects/SEO-V1.0/",
+  "original_sections": 19,
+  "original_task_range": "SEO01–SEO120",
+  "original_acceptance": 19,
+  "files": {
+    "PLAN.md": "完整原規劃與所有示意文字化",
+    "tasks.json": "120 項逐項原工號、依賴、進度及驗收",
+    "ACCEPTANCE.md": "原19項及散列閘門",
+    "acceptance.json": "機器可讀原驗收、13指標、120逐項映射",
+    "STATUS.md": "真實進度與交接",
+    "execution-state.json": "可讀取施工狀態",
+    "specifications.json": "原技術表格、示意與規格",
+    "dependencies.json": "跨工程及逐項依賴",
+    "requirements.json": "原要求及補充閘門",
+    "references.json": "歷史引用及共用規範定位",
+    "USER-INSTRUCTIONS.md": "兩則使用者原文",
+    "artifact-map.json": "檔案契約"
+  },
+  "note": "示意文字化，無新附件；不另建實際工作流程、鎖或假證據。"
+}

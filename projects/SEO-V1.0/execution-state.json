@@ -1,0 +1,39 @@
+{
+  "project_id": "SEO-V1.0",
+  "status": "PENDING",
+  "planning_status": "PLANNED",
+  "registration_only": true,
+  "total": 120,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_total": 19,
+  "acceptance_verified": 0,
+  "metrics_total": 13,
+  "metrics_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "reset_authorized": false,
+  "retirement_authorized": false,
+  "schedule_created": false,
+  "locks_verified": false,
+  "locks": {
+    "deployment": null,
+    "scope": null,
+    "migration": null
+  },
+  "next_phase": "B01 SEO113、SEO01–SEO10、SEO114；先 SEO113、SEO04/08 與核心契約、權限、基線核對；依原七批及真實相依執行",
+  "blockers": [
+    "未實際核對現有網站及 App 原始碼、舊 URL/Metadata/索引/轉址清冊、Search Console、Bing、外部平台帳戶或正式網站實測基線。",
+    "新 VPS 部署配置、資料庫與路由/公開權限/佇列契約及現行鎖待核對；未取得本工程正式施工與部署授權。",
+    "外部 API、爬蟲與分享平台實際支援能力、帳戶權限、驗證與配額須查證；不能保證索引、排名或流量。",
+    "Android 實際介接驗收尚未施工；iOS 依既定暫緩實機驗收獨立 NOT_VERIFIED，規格保留。"
+  ],
+  "evidence": [],
+  "platforms": {
+    "web": "NOT_VERIFIED",
+    "cms": "NOT_VERIFIED",
+    "android": "NOT_VERIFIED",
+    "ios": "NOT_VERIFIED"
+  },
+  "note": "第26項為登錄序號，非固定施工優先順序。原七批與 P0/P1 保留；先 SEO113 保存舊網站 SEO 資料與 URL，協同 SEO01、04、07、08 核對核心契約及正式站基線，先確認資料與備份、權限、安全、效能、相依及部署鎖。效能、無障礙、分享與公開權限契約自前期同步；外部服務依官方帳戶權限及配額。逐項依賴與逐項驗收為匯出補充索引，非原對話新編工程或新授權，可按真實依賴調整並記錄。SEO105–112 先盤點、驗證引用與相依、遷移與功能等效，方可安全清理；SEO112 不可為清理而破壞回滾，部署前後分段驗收。"
+}

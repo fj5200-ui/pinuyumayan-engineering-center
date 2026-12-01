@@ -1,0 +1,1240 @@
+{
+  "project_id": "SEO-V1.0",
+  "original_sections": 19,
+  "directions": [
+    [
+      "搜尋引擎最佳化",
+      "Google、Bing、圖片及影音搜尋"
+    ],
+    [
+      "品牌資訊曝光",
+      "網站識別、搜尋結果與品牌資訊"
+    ],
+    [
+      "社群外部導流",
+      "Facebook、LINE、X 等分享預覽"
+    ],
+    [
+      "多語系搜尋",
+      "中文、卑南族語及四方言內容"
+    ],
+    [
+      "曝光成效分析",
+      "索引、曝光、點擊與自然流量"
+    ],
+    [
+      "統一 SEO 管理",
+      "CMS 集中設定、自動生成及異常監控"
+    ],
+    [
+      "搜尋效能優化",
+      "伺服器渲染、快取與爬蟲管理"
+    ],
+    [
+      "AI 搜尋曝光",
+      "可引用、具來源且可讀取的公開內容"
+    ]
+  ],
+  "categories": [
+    {
+      "name": "SEO 核心架構",
+      "range": "SEO01–SEO10",
+      "count": 10
+    },
+    {
+      "name": "視覺設計與品牌曝光",
+      "range": "SEO11–SEO20",
+      "count": 10
+    },
+    {
+      "name": "動態效果與操作介面",
+      "range": "SEO21–SEO30",
+      "count": 10
+    },
+    {
+      "name": "技術 SEO 與搜尋索引",
+      "range": "SEO31–SEO42",
+      "count": 12
+    },
+    {
+      "name": "各內容模組 SEO",
+      "range": "SEO43–SEO54",
+      "count": 12
+    },
+    {
+      "name": "多語系與族語搜尋",
+      "range": "SEO55–SEO62",
+      "count": 8
+    },
+    {
+      "name": "社群分享與外部曝光",
+      "range": "SEO63–SEO74",
+      "count": 12
+    },
+    {
+      "name": "AI 搜尋與內容引用",
+      "range": "SEO75–SEO82",
+      "count": 8
+    },
+    {
+      "name": "CMS SEO 管理中心",
+      "range": "SEO83–SEO94",
+      "count": 12
+    },
+    {
+      "name": "效能與監控分析",
+      "range": "SEO95–SEO104",
+      "count": 10
+    },
+    {
+      "name": "元件整合與舊功能清理",
+      "range": "SEO105–SEO112",
+      "count": 8
+    },
+    {
+      "name": "遷移、測試及正式發布",
+      "range": "SEO113–SEO120",
+      "count": 8
+    }
+  ],
+  "architecture": [
+    [
+      "CMS 內容管理與發布系統",
+      "內容、圖片、語系、權限、發布狀態"
+    ],
+    [
+      "全站統一 SEO 核心引擎",
+      "Metadata・索引策略・結構化資料・網址管理"
+    ],
+    [
+      "六個輸出（雙欄）",
+      [
+        "公開網站渲染",
+        "社群分享預覽",
+        "Sitemap／IndexNow",
+        "RSS／外部資訊供應",
+        "搜尋引擎與 AI 搜尋",
+        "成效分析與異常監控"
+      ]
+    ],
+    [
+      "CMS SEO 與對外曝光管理中心",
+      "統一設定、管理、驗證及追蹤"
+    ]
+  ],
+  "share_preview": {
+    "layout": "卡片，分享圖比例 1.91:1；深色背景 #273a33，內距 4 spacing units，上下分布；頂部示意菱形圖形（外框 #d5c29b，內部同色）與網站名稱，中央分類、主標及副標，底部品牌英文與網域。",
+    "site": "卑南族文化綜合平台",
+    "category": "文化探索 / CULTURE",
+    "title": "走進卑南族的文化與生活",
+    "subtitle": "認識部落、語言與文化記憶",
+    "brand": "PINUYUMAYAN",
+    "domain": "pinuyumayan.tw",
+    "preview_domain": "PINUYUMAYAN.TW",
+    "preview_title": "走進卑南族的文化與生活",
+    "preview_description": "探索卑南族的文化故事、部落特色、族語及影音典藏。",
+    "colors": {
+      "background": "#273a33",
+      "accent": "#d5c29b",
+      "light": "#eee7d9",
+      "title": "#ffffff"
+    },
+    "note": "以上為版型示意，正式版本須支援後台調整背景圖片、遮罩、文字位置、品牌標誌及分享圖片比例，並允許個別內容覆寫。不得將示意圖中的品牌色或圖形直接視為已確認的正式品牌規範。"
+  },
+  "technical_seo": [
+    "Sitemap 單一檔案不得超過 50,000 個網址或未壓縮 50 MB，依模組拆分管理。",
+    "Sitemap 僅包含符合公開索引資格的標準網址，`lastmod` 反映實際內容更新。",
+    "Google Indexing API 不得濫用於一般文化文章、部落、新聞或族語詞條，該 API 適用於符合規範的徵才及直播頁面。",
+    "Bing 採 IndexNow 通知內容異動。",
+    "Robots.txt 不得作為私人資料的存取控制機制。"
+  ],
+  "structured_data": [
+    [
+      "首頁",
+      "WebSite、Organization"
+    ],
+    [
+      "文化探索",
+      "Article、CollectionPage"
+    ],
+    [
+      "部落地圖",
+      "Place、GeoCoordinates、BreadcrumbList"
+    ],
+    [
+      "影音典藏",
+      "VideoObject、AudioObject"
+    ],
+    [
+      "族語學習",
+      "DefinedTerm、DefinedTermSet、LearningResource"
+    ],
+    [
+      "活動消息",
+      "Event"
+    ],
+    [
+      "最新消息",
+      "Article、NewsArticle（依內容性質）"
+    ],
+    [
+      "公開社群討論",
+      "DiscussionForumPosting"
+    ],
+    [
+      "會員公開檔案",
+      "ProfilePage"
+    ],
+    [
+      "原生 App",
+      "SoftwareApplication"
+    ],
+    [
+      "全站階層導覽",
+      "BreadcrumbList"
+    ]
+  ],
+  "channels": [
+    [
+      "Google Search",
+      "自然搜尋、圖片搜尋、影音搜尋及 Discover 資格"
+    ],
+    [
+      "Bing",
+      "搜尋索引、IndexNow 內容異動通知"
+    ],
+    [
+      "Facebook",
+      "公開連結分享、封面及內容摘要"
+    ],
+    [
+      "LINE",
+      "手機分享及通訊軟體導流"
+    ],
+    [
+      "X",
+      "文章、影音及活動分享卡片"
+    ],
+    [
+      "RSS / Atom",
+      "公開內容訂閱與資訊交換"
+    ],
+    [
+      "App Store / Google Play",
+      "原生 App 品牌及下載導流"
+    ],
+    [
+      "文化友站與合作單位",
+      "有效引用、合作連結及外部推薦"
+    ]
+  ],
+  "dashboard_demo": {
+    "breadcrumb": "管理中心 / 網站營運",
+    "title": "SEO 與對外曝光",
+    "note": "以下數值僅為介面示意，非正式站實際數據。",
+    "overview": [
+      [
+        "公開索引候選網址",
+        "12,480",
+        "全站公開內容"
+      ],
+      [
+        "已確認收錄",
+        "10,862",
+        "搜尋引擎回報"
+      ],
+      [
+        "搜尋曝光",
+        "86,420",
+        "最近 28 天"
+      ],
+      [
+        "待修復問題",
+        "24",
+        "依嚴重程度分類"
+      ]
+    ],
+    "section": "各模組 SEO 檢查完成率",
+    "modules": [
+      [
+        "首頁與共用頁面",
+        100
+      ],
+      [
+        "文化探索",
+        96
+      ],
+      [
+        "部落地圖",
+        94
+      ],
+      [
+        "影音典藏",
+        91
+      ],
+      [
+        "族語學習",
+        86
+      ],
+      [
+        "活動消息",
+        98
+      ],
+      [
+        "最新消息",
+        97
+      ]
+    ],
+    "services": [
+      "Google Search Console",
+      "Bing Webmaster Tools",
+      "IndexNow",
+      "網站流量分析",
+      "社群分享資訊檢查"
+    ],
+    "service_status": "待設定",
+    "layout": "雙欄摘要卡；各模組單列進度條，底部外部服務清單；進度條 #558774 僅示意。"
+  },
+  "core_web_vitals": [
+    [
+      "LCP",
+      "≤2.5s",
+      "主要內容載入"
+    ],
+    [
+      "INP",
+      "≤200ms",
+      "互動回應"
+    ],
+    [
+      "CLS",
+      "≤0.1",
+      "版面穩定度"
+    ]
+  ],
+  "internal_targets": [
+    [
+      "TTFB",
+      "≤800ms，指定測試條件下"
+    ],
+    [
+      "公開頁面必要 Metadata",
+      "初始 HTML 100% 提供"
+    ],
+    [
+      "站內失效連結",
+      "0"
+    ],
+    [
+      "Canonical 衝突",
+      "0"
+    ],
+    [
+      "Sitemap 無效網址",
+      "0"
+    ],
+    [
+      "轉址循環",
+      "0"
+    ],
+    [
+      "私人資料意外索引",
+      "0"
+    ],
+    [
+      "重大 SEO 技術錯誤",
+      "0"
+    ],
+    [
+      "內容發布至 Sitemap 更新",
+      "5 分鐘內"
+    ],
+    [
+      "外部 API 暫時失敗",
+      "支援重試及失敗佇列"
+    ]
+  ],
+  "metrics": [
+    {
+      "metric": "LCP",
+      "target": "≤2.5s",
+      "detail": "主要內容載入",
+      "method": "真實使用者資料 p75；新站資料不足先實驗室及 RUM，分別記錄",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "INP",
+      "target": "≤200ms",
+      "detail": "互動回應",
+      "method": "真實使用者資料 p75；新站資料不足先實驗室及 RUM，分別記錄",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "CLS",
+      "target": "≤0.1",
+      "detail": "版面穩定度",
+      "method": "真實使用者資料 p75；新站資料不足先實驗室及 RUM，分別記錄",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "TTFB",
+      "target": "≤800ms，指定測試條件下",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "公開頁面必要 Metadata",
+      "target": "初始 HTML 100% 提供",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "站內失效連結",
+      "target": "0",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "Canonical 衝突",
+      "target": "0",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "Sitemap 無效網址",
+      "target": "0",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "轉址循環",
+      "target": "0",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "私人資料意外索引",
+      "target": "0",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "重大 SEO 技術錯誤",
+      "target": "0",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "內容發布至 Sitemap 更新",
+      "target": "5 分鐘內",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "外部 API 暫時失敗",
+      "target": "支援重試及失敗佇列",
+      "method": "正式環境指定條件；零值以全量盤點/掃描及負向測試驗證；實際方法與基線待核定",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    }
+  ],
+  "merge_candidates_numbered": [
+    {
+      "id": "SEO105",
+      "title": "重複 Metadata 元件",
+      "description": "合併為統一 Metadata Provider。"
+    },
+    {
+      "id": "SEO106",
+      "title": "重複分享按鈕",
+      "description": "合併為全站共用 Share Component。"
+    },
+    {
+      "id": "SEO107",
+      "title": "重複分享圖片產生器",
+      "description": "統一 Share Image Generator。"
+    },
+    {
+      "id": "SEO108",
+      "title": "重複 Sitemap 產生器",
+      "description": "統一 Sitemap Service。"
+    },
+    {
+      "id": "SEO109",
+      "title": "重複結構化資料程式",
+      "description": "統一 Structured Data Builder。"
+    },
+    {
+      "id": "SEO110",
+      "title": "重複 SEO 分析及追蹤",
+      "description": "合併至既有網站分析與監控服務。"
+    },
+    {
+      "id": "SEO111",
+      "title": "重複外部服務設定",
+      "description": "納入 CMS 服務與金鑰管理中心。"
+    },
+    {
+      "id": "SEO112",
+      "title": "舊 SEO 程式清理",
+      "description": "移除失效套件、重複規則、無效路由、舊追蹤碼及測試設定。"
+    }
+  ],
+  "merge_destinations": [
+    [
+      "各頁獨立 SEO 標籤",
+      "SEO 核心引擎"
+    ],
+    [
+      "各模組分享彈窗",
+      "共用分享元件"
+    ],
+    [
+      "各模組獨立圖片上傳",
+      "CMS 媒體庫"
+    ],
+    [
+      "各頁獨立流量追蹤",
+      "全站分析服務"
+    ],
+    [
+      "AI SEO／AEO／GEO",
+      "SEO 核心引擎"
+    ],
+    [
+      "外部服務金鑰設定",
+      "外部服務管理中心"
+    ],
+    [
+      "SEO 專用帳號系統",
+      "統一會員與權限矩陣"
+    ],
+    [
+      "SEO 專用動畫程式",
+      "全站動畫管理中心"
+    ],
+    [
+      "SEO 專用內容推薦",
+      "全站內容關聯與推薦系統"
+    ],
+    [
+      "SEO 專用排程管理器",
+      "統一背景作業及排程服務"
+    ]
+  ],
+  "index_policies": [
+    [
+      "首頁",
+      "開放索引"
+    ],
+    [
+      "公開文化文章",
+      "開放索引"
+    ],
+    [
+      "公開部落介紹",
+      "開放索引"
+    ],
+    [
+      "公開影音詳細頁",
+      "開放索引"
+    ],
+    [
+      "完整且具價值的族語詞條",
+      "開放索引"
+    ],
+    [
+      "重複或不完整族語詞條",
+      "暫不索引"
+    ],
+    [
+      "活動及最新消息",
+      "開放索引"
+    ],
+    [
+      "歷史活動",
+      "保留有價值內容"
+    ],
+    [
+      "公開社群內容",
+      "依公開設定及審核結果"
+    ],
+    [
+      "會員公開檔案",
+      "預設不索引，可依本人設定開放"
+    ],
+    [
+      "全站搜尋結果",
+      "不索引"
+    ],
+    [
+      "收藏中心",
+      "不公開"
+    ],
+    [
+      "私人訊息",
+      "不公開"
+    ],
+    [
+      "通知中心",
+      "不公開"
+    ],
+    [
+      "會員個人設定",
+      "不公開"
+    ],
+    [
+      "CMS 後台",
+      "必須身分認證"
+    ],
+    [
+      "草稿及預覽頁",
+      "必須權限驗證"
+    ],
+    [
+      "測試環境",
+      "必須限制外部存取"
+    ],
+    [
+      "內部系統 API",
+      "必須依 API 權限管理"
+    ],
+    [
+      "系統公開狀態頁",
+      "依公開資訊政策"
+    ],
+    [
+      "錯誤頁面",
+      "不索引"
+    ]
+  ],
+  "logical_services": [
+    [
+      "SEO Core",
+      "SEO 規則、Metadata 解析與繼承"
+    ],
+    [
+      "Metadata Resolver",
+      "依內容、語言、路由產生 Metadata"
+    ],
+    [
+      "Structured Data Builder",
+      "JSON-LD 統一生成"
+    ],
+    [
+      "Index Policy",
+      "公開索引資格與政策"
+    ],
+    [
+      "Sitemap Service",
+      "Sitemap 生成及增量更新"
+    ],
+    [
+      "Redirect Registry",
+      "網址遷移與重新導向"
+    ],
+    [
+      "Share Image Generator",
+      "分享圖生成及版本管理"
+    ],
+    [
+      "Exposure Worker",
+      "外部資訊提交與背景作業"
+    ],
+    [
+      "SEO Auditor",
+      "技術檢查及異常診斷"
+    ],
+    [
+      "Search Analytics Adapter",
+      "外部搜尋成效資料同步"
+    ]
+  ],
+  "logical_tables": [
+    [
+      "seo_settings",
+      "全站及模組預設設定"
+    ],
+    [
+      "seo_metadata",
+      "內容 Metadata 自訂資料"
+    ],
+    [
+      "seo_redirects",
+      "網址轉址規則"
+    ],
+    [
+      "seo_index_policies",
+      "索引政策"
+    ],
+    [
+      "seo_share_templates",
+      "分享圖模板"
+    ],
+    [
+      "seo_submission_jobs",
+      "外部提交作業紀錄"
+    ],
+    [
+      "seo_audit_results",
+      "巡檢及異常結果"
+    ],
+    [
+      "seo_search_metrics",
+      "搜尋成效彙整"
+    ],
+    [
+      "seo_change_history",
+      "SEO 設定變更紀錄"
+    ]
+  ],
+  "publishing_lifecycle": [
+    [
+      "內容建立與編輯",
+      "共用 CMS 編輯器"
+    ],
+    [
+      "內容審核與公開權限檢查",
+      "判斷是否允許外部曝光"
+    ],
+    [
+      "SEO 資料生成與驗證",
+      "Metadata、Canonical、JSON-LD"
+    ],
+    [
+      "正式內容發布",
+      "同步更新公開 HTML 與快取"
+    ],
+    [
+      "外部曝光作業",
+      "Sitemap、IndexNow、分享圖片、RSS"
+    ],
+    [
+      "外部成效監控",
+      "搜尋索引、流量、錯誤及引用"
+    ],
+    [
+      "內容更新或下架",
+      "清除快取、更新索引資訊及適當轉址"
+    ]
+  ],
+  "cross_engineering_responsibility": [
+    {
+      "name": "全站設計系統",
+      "responsibility": "共用元件、品牌色、字體及分享圖設計規範",
+      "projects": [
+        "DSU-V1.0"
+      ]
+    },
+    {
+      "name": "全站共用框架",
+      "responsibility": "Metadata 注入、路由、渲染及頁面狀態",
+      "projects": [
+        "SCF-V1.0"
+      ]
+    },
+    {
+      "name": "各前台模組",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源",
+      "projects": [
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "SSU-V1.0"
+      ]
+    },
+    {
+      "name": "會員與身分認證",
+      "responsibility": "公開權限、會員隱私及管理權限",
+      "projects": [
+        "IAM-VNext"
+      ]
+    },
+    {
+      "name": "社群系統",
+      "responsibility": "公開社群內容、分享入口及外部導流",
+      "projects": [
+        "SOC-VNext",
+        "NPM-V1.0"
+      ]
+    },
+    {
+      "name": "內容與資訊整合",
+      "responsibility": "內容關聯、語意關係及站內連結",
+      "projects": [
+        "CII-V2"
+      ]
+    },
+    {
+      "name": "全後台 CMS",
+      "responsibility": "SEO 管理介面與內容編輯器",
+      "projects": [
+        "ADM-V9"
+      ]
+    },
+    {
+      "name": "外部服務整合",
+      "responsibility": "API 憑證、外部服務健康管理",
+      "projects": [
+        "ESI-V1"
+      ]
+    },
+    {
+      "name": "基礎設施",
+      "responsibility": "CDN、快取、物件儲存及爬蟲流量治理",
+      "projects": [
+        "INF-V2"
+      ]
+    },
+    {
+      "name": "原生 App",
+      "responsibility": "分享、深層連結及商店曝光",
+      "projects": [
+        "APP-V1.0"
+      ]
+    },
+    {
+      "name": "舊系統盤點",
+      "responsibility": "SEO 設定繼承、原始網址及舊功能清理",
+      "projects": [
+        "LSI-V1.0"
+      ]
+    },
+    {
+      "name": "新一代系統架構",
+      "responsibility": "SEO 核心服務整合",
+      "projects": [
+        "NSR-V1.0"
+      ]
+    },
+    {
+      "name": "資料庫重構",
+      "responsibility": "SEO 資料模型與資料遷移",
+      "projects": [
+        "DBM-V1.0"
+      ]
+    },
+    {
+      "name": "後端服務與 API",
+      "responsibility": "SEO API、發布事件與背景工作",
+      "projects": [
+        "BAPI-V1.0"
+      ]
+    },
+    {
+      "name": "全站資安與資料治理",
+      "responsibility": "公開權限、資料安全及爬蟲政策",
+      "projects": [
+        "SDG-V1.1"
+      ]
+    },
+    {
+      "name": "自動化測試與品質管理",
+      "responsibility": "SEO 測試案例及品質閘門",
+      "projects": [
+        "AQM-V1.0"
+      ]
+    },
+    {
+      "name": "CI/CD 與開發部署管理",
+      "responsibility": "正式發布、版本管理及回滾",
+      "projects": [
+        "CICD-V1.0"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "id": "B01",
+      "name": "舊站盤點與核心重建",
+      "original_range": "SEO01–SEO10、SEO113–SEO114",
+      "priority": "P0",
+      "description": "保存原始網址及 SEO 資料，建立統一服務。",
+      "tasks": [
+        "SEO01",
+        "SEO02",
+        "SEO03",
+        "SEO04",
+        "SEO05",
+        "SEO06",
+        "SEO07",
+        "SEO08",
+        "SEO09",
+        "SEO10",
+        "SEO113",
+        "SEO114"
+      ]
+    },
+    {
+      "id": "B02",
+      "name": "技術 SEO 與網址遷移",
+      "original_range": "SEO31–SEO42、SEO115",
+      "priority": "P0",
+      "description": "確保新站具備正確索引資格，不破壞原有搜尋入口。",
+      "tasks": [
+        "SEO31",
+        "SEO32",
+        "SEO33",
+        "SEO34",
+        "SEO35",
+        "SEO36",
+        "SEO37",
+        "SEO38",
+        "SEO39",
+        "SEO40",
+        "SEO41",
+        "SEO42",
+        "SEO115"
+      ]
+    },
+    {
+      "id": "B03",
+      "name": "各模組與多語系整合",
+      "original_range": "SEO43–SEO62",
+      "priority": "P0",
+      "description": "完成公開內容、四方言及各頁 Metadata 整合。",
+      "tasks": [
+        "SEO43",
+        "SEO44",
+        "SEO45",
+        "SEO46",
+        "SEO47",
+        "SEO48",
+        "SEO49",
+        "SEO50",
+        "SEO51",
+        "SEO52",
+        "SEO53",
+        "SEO54",
+        "SEO55",
+        "SEO56",
+        "SEO57",
+        "SEO58",
+        "SEO59",
+        "SEO60",
+        "SEO61",
+        "SEO62"
+      ]
+    },
+    {
+      "id": "B04",
+      "name": "視覺、動態及 CMS 重構",
+      "original_range": "SEO11–SEO30、SEO83–SEO94",
+      "priority": "P1",
+      "description": "完成分享設計、預覽及集中管理介面。",
+      "tasks": [
+        "SEO11",
+        "SEO12",
+        "SEO13",
+        "SEO14",
+        "SEO15",
+        "SEO16",
+        "SEO17",
+        "SEO18",
+        "SEO19",
+        "SEO20",
+        "SEO21",
+        "SEO22",
+        "SEO23",
+        "SEO24",
+        "SEO25",
+        "SEO26",
+        "SEO27",
+        "SEO28",
+        "SEO29",
+        "SEO30",
+        "SEO83",
+        "SEO84",
+        "SEO85",
+        "SEO86",
+        "SEO87",
+        "SEO88",
+        "SEO89",
+        "SEO90",
+        "SEO91",
+        "SEO92",
+        "SEO93",
+        "SEO94"
+      ]
+    },
+    {
+      "id": "B05",
+      "name": "外部曝光與 AI 搜尋",
+      "original_range": "SEO63–SEO82",
+      "priority": "P1",
+      "description": "完成外部導流、訂閱、搜尋服務及內容引用。",
+      "tasks": [
+        "SEO63",
+        "SEO64",
+        "SEO65",
+        "SEO66",
+        "SEO67",
+        "SEO68",
+        "SEO69",
+        "SEO70",
+        "SEO71",
+        "SEO72",
+        "SEO73",
+        "SEO74",
+        "SEO75",
+        "SEO76",
+        "SEO77",
+        "SEO78",
+        "SEO79",
+        "SEO80",
+        "SEO81",
+        "SEO82"
+      ]
+    },
+    {
+      "id": "B06",
+      "name": "效能監控與舊功能清理",
+      "original_range": "SEO95–SEO112",
+      "priority": "P1",
+      "description": "完成快取、巡檢、成效分析及重複程式清理。",
+      "tasks": [
+        "SEO95",
+        "SEO96",
+        "SEO97",
+        "SEO98",
+        "SEO99",
+        "SEO100",
+        "SEO101",
+        "SEO102",
+        "SEO103",
+        "SEO104",
+        "SEO105",
+        "SEO106",
+        "SEO107",
+        "SEO108",
+        "SEO109",
+        "SEO110",
+        "SEO111",
+        "SEO112"
+      ]
+    },
+    {
+      "id": "B07",
+      "name": "正式發布及完整驗收",
+      "original_range": "SEO116–SEO120",
+      "priority": "P0",
+      "description": "全量測試、正式部署、回滾演練及正式環境複驗。",
+      "tasks": [
+        "SEO116",
+        "SEO117",
+        "SEO118",
+        "SEO119",
+        "SEO120"
+      ]
+    }
+  ],
+  "original_acceptance": [
+    {
+      "id": "SEO-AC01",
+      "group": "核心與技術 SEO",
+      "requirement": "所有公開頁面完成統一 Metadata 整合",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC02",
+      "group": "核心與技術 SEO",
+      "requirement": "Canonical、Sitemap、Robots 規則無衝突",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC03",
+      "group": "核心與技術 SEO",
+      "requirement": "舊網址遷移及永久轉址驗證完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC04",
+      "group": "核心與技術 SEO",
+      "requirement": "私人資料、草稿及測試資料無意外公開",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC05",
+      "group": "視覺與操作介面",
+      "requirement": "分享圖片及品牌識別符合全站設計系統",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC06",
+      "group": "視覺與操作介面",
+      "requirement": "SEO 即時預覽與模板管理功能完整",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC07",
+      "group": "視覺與操作介面",
+      "requirement": "CMS 桌面及手機操作驗收完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC08",
+      "group": "視覺與操作介面",
+      "requirement": "全站深淺色、無障礙及降低動態效果驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC09",
+      "group": "內容及外部曝光",
+      "requirement": "各公開內容模組完成 SEO 整合",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC10",
+      "group": "內容及外部曝光",
+      "requirement": "四方言及多語系資訊正確",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC11",
+      "group": "內容及外部曝光",
+      "requirement": "結構化資料無重大錯誤",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC12",
+      "group": "內容及外部曝光",
+      "requirement": "外部分享預覽及訂閱功能驗證完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC13",
+      "group": "內容及外部曝光",
+      "requirement": "Google、Bing 整合及提交功能驗證完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC14",
+      "group": "效能與正式環境",
+      "requirement": "效能測試符合工程目標",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC15",
+      "group": "效能與正式環境",
+      "requirement": "重複元件及失效程式清理完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC16",
+      "group": "效能與正式環境",
+      "requirement": "外部服務失敗及重試機制驗證",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC17",
+      "group": "效能與正式環境",
+      "requirement": "備份、部署及回滾驗證完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC18",
+      "group": "效能與正式環境",
+      "requirement": "正式網域全量回歸測試完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SEO-AC19",
+      "group": "效能與正式環境",
+      "requirement": "所有重大缺失修復並留存驗收證據",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "technical_supplements": {
+    "schema": "結構化資料須與實際公開內容相符，不得虛構作者、評論、評分、地址或組織資訊。Schema.org 語意標記與 Google 複合式搜尋結果支援範圍並不完全相同，不得將所有標記視為必然會產生特殊搜尋結果。",
+    "language": "卑南族語及四方言可使用適當的 BCP 47 語言標記於網站及資料庫，但 Google 的 `hreflang` 支援範圍有限，不應直接將 `pyu` 或自訂方言代碼視為 Google 支援的 hreflang 值。族語內容仍可透過公開 HTML、獨立網址、中文對照及 Sitemap 建立搜尋入口。",
+    "facebook": "既有 Facebook 長駐資料抓取仍維持移除，不因本工程重新加入未取得授權的自動抓取服務。分享功能與社群資料抓取屬不同功能。",
+    "ai": "Google 在 2026 年 5 月更新的生成式 AI 搜尋最佳化指南中，仍將基礎 SEO、原創內容、內容品質及可爬取性列為核心方向，不需要為 Google AI 搜尋另外建立特殊 Schema 或 `llms.txt`。因此本次不建立獨立且重複的 AEO、GEO 或 AI SEO 引擎，而是由統一 SEO 核心服務負責。AI Gateway 維持幕後使用，不在前台新增 AI 對話功能。",
+    "cms": "在新一代 CMS 中建立統一的「SEO 與對外曝光」管理分類，所有內容模組共用同一管理服務，不另外建立獨立登入或管理系統。後台介面應採緊湊型資訊排列，不使用大量漸層、過度圓角、無意義裝飾圖示及占用過多空間的統計卡片。桌面版以資料表、篩選器及側邊詳細面板為主，手機版使用可收合的操作區域。SEO 設定應支援自動繼承及手動覆寫，編輯人員不需要每次發布內容時重新填寫全部欄位。",
+    "cwv": "上述指標以真實使用者資料第 75 百分位數為長期驗收基準；新站沒有足夠實際流量資料時，先以實驗室測試及 RUM 監測驗證，並持續收集正式環境資料。",
+    "retirement": "舊功能不得直接刪除，須先完成引用關係、資料依賴及功能等效性檢查，再執行遷移與清理。",
+    "policy": "不是所有資料都應該讓搜尋引擎收錄。特別是族語語料、會員及社群系統，必須依實際公開權限及內容品質控制。族語學習現有的大量語料不得直接全部轉換成低資訊量的獨立網頁並提交索引。應先經內容品質、方言分類、重複詞條及公開權限檢查，保留完整且對使用者有實際價值的搜尋入口。",
+    "architecture": "以下為邏輯服務名稱，實際部署時應優先整合至新一代後端架構，不代表每項都要建立獨立 Docker 容器。",
+    "db": "建議在既有 PostgreSQL 資料庫中建立 SEO 邏輯資料模型，不另外部署 SEO 專屬資料庫。沿用既有內容主鍵、媒體資產識別碼、使用者權限、背景工作佇列及稽核架構。正式資料表名稱須於資料庫重構工程中統一確認。",
+    "events": "背景工作須具備冪等性、事件版本檢查、重試機制、失敗佇列與重新執行功能，避免舊發布事件覆蓋較新的 SEO 設定。",
+    "ownership": "不得因本次工程而重複施工上述工程已經負責的共用功能。",
+    "sequence": "各階段可依實際相依性安排平行施工，但正式部署、資料遷移及共用服務變更必須由統一工程總控協調。",
+    "acceptance": "此為規劃核對表，勾選不代表已實際施工或取得正式環境驗收證據。搜尋引擎是否實際收錄、排名提升及是否出現 AI 搜尋引用，由外部平台決定，不得將保證收錄率、保證排名或保證流量成長列為工程完成的承諾。應以技術合規、公開資格、提交成功及實際監控能力作為工程驗收條件。",
+    "final": "本次規劃中的服務名稱、資料表名稱、效能預算、索引預設政策及分享版型均為新架構建議，尚未與現有原始碼、正式網站、Search Console 實際資料及新 VPS 部署配置逐項核對，也尚未寫入 GitHub 統一工程管理中心。（以上為原規劃當時狀態；本次匯出以實際 Git commit 及 STATUS 為準。）後續應將 SEO01–SEO120 完整納入 `pinuyumayan-engineering-center`，由統一自動化工程總控管理相依性、施工順序、執行進度、測試證據及正式發布，不另外建立相互衝突的施工排程。禁止 MVP、展示版、部分通過視為完成，以及未經正式環境複驗即宣告工程完成。"
+  },
+  "original_acceptance_ui": {
+    "total": 19,
+    "initial_checked": 0,
+    "progress_color": "#558774",
+    "note": "勾選不代表實作或驗收證據"
+  },
+  "initial_progress": {
+    "planning": "PLANNED",
+    "implementation": "0/120",
+    "original_github_import": "NOT_STARTED_AT_ORIGINAL_RESPONSE",
+    "categories": 12,
+    "batches": 7
+  },
+  "requirements": [
+    "原十九節、120 項工程、12 類、7 批、7 升級方向、架構與分享/後台/驗收/進度示意、11 組 Schema、8 曝光渠道、13 效能指標、8 編號清理項與10 類不再獨立維護功能、21 索引政策、10 邏輯服務、9 邏輯資料表、7 發布步驟、17 跨工程責任及 19 原驗收條件、全部散列技術規格，不得縮減。",
+    "原使用者兩則指示全文保留；完整正式產品，禁止 MVP、展示、骨架或部分通過即完工；真實證據、正式環境全量複驗。",
+    "SEO 核心單一責任、三級繼承、公開權限、穩定 URL、真實 Metadata/JSON-LD、發布版本冪等；不得以 robots.txt 代替存取控制；索引、分享、RSS、快取及 API 不外洩限制資料。",
+    "SSR/SSG 初始 HTML、Sitemap 50,000 URL/50MB、實際 lastmod、Canonical/狀態碼/轉址/孤立頁/站內連結全量核對；Google Indexing API 限適用範圍；IndexNow 及 GSC/Bing 依當時官方規則與授權配額。",
+    "四方言與語料品質、BCP47 與 hreflang 支援區分，保留原文及別名；不得大量生成低品質重複詞條頁；不虛構作者、評分、地址、來源、授權或複合式搜尋結果。",
+    "共享設計系統與 CMS 會員權限；分享模板、實際跨平台預覽、原生分享/QR/RSS/UTM/友站；維持未授權 Facebook 長駐抓取移除，不能把分享等同抓取。",
+    "AI 搜尋沿用單一 SEO 核心；搜尋/即時擷取/模型訓練用途分開；幕後 AI Gateway 建議經驗證發布，不增前台 AI 或另一個 AEO/GEO 引擎；不可虛報 AI 曝光/收錄/排名。",
+    "後台緊湊、深淺色/響應式/無障礙、共用動效與 Reduced Motion、骨架屏、真實狀態/進度、版本、批次及匯入匯出；所有示意數字及圖形不是實測或核定品牌。",
+    "現有 PostgreSQL、共用佇列/媒體庫/分析/金鑰/稽核/權限/CDN；邏輯服務與資料表名稱為建議，不為每服務部署容器或專屬 DB；免費優先，沒有新付費授權。",
+    "效能目標待基線、RUM p75 與實驗室分列；實際收錄/排名/流量/AI 引用非工程可保證，應驗證技術合規、公開資格、提交與可監控性。外部平台不可驗時據實 NOT_VERIFIED，不偽造。",
+    "舊 URL/設定/外部連結先保留、遷移等效、回歸及回滾證據後才清理；不得重建已存在的共用能力；已取消的 SDG41–48 專屬治理不恢復，保留一般資安與原業務公開權限。",
+    "登錄非施工、正式部署、重置或新增排程授權；先核對 W1/Z1 備份可還原與實際授權，維持 L1/S3/Android 備份服務，不擅切 DNS、干擾既有備份/OIDC 輪替；真實部署鎖、備份、回滾與正式複驗。",
+    "本公開 repository 禁秘密、會員私密資料、完整私人日誌或憑證；只存脫敏證據與已授權引用；Android 真實介接驗收、iOS 既定暫緩實測獨立 NOT_VERIFIED，規格保留。"
+  ]
+}

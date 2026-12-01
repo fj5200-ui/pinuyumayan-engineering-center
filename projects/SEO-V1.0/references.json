@@ -1,0 +1,69 @@
+{
+  "project_id": "SEO-V1.0",
+  "new_attachments": [],
+  "shared_reference_projects": [
+    "DSU-V1.0",
+    "SCF-V1.0"
+  ],
+  "shared_catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+  "note": "本對話未附新檔；共用設計系統、九站與 NAD 來源以既有工程完整原文為準，僅作定位，不冒稱本工程已分類或驗收。原回答引用標記原樣保存；本次匯出未獨立解析舊工具引用或查核官方網頁，不作已驗證引文。施工前核對當時官方規範及實際帳戶。",
+  "original_citation_markers": [
+    {
+      "topic": "Google/Bing 技術 SEO 規範",
+      "markers": [
+        "turn876697search7",
+        "turn876697search0",
+        "turn994426search2",
+        "turn876697search8"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://developers.google.com/search/docs",
+        "https://www.bing.com/webmasters",
+        "https://www.indexnow.org/"
+      ]
+    },
+    {
+      "topic": "Schema.org 與 Google 複合式結果",
+      "markers": [
+        "turn876697search4"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://schema.org/",
+        "https://developers.google.com/search/docs/appearance/structured-data/search-gallery"
+      ]
+    },
+    {
+      "topic": "hreflang 支援範圍",
+      "markers": [
+        "turn876697search11"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://developers.google.com/search/docs/specialty/international/localized-versions"
+      ]
+    },
+    {
+      "topic": "原規劃所述 2026 年 5 月 Google 生成式 AI 搜尋指南",
+      "markers": [
+        "turn994426search3",
+        "turn994426search6"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://developers.google.com/search/docs"
+      ]
+    },
+    {
+      "topic": "Core Web Vitals RUM p75",
+      "markers": [
+        "turn994426search1"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://web.dev/articles/vitals"
+      ]
+    }
+  ]
+}

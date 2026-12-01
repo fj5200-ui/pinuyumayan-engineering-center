@@ -1,0 +1,1071 @@
+{
+  "project_id": "SEO-V1.0",
+  "note": "第26項為登錄序號，非固定施工優先順序。原七批與 P0/P1 保留；先 SEO113 保存舊網站 SEO 資料與 URL，協同 SEO01、04、07、08 核對核心契約及正式站基線，先確認資料與備份、權限、安全、效能、相依及部署鎖。效能、無障礙、分享與公開權限契約自前期同步；外部服務依官方帳戶權限及配額。逐項依賴與逐項驗收為匯出補充索引，非原對話新編工程或新授權，可按真實依賴調整並記錄。SEO105–112 先盤點、驗證引用與相依、遷移與功能等效，方可安全清理；SEO112 不可為清理而破壞回滾，部署前後分段驗收。",
+  "related_projects": [
+    {
+      "id": "DSU-V1.0",
+      "category": "全站設計系統",
+      "plan": "projects/DSU-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "共用元件、品牌色、字體及分享圖設計規範"
+    },
+    {
+      "id": "SCF-V1.0",
+      "category": "全站共用框架",
+      "plan": "projects/SCF-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "Metadata 注入、路由、渲染及頁面狀態"
+    },
+    {
+      "id": "HP-V8.0",
+      "category": "各前台模組",
+      "plan": "projects/HP-V8.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "CE-R-V1.0",
+      "category": "各前台模組",
+      "plan": "projects/CE-R-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "TMAP-V1.0",
+      "category": "各前台模組",
+      "plan": "projects/TMAP-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "AV-V6.0",
+      "category": "各前台模組",
+      "plan": "projects/AV-V6.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "LL-V8.0",
+      "category": "各前台模組",
+      "plan": "projects/LL-V8.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "EV-V7.0",
+      "category": "各前台模組",
+      "plan": "projects/EV-V7.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "NEWS-V1.0",
+      "category": "各前台模組",
+      "plan": "projects/NEWS-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "SSU-V1.0",
+      "category": "各前台模組",
+      "plan": "projects/SSU-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "提供公開內容、標題、摘要、圖片及結構化資料來源"
+    },
+    {
+      "id": "IAM-VNext",
+      "category": "會員與身分認證",
+      "plan": "projects/IAM-VNext/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "公開權限、會員隱私及管理權限"
+    },
+    {
+      "id": "SOC-VNext",
+      "category": "社群系統",
+      "plan": "projects/SOC-VNext/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "公開社群內容、分享入口及外部導流"
+    },
+    {
+      "id": "NPM-V1.0",
+      "category": "社群系統",
+      "plan": "projects/NPM-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "公開社群內容、分享入口及外部導流"
+    },
+    {
+      "id": "CII-V2",
+      "category": "內容與資訊整合",
+      "plan": "projects/CII-V2/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "內容關聯、語意關係及站內連結"
+    },
+    {
+      "id": "ADM-V9",
+      "category": "全後台 CMS",
+      "plan": "projects/ADM-V9/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "SEO 管理介面與內容編輯器"
+    },
+    {
+      "id": "ESI-V1",
+      "category": "外部服務整合",
+      "plan": "projects/ESI-V1/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "API 憑證、外部服務健康管理"
+    },
+    {
+      "id": "INF-V2",
+      "category": "基礎設施",
+      "plan": "projects/INF-V2/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "CDN、快取、物件儲存及爬蟲流量治理"
+    },
+    {
+      "id": "APP-V1.0",
+      "category": "原生 App",
+      "plan": "projects/APP-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "分享、深層連結及商店曝光"
+    },
+    {
+      "id": "LSI-V1.0",
+      "category": "舊系統盤點",
+      "plan": "projects/LSI-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "SEO 設定繼承、原始網址及舊功能清理"
+    },
+    {
+      "id": "NSR-V1.0",
+      "category": "新一代系統架構",
+      "plan": "projects/NSR-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "SEO 核心服務整合"
+    },
+    {
+      "id": "DBM-V1.0",
+      "category": "資料庫重構",
+      "plan": "projects/DBM-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "SEO 資料模型與資料遷移"
+    },
+    {
+      "id": "BAPI-V1.0",
+      "category": "後端服務與 API",
+      "plan": "projects/BAPI-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "SEO API、發布事件與背景工作"
+    },
+    {
+      "id": "SDG-V1.1",
+      "category": "全站資安與資料治理",
+      "plan": "projects/SDG-V1.1/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "公開權限、資料安全及爬蟲政策"
+    },
+    {
+      "id": "AQM-V1.0",
+      "category": "自動化測試與品質管理",
+      "plan": "projects/AQM-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "SEO 測試案例及品質閘門"
+    },
+    {
+      "id": "CICD-V1.0",
+      "category": "CI/CD 與開發部署管理",
+      "plan": "projects/CICD-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "正式發布、版本管理及回滾"
+    }
+  ],
+  "task_dependencies": [
+    {
+      "id": "SEO01",
+      "depends_on": [
+        "SEO113"
+      ]
+    },
+    {
+      "id": "SEO02",
+      "depends_on": [
+        "SEO01"
+      ]
+    },
+    {
+      "id": "SEO03",
+      "depends_on": [
+        "SEO02"
+      ]
+    },
+    {
+      "id": "SEO04",
+      "depends_on": [
+        "SEO113"
+      ]
+    },
+    {
+      "id": "SEO05",
+      "depends_on": [
+        "SEO01",
+        "SEO04",
+        "SEO07",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO06",
+      "depends_on": [
+        "SEO02",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO07",
+      "depends_on": [
+        "SEO01",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO08",
+      "depends_on": [
+        "SEO113"
+      ]
+    },
+    {
+      "id": "SEO09",
+      "depends_on": [
+        "SEO03",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO10",
+      "depends_on": [
+        "SEO04",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO11",
+      "depends_on": [
+        "SEO02"
+      ]
+    },
+    {
+      "id": "SEO12",
+      "depends_on": [
+        "SEO02",
+        "SEO15"
+      ]
+    },
+    {
+      "id": "SEO13",
+      "depends_on": [
+        "SEO12"
+      ]
+    },
+    {
+      "id": "SEO14",
+      "depends_on": [
+        "SEO13",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO15",
+      "depends_on": [
+        "SEO01"
+      ]
+    },
+    {
+      "id": "SEO16",
+      "depends_on": [
+        "SEO02",
+        "SEO58",
+        "SEO59"
+      ]
+    },
+    {
+      "id": "SEO17",
+      "depends_on": [
+        "SEO03"
+      ]
+    },
+    {
+      "id": "SEO18",
+      "depends_on": [
+        "SEO08",
+        "SEO02"
+      ]
+    },
+    {
+      "id": "SEO19",
+      "depends_on": [
+        "SEO31",
+        "SEO40"
+      ]
+    },
+    {
+      "id": "SEO20",
+      "depends_on": [
+        "SEO12",
+        "SEO15"
+      ]
+    },
+    {
+      "id": "SEO21",
+      "depends_on": [
+        "SEO02",
+        "SEO03"
+      ]
+    },
+    {
+      "id": "SEO22",
+      "depends_on": [
+        "SEO21",
+        "SEO12"
+      ]
+    },
+    {
+      "id": "SEO23",
+      "depends_on": [
+        "SEO14",
+        "SEO21"
+      ]
+    },
+    {
+      "id": "SEO24",
+      "depends_on": [
+        "SEO06",
+        "SEO07",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO25",
+      "depends_on": [
+        "SEO07",
+        "SEO41",
+        "SEO42"
+      ]
+    },
+    {
+      "id": "SEO26",
+      "depends_on": [
+        "SEO05"
+      ]
+    },
+    {
+      "id": "SEO27",
+      "depends_on": [
+        "SEO09"
+      ]
+    },
+    {
+      "id": "SEO28",
+      "depends_on": [
+        "SEO01"
+      ]
+    },
+    {
+      "id": "SEO29",
+      "depends_on": [
+        "SEO28"
+      ]
+    },
+    {
+      "id": "SEO30",
+      "depends_on": [
+        "SEO29"
+      ]
+    },
+    {
+      "id": "SEO31",
+      "depends_on": [
+        "SEO02",
+        "SEO04",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO32",
+      "depends_on": [
+        "SEO04",
+        "SEO07",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO33",
+      "depends_on": [
+        "SEO32",
+        "SEO05"
+      ]
+    },
+    {
+      "id": "SEO34",
+      "depends_on": [
+        "SEO07",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO35",
+      "depends_on": [
+        "SEO04",
+        "SEO02"
+      ]
+    },
+    {
+      "id": "SEO36",
+      "depends_on": [
+        "SEO04",
+        "SEO113"
+      ]
+    },
+    {
+      "id": "SEO37",
+      "depends_on": [
+        "SEO04"
+      ]
+    },
+    {
+      "id": "SEO38",
+      "depends_on": [
+        "SEO35",
+        "SEO07"
+      ]
+    },
+    {
+      "id": "SEO39",
+      "depends_on": [
+        "SEO04",
+        "SEO07"
+      ]
+    },
+    {
+      "id": "SEO40",
+      "depends_on": [
+        "SEO39",
+        "SEO04"
+      ]
+    },
+    {
+      "id": "SEO41",
+      "depends_on": [
+        "SEO32",
+        "SEO34",
+        "SEO35"
+      ]
+    },
+    {
+      "id": "SEO42",
+      "depends_on": [
+        "SEO05",
+        "SEO32",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO43",
+      "depends_on": [
+        "SEO31",
+        "SEO02",
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO44",
+      "depends_on": [
+        "SEO31",
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO45",
+      "depends_on": [
+        "SEO31",
+        "SEO06",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO46",
+      "depends_on": [
+        "SEO31",
+        "SEO06",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO47",
+      "depends_on": [
+        "SEO31",
+        "SEO06",
+        "SEO58",
+        "SEO59",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO48",
+      "depends_on": [
+        "SEO31",
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO49",
+      "depends_on": [
+        "SEO31",
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO50",
+      "depends_on": [
+        "SEO31",
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO51",
+      "depends_on": [
+        "SEO31",
+        "SEO06",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO52",
+      "depends_on": [
+        "SEO31",
+        "SEO06",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO53",
+      "depends_on": [
+        "SEO10",
+        "SEO31",
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO54",
+      "depends_on": [
+        "SEO31",
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO55",
+      "depends_on": [
+        "SEO04",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO56",
+      "depends_on": [
+        "SEO55",
+        "SEO02"
+      ]
+    },
+    {
+      "id": "SEO57",
+      "depends_on": [
+        "SEO55",
+        "SEO56"
+      ]
+    },
+    {
+      "id": "SEO58",
+      "depends_on": [
+        "SEO55"
+      ]
+    },
+    {
+      "id": "SEO59",
+      "depends_on": [
+        "SEO58"
+      ]
+    },
+    {
+      "id": "SEO60",
+      "depends_on": [
+        "SEO04",
+        "SEO58"
+      ]
+    },
+    {
+      "id": "SEO61",
+      "depends_on": [
+        "SEO55",
+        "SEO40",
+        "SEO60"
+      ]
+    },
+    {
+      "id": "SEO62",
+      "depends_on": [
+        "SEO07",
+        "SEO55",
+        "SEO56"
+      ]
+    },
+    {
+      "id": "SEO63",
+      "depends_on": [
+        "SEO02",
+        "SEO12",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO64",
+      "depends_on": [
+        "SEO63"
+      ]
+    },
+    {
+      "id": "SEO65",
+      "depends_on": [
+        "SEO63"
+      ]
+    },
+    {
+      "id": "SEO66",
+      "depends_on": [
+        "SEO10",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO67",
+      "depends_on": [
+        "SEO63",
+        "SEO64",
+        "SEO65",
+        "SEO66"
+      ]
+    },
+    {
+      "id": "SEO68",
+      "depends_on": [
+        "SEO04",
+        "SEO67"
+      ]
+    },
+    {
+      "id": "SEO69",
+      "depends_on": [
+        "SEO14",
+        "SEO63",
+        "SEO64",
+        "SEO65"
+      ]
+    },
+    {
+      "id": "SEO70",
+      "depends_on": [
+        "SEO05",
+        "SEO08",
+        "SEO07"
+      ]
+    },
+    {
+      "id": "SEO71",
+      "depends_on": [
+        "SEO04",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO72",
+      "depends_on": [
+        "SEO04",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO73",
+      "depends_on": [
+        "SEO35",
+        "SEO04"
+      ]
+    },
+    {
+      "id": "SEO74",
+      "depends_on": [
+        "SEO04",
+        "SEO71"
+      ]
+    },
+    {
+      "id": "SEO75",
+      "depends_on": [
+        "SEO31",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO76",
+      "depends_on": [
+        "SEO40",
+        "SEO06",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO77",
+      "depends_on": [
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO78",
+      "depends_on": [
+        "SEO77"
+      ]
+    },
+    {
+      "id": "SEO79",
+      "depends_on": [
+        "SEO34",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO80",
+      "depends_on": [
+        "SEO72",
+        "SEO76",
+        "SEO78"
+      ]
+    },
+    {
+      "id": "SEO81",
+      "depends_on": [
+        "SEO02",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO82",
+      "depends_on": [
+        "SEO73",
+        "SEO79"
+      ]
+    },
+    {
+      "id": "SEO83",
+      "depends_on": [
+        "SEO07",
+        "SEO25"
+      ]
+    },
+    {
+      "id": "SEO84",
+      "depends_on": [
+        "SEO03"
+      ]
+    },
+    {
+      "id": "SEO85",
+      "depends_on": [
+        "SEO84"
+      ]
+    },
+    {
+      "id": "SEO86",
+      "depends_on": [
+        "SEO85",
+        "SEO21"
+      ]
+    },
+    {
+      "id": "SEO87",
+      "depends_on": [
+        "SEO12",
+        "SEO23"
+      ]
+    },
+    {
+      "id": "SEO88",
+      "depends_on": [
+        "SEO36",
+        "SEO27"
+      ]
+    },
+    {
+      "id": "SEO89",
+      "depends_on": [
+        "SEO32",
+        "SEO33"
+      ]
+    },
+    {
+      "id": "SEO90",
+      "depends_on": [
+        "SEO34",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO91",
+      "depends_on": [
+        "SEO01",
+        "SEO08"
+      ]
+    },
+    {
+      "id": "SEO92",
+      "depends_on": [
+        "SEO26",
+        "SEO86",
+        "SEO87",
+        "SEO90"
+      ]
+    },
+    {
+      "id": "SEO93",
+      "depends_on": [
+        "SEO24",
+        "SEO25"
+      ]
+    },
+    {
+      "id": "SEO94",
+      "depends_on": [
+        "SEO84",
+        "SEO88",
+        "SEO93"
+      ]
+    },
+    {
+      "id": "SEO95",
+      "depends_on": [
+        "SEO31"
+      ]
+    },
+    {
+      "id": "SEO96",
+      "depends_on": [
+        "SEO02",
+        "SEO05"
+      ]
+    },
+    {
+      "id": "SEO97",
+      "depends_on": [
+        "SEO32",
+        "SEO33"
+      ]
+    },
+    {
+      "id": "SEO98",
+      "depends_on": [
+        "SEO14",
+        "SEO69"
+      ]
+    },
+    {
+      "id": "SEO99",
+      "depends_on": [
+        "SEO34",
+        "SEO79"
+      ]
+    },
+    {
+      "id": "SEO100",
+      "depends_on": [
+        "SEO41",
+        "SEO42"
+      ]
+    },
+    {
+      "id": "SEO101",
+      "depends_on": [
+        "SEO73"
+      ]
+    },
+    {
+      "id": "SEO102",
+      "depends_on": [
+        "SEO25",
+        "SEO100"
+      ]
+    },
+    {
+      "id": "SEO103",
+      "depends_on": [
+        "SEO41",
+        "SEO42",
+        "SEO91"
+      ]
+    },
+    {
+      "id": "SEO104",
+      "depends_on": [
+        "SEO93",
+        "SEO95",
+        "SEO99",
+        "SEO102",
+        "SEO103"
+      ]
+    },
+    {
+      "id": "SEO105",
+      "depends_on": [
+        "SEO02",
+        "SEO03",
+        "SEO31"
+      ]
+    },
+    {
+      "id": "SEO106",
+      "depends_on": [
+        "SEO67"
+      ]
+    },
+    {
+      "id": "SEO107",
+      "depends_on": [
+        "SEO14",
+        "SEO98"
+      ]
+    },
+    {
+      "id": "SEO108",
+      "depends_on": [
+        "SEO32",
+        "SEO33",
+        "SEO97"
+      ]
+    },
+    {
+      "id": "SEO109",
+      "depends_on": [
+        "SEO06"
+      ]
+    },
+    {
+      "id": "SEO110",
+      "depends_on": [
+        "SEO100",
+        "SEO101"
+      ]
+    },
+    {
+      "id": "SEO111",
+      "depends_on": [
+        "SEO91",
+        "SEO103"
+      ]
+    },
+    {
+      "id": "SEO112",
+      "depends_on": [
+        "SEO105",
+        "SEO106",
+        "SEO107",
+        "SEO108",
+        "SEO109",
+        "SEO110",
+        "SEO111",
+        "SEO114",
+        "SEO115"
+      ]
+    },
+    {
+      "id": "SEO113",
+      "depends_on": []
+    },
+    {
+      "id": "SEO114",
+      "depends_on": [
+        "SEO113",
+        "SEO03",
+        "SEO04",
+        "SEO09"
+      ]
+    },
+    {
+      "id": "SEO115",
+      "depends_on": [
+        "SEO113",
+        "SEO114",
+        "SEO36",
+        "SEO35",
+        "SEO37"
+      ]
+    },
+    {
+      "id": "SEO116",
+      "depends_on": [
+        "SEO31",
+        "SEO32",
+        "SEO33",
+        "SEO34",
+        "SEO35",
+        "SEO36",
+        "SEO37",
+        "SEO38",
+        "SEO55",
+        "SEO56",
+        "SEO57",
+        "SEO62",
+        "SEO08",
+        "SEO115"
+      ]
+    },
+    {
+      "id": "SEO117",
+      "depends_on": [
+        "SEO63",
+        "SEO64",
+        "SEO65",
+        "SEO67",
+        "SEO69"
+      ]
+    },
+    {
+      "id": "SEO118",
+      "depends_on": [
+        "SEO41",
+        "SEO42",
+        "SEO32",
+        "SEO103"
+      ]
+    },
+    {
+      "id": "SEO119",
+      "depends_on": [
+        "SEO116",
+        "SEO117",
+        "SEO118",
+        "SEO104",
+        "SEO112"
+      ]
+    },
+    {
+      "id": "SEO120",
+      "depends_on": [
+        "SEO119"
+      ]
+    }
+  ],
+  "conditional_scope": [
+    {
+      "task": "SEO53",
+      "requirement": "App 商店、Android 真實介接，iOS 實測缺環境分列；不冒稱上架。"
+    },
+    {
+      "task": "SEO41 / SEO42 / SEO117 / SEO118",
+      "requirement": "外部所有權、配額、權限或平台阻塞據實記錄；提交不等於實際收錄。"
+    }
+  ]
+}
