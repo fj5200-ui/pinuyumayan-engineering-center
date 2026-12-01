@@ -1,0 +1,4216 @@
+{
+  "project_id": "APP-V1.0",
+  "total": 120,
+  "category_count": 12,
+  "phase_count": 12,
+  "batch_count": 8,
+  "priority": 18,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "note": "原8批及120項保留，逐項優先與depends_on是匯出建議。安全、效能、測試自首批開始；跨工程及APP本地資料、認證、共用媒體等實際底層可先行，總控核對依賴，不機械等待批次；APP112全量整合必須在各功能完成後，APP110引用遷移後清理並回歸，APP119須依Android/iOS分列、實際授權及完整閘門。iOS獨立未驗證，不冒充完成。",
+  "platform_exceptions": [
+    {
+      "platform": "iOS",
+      "scope": "Xcode 建置、Simulator、真機、簽署、TestFlight、實機效能及商店發布驗收；全規格保留",
+      "status": "NOT_VERIFIED",
+      "reason": "原規劃延續缺少 iOS 驗收裝置；本輪未核對合法 macOS/Xcode、簽署與裝置環境，須實際查驗，未驗證不計 PASS"
+    }
+  ],
+  "batches": [
+    {
+      "id": "B01",
+      "name": "基礎架構及設計系統",
+      "tasks": [
+        "APP01",
+        "APP02",
+        "APP03",
+        "APP04",
+        "APP05",
+        "APP06",
+        "APP07",
+        "APP08",
+        "APP09",
+        "APP10",
+        "APP11",
+        "APP12",
+        "APP13",
+        "APP14",
+        "APP15",
+        "APP16",
+        "APP17",
+        "APP18",
+        "APP19",
+        "APP20"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "原生導航與操作框架",
+      "tasks": [
+        "APP21",
+        "APP22",
+        "APP23",
+        "APP24",
+        "APP25",
+        "APP26",
+        "APP27",
+        "APP28",
+        "APP29",
+        "APP30"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "文化、活動、地圖及影音",
+      "tasks": [
+        "APP31",
+        "APP32",
+        "APP33",
+        "APP34",
+        "APP35",
+        "APP36",
+        "APP37",
+        "APP38",
+        "APP39",
+        "APP40",
+        "APP41",
+        "APP42",
+        "APP43",
+        "APP44",
+        "APP45",
+        "APP46",
+        "APP47",
+        "APP48",
+        "APP49",
+        "APP50"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "族語與會員系統",
+      "tasks": [
+        "APP51",
+        "APP52",
+        "APP53",
+        "APP54",
+        "APP55",
+        "APP56",
+        "APP57",
+        "APP58",
+        "APP59",
+        "APP60",
+        "APP61",
+        "APP62",
+        "APP63",
+        "APP64",
+        "APP65",
+        "APP66",
+        "APP67",
+        "APP68",
+        "APP69",
+        "APP70"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "社群、通知及私人訊息",
+      "tasks": [
+        "APP71",
+        "APP72",
+        "APP73",
+        "APP74",
+        "APP75",
+        "APP76",
+        "APP77",
+        "APP78",
+        "APP79",
+        "APP80",
+        "APP81",
+        "APP82",
+        "APP83",
+        "APP84",
+        "APP85",
+        "APP86",
+        "APP87",
+        "APP88",
+        "APP89",
+        "APP90"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "搜尋、離線及服務支援",
+      "tasks": [
+        "APP91",
+        "APP92",
+        "APP93",
+        "APP94",
+        "APP95",
+        "APP96",
+        "APP97",
+        "APP98",
+        "APP99",
+        "APP100"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "效能、安全及元件治理",
+      "tasks": [
+        "APP101",
+        "APP102",
+        "APP103",
+        "APP104",
+        "APP105",
+        "APP106",
+        "APP107",
+        "APP108",
+        "APP109",
+        "APP110"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B08",
+      "name": "全量驗收及正式發布",
+      "tasks": [
+        "APP111",
+        "APP112",
+        "APP113",
+        "APP114",
+        "APP115",
+        "APP116",
+        "APP117",
+        "APP118",
+        "APP119",
+        "APP120"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "APP01",
+      "title": "現有 App 全量盤點",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P0",
+      "description": "掃描原始碼、所有頁面、路由、API、SDK、權限、建置設定及舊功能",
+      "acceptance": "掃描所有原始碼、實際路由與歷史 App 規格/編號/驗收證據；列明缺失、引用及 SDK；歷史 PASS 不冒充本輪通過。",
+      "depends_on": [],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP02",
+      "title": "缺失與效能基線",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P0",
+      "description": "建立現行版本截圖、操作流程、啟動速度、記憶體及功能缺失紀錄",
+      "acceptance": "固定裝置、網路、資料量及快取條件，取得啟動、渲染、記憶體等原始基線及截圖；合成與真機資料分開。",
+      "depends_on": [
+        "APP01"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP03",
+      "title": "原生技術架構",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "核對現有技術棧；Android 建議採 Kotlin、Jetpack Compose，iOS 建議採 Swift、SwiftUI，不在未盤點前強制替換成熟實作",
+      "acceptance": "核對現有技術棧；Android 建議採 Kotlin、Jetpack Compose，iOS 建議採 Swift、SwiftUI，不在未盤點前強制替換成熟實作；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP01",
+        "APP02"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP04",
+      "title": "模組化工程架構",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "拆分 App Shell、Design System、Data、Auth、Media、Network、Database 與各功能模組",
+      "acceptance": "拆分 App Shell、Design System、Data、Auth、Media、Network、Database 與各功能模組；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP03",
+        "APP10"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP05",
+      "title": "統一 API 契約",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P0",
+      "description": "與網站共用資料模型、內容 ID、錯誤格式、分頁、權限及版本相容機制",
+      "acceptance": "與網站共用資料模型、內容 ID、錯誤格式、分頁、權限及版本相容機制；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP01",
+        "APP03"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP06",
+      "title": "原生資料層",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "統一 Repository、狀態管理、單向資料流、本機資料及遠端服務",
+      "acceptance": "統一 Repository、狀態管理、單向資料流、本機資料及遠端服務；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP04",
+        "APP05"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP07",
+      "title": "環境與組態管理",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P0",
+      "description": "區分開發、測試、正式環境，禁止正式 App 指向測試服務或夾帶測試資料",
+      "acceptance": "區分開發、測試、正式環境，禁止正式 App 指向測試服務或夾帶測試資料；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP03",
+        "APP04"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP08",
+      "title": "舊版本遷移",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P0",
+      "description": "保留帳號、收藏、偏好、下載索引與本機草稿；測試資料庫升級及安裝覆蓋",
+      "acceptance": "保留帳號、收藏、偏好、下載索引與本機草稿；測試資料庫升級及安裝覆蓋；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP06",
+        "APP07"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP09",
+      "title": "CMS 配置同步",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "支援封面、裁切焦點、背景、遮罩、區塊順序、公告及功能開關；只接受可驗證的宣告式配置",
+      "acceptance": "用 CMS 真實配置驗證全部欄位及發布/撤回/回滾，禁止遠端任意執行程式碼。",
+      "depends_on": [
+        "APP05",
+        "APP06"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP10",
+      "title": "工程相依與隔離",
+      "category": "原生基礎架構與工程治理",
+      "batch": "B01",
+      "priority": "P0",
+      "description": "納入統一工程總控、保留原工程編號、隔離施工分支、版本相容及正式發布鎖",
+      "acceptance": "納入統一工程總控、保留原工程編號、隔離施工分支、版本相容及正式發布鎖；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP01"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP11",
+      "title": "App 品牌識別",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "統一 App Icon、啟動畫面、品牌標誌、通知圖示及平台識別",
+      "acceptance": "統一 App Icon、啟動畫面、品牌標誌、通知圖示及平台識別；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP03"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP12",
+      "title": "Design Tokens",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "將全站核准的色彩、字體、間距、圓角、陰影及動效 token 映射至原生平台",
+      "acceptance": "將全站核准的色彩、字體、間距、圓角、陰影及動效 token 映射至原生平台；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP03"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP13",
+      "title": "深淺色模式",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "支援跟隨系統、手動切換、獨立色彩對比及跨頁一致性",
+      "acceptance": "支援跟隨系統、手動切換、獨立色彩對比及跨頁一致性；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP12"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP14",
+      "title": "字體與族語排版",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "完整支援中文、族語羅馬字、特殊符號、系統字級縮放及備用字體",
+      "acceptance": "完整支援中文、族語羅馬字、特殊符號、系統字級縮放及備用字體；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP12"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP15",
+      "title": "原生間距與版面密度",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "依閱讀、列表、表單、聊天及地圖等不同用途建立適當密度",
+      "acceptance": "依閱讀、列表、表單、聊天及地圖等不同用途建立適當密度；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP12"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP16",
+      "title": "共用 UI 元件",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "統一按鈕、輸入框、標籤、頭像、選單、切換器、日期及篩選控制項",
+      "acceptance": "統一按鈕、輸入框、標籤、頭像、選單、切換器、日期及篩選控制項；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP12",
+        "APP15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP17",
+      "title": "內容呈現元件",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "統一文化、活動、影音、詞彙、人物及社群卡片的變體與比例",
+      "acceptance": "統一文化、活動、影音、詞彙、人物及社群卡片的變體與比例；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP16"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP18",
+      "title": "圖示系統",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "統一語意、大小、線條與狀態，適配兩平台原生圖示規範",
+      "acceptance": "統一語意、大小、線條與狀態，適配兩平台原生圖示規範；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP12"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP19",
+      "title": "文化視覺與素材",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "使用真實且具授權的文化照片、部落地景、典藏及圖說，不生成虛構文化素材",
+      "acceptance": "使用真實且具授權的文化照片、部落地景、典藏及圖說，不生成虛構文化素材；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP09",
+        "APP12"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP20",
+      "title": "去除 AI 模板感",
+      "category": "原生設計系統全面升級",
+      "batch": "B01",
+      "priority": "P1",
+      "description": "移除無意義的膠囊標籤、巨型卡片、裝飾光暈、重複標題及過度行銷式文案",
+      "acceptance": "移除無意義的膠囊標籤、巨型卡片、裝飾光暈、重複標題及過度行銷式文案；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP11",
+        "APP12",
+        "APP16",
+        "APP17"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP21",
+      "title": "五分頁底部導航",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "選取狀態、未讀數、獨立導航堆疊及頁面狀態保存",
+      "acceptance": "選取狀態、未讀數、獨立導航堆疊及頁面狀態保存；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP04",
+        "APP16"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP22",
+      "title": "原生頂部導航",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "共用 App Bar、返回鍵、標題、搜尋、通知與情境操作",
+      "acceptance": "共用 App Bar、返回鍵、標題、搜尋、通知與情境操作；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP21"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP23",
+      "title": "系統安全區域",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "適配狀態列、瀏海、挖孔、手勢導航區、鍵盤及 Edge-to-edge",
+      "acceptance": "適配狀態列、瀏海、挖孔、手勢導航區、鍵盤及 Edge-to-edge；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP21"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP24",
+      "title": "全域手勢治理",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "Android Predictive Back、iOS 返回手勢、下拉更新及手勢衝突管理",
+      "acceptance": "實測系統返回、下拉及地圖、播放器、浮層手勢的衝突處理；保留無手勢替代入口。",
+      "depends_on": [
+        "APP21",
+        "APP23"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP25",
+      "title": "全域浮層管理",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "統一 Bottom Sheet、Action Sheet、Dialog、Snackbar 與 Context Menu",
+      "acceptance": "統一 Bottom Sheet、Action Sheet、Dialog、Snackbar 與 Context Menu；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP16",
+        "APP23"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP26",
+      "title": "全域動效管理",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "統一 Motion Tokens、轉場曲線、降低動效及動畫中斷機制",
+      "acceptance": "第5節18組動效與降低動效、省電、可中斷、操作不中斷；非必要持續特效不啟用。",
+      "depends_on": [
+        "APP12",
+        "APP16"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP27",
+      "title": "全域狀態元件",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "統一骨架屏、空狀態、離線、權限不足、逾時、部分失敗及維護狀態",
+      "acceptance": "逐頁核實第7節17種狀態、部分錯誤、真實空狀態及回復路徑。",
+      "depends_on": [
+        "APP06",
+        "APP16"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP28",
+      "title": "首次啟動與新手引導",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "最多三步、可略過、訪客直接瀏覽；僅在使用功能時詢問權限",
+      "acceptance": "最多三步、可略過、訪客直接瀏覽；僅在使用功能時詢問權限；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP29",
+      "title": "深層連結與導航恢復",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "App Links、Universal Links、分享、通知定位、登入後返回及失效連結處理",
+      "acceptance": "App Links、Universal Links、分享、通知定位、登入後返回及失效連結處理；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP30",
+      "title": "大螢幕及無障礙操作",
+      "category": "全 App 導航及操作框架",
+      "batch": "B02",
+      "priority": "P1",
+      "description": "支援平板、橫向、摺疊裝置、文字縮放、TalkBack、VoiceOver 及外接鍵盤",
+      "acceptance": "支援平板、橫向、摺疊裝置、文字縮放、TalkBack、VoiceOver 及外接鍵盤；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP21",
+        "APP23",
+        "APP26"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP31",
+      "title": "App 首頁全面重構",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "精簡首屏，採文化精選、今日資訊、每日族語、近期活動及社群近況",
+      "acceptance": "精簡首屏，採文化精選、今日資訊、每日族語、近期活動及社群近況；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP09",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP32",
+      "title": "今日卑南",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "整合日期、活動狀態、最新消息與已核准公告；共用日曆元件",
+      "acceptance": "整合日期、活動狀態、最新消息與已核准公告；共用日曆元件；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP33",
+      "title": "首頁文化策展",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "使用 CMS 控制的差異化圖文布局，不堆疊大型輪播或無效宣傳區塊",
+      "acceptance": "使用 CMS 控制的差異化圖文布局，不堆疊大型輪播或無效宣傳區塊；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP34",
+      "title": "首頁個人化",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "接續閱讀、接續學習、最近收藏及偏好部落內容，避免重複推薦",
+      "acceptance": "接續閱讀、接續學習、最近收藏及偏好部落內容，避免重複推薦；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP35",
+      "title": "文化探索主頁",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "依文化分類、部落、人物及主題呈現，整合搜尋與篩選",
+      "acceptance": "依文化分類、部落、人物及主題呈現，整合搜尋與篩選；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP36",
+      "title": "文化詳細頁",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "原生文章閱讀、章節目錄、圖說、來源授權、相關內容、收藏與分享",
+      "acceptance": "原生文章閱讀、章節目錄、圖說、來源授權、相關內容、收藏與分享；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP37",
+      "title": "活動消息主頁",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "活動清單、日曆檢視、日期篩選、部落篩選、即將開始與已結束",
+      "acceptance": "活動清單、日曆檢視、日期篩選、部落篩選、即將開始與已結束；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP38",
+      "title": "活動詳細頁",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "日期、地點、活動狀態、地圖、加入手機行事曆及提醒；實際支援時才提供報名",
+      "acceptance": "日期、地點、活動狀態、地圖、加入手機行事曆及提醒；實際支援時才提供報名；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP39",
+      "title": "最新消息主頁",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "精選文章與一般消息分流，分類、搜尋、分批載入及閱讀位置恢復",
+      "acceptance": "精選文章與一般消息分流，分類、搜尋、分批載入及閱讀位置恢復；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP40",
+      "title": "最新消息詳細頁",
+      "category": "首頁、文化探索、活動及消息",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "圖文混排、發布與更新日期、來源、相關內容、收藏、分享及更正資訊",
+      "acceptance": "圖文混排、發布與更新日期、來源、相關內容、收藏、分享及更正資訊；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP41",
+      "title": "原生部落地圖",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "地圖優先布局，底部面板支援收合、半展開及完整列表",
+      "acceptance": "地圖優先布局，底部面板支援收合、半展開及完整列表；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP25",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP42",
+      "title": "地圖搜尋與篩選",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "中文、族語、別名搜尋；公開部落快速選擇、複合分類及篩選",
+      "acceptance": "中文、族語、別名搜尋；公開部落快速選擇、複合分類及篩選；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP43",
+      "title": "地圖動效",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "鏡頭平滑移動、標記選取、聚合展開及地圖與列表連動",
+      "acceptance": "鏡頭平滑移動、標記選取、聚合展開及地圖與列表連動；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP44",
+      "title": "裝置定位與地圖操作",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "定位權限依用途請求、拒絕後仍可手動瀏覽；支援外部導航及比例縮放",
+      "acceptance": "定位權限依用途請求、拒絕後仍可手動瀏覽；支援外部導航及比例縮放；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP45",
+      "title": "部落與景點詳細頁",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "封面、部落介紹、文化資訊、相關地點、食衣住行育樂及內容關聯",
+      "acceptance": "封面、部落介紹、文化資訊、相關地點、食衣住行育樂及內容關聯；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP46",
+      "title": "影音典藏主頁",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "依歌謠、紀錄、文化影音等實際分類策展，支援搜尋及公開部落篩選",
+      "acceptance": "依歌謠、紀錄、文化影音等實際分類策展，支援搜尋及公開部落篩選；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP47",
+      "title": "影音作品與收錄清單",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "封面、作品資訊、收錄內容、來源、授權、收藏與相關文化資料",
+      "acceptance": "封面、作品資訊、收錄內容、來源、授權、收藏與相關文化資料；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP48",
+      "title": "原生共用播放器",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "統一播放狀態、佇列、進度、速度、音訊焦點及播放錯誤",
+      "acceptance": "同一共用播放核心、音訊焦點、播放佇列及錯誤處理，不發生雙音訊。",
+      "depends_on": [
+        "APP05",
+        "APP06"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP49",
+      "title": "影音裝置整合",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "全螢幕、背景音訊、鎖定畫面控制、耳機及藍牙控制；依來源授權支援子母畫面",
+      "acceptance": "全螢幕、背景音訊、鎖定畫面控制、耳機及藍牙控制；依來源授權支援子母畫面；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP50",
+      "title": "影音互動與續播",
+      "category": "部落地圖及影音典藏",
+      "batch": "B03",
+      "priority": "P1",
+      "description": "點封面播放、點標題進詳細頁；播放位置恢復、迷你播放器及授權範圍內的離線下載",
+      "acceptance": "封面播放／文字詳頁、播放進度恢復、迷你播放器及授權限制；不復活已取消字幕。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP51",
+      "title": "族語學習首頁",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "每日詞彙、接續課程、練習、收藏詞彙及學習紀錄",
+      "acceptance": "每日詞彙、接續課程、練習、收藏詞彙及學習紀錄；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP21",
+        "APP27",
+        "APP48"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP52",
+      "title": "四方言切換",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "南王、知本、建和、西群；保存個人偏好並可隨時切換",
+      "acceptance": "南王、知本、建和、西群；保存個人偏好並可隨時切換；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP53",
+      "title": "原生詞典",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "接入統一的新語料 API，不另維護過期的 App 詞典來源",
+      "acceptance": "接入統一的新語料 API，不另維護過期的 App 詞典來源；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP54",
+      "title": "詞典搜尋優化",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "中文、族語、別名、方言、搜尋建議、請求取消及本機索引",
+      "acceptance": "中文、族語、別名、方言、搜尋建議、請求取消及本機索引；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP55",
+      "title": "詞彙詳細頁",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "詞義、族語、例句、音檔、資料來源及相關詞彙",
+      "acceptance": "詞義、族語、例句、音檔、資料來源及相關詞彙；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP56",
+      "title": "逐句練習",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "逐句顯示播放控制，支援重播、播放速度、句間切換",
+      "acceptance": "每句下方原生 UI 動效播放控制、非 FX193 波形，逐句重播與速度及句間切換。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP57",
+      "title": "連續播放",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "預載下一段音檔、避免播放斷點，支援暫停及播放範圍選擇",
+      "acceptance": "預載下一段音檔、避免播放斷點，支援暫停及播放範圍選擇；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP58",
+      "title": "個人學習紀錄",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "學習進度、複習清單、收藏、錯題及跨裝置同步；不以虛假數字填充",
+      "acceptance": "學習進度、複習清單、收藏、錯題及跨裝置同步；不以虛假數字填充；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP59",
+      "title": "私人錄音與跟讀",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "錄音、回放、刪除及隱私保護；不得未經同意將錄音公開",
+      "acceptance": "以真實錄音權限與本機資料隔離測試錄音、回放、刪除；未同意不得公開或自動上傳。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP60",
+      "title": "離線族語學習",
+      "category": "族語學習原生化",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "依方言下載授權語料與音檔，版本管理、更新差異及儲存空間管理",
+      "acceptance": "依方言下載授權語料與音檔，版本管理、更新差異及儲存空間管理；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP61",
+      "title": "統一 SSO 認證",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P0",
+      "description": "與網站共用會員身分及 OIDC 認證服務，禁止建立第二套帳號系統",
+      "acceptance": "同一網站OIDC/SSO、既有權限與登入返回流程；不得另建認證或內嵌秘密。",
+      "depends_on": [
+        "APP05",
+        "APP06",
+        "APP07"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP62",
+      "title": "登入與註冊",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "原生表單、密碼管理器支援、訪客模式、登入後返回原本頁面",
+      "acceptance": "原生表單、密碼管理器支援、訪客模式、登入後返回原本頁面；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP63",
+      "title": "帳號驗證流程",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P0",
+      "description": "OTP、TOTP、備用碼、信箱驗證、重寄及有效期限，遵循後端服務啟用狀態",
+      "acceptance": "依真實服務開關驗證OTP/TOTP/備用碼、有效期及重寄；未配置SMTP停用信箱驗證。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP64",
+      "title": "帳號安全管理",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P0",
+      "description": "密碼修改、裝置管理、登入紀錄、工作階段撤銷及其他裝置登出",
+      "acceptance": "密碼修改、裝置管理、登入紀錄、工作階段撤銷及其他裝置登出；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP65",
+      "title": "生物辨識",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "使用裝置指紋或臉部辨識進行本機解鎖與適當的重新驗證",
+      "acceptance": "使用裝置指紋或臉部辨識進行本機解鎖與適當的重新驗證；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP66",
+      "title": "我的主頁",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "個人資訊、收藏、下載、學習進度、個人內容及設定分區",
+      "acceptance": "個人資訊、收藏、下載、學習進度、個人內容及設定分區；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP67",
+      "title": "會員公開檔案",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "封面、頭像、個人介紹、公開貼文、追蹤關係及隱私限制",
+      "acceptance": "封面、頭像、個人介紹、公開貼文、追蹤關係及隱私限制；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP68",
+      "title": "個人資料編輯",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "原生圖片選擇、裁切、上傳進度、草稿保留及欄位驗證",
+      "acceptance": "原生圖片選擇、裁切、上傳進度、草稿保留及欄位驗證；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP69",
+      "title": "收藏中心",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P1",
+      "description": "跨模組收藏、分類、搜尋、排序、批次移除及網站同步",
+      "acceptance": "跨模組收藏、分類、搜尋、排序、批次移除及網站同步；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP70",
+      "title": "帳號與隱私管理",
+      "category": "會員、身分認證及個人中心",
+      "batch": "B04",
+      "priority": "P0",
+      "description": "個資公開範圍、資料匯出、停用與刪除帳號、封鎖清單及資料清除",
+      "acceptance": "測試個資、匯出、封鎖、刪除、撤銷工作階段及跨裝置清理；敏感操作取得後端確認才完成。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP71",
+      "title": "社群首頁",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "整合追蹤、推薦、部落動態及最新內容檢視",
+      "acceptance": "整合追蹤、推薦、部落動態及最新內容檢視；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP21",
+        "APP27",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP72",
+      "title": "FB 風格布局",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "適用圖文、照片、長文與文化活動分享",
+      "acceptance": "適用圖文、照片、長文與文化活動分享；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP73",
+      "title": "X 風格布局",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "適用短文、即時資訊與高密度動態牆，與 FB 布局共用資料",
+      "acceptance": "適用短文、即時資訊與高密度動態牆，與 FB 布局共用資料；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP74",
+      "title": "貼文編輯器",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "文字、多圖、影音、連結、可見範圍、草稿及發布狀態",
+      "acceptance": "文字、多圖、影音、連結、可見範圍、草稿及發布狀態；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP75",
+      "title": "貼文詳細頁",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "留言串、回覆、表情回應、收藏、分享與內容來源",
+      "acceptance": "留言串、回覆、表情回應、收藏、分享與內容來源；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP76",
+      "title": "限時動態列表",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "已讀與未讀、發布入口、有效期間及隱私權限",
+      "acceptance": "已讀與未讀、發布入口、有效期間及隱私權限；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP77",
+      "title": "限時動態播放器",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "分段進度、長按暫停、左右切換、上下關閉及載入失敗處理",
+      "acceptance": "分段進度、長按暫停、左右切換、上下關閉及載入失敗處理；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP78",
+      "title": "限時動態編輯器",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "相機、相簿、文字、預覽、可見範圍及上傳進度",
+      "acceptance": "相機、相簿、文字、預覽、可見範圍及上傳進度；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP79",
+      "title": "社群互動關係",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "追蹤、取消追蹤、封鎖、靜音、提及及相關通知",
+      "acceptance": "追蹤、取消追蹤、封鎖、靜音、提及及相關通知；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP80",
+      "title": "社群安全與管理",
+      "category": "原生社群系統",
+      "batch": "B05",
+      "priority": "P0",
+      "description": "檢舉、內容審核、違規處理、反垃圾訊息及未授權素材處置",
+      "acceptance": "測試真實檢舉、封鎖、審核、違規、反垃圾訊息及授權限制，核對發布審查。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP81",
+      "title": "通知中心主頁",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "整合系統、社群、活動、會員及訊息相關通知",
+      "acceptance": "整合系統、社群、活動、會員及訊息相關通知；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP21",
+        "APP27",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP82",
+      "title": "通知分類與狀態",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "未讀、已讀、分類、全部標為已讀及跨裝置同步",
+      "acceptance": "未讀、已讀、分類、全部標為已讀及跨裝置同步；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP83",
+      "title": "原生推播服務",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P0",
+      "description": "Android FCM、iOS APNs，統一後端通知來源與裝置 Token 管理",
+      "acceptance": "實際裝置 token 註冊/撤銷、FCM/APNs交付、前景/背景/終止及拒權；無環境分列未驗證。",
+      "depends_on": [
+        "APP05",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP84",
+      "title": "推播跳轉與隱私",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "點擊通知開啟正確內容、失效連結處理及鎖定畫面預覽設定",
+      "acceptance": "點擊通知開啟正確內容、失效連結處理及鎖定畫面預覽設定；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP85",
+      "title": "通知偏好設定",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "分類開關、免打擾、活動提醒、靜音與系統權限狀態",
+      "acceptance": "分類開關、免打擾、活動提醒、靜音與系統權限狀態；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP86",
+      "title": "私人訊息列表",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "對話排序、搜尋、未讀、置頂、封存與靜音",
+      "acceptance": "對話排序、搜尋、未讀、置頂、封存與靜音；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP87",
+      "title": "私人對話頁面",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "訊息泡泡、回覆、圖片及附件、輸入列與鍵盤適配",
+      "acceptance": "訊息泡泡、回覆、圖片及附件、輸入列與鍵盤適配；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP88",
+      "title": "即時訊息狀態",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P1",
+      "description": "傳送中、已傳送、已送達、已讀、失敗與重新傳送",
+      "acceptance": "傳送中、已傳送、送達、已讀、失敗與重試與後端證據一致，禁止虛假已送達。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP89",
+      "title": "訊息可靠性",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P0",
+      "description": "離線佇列、訊息去重、斷線重連、歷史訊息分頁及順序修正",
+      "acceptance": "斷線、恢復、冪等、去重、順序、歷史分頁及帳號隔離實測。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP90",
+      "title": "訊息安全與管理",
+      "category": "通知中心與私人訊息",
+      "batch": "B05",
+      "priority": "P0",
+      "description": "對話請求、封鎖、檢舉、附件安全、反垃圾訊息及隱私控制",
+      "acceptance": "對話請求、封鎖、檢舉、附件安全、反垃圾訊息及隱私控制；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP61"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP91",
+      "title": "全 App 統一搜尋",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "跨文化、部落、影音、族語、活動、消息及有權限的社群內容搜尋",
+      "acceptance": "跨文化、部落、影音、族語、活動、消息及有權限的社群內容搜尋；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP06",
+        "APP21"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP92",
+      "title": "搜尋體驗",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "搜尋歷史、即時建議、結果分類、複合篩選、排序及清除",
+      "acceptance": "搜尋歷史、即時建議、結果分類、複合篩選、排序及清除；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP93",
+      "title": "CMS 內容關聯",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "整合部落、人物、方言、影音、活動與文化內容的雙向關聯",
+      "acceptance": "整合部落、人物、方言、影音、活動與文化內容的雙向關聯；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP94",
+      "title": "個人化推薦",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "偏好部落、方言與瀏覽主題優先，保留其他部落的曝光及關閉個人化選項",
+      "acceptance": "偏好部落排序、其他部落多樣性及停用個人化；不繞過權限/文化限制。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP95",
+      "title": "原生分享與外部連結",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "系統分享面板、內容連結、深層連結、外部瀏覽器及分享預覽",
+      "acceptance": "系統分享面板、內容連結、深層連結、外部瀏覽器及分享預覽；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP96",
+      "title": "桌面小工具與捷徑",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "每日族語、近期活動及接續學習；提供有意義的原生 Widget",
+      "acceptance": "每日族語、近期活動及接續學習；提供有意義的原生 Widget；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP97",
+      "title": "離線下載管理中心",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "統一下載、暫停、續傳、重試、版本更新、刪除及容量管理",
+      "acceptance": "驗證第9節離線授權、版本、撤回、續傳、容量、刪除與跨裝置同步。",
+      "depends_on": [
+        "APP06",
+        "APP08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP98",
+      "title": "App 設定中心",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "外觀、語言、通知、播放、行動網路、動效、觸覺及儲存空間",
+      "acceptance": "外觀、語言、通知、播放、行動網路、動效、觸覺及儲存空間；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP99",
+      "title": "關於與服務支援",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "關於我們、合作單位、聯絡、意見回饋、常見問題、隱私政策與使用說明",
+      "acceptance": "關於我們、合作單位、聯絡、意見回饋、常見問題、隱私政策與使用說明；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP100",
+      "title": "系統與特殊狀態頁",
+      "category": "搜尋、內容整合、裝置功能及服務支援",
+      "batch": "B06",
+      "priority": "P1",
+      "description": "系統狀態、維護、版本更新、服務不可用、權限不足及已核准專題入口",
+      "acceptance": "系統狀態、維護、版本更新、服務不可用、權限不足及已核准專題入口；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP05",
+        "APP21",
+        "APP27"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP101",
+      "title": "啟動速度優化",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P1",
+      "description": "延後非必要 SDK 初始化、首屏優先、啟動流程追蹤及資源預算",
+      "acceptance": "延後非必要 SDK 初始化、首屏優先、啟動流程追蹤及資源預算；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP102",
+      "title": "原生渲染效能",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P1",
+      "description": "虛擬化清單、穩定內容 ID、局部更新、降低不必要的重新渲染",
+      "acceptance": "虛擬化清單、穩定內容 ID、局部更新、降低不必要的重新渲染；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02",
+        "APP06"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP103",
+      "title": "圖片效能",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P1",
+      "description": "縮圖、適當解析度、非同步解碼、記憶體及磁碟快取、取消失效請求",
+      "acceptance": "縮圖、適當解析度、非同步解碼、記憶體及磁碟快取、取消失效請求；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02",
+        "APP06"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP104",
+      "title": "API 與網路優化",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P1",
+      "description": "連線重用、請求合併、分頁、壓縮、逾時、取消及指數退避",
+      "acceptance": "連線重用、請求合併、分頁、壓縮、逾時、取消及指數退避；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02",
+        "APP05"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP105",
+      "title": "本機資料庫",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P0",
+      "description": "資料索引、增量同步、資料版本、交易一致性及安全遷移",
+      "acceptance": "資料索引、增量同步、資料版本、交易一致性及安全遷移；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02",
+        "APP06"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP106",
+      "title": "Offline-first 架構",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P0",
+      "description": "快取優先、背景更新、離線讀取、操作佇列及資料衝突處理",
+      "acceptance": "離線佇列、冪等、去重、刪除同步、衝突處理及帳號隔離；敏感操作不樂觀完成。",
+      "depends_on": [
+        "APP06",
+        "APP105"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP107",
+      "title": "媒體效能",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P1",
+      "description": "音訊與影音預載、緩衝控制、資源釋放、失敗重試及行動網路用量控制",
+      "acceptance": "音訊與影音預載、緩衝控制、資源釋放、失敗重試及行動網路用量控制；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02",
+        "APP48"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP108",
+      "title": "電力與背景任務",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P1",
+      "description": "避免常駐輪詢，使用系統排程與網路條件管理，降低耗電",
+      "acceptance": "避免常駐輪詢，使用系統排程與網路條件管理，降低耗電；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02",
+        "APP06"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP109",
+      "title": "裝置及通訊安全",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P0",
+      "description": "TLS、安全儲存、Keychain／Keystore、Token 輪替、防重放、最小權限及敏感日誌清理",
+      "acceptance": "TLS、Keychain/Keystore、Token輪替、防重放、最小權限及敏感日誌清理；維持既有SSO安全規格。",
+      "depends_on": [
+        "APP01",
+        "APP05",
+        "APP07"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP110",
+      "title": "相依與重複元件清理",
+      "category": "效能、資料及安全工程",
+      "batch": "B07",
+      "priority": "P0",
+      "description": "清除無引用元件、重複 SDK、過期套件、測試資源、失效 API 及不必要的建置內容",
+      "acceptance": "第6節22項共用元件與12種整併候選全部核查；引用遷移、功能替代、回歸後刪除，保留不同語意。",
+      "depends_on": [
+        "APP01",
+        "APP16",
+        "APP112"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP111",
+      "title": "單元及元件測試",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "資料層、狀態機、共用元件、權限及資料轉換",
+      "acceptance": "資料層、狀態機、共用元件、權限及資料轉換；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP02"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP112",
+      "title": "全量功能整合測試",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "所有頁面、API、會員、CMS、通知、訊息及跨模組內容",
+      "acceptance": "所有頁面、API、會員、CMS、通知、訊息及跨模組內容；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP111"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP113",
+      "title": "視覺回歸與去 AI 感驗收",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P1",
+      "description": "Android、iOS 設計規格、深淺色、不同尺寸與內容極端情境",
+      "acceptance": "Android、iOS 設計規格、深淺色、不同尺寸與內容極端情境；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP111"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP114",
+      "title": "無障礙驗收",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "TalkBack、VoiceOver、動態字級、對比、焦點、觸控及降低動效",
+      "acceptance": "TalkBack、VoiceOver、動態字級、對比、焦點、觸控及降低動效；依 PLAN.md 所有適用規格，以真實資料、角色、完整狀態、裝置及正式複驗證據核實。",
+      "depends_on": [
+        "APP111"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP115",
+      "title": "效能基準與壓力測試",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P1",
+      "description": "啟動、掉幀、記憶體、耗電、搜尋、影音及大資料量",
+      "acceptance": "完整第10節四核心與13項效能目標；依代表性真機、固定負載、實際數據及工具報告驗收。",
+      "depends_on": [
+        "APP02",
+        "APP111"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP116",
+      "title": "Android 建置與驗收",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "專用模擬器 VPS 建置、安裝、操作測試、APK／AAB 簽署及必要真機複驗",
+      "acceptance": "指定模擬器VPS實際建置/安裝/操作、APK/AAB簽署；真機測試範圍與缺失獨立記錄。",
+      "depends_on": [
+        "APP07",
+        "APP111"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_APPLICABLE"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP117",
+      "title": "iOS 建置與驗收",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "Swift 原生規格、Xcode 建置、Simulator、真機、簽署及 TestFlight 驗收",
+      "acceptance": "保留Swift/iOS完整規格；Xcode/Simulator、真機、簽署、TestFlight須有實際證據；缺環境不得PASS。",
+      "depends_on": [
+        "APP03",
+        "APP07"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "NOT_APPLICABLE",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [
+        "原規劃延續缺少 iOS 驗收裝置；本輪未核對合法 macOS/Xcode、簽署與裝置環境，須實際查驗，未驗證不計 PASS"
+      ],
+      "next_task": null
+    },
+    {
+      "id": "APP118",
+      "title": "商店發布準備",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "Google Play／App Store 素材、權限聲明、隱私揭露、版本說明及審查要求",
+      "acceptance": "Android/iOS分開核對當期商店規範、權限、隱私、素材及發布說明；無權限/環境標阻塞。",
+      "depends_on": [
+        "APP116"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP119",
+      "title": "版本發布及回滾",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "CI/CD、版本編號、建置產物、分階段發布、相容版本及緊急停止機制",
+      "acceptance": "驗證已授權發布、全域鎖、備份、相容性、簽署、分階段發布、停止與回滾，不可未授權發版。",
+      "depends_on": [
+        "APP112",
+        "APP113",
+        "APP114",
+        "APP115",
+        "APP116",
+        "APP118"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    },
+    {
+      "id": "APP120",
+      "title": "正式環境最終驗收",
+      "category": "全量驗收及正式發布",
+      "batch": "B08",
+      "priority": "P0",
+      "description": "正式 API、正式安裝版本、服務健康、實際功能驗收與證據歸檔",
+      "acceptance": "逐項核對120項與22原驗收及散列閘門；正式API/安裝版本/健康/功能、測試證據與回滾；Android/iOS分列，禁止部分通過。",
+      "depends_on": [
+        "APP119"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "platform_scope": [
+        "Android",
+        "iOS"
+      ],
+      "platform_verification": {
+        "Android": "PENDING",
+        "iOS": "NOT_VERIFIED"
+      },
+      "evidence": [],
+      "execution_lock": null,
+      "commit": null,
+      "backup_evidence": [],
+      "test_results": [],
+      "release": null,
+      "rollback": null,
+      "blockers": [],
+      "next_task": null
+    }
+  ]
+}

@@ -1115,6 +1115,81 @@
         "整併先查引用與備援，完成遷移、備份、回歸及授權才清理",
         "實查既有備份及全域部署鎖，資料同步/最終水位/可執行回滾、正式切換與全量複驗；L1退役另行授權；登錄不啟動新排程或施工"
       ]
+    },
+    {
+      "id": "APP-V1.0",
+      "name": "原生 App 全面升級重構工程",
+      "version": "1.0",
+      "priority": 18,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "APP01–APP120",
+      "tasks_total": 120,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 22,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "既有Android/iOS原工程工號、原文、建置與發布證據待APP01查驗",
+        "PDS V5及後續、RIF、NAD01–NAD28",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "SOC-VNext",
+        "NPM-V1.0",
+        "CII-V2",
+        "SSU-V1.0",
+        "ADM-V9",
+        "ESI-V1",
+        "INF-V2"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/APP-V1.0/PLAN.md",
+      "tasks": "projects/APP-V1.0/tasks.json",
+      "acceptance": "projects/APP-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/APP-V1.0/STATUS.md",
+      "references": [
+        "projects/APP-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/APP-V1.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/APP-V1.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; APP applicability separately verified; both uploaded original files matched SHA-256, Git blob SHA and bytes",
+      "next_phase": "B01 APP01–20；先APP01、APP10與APP02，必要安全、認證、資料層、效能及測試前置同步；依真實相依與授權",
+      "execution_authorized": false,
+      "deployment_authorized": false,
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "Xcode 建置、Simulator、真機、簽署、TestFlight、實機效能及商店發布驗收；全規格保留",
+          "status": "NOT_VERIFIED",
+          "reason": "原規劃延續缺少 iOS 驗收裝置；本輪未核對合法 macOS/Xcode、簽署與裝置環境，須實際查驗，未驗證不計 PASS"
+        }
+      ],
+      "requirements": [
+        "完整15節、120原工號、12階段、8批、22原驗收及全部散列規格、兩份原附件不可縮減",
+        "正式原生App、非主要WebView包裝、非MVP/展示版/部分通過",
+        "五分頁、原生平台慣例、九站及NAD01–28、真實文化素材、多語深淺色、無障礙",
+        "18組動效、22共用元件、12整併候選、17狀態、10CMS入口、12離線同步、4+13效能目標、7基礎設施及18跨工程責任完整",
+        "統一API/SSO/CMS/內容關聯/推薦/播放器/社群/即時服務/下載；不重複建後端",
+        "四方言、新語料API、逐句下方UI動效、非FX193、連播預載、音檔S3、來源與授權；不復活字幕",
+        "FB/X同資料、限時動態、推播與私訊可靠性、UGC治理、隱私與封鎖；未授權FB抓取不恢復",
+        "離線授權、撤回、同步冪等、刪除與帳號隔離；私人錄音不自動上傳、敏感操作後端確認",
+        "Android指定模擬器VPS真實建置及必要真機；iOS全量規格保留並分列NOT_VERIFIED/BLOCKED",
+        "技術/數值為建議、原始碼/基線/官方發布規範待查驗；驗收證據及發布回滾、備份、相容與互斥鎖",
+        "幕後AI、不存金鑰、不新增未核准服務/獨立排程、不擅自重置VPS/切DNS/發布；登錄僅規格"
+      ]
     }
   ]
 }
