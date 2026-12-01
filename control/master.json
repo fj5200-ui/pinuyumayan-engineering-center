@@ -637,11 +637,11 @@
       "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup.",
       "checkpoint": {
         "W1": "BLOCKED_HOST_IDENTITY",
-        "Z1": "INSTALLING_IO_PRESSURE",
-        "S3": "INITIAL_INSTALL_EXIT_0_POSTCHECK_PENDING",
-        "Android": "INITIAL_INSTALL_EXIT_0_POSTCHECK_PENDING",
+        "Z1": "BLOCKED_HOST_IDENTITY_ORIGINAL_JOB_UNKNOWN",
+        "S3": "INITIAL_INSTALL_EXIT_0_AUTHENTICATED_READ_PENDING",
+        "Android": "INITIAL_INSTALL_EXIT_0_ADB_OFFLINE",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-0500.md"
+        "evidence": "evidence/ueo/2026-12-02-0600.md"
       }
     }
   },
@@ -829,7 +829,7 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "IN_PROGRESS",
+    "status": "BLOCKED_SSH_AND_FUNCTIONAL_VERIFICATION",
     "evidence": "evidence/ueo/2026-12-02-0500.md",
     "note": "Initial patch exit 0 on S3 and Android; W1 identity blocked, Z1 installation ongoing. G00 six-project local dependency audit 584 tasks; no production acceptance claimed.",
     "local_dependency_audit": {
@@ -926,6 +926,16 @@
           "completion": "PENDING_ESTIMATE"
         }
       }
-    }
+    },
+    "latest_evidence": "evidence/ueo/2026-12-02-0600.md",
+    "latest_run": "2026-12-02T06:00:00+08:00",
+    "stage": "G00",
+    "blockers": [
+      "W1/Z1 trusted SSH identity verification",
+      "Android ADB offline/absent",
+      "S3 authenticated object read unavailable",
+      "stale service binaries and CVE review",
+      "G00 full source, backup, lock and L1 mode reconciliation"
+    ]
   }
 }
