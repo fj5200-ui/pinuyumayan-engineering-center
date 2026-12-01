@@ -1,0 +1,18 @@
+{
+  "project_id": "LSI-V1.0",
+  "scope": "LSI01–10 全量盤點",
+  "status": "PENDING",
+  "verified": false,
+  "records": [],
+  "required_fields": [
+    "asset_id",
+    "category",
+    "location",
+    "version",
+    "owner",
+    "dependencies",
+    "evidence",
+    "status"
+  ],
+  "note": "尚未取得實際盤點證據；禁止將空清冊視為無問題或已驗收。"
+}

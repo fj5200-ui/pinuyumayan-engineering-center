@@ -1,0 +1,26 @@
+{
+  "project_id": "LSI-V1.0",
+  "scope": "LSI11–20、72 功能繼承",
+  "status": "PENDING",
+  "verified": false,
+  "records": [],
+  "required_fields": [
+    "feature_id",
+    "legacy_engineering_ids",
+    "target_engineering_ids",
+    "legacy_location",
+    "legacy_version",
+    "target_location",
+    "requirements",
+    "disposition",
+    "dependencies",
+    "migration_strategy",
+    "risk_level",
+    "acceptance_criteria",
+    "approval",
+    "status",
+    "evidence",
+    "rollback"
+  ],
+  "note": "尚未取得實際盤點證據；禁止將空清冊視為無問題或已驗收。"
+}

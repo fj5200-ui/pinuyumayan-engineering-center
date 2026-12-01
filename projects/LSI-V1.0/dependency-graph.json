@@ -1,0 +1,161 @@
+{
+  "project_id": "LSI-V1.0",
+  "status": "PENDING",
+  "proposed_phase_dependencies": [
+    {
+      "id": "B01",
+      "name": "備份與重置前保全",
+      "priority": "P0",
+      "tasks": [
+        "LSI01",
+        "LSI02",
+        "LSI03",
+        "LSI04",
+        "LSI05",
+        "LSI06",
+        "LSI07",
+        "LSI08",
+        "LSI09",
+        "LSI10",
+        "LSI21"
+      ],
+      "status": "PENDING",
+      "note": "完成不可重建資產的保存與還原驗證"
+    },
+    {
+      "id": "B02",
+      "name": "建立功能繼承規格",
+      "priority": "P0",
+      "tasks": [
+        "LSI11",
+        "LSI12",
+        "LSI13",
+        "LSI14",
+        "LSI15",
+        "LSI16",
+        "LSI17",
+        "LSI18",
+        "LSI19",
+        "LSI20",
+        "LSI72"
+      ],
+      "status": "PENDING",
+      "note": "確認舊功能及各新工程的責任歸屬"
+    },
+    {
+      "id": "B03",
+      "name": "資料與架構設計",
+      "priority": "P1",
+      "tasks": [
+        "LSI22",
+        "LSI23",
+        "LSI24",
+        "LSI25",
+        "LSI26",
+        "LSI27",
+        "LSI28",
+        "LSI29",
+        "LSI30",
+        "LSI51",
+        "LSI52",
+        "LSI53",
+        "LSI54",
+        "LSI55",
+        "LSI56",
+        "LSI57",
+        "LSI58",
+        "LSI59",
+        "LSI60"
+      ],
+      "status": "PENDING",
+      "note": "完成新舊結構映射及技術基線"
+    },
+    {
+      "id": "B04",
+      "name": "介面與動效整合",
+      "priority": "P1",
+      "tasks": [
+        "LSI31",
+        "LSI32",
+        "LSI33",
+        "LSI34",
+        "LSI35",
+        "LSI36",
+        "LSI37",
+        "LSI38",
+        "LSI39",
+        "LSI40",
+        "LSI41",
+        "LSI42",
+        "LSI43",
+        "LSI44",
+        "LSI45",
+        "LSI46",
+        "LSI47",
+        "LSI48",
+        "LSI49",
+        "LSI50"
+      ],
+      "status": "PENDING",
+      "note": "依新設計系統遷移，補齊完整互動狀態"
+    },
+    {
+      "id": "B05",
+      "name": "重複功能治理",
+      "priority": "P1",
+      "tasks": [
+        "LSI61",
+        "LSI62",
+        "LSI63",
+        "LSI64",
+        "LSI65",
+        "LSI66",
+        "LSI67",
+        "LSI68",
+        "LSI69",
+        "LSI70"
+      ],
+      "status": "PENDING",
+      "note": "完成引用遷移、測試及安全退役"
+    },
+    {
+      "id": "B06",
+      "name": "遷移演練及全量驗收",
+      "priority": "P1",
+      "tasks": [
+        "LSI71",
+        "LSI73",
+        "LSI74",
+        "LSI75",
+        "LSI76"
+      ],
+      "status": "PENDING",
+      "note": "完成資料、功能、安全與跨裝置驗證"
+    },
+    {
+      "id": "B07",
+      "name": "正式遷移與發布",
+      "priority": "P0 閘門",
+      "tasks": [
+        "LSI77",
+        "LSI78"
+      ],
+      "status": "PENDING",
+      "note": "正式環境功能及資料複驗"
+    },
+    {
+      "id": "B08",
+      "name": "工程收尾",
+      "priority": "P1",
+      "tasks": [
+        "LSI79",
+        "LSI80"
+      ],
+      "status": "PENDING",
+      "note": "回滾能力、舊環境退役及完整交付"
+    }
+  ],
+  "verified_nodes": [],
+  "verified_edges": [],
+  "note": "建議階段非真實執行期相依；實際相依需查驗。"
+}

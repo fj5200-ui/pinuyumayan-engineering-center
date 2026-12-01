@@ -1,0 +1,13 @@
+{
+  "project_id": "LSI-V1.0",
+  "status": "PENDING",
+  "planning_complete": true,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "total": 80,
+  "acceptance_verified": 0,
+  "reset_gates_verified": 0,
+  "next_batch": "B01",
+  "tasks_source": "tasks.json",
+  "note": "實際逐項狀態以 tasks.json 及證據為準；非獨立執行佇列。"
+}

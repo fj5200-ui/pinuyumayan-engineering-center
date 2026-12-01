@@ -1,0 +1,269 @@
+{
+  "project_id": "LSI-V1.0",
+  "status": "PENDING",
+  "original_total": 17,
+  "original_verified": 0,
+  "checks": [
+    {
+      "category": "功能繼承",
+      "description": "全部舊功能已有處置及新工程對應",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "功能繼承",
+      "description": "所有已核准需求及歷史工程編號均保留",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "功能繼承",
+      "description": "已取消的功能未被擅自恢復",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "功能繼承",
+      "description": "重構後無未經核准的功能退化",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "資料與安全",
+      "description": "備份完整並可獨立還原",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "資料與安全",
+      "description": "所有必要資料及文化授權資訊完整繼承",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "資料與安全",
+      "description": "會員、收藏、訊息與權限資料正確",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "資料與安全",
+      "description": "舊網址及 API 相容性通過驗證",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "設計與操作",
+      "description": "符合新一輪設計系統及 NAD 規格",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "設計與操作",
+      "description": "適用的 bob.today 元件規格完成對應",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "設計與操作",
+      "description": "重複元件已安全整合",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "設計與操作",
+      "description": "動效、異常狀態、多語及無障礙通過",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "技術與發布",
+      "description": "效能基線與新系統結果具可比性",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "技術與發布",
+      "description": "單元、整合及端對端測試通過",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "技術與發布",
+      "description": "Android 完成實際驗收，iOS 驗證狀態獨立記錄",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "技術與發布",
+      "description": "正式部署、正式複驗及回滾能力均有證據",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "category": "技術與發布",
+      "description": "全部工程成果已納入統一管理中心",
+      "status": "PENDING",
+      "evidence": []
+    }
+  ],
+  "reset_gates": [
+    {
+      "description": "已保存所有必要原始碼及未合併修改",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "S3 與備份 VPS 的必要備份已完成完整性檢查",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "資料庫及媒體已完成獨立還原驗證",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "CMS 設定、金鑰及部署資產已安全保存",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "已建立舊系統路由、功能及服務清冊",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "已記錄備份時間點及後續增量同步策略",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "已確認重置範圍不影響仍在運作的正式服務",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "description": "已取得重置及後續遷移所需授權",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "功能盤點覆蓋率",
+      "target": "100% 已識別功能均有處置紀錄",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "必要功能繼承率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "未經核准的功能遺失",
+      "target": "0 項",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "未經核准的資料遺失",
+      "target": "0 筆",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "遷移後必要外鍵錯誤",
+      "target": "0 筆",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "冗餘元件",
+      "target": "全數處置並具有引用及驗收證據",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "重大資安缺失",
+      "target": "0 項未解決",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "LCP",
+      "target": "≤ 2.5 秒",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "INP",
+      "target": "≤ 200 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "CLS",
+      "target": "≤ 0.1",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "一般微互動",
+      "target": "100–200 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "一般介面轉場",
+      "target": "200–300 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "操作初始回饋",
+      "target": "100 ms 內",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "無障礙",
+      "target": "WCAG 2.2 AA",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "正式環境重大功能回歸",
+      "target": "0 項",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "正式環境測試假資料",
+      "target": "0 筆未經核准的測試資料",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    }
+  ],
+  "per_task": "tasks.json",
+  "additional": "ACCEPTANCE.md",
+  "authoritative": "PLAN.md"
+}

@@ -1,0 +1,18 @@
+{
+  "project_id": "LSI-V1.0",
+  "scope": "LSI22–30 資料映射",
+  "status": "PENDING",
+  "verified": false,
+  "records": [],
+  "required_fields": [
+    "source_schema",
+    "source_field",
+    "target_schema",
+    "target_field",
+    "conversion",
+    "validation",
+    "rollback",
+    "evidence"
+  ],
+  "note": "尚未取得實際盤點證據；禁止將空清冊視為無問題或已驗收。"
+}

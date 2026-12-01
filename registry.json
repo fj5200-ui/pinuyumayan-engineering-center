@@ -1190,6 +1190,72 @@
         "技術/數值為建議、原始碼/基線/官方發布規範待查驗；驗收證據及發布回滾、備份、相容與互斥鎖",
         "幕後AI、不存金鑰、不新增未核准服務/獨立排程、不擅自重置VPS/切DNS/發布；登錄僅規格"
       ]
+    },
+    {
+      "id": "LSI-V1.0",
+      "name": "舊系統盤點與功能繼承全面升級工程",
+      "version": "1.0",
+      "priority": 19,
+      "priority_status": "PROPOSED",
+      "execution_priority": "P0_PREREQUISITE",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "LSI01–LSI80",
+      "tasks_total": 80,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 17,
+      "acceptance_verified": 0,
+      "reset_gates_total": 8,
+      "reset_gates_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "PDS V5 及後續版本",
+        "RIF",
+        "各模組歷史工程（LSI09 核對全部原文、證據及補充）",
+        "INF01–INF15",
+        "所有新一輪工程（含尚未登錄者）"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/LSI-V1.0/PLAN.md",
+      "tasks": "projects/LSI-V1.0/tasks.json",
+      "acceptance": "projects/LSI-V1.0/ACCEPTANCE.md",
+      "machine_acceptance": "projects/LSI-V1.0/acceptance.json",
+      "status_file": "projects/LSI-V1.0/STATUS.md",
+      "references": [
+        "projects/LSI-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/LSI-V1.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/LSI-V1.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; LSI applicability separately verified",
+      "next_phase": "第0階段 B01 LSI01–10、LSI21 及 W1/Z1 重置前8閘門；與 INF-V2 已授權備份協同",
+      "platform_exceptions": [
+        {
+          "platform": "Android",
+          "scope": "建置及實際驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "尚未施工"
+        },
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩，設計與相容規格保留"
+        }
+      ],
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "LSI P0 前置而非第19順位施工",
+        "完整舊規格、功能、資料、權限及相容性，已取消需求不得恢復",
+        "跨工程單一責任、禁止重複施工",
+        "W1/Z1備份獨立還原、明確授權、部署互斥鎖及增量同步",
+        "實測、正式複驗與回滾證據分開記錄",
+        "原始附件、完整PLAN優先於索引"
+      ]
     }
   ]
 }

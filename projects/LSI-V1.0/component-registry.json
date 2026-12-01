@@ -1,0 +1,19 @@
+{
+  "project_id": "LSI-V1.0",
+  "scope": "LSI04、61–70 Canonical Registry",
+  "status": "PENDING",
+  "verified": false,
+  "records": [],
+  "required_fields": [
+    "canonical_id",
+    "legacy_components",
+    "usage_locations",
+    "variants",
+    "dependencies",
+    "migration",
+    "tests",
+    "approval",
+    "rollback"
+  ],
+  "note": "尚未取得實際盤點證據；禁止將空清冊視為無問題或已驗收。"
+}

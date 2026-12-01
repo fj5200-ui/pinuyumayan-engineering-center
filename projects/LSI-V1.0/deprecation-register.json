@@ -1,0 +1,18 @@
+{
+  "project_id": "LSI-V1.0",
+  "scope": "LSI61–70、79 退役",
+  "status": "PENDING",
+  "verified": false,
+  "records": [],
+  "required_fields": [
+    "asset",
+    "disposition",
+    "canonical_replacement",
+    "references",
+    "runtime_evidence",
+    "regression",
+    "approval",
+    "rollback"
+  ],
+  "note": "尚未取得實際盤點證據；禁止將空清冊視為無問題或已驗收。"
+}
