@@ -1,0 +1,65 @@
+{
+  "project_id": "OBS-V1.0",
+  "new_attachments": [],
+  "shared_reference_projects": [
+    "DSU-V1.0",
+    "SCF-V1.0",
+    "ADM-V9"
+  ],
+  "shared_catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+  "note": "本對話無新附件。共用設計系統與既有原規範依完整原文，索引僅定位。原回覆的舊引用標記保留，但本次未能獨立解析原引用或核驗官方網頁；以下官方文件入口為後續查核建議，不是確認原引用內容的聲明。",
+  "original_citation_markers": [
+    {
+      "topic": "OpenTelemetry 遙測規範",
+      "markers": [
+        "turn323413search1"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://opentelemetry.io/docs/"
+      ]
+    },
+    {
+      "topic": "SLO Burn Rate多視窗告警",
+      "markers": [
+        "turn323413search5"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://sre.google/workbook/alerting-on-slos/"
+      ]
+    },
+    {
+      "topic": "Core Web Vitals P75",
+      "markers": [
+        "turn158754search1"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://web.dev/articles/vitals"
+      ]
+    },
+    {
+      "topic": "Prometheus及Loki標籤基數",
+      "markers": [
+        "turn158754search3",
+        "turn323413search0"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://prometheus.io/docs/practices/naming/",
+        "https://grafana.com/docs/loki/latest/get-started/labels/"
+      ]
+    },
+    {
+      "topic": "OpenTelemetry敏感資料治理",
+      "markers": [
+        "turn158754search8"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entries": [
+        "https://opentelemetry.io/docs/security/handling-sensitive-data/"
+      ]
+    }
+  ]
+}
