@@ -1,0 +1,2749 @@
+{
+  "project_id": "NPM-V1.0",
+  "total": 72,
+  "phase_count": 8,
+  "batch_count": 8,
+  "category_count": 8,
+  "priority": 12,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "原八批、八類各9項；B01與B07共享NPM68/69不同子階段，唯一工號仍為72，不能重複計數。依賴及逐項驗收映射為匯出補充；必讀完整原規格。登錄不等同施工／發布授權。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "系統盤點與基線",
+      "priority": "P0",
+      "task_range": "NPM68 盤點部分、NPM69 遷移規劃",
+      "tasks": [
+        "NPM68",
+        "NPM69"
+      ],
+      "subphase": true,
+      "scope": "僅盤點、歷史核對、基線、遷移設計及隔離；不得將 NPM68/69 標為完成",
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "資料與即時通訊基礎",
+      "priority": "P0",
+      "task_range": "NPM28–NPM30、NPM55–NPM59",
+      "tasks": [
+        "NPM28",
+        "NPM29",
+        "NPM30",
+        "NPM55",
+        "NPM56",
+        "NPM57",
+        "NPM58",
+        "NPM59"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "隱私與安全基礎",
+      "priority": "P0",
+      "task_range": "NPM46–NPM54",
+      "tasks": [
+        "NPM46",
+        "NPM47",
+        "NPM48",
+        "NPM49",
+        "NPM50",
+        "NPM51",
+        "NPM52",
+        "NPM53",
+        "NPM54"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "通知中心全面重構",
+      "priority": "P1",
+      "task_range": "NPM01–NPM09、NPM31–NPM36",
+      "tasks": [
+        "NPM01",
+        "NPM02",
+        "NPM03",
+        "NPM04",
+        "NPM05",
+        "NPM06",
+        "NPM07",
+        "NPM08",
+        "NPM09",
+        "NPM31",
+        "NPM32",
+        "NPM33",
+        "NPM34",
+        "NPM35",
+        "NPM36"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "私人訊息全面重構",
+      "priority": "P1",
+      "task_range": "NPM10–NPM18、NPM37–NPM45",
+      "tasks": [
+        "NPM10",
+        "NPM11",
+        "NPM12",
+        "NPM13",
+        "NPM14",
+        "NPM15",
+        "NPM16",
+        "NPM17",
+        "NPM18",
+        "NPM37",
+        "NPM38",
+        "NPM39",
+        "NPM40",
+        "NPM41",
+        "NPM42",
+        "NPM43",
+        "NPM44",
+        "NPM45"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "動效與效能最佳化",
+      "priority": "P1",
+      "task_range": "NPM19–NPM27、NPM60–NPM63",
+      "tasks": [
+        "NPM19",
+        "NPM20",
+        "NPM21",
+        "NPM22",
+        "NPM23",
+        "NPM24",
+        "NPM25",
+        "NPM26",
+        "NPM27",
+        "NPM60",
+        "NPM61",
+        "NPM62",
+        "NPM63"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "CMS 與重複功能清理",
+      "priority": "P1",
+      "task_range": "NPM64–NPM67、NPM68–NPM69 收尾",
+      "tasks": [
+        "NPM64",
+        "NPM65",
+        "NPM66",
+        "NPM67",
+        "NPM68",
+        "NPM69"
+      ],
+      "scope": "NPM68/69 後期實際遷移、清理、驗收",
+      "status": "PENDING"
+    },
+    {
+      "id": "B08",
+      "name": "全量驗收及正式部署",
+      "priority": "P0",
+      "task_range": "NPM70–NPM72",
+      "tasks": [
+        "NPM70",
+        "NPM71",
+        "NPM72"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "NPM01",
+      "title": "全站通知入口",
+      "name": "全站通知入口",
+      "specification": "統一桌面與手機頂部鈴鐺、未讀徽章、焦點及開啟行為",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "統一桌面與手機頂部鈴鐺、未讀徽章、焦點及開啟行為",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM30"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "桌面與手機頂部鈴鐺及訊息入口使用共用元件；徽章數字與伺服器一致、鍵盤可開關、無遮擋。",
+      "acceptance_ref": "ACCEPTANCE.md#npm01",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM02",
+      "title": "通知預覽面板",
+      "name": "通知預覽面板",
+      "specification": "桌面採 Popover，手機採適當全頁或底部面板，避免互相遮擋",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "桌面採 Popover，手機採適當全頁或底部面板，避免互相遮擋",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM01"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "桌面 Popover、手機適當全頁／底部面板；Esc/返回、焦點還原、全站播放器與安全區相容；近期通知預覽不重複全頁管理。",
+      "acceptance_ref": "ACCEPTANCE.md#npm02",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM03",
+      "title": "完整通知中心",
+      "name": "完整通知中心",
+      "specification": "獨立頁面、緊湊清單、固定工具列、分批載入",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "獨立頁面、緊湊清單、固定工具列、分批載入",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM30"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "獨立通知頁、固定工具列與緊湊清單；首批20筆建議、游標讀取、返回位置不跳動。",
+      "acceptance_ref": "ACCEPTANCE.md#npm03",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM04",
+      "title": "通知項目重構",
+      "name": "通知項目重構",
+      "specification": "頭像或來源圖示、事件內容、時間、未讀狀態及操作選單",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "頭像或來源圖示、事件內容、時間、未讀狀態及操作選單",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "每列真實來源、內容、時間、未讀與操作；缺頭像安全 fallback，長文不撐版，授權有效。",
+      "acceptance_ref": "ACCEPTANCE.md#npm04",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM05",
+      "title": "分類及篩選",
+      "name": "分類及篩選",
+      "specification": "全部、未讀、社群互動、關注內容、活動、帳號與系統",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "全部、未讀、社群互動、關注內容、活動、帳號與系統",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "驗證全部／未讀及原五類來源的分類、組合篩選、清除、返回、無結果。",
+      "acceptance_ref": "ACCEPTANCE.md#npm05",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM06",
+      "title": "已讀與未讀設計",
+      "name": "已讀與未讀設計",
+      "specification": "以字重、底色及圓點區分，不只依賴顏色",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "以字重、底色及圓點區分，不只依賴顏色",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM30"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "已讀與未讀有文字語意、字重、底色、圓點，報讀可區辨；點選／批次／跨裝置計數一致。",
+      "acceptance_ref": "ACCEPTANCE.md#npm06",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM07",
+      "title": "日期分組",
+      "name": "日期分組",
+      "specification": "今天、昨天、本週及較早日期，沿用全站時間格式",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "今天、昨天、本週及較早日期，沿用全站時間格式",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "今天、昨天、本週及較早日期按既有時區及時間格式分組，跨日跨年、長時間顯示正確。",
+      "acceptance_ref": "ACCEPTANCE.md#npm07",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM08",
+      "title": "批次操作",
+      "name": "批次操作",
+      "specification": "多選、標為已讀、標為未讀、移除及適用的復原操作",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "多選、標為已讀、標為未讀、移除及適用的復原操作",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM30",
+        "NPM33"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "多選、全選、標已讀／未讀、移除、適用復原及失敗回滾；不得改動其他會員資料。",
+      "acceptance_ref": "ACCEPTANCE.md#npm08",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM09",
+      "title": "通知異常狀態",
+      "name": "通知異常狀態",
+      "specification": "骨架屏、沒有通知、全部已讀、搜尋無結果、斷線、載入失敗、來源已下架",
+      "category": "通知介面",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "骨架屏、沒有通知、全部已讀、搜尋無結果、斷線、載入失敗、來源已下架",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "驗證骨架、無通知、全已讀、無結果、離線、失敗、來源已下架；各有明確處理及重試。",
+      "acceptance_ref": "ACCEPTANCE.md#npm09",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM10",
+      "title": "聊天主介面",
+      "name": "聊天主介面",
+      "specification": "桌面雙欄、選用第三欄，手機獨立聊天室",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "桌面雙欄、選用第三欄，手機獨立聊天室",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "桌面雙欄與可收合第三欄、手機單欄路由；長列表、返回、焦點及安全區正常。",
+      "acceptance_ref": "ACCEPTANCE.md#npm10",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM11",
+      "title": "對話清單",
+      "name": "對話清單",
+      "specification": "頭像、會員名稱、最後訊息、時間、未讀數、靜音及置頂狀態",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "頭像、會員名稱、最後訊息、時間、未讀數、靜音及置頂狀態",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM30",
+        "NPM37"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "對話列表真實頭像、名稱、末訊、時間、未讀、靜音、置頂；更新不破壞使用者閱讀位置。",
+      "acceptance_ref": "ACCEPTANCE.md#npm11",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM12",
+      "title": "聊天室頂部",
+      "name": "聊天室頂部",
+      "specification": "會員頭像、名稱、隱私允許的在線狀態、搜尋及詳細資料入口",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "會員頭像、名稱、隱私允許的在線狀態、搜尋及詳細資料入口",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM49",
+        "NPM50"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "頭像行為依 IAM/AV 契約，真實隱私允許的在線狀態，搜尋及資訊入口可用。",
+      "acceptance_ref": "ACCEPTANCE.md#npm12",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM13",
+      "title": "訊息泡泡",
+      "name": "訊息泡泡",
+      "specification": "自己靠右、對方靠左，連續訊息分組、合理最大寬度",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "自己靠右、對方靠左，連續訊息分組、合理最大寬度",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "左右泡泡、連續分組、最大寬度、長文字／網址、族語字元、深淺色與報讀。",
+      "acceptance_ref": "ACCEPTANCE.md#npm13",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM14",
+      "title": "訊息時間與狀態",
+      "name": "訊息時間與狀態",
+      "specification": "時間分隔、傳送中、已送出、已送達、已讀、傳送失敗",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "時間分隔、傳送中、已送出、已送達、已讀、傳送失敗",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM45"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "時間與六種傳送狀態明確；送出以伺服器、送達以接收端確認、已讀遵循隱私；不得假造。",
+      "acceptance_ref": "ACCEPTANCE.md#npm14",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM15",
+      "title": "訊息輸入區",
+      "name": "訊息輸入區",
+      "specification": "多行輸入、自動增高、附件、語音及傳送按鈕，適配手機鍵盤",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "多行輸入、自動增高、附件、語音及傳送按鈕，適配手機鍵盤",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "多行增高、附件、語音、送出；鍵盤、安全區、底導覽與共用播放器不遮擋；輸入與失敗保留。",
+      "acceptance_ref": "ACCEPTANCE.md#npm15",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM16",
+      "title": "訊息操作選單",
+      "name": "訊息操作選單",
+      "specification": "回覆、複製、表情回應、編輯、轉傳、收回與檢舉依權限顯示",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "回覆、複製、表情回應、編輯、轉傳、收回與檢舉依權限顯示",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM39",
+        "NPM51"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "全部訊息操作依狀態及權限實際可用，長按與鍵盤可達；收回及檢舉安全。",
+      "acceptance_ref": "ACCEPTANCE.md#npm16",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM17",
+      "title": "對話詳細面板",
+      "name": "對話詳細面板",
+      "specification": "會員資料、共用媒體、檔案、連結、通知及隱私設定",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "會員資料、共用媒體、檔案、連結、通知及隱私設定",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM40",
+        "NPM42",
+        "NPM46"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "詳細面板會員資料、媒體、檔案、連結、通知及隱私設定均使用共用資料及授權；手機可返回。",
+      "acceptance_ref": "ACCEPTANCE.md#npm17",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM18",
+      "title": "全部對話狀態",
+      "name": "全部對話狀態",
+      "specification": "尚無對話、尚未選擇、訊息請求、對話不可用、離線、封鎖及錯誤",
+      "category": "私人訊息介面",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "尚無對話、尚未選擇、訊息請求、對話不可用、離線、封鎖及錯誤",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM49",
+        "NPM51"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "未選、首次使用、訊息請求、不可用、離線、封鎖、錯誤均有獨立真實狀態及可用出口。",
+      "acceptance_ref": "ACCEPTANCE.md#npm18",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM19",
+      "title": "通知鈴鐺",
+      "name": "通知鈴鐺",
+      "specification": "新通知到達時單次輕微搖動，約 200ms",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "53",
+      "requirements": [
+        "新通知到達時單次輕微搖動，約 200ms",
+        "bob.today UI 53",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM01"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "新通知觸發一次約200ms輕搖；無連續震動、降低動效及勿擾適用。",
+      "acceptance_ref": "ACCEPTANCE.md#npm19",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM20",
+      "title": "未讀徽章",
+      "name": "未讀徽章",
+      "specification": "數量變更時短暫縮放回饋，100–150ms",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "A13、53",
+      "requirements": [
+        "數量變更時短暫縮放回饋，100–150ms",
+        "bob.today UI A13、53",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM30"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "數量更新100–150ms短回饋；真實資料、不影響焦點，不重複計數。",
+      "acceptance_ref": "ACCEPTANCE.md#npm20",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM21",
+      "title": "通知面板",
+      "name": "通知面板",
+      "specification": "淡入及短距位移，150–200ms",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "E5、A12",
+      "requirements": [
+        "淡入及短距位移，150–200ms",
+        "bob.today UI E5、A12",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM02"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "面板150–200ms淡入／短位移，焦點正確、可中斷、不阻塞。",
+      "acceptance_ref": "ACCEPTANCE.md#npm21",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM22",
+      "title": "手機面板與轉場",
+      "name": "手機面板與轉場",
+      "specification": "底部面板、頁面推入、返回手勢，200–280ms",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "E3、47、F4",
+      "requirements": [
+        "底部面板、頁面推入、返回手勢，200–280ms",
+        "bob.today UI E3、47、F4",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM02",
+        "NPM10"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "200–280ms底面板及頁面推入／返回，原生手勢與系統返回相容。",
+      "acceptance_ref": "ACCEPTANCE.md#npm22",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM23",
+      "title": "訊息傳送",
+      "name": "訊息傳送",
+      "specification": "訊息泡泡即時出現，傳送圖示自然切換",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "54",
+      "requirements": [
+        "訊息泡泡即時出現，傳送圖示自然切換",
+        "bob.today UI 54",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM14",
+        "NPM37"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "泡泡立即呈現待傳送狀態，動畫不延遲 API；傳送圖示正確轉換。",
+      "acceptance_ref": "ACCEPTANCE.md#npm23",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM24",
+      "title": "正在輸入",
+      "name": "正在輸入",
+      "specification": "對方確實輸入時才顯示三點動畫，具逾時清除",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "39",
+      "requirements": [
+        "對方確實輸入時才顯示三點動畫，具逾時清除",
+        "bob.today UI 39",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM45"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "僅真實輸入事件顯示三點、節流及逾時，隱私和背景狀態有效。",
+      "acceptance_ref": "ACCEPTANCE.md#npm24",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM25",
+      "title": "訊息操作",
+      "name": "訊息操作",
+      "specification": "長按、表情選擇、圖片放大、選單開啟",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "49、24、E6",
+      "requirements": [
+        "長按、表情選擇、圖片放大、選單開啟",
+        "bob.today UI 49、24、E6",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM16"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "長按、表情、燈箱、選單使用既有共用元件；手勢有可及性替代操作。",
+      "acceptance_ref": "ACCEPTANCE.md#npm25",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM26",
+      "title": "清單與狀態轉換",
+      "name": "清單與狀態轉換",
+      "specification": "已讀、封存、置頂及新訊息的局部重排，保留閱讀位置",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "E2、22、H4",
+      "requirements": [
+        "已讀、封存、置頂及新訊息的局部重排，保留閱讀位置",
+        "bob.today UI E2、22、H4",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM08",
+        "NPM43"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "已讀、封存、置頂、新訊息局部重排；早期訊息閱讀不被強制捲動；可復原。",
+      "acceptance_ref": "ACCEPTANCE.md#npm26",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM27",
+      "title": "動效治理",
+      "name": "動效治理",
+      "specification": "降低動效、背景停播、動畫中斷、低效能裝置降級",
+      "category": "動態效果",
+      "batch": "B06",
+      "priority": "P1",
+      "bob_today_ui": "A9、H1–H4",
+      "requirements": [
+        "降低動效、背景停播、動畫中斷、低效能裝置降級",
+        "bob.today UI A9、H1–H4",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "全站動畫管理、降低動效、背景停播、可中斷與低效能降級，無裝飾循環。",
+      "acceptance_ref": "ACCEPTANCE.md#npm27",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM28",
+      "title": "統一事件註冊",
+      "name": "統一事件註冊",
+      "specification": "建立跨模組事件類型、來源識別、優先級、通知模板及接收者規則",
+      "category": "通知功能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "建立跨模組事件類型、來源識別、優先級、通知模板及接收者規則",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "十二類事件、事件識別、模板、優先與收件規則；草稿／未公開／無權限禁止發送。",
+      "acceptance_ref": "ACCEPTANCE.md#npm28",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM29",
+      "title": "即時站內通知",
+      "name": "即時站內通知",
+      "specification": "透過共用即時通訊服務接收事件，無須重新整理網頁",
+      "category": "通知功能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "透過共用即時通訊服務接收事件，無須重新整理網頁",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM55"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "在線站內即時接收、無需刷新；正常連線 P95 建議≤1秒並記錄測量條件。",
+      "acceptance_ref": "ACCEPTANCE.md#npm29",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM30",
+      "title": "未讀計數中心",
+      "name": "未讀計數中心",
+      "specification": "統一 Web、App、頂部導航、通知頁面及跨分頁計數",
+      "category": "通知功能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "統一 Web、App、頂部導航、通知頁面及跨分頁計數",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM57",
+        "NPM58"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "同一事件跨站內、Web Push、App 多通道只計一次；多裝置多分頁及重連校正。",
+      "acceptance_ref": "ACCEPTANCE.md#npm30",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM31",
+      "title": "同類通知聚合",
+      "name": "同類通知聚合",
+      "specification": "短時間內同一貼文或內容的多筆互動合併呈現，保留明細",
+      "category": "通知功能",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "短時間內同一貼文或內容的多筆互動合併呈現，保留明細",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM30"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "同內容短時間互動聚合且可看明細；安全、活動取消、個別檢舉不得誤聚合。",
+      "acceptance_ref": "ACCEPTANCE.md#npm31",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM32",
+      "title": "通知深層連結",
+      "name": "通知深層連結",
+      "specification": "精準導向貼文、留言、文化文章、活動、對話或安全設定",
+      "category": "通知功能",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "精準導向貼文、留言、文化文章、活動、對話或安全設定",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM49"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "深層連結精準定位、權限重驗、SSO返回、下架及不存在有安全提示。",
+      "acceptance_ref": "ACCEPTANCE.md#npm32",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM33",
+      "title": "通知生命週期",
+      "name": "通知生命週期",
+      "specification": "已讀、未讀、移除、失效、過期及保留期限管理",
+      "category": "通知功能",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "已讀、未讀、移除、失效、過期及保留期限管理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM54"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "已讀／未讀、移除、失效、過期、保留政策及遷移相容；不越權、不任意刪除。",
+      "acceptance_ref": "ACCEPTANCE.md#npm33",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM34",
+      "title": "個人化通知",
+      "name": "個人化通知",
+      "specification": "依主動訂閱、關注部落、方言及內容偏好提供可控制的提醒",
+      "category": "通知功能",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "依主動訂閱、關注部落、方言及內容偏好提供可控制的提醒",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM46"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "主動訂閱、部落、方言及偏好可調；符合權限及發布條件，禁止任意濫發。",
+      "acceptance_ref": "ACCEPTANCE.md#npm34",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM35",
+      "title": "多通道傳送",
+      "name": "多通道傳送",
+      "specification": "統一站內、Web Push、App 推播及郵件傳送政策",
+      "category": "通知功能",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "統一站內、Web Push、App 推播及郵件傳送政策",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM46",
+        "NPM48",
+        "NPM58"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "站內、Web Push、App、SMTP 路由、管道偏好、同事件去重、失敗及重試；FCM實機另列。",
+      "acceptance_ref": "ACCEPTANCE.md#npm35",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM36",
+      "title": "通知搜尋與歷史",
+      "name": "通知搜尋與歷史",
+      "specification": "搜尋來源、關鍵字、日期及通知類型，支援分批讀取",
+      "category": "通知功能",
+      "batch": "B04",
+      "priority": "P1",
+      "requirements": [
+        "搜尋來源、關鍵字、日期及通知類型，支援分批讀取",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM57"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "來源、關鍵字、日期、類型及分批搜尋可用；私人及無權限資料不外洩。",
+      "acceptance_ref": "ACCEPTANCE.md#npm36",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM37",
+      "title": "即時雙向通訊",
+      "name": "即時雙向通訊",
+      "specification": "一對一即時傳送、接收及跨裝置同步，不依賴整頁刷新",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "一對一即時傳送、接收及跨裝置同步，不依賴整頁刷新",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM55",
+        "NPM56",
+        "NPM58",
+        "NPM49",
+        "NPM51",
+        "NPM53"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "一對一雙向通訊、在線接收及跨裝置同步；正常雙方在線 P95 建議≤1秒。",
+      "acceptance_ref": "ACCEPTANCE.md#npm37",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM38",
+      "title": "建立對話與訊息請求",
+      "name": "建立對話與訊息請求",
+      "specification": "從會員公開檔案、社群頭像及訊息中心建立對話，防止重複建立聊天室",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "從會員公開檔案、社群頭像及訊息中心建立對話，防止重複建立聊天室",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM49",
+        "NPM51",
+        "NPM57"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "由會員頁、社群頭像、訊息中心開啟；訊息請求及權限規則正確，避免競態重複對話。",
+      "acceptance_ref": "ACCEPTANCE.md#npm38",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM39",
+      "title": "完整訊息操作",
+      "name": "完整訊息操作",
+      "specification": "回覆指定訊息、複製、表情回應、編輯、轉傳、收回與僅自己刪除",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "回覆指定訊息、複製、表情回應、編輯、轉傳、收回與僅自己刪除",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM51",
+        "NPM54"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "回覆定位、複製、表情、編輯、轉傳、收回及僅自己刪除的語意與權限一致。",
+      "acceptance_ref": "ACCEPTANCE.md#npm39",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM40",
+      "title": "多媒體訊息",
+      "name": "多媒體訊息",
+      "specification": "圖片、影片、語音、檔案及安全連結預覽，沿用共用媒體服務",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "圖片、影片、語音、檔案及安全連結預覽，沿用共用媒體服務",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM53"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "圖片、影片、語音、檔案、連結安全預覽；掃描與授權、失敗重試及共用媒體服務。",
+      "acceptance_ref": "ACCEPTANCE.md#npm40",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM41",
+      "title": "站內內容分享",
+      "name": "站內內容分享",
+      "specification": "分享文化文章、部落、影音、詞彙、活動、最新消息與公開貼文",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "分享文化文章、部落、影音、詞彙、活動、最新消息與公開貼文",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM53"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "七類站內分享來源及深層連結；發布、撤回、文化限制及存取權限重驗。",
+      "acceptance_ref": "ACCEPTANCE.md#npm41",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM42",
+      "title": "訊息搜尋",
+      "name": "訊息搜尋",
+      "specification": "搜尋對話名稱、已授權訊息內容、附件及日期",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "搜尋對話名稱、已授權訊息內容、附件及日期",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM49",
+        "NPM53",
+        "NPM57"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "對話名稱、已授權訊息、附件、日期；搜尋防抖、競態及跨帳號索引隔離。",
+      "acceptance_ref": "ACCEPTANCE.md#npm42",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM43",
+      "title": "對話管理",
+      "name": "對話管理",
+      "specification": "置頂、靜音、封存、取消封存、未讀篩選及對話清除",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "置頂、靜音、封存、取消封存、未讀篩選及對話清除",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM54"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "置頂、靜音、封存、取消封存、未讀及清除；正確排序及跨裝置同步、刪除語意明確。",
+      "acceptance_ref": "ACCEPTANCE.md#npm43",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM44",
+      "title": "草稿與離線傳送",
+      "name": "草稿與離線傳送",
+      "specification": "依帳號及對話保存草稿，離線佇列、取消待傳送、失敗重試及去重",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "依帳號及對話保存草稿，離線佇列、取消待傳送、失敗重試及去重",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM56",
+        "NPM58",
+        "NPM59"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "帳號／對話草稿隔離，離線待傳送、取消、重連後依序送、同 ID 冪等重試、權限重驗。",
+      "acceptance_ref": "ACCEPTANCE.md#npm44",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM45",
+      "title": "閱讀與同步狀態",
+      "name": "閱讀與同步狀態",
+      "specification": "已送達、已讀回條、未讀分隔線、正在輸入及跨裝置閱讀位置",
+      "category": "私人訊息功能",
+      "batch": "B05",
+      "priority": "P1",
+      "requirements": [
+        "已送達、已讀回條、未讀分隔線、正在輸入及跨裝置閱讀位置",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM37",
+        "NPM50",
+        "NPM58"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "送達確認、可控已讀回條、未讀分隔、真實正在輸入、閱讀位置跨裝置；隱私不影響內部計數。",
+      "acceptance_ref": "ACCEPTANCE.md#npm45",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM46",
+      "title": "通知偏好矩陣",
+      "name": "通知偏好矩陣",
+      "specification": "依事件類型及通知管道設定，保存跨裝置一致性",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "依事件類型及通知管道設定，保存跨裝置一致性",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "事件×管道設定矩陣真實持久化、跨裝置同步、快速入口共用同一設定。",
+      "acceptance_ref": "ACCEPTANCE.md#npm46",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM47",
+      "title": "勿擾時段",
+      "name": "勿擾時段",
+      "specification": "自訂時段、時區、靜音規則與重要安全通知例外政策",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "自訂時段、時區、靜音規則與重要安全通知例外政策",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM46"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "自訂勿擾時段、時區、靜音與核准重要安全例外；跨日、時區改變、優先規則。",
+      "acceptance_ref": "ACCEPTANCE.md#npm47",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM48",
+      "title": "推播隱私",
+      "name": "推播隱私",
+      "specification": "控制是否於鎖定畫面顯示寄件者、訊息摘要及敏感內容",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "控制是否於鎖定畫面顯示寄件者、訊息摘要及敏感內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM46"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "鎖屏寄件者／摘要／敏感內容遮蔽在所有外部管道實際生效，無權限不洩漏。",
+      "acceptance_ref": "ACCEPTANCE.md#npm48",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM49",
+      "title": "私訊接收權限",
+      "name": "私訊接收權限",
+      "specification": "任何會員、已建立聯絡關係者、訊息請求及拒收設定",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "任何會員、已建立聯絡關係者、訊息請求及拒收設定",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "任何會員、既有聯絡、訊息請求及拒收按核准政策，後端與重連重驗，不僅 UI。",
+      "acceptance_ref": "ACCEPTANCE.md#npm49",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM50",
+      "title": "在線與已讀隱私",
+      "name": "在線與已讀隱私",
+      "specification": "使用者可控制在線狀態及已讀回條，內部未讀計數獨立處理",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "使用者可控制在線狀態及已讀回條，內部未讀計數獨立處理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "可控在線與已讀回條，未授權端看不到，內部未讀狀態及同步不被關閉。",
+      "acceptance_ref": "ACCEPTANCE.md#npm50",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM51",
+      "title": "封鎖與檢舉",
+      "name": "封鎖與檢舉",
+      "specification": "沿用全站封鎖關係及檢舉中心，後端同步阻擋未授權互動",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "沿用全站封鎖關係及檢舉中心，後端同步阻擋未授權互動",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM49"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "共用封鎖／檢舉；後端阻擋不授權互動與附件；案件調查最小權限及稽核。",
+      "acceptance_ref": "ACCEPTANCE.md#npm51",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM52",
+      "title": "防垃圾訊息",
+      "name": "防垃圾訊息",
+      "specification": "帳號、裝置及請求速率限制，防止大量陌生私訊、騷擾及濫發",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "帳號、裝置及請求速率限制，防止大量陌生私訊、騷擾及濫發",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM49"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "帳號／裝置／請求速率及陌生訊息濫發壓測，明確錯誤與合理恢復，避免規避。",
+      "acceptance_ref": "ACCEPTANCE.md#npm52",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM53",
+      "title": "通訊與附件安全",
+      "name": "通訊與附件安全",
+      "specification": "傳輸加密、存取授權、附件掃描、格式限制、短效下載授權及安全儲存",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "傳輸加密、存取授權、附件掃描、格式限制、短效下載授權及安全儲存",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "TLS、附件掃描及格式限制、短效下載授權、安全儲存、越權與 XSS 測試；既有加密政策不降級。",
+      "acceptance_ref": "ACCEPTANCE.md#npm53",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM54",
+      "title": "資料生命週期與稽核",
+      "name": "資料生命週期與稽核",
+      "specification": "訊息刪除政策、保留期限、帳號刪除關聯、管理員存取稽核及隱私保護",
+      "category": "隱私與安全",
+      "batch": "B03",
+      "priority": "P0",
+      "requirements": [
+        "訊息刪除政策、保留期限、帳號刪除關聯、管理員存取稽核及隱私保護",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "刪除／保留／帳號刪除政策一致、調查範圍與存取稽核；普通CMS管理員不可任意閱私訊。",
+      "acceptance_ref": "ACCEPTANCE.md#npm54",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM55",
+      "title": "統一即時通訊 Gateway",
+      "name": "統一即時通訊 Gateway",
+      "specification": "優先整合現有 WebSocket／SSE 基礎；統一身分驗證、訂閱與事件路由",
+      "category": "架構與效能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "優先整合現有 WebSocket／SSE 基礎；統一身分驗證、訂閱與事件路由",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "共用 WebSocket/SSE 底層及權限驗證、訂閱、事件路由，不新增競爭服務。",
+      "acceptance_ref": "ACCEPTANCE.md#npm55",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM56",
+      "title": "斷線與重連機制",
+      "name": "斷線與重連機制",
+      "specification": "心跳、指數退避、隨機延遲、事件續傳、漏失事件補抓及連線回收",
+      "category": "架構與效能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "心跳、指數退避、隨機延遲、事件續傳、漏失事件補抓及連線回收",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM55"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "心跳、重連、退避及抖動、游標續傳、漏失補抓、連線回收及斷線測試。",
+      "acceptance_ref": "ACCEPTANCE.md#npm56",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM57",
+      "title": "資料庫最佳化",
+      "name": "資料庫最佳化",
+      "specification": "對話、訊息、通知、會員及已讀游標索引，消除 N+1 查詢",
+      "category": "架構與效能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "對話、訊息、通知、會員及已讀游標索引，消除 N+1 查詢",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "核對現有 schema；通知、對話、訊息、會員及游標索引，EXPLAIN/基線比對，消除N+1。",
+      "acceptance_ref": "ACCEPTANCE.md#npm57",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM58",
+      "title": "事件佇列與去重",
+      "name": "事件佇列與去重",
+      "specification": "Transactional Outbox、冪等鍵、事件順序、重試與失敗佇列",
+      "category": "架構與效能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "Transactional Outbox、冪等鍵、事件順序、重試與失敗佇列",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM57"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "交易式 outbox、穩定冪等鍵、順序、重試與 DLQ；斷線重送、重播及亂序無重複資料。",
+      "acceptance_ref": "ACCEPTANCE.md#npm58",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM59",
+      "title": "跨裝置快取同步",
+      "name": "跨裝置快取同步",
+      "specification": "帳號隔離、增量更新、快取失效、跨分頁協調及登出清除",
+      "category": "架構與效能",
+      "batch": "B02",
+      "priority": "P0",
+      "requirements": [
+        "帳號隔離、增量更新、快取失效、跨分頁協調及登出清除",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM55",
+        "NPM57"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "帳號隔離、增量更新、快取失效、多分頁同步、登出清除；私密資料不進公開 CDN。",
+      "acceptance_ref": "ACCEPTANCE.md#npm59",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM60",
+      "title": "大型清單渲染",
+      "name": "大型清單渲染",
+      "specification": "虛擬化清單、游標分頁、保留捲動位置、增量渲染",
+      "category": "架構與效能",
+      "batch": "B06",
+      "priority": "P1",
+      "requirements": [
+        "虛擬化清單、游標分頁、保留捲動位置、增量渲染",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM03",
+        "NPM10",
+        "NPM57",
+        "NPM59"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "虛擬清單、游標分頁、首批20/20/30建議、零／一／萬筆與捲動位置保持，基線對照。",
+      "acceptance_ref": "ACCEPTANCE.md#npm60",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM61",
+      "title": "媒體傳送最佳化",
+      "name": "媒體傳送最佳化",
+      "specification": "縮圖、分段或可續傳上傳、延遲載入、物件儲存及共用播放器",
+      "category": "架構與效能",
+      "batch": "B06",
+      "priority": "P1",
+      "requirements": [
+        "縮圖、分段或可續傳上傳、延遲載入、物件儲存及共用播放器",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM40",
+        "NPM53"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "縮圖、可續傳或分段、延遲載入、授權物件儲存及共用播放器；不自動抓大型原檔。",
+      "acceptance_ref": "ACCEPTANCE.md#npm61",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM62",
+      "title": "Web 與 App 通訊接口",
+      "name": "Web 與 App 通訊接口",
+      "specification": "Web Push、裝置 Token 管理、統一推播事件格式、App 深層連結",
+      "category": "架構與效能",
+      "batch": "B06",
+      "priority": "P1",
+      "requirements": [
+        "Web Push、裝置 Token 管理、統一推播事件格式、App 深層連結",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM35",
+        "NPM48",
+        "NPM55"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "Web Push、裝置 Token 生命週期、共用事件格式、深層連結及授權；FCM真實推播與iOS分列。",
+      "acceptance_ref": "ACCEPTANCE.md#npm62",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM63",
+      "title": "系統資源與監控",
+      "name": "系統資源與監控",
+      "specification": "連線數、CPU、RAM、資料庫連線、佇列積壓、磁碟及傳送延遲監控",
+      "category": "架構與效能",
+      "batch": "B06",
+      "priority": "P1",
+      "requirements": [
+        "連線數、CPU、RAM、資料庫連線、佇列積壓、磁碟及傳送延遲監控",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM55",
+        "NPM58"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "連線、CPU、RAM、DB連線、佇列、磁碟、延遲與實測容量；效能目標與合成/RUM分列。",
+      "acceptance_ref": "ACCEPTANCE.md#npm63",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM64",
+      "title": "通訊管理總覽",
+      "name": "通訊管理總覽",
+      "specification": "即時連線、待發送、發送成功、失敗率、佇列積壓與服務健康狀態",
+      "category": "CMS、清理與發布",
+      "batch": "B07",
+      "priority": "P1",
+      "requirements": [
+        "即時連線、待發送、發送成功、失敗率、佇列積壓與服務健康狀態",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM58",
+        "NPM63"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "真實連線、待發送、成功、失敗率、積壓、健康；無資料顯示待查驗，不用假圖表。",
+      "acceptance_ref": "ACCEPTANCE.md#npm64",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM65",
+      "title": "通知發布與排程",
+      "name": "通知發布與排程",
+      "specification": "草稿、預覽、指定對象、排程、取消、發布確認、接收者估算及稽核",
+      "category": "CMS、清理與發布",
+      "batch": "B07",
+      "priority": "P1",
+      "requirements": [
+        "草稿、預覽、指定對象、排程、取消、發布確認、接收者估算及稽核",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM35",
+        "NPM46",
+        "NPM54"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "草稿、預覽、指定對象、估算、排程、取消、發布確認及稽核；角色細分及敏感重驗。",
+      "acceptance_ref": "ACCEPTANCE.md#npm65",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM66",
+      "title": "通知模板管理",
+      "name": "通知模板管理",
+      "specification": "各語言、事件類型、變數、通知摘要、隱私政策、深層連結及版本紀錄",
+      "category": "CMS、清理與發布",
+      "batch": "B07",
+      "priority": "P1",
+      "requirements": [
+        "各語言、事件類型、變數、通知摘要、隱私政策、深層連結及版本紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM28",
+        "NPM48"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "多語、變數、摘要、隱私、深層連結、版本與預覽；模板不可洩漏敏感內容。",
+      "acceptance_ref": "ACCEPTANCE.md#npm66",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM67",
+      "title": "通訊維運與安全",
+      "name": "通訊維運與安全",
+      "specification": "查詢失敗事件、授權重試、裝置訂閱狀態、保留政策及檢舉案件關聯",
+      "category": "CMS、清理與發布",
+      "batch": "B07",
+      "priority": "P1",
+      "requirements": [
+        "查詢失敗事件、授權重試、裝置訂閱狀態、保留政策及檢舉案件關聯",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM51",
+        "NPM54",
+        "NPM58",
+        "NPM63"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "失敗事件、授權重試、訂閱、保留、案件關聯與稽核；無一般CMS私訊任意存取。",
+      "acceptance_ref": "ACCEPTANCE.md#npm67",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM68",
+      "title": "重複功能與元件治理",
+      "name": "重複功能與元件治理",
+      "specification": "完整掃描、canonical 遷移、引用檢查、死程式與過期依賴清理",
+      "category": "CMS、清理與發布",
+      "batch": "B07",
+      "priority": "P1",
+      "subphases": [
+        "B01",
+        "B07"
+      ],
+      "initial_subphase_status": "PENDING",
+      "completion_subphase_status": "PENDING",
+      "requirements": [
+        "完整掃描、canonical 遷移、引用檢查、死程式與過期依賴清理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM01",
+        "NPM10",
+        "NPM19",
+        "NPM28",
+        "NPM37",
+        "NPM46",
+        "NPM55",
+        "NPM64"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "B01 盤點24元件及14底層候選、呼叫與相容；B07遷移並全量回歸後清理，保留不同語意。",
+      "acceptance_ref": "ACCEPTANCE.md#npm68",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM69",
+      "title": "舊資料與設定遷移",
+      "name": "舊資料與設定遷移",
+      "specification": "保留通知、對話、訊息、已讀狀態、附件、偏好及歷史相容性",
+      "category": "CMS、清理與發布",
+      "batch": "B07",
+      "priority": "P1",
+      "subphases": [
+        "B01",
+        "B07"
+      ],
+      "initial_subphase_status": "PENDING",
+      "completion_subphase_status": "PENDING",
+      "requirements": [
+        "保留通知、對話、訊息、已讀狀態、附件、偏好及歷史相容性",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "B01備份與相容遷移設計；B07實際遷移經核准；比對通知、對話、訊息、已讀、附件、偏好與歷史。",
+      "acceptance_ref": "ACCEPTANCE.md#npm69",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM70",
+      "title": "全量整合驗收",
+      "name": "全量整合驗收",
+      "specification": "單元、整合、E2E、安全、效能、視覺及跨裝置測試",
+      "category": "CMS、清理與發布",
+      "batch": "B08",
+      "priority": "P0",
+      "requirements": [
+        "單元、整合、E2E、安全、效能、視覺及跨裝置測試",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM01",
+        "NPM02",
+        "NPM03",
+        "NPM04",
+        "NPM05",
+        "NPM06",
+        "NPM07",
+        "NPM08",
+        "NPM09",
+        "NPM10",
+        "NPM11",
+        "NPM12",
+        "NPM13",
+        "NPM14",
+        "NPM15",
+        "NPM16",
+        "NPM17",
+        "NPM18",
+        "NPM19",
+        "NPM20",
+        "NPM21",
+        "NPM22",
+        "NPM23",
+        "NPM24",
+        "NPM25",
+        "NPM26",
+        "NPM27",
+        "NPM28",
+        "NPM29",
+        "NPM30",
+        "NPM31",
+        "NPM32",
+        "NPM33",
+        "NPM34",
+        "NPM35",
+        "NPM36",
+        "NPM37",
+        "NPM38",
+        "NPM39",
+        "NPM40",
+        "NPM41",
+        "NPM42",
+        "NPM43",
+        "NPM44",
+        "NPM45",
+        "NPM46",
+        "NPM47",
+        "NPM48",
+        "NPM49",
+        "NPM50",
+        "NPM51",
+        "NPM52",
+        "NPM53",
+        "NPM54",
+        "NPM55",
+        "NPM56",
+        "NPM57",
+        "NPM58",
+        "NPM59",
+        "NPM60",
+        "NPM61",
+        "NPM62",
+        "NPM63",
+        "NPM64",
+        "NPM65",
+        "NPM66",
+        "NPM67",
+        "NPM68",
+        "NPM69"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "全17類原矩陣、72項逐項及全部散列閘門；單元、整合、E2E、安全、效能、視覺、跨裝置證據。",
+      "acceptance_ref": "ACCEPTANCE.md#npm70",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM71",
+      "title": "正式部署與回滾",
+      "name": "正式部署與回滾",
+      "specification": "備份、資料庫遷移、部署互斥鎖、健康檢查及可回滾版本",
+      "category": "CMS、清理與發布",
+      "batch": "B08",
+      "priority": "P0",
+      "requirements": [
+        "備份、資料庫遷移、部署互斥鎖、健康檢查及可回滾版本",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM70"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "核對授權、VPS及其他部署鎖、備份可還原、版本、相容遷移、健康、回滾及部署紀錄。",
+      "acceptance_ref": "ACCEPTANCE.md#npm71",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NPM72",
+      "title": "正式環境複驗",
+      "name": "正式環境複驗",
+      "specification": "核對正式版本、真實功能、即時連線、資料一致性、效能與監控",
+      "category": "CMS、清理與發布",
+      "batch": "B08",
+      "priority": "P0",
+      "requirements": [
+        "核對正式版本、真實功能、即時連線、資料一致性、效能與監控",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及現有原核准規格必讀；不得縮減。"
+      ],
+      "dependencies": [
+        "NPM71"
+      ],
+      "dependency_note": "匯出初始建議，先完成B01盤點與遷移設計（不是等待NPM68/69整項完成）；安全、效能、無障礙、回滾自前期協同；跨批契約可先行，按真實相依隔離、記錄調整，不重複施工。NPM69收尾的資料相容先於相關正式切換，禁止等到發布才驗證。",
+      "preconditions": [
+        "確認既有授權或取得明確授權",
+        "讀取最新 registry、ORCHESTRATOR、B01 盤點結果與互斥鎖",
+        "依原規格及跨工程責任施工，不將測試資料寫入正式站"
+      ],
+      "acceptance": "正式版本、真實功能、即時連線、資料一致性、效能與監控；退化回滾，無部分通過即完工。",
+      "acceptance_ref": "ACCEPTANCE.md#npm72",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    }
+  ]
+}

@@ -687,6 +687,80 @@
         "Android真實驗收、iOS及FCM分列未驗證",
         "實測、正式複驗、備份與回滾證據"
       ]
+    },
+    {
+      "id": "NPM-V1.0",
+      "name": "通知與私人訊息全面升級工程",
+      "version": "V1.0",
+      "priority": 12,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "NPM01–NPM72",
+      "tasks_total": 72,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 17,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "PDS V5及後續版本",
+        "RIF及共用即時通訊",
+        "NAD18/NAD22/NAD24；NAD01–NAD28",
+        "SOC-VNext（SOC-N01–SOC-N72；SC01–SC256歷史關聯待查驗）",
+        "IAM-VNext",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "CMS／郵件／搜尋／內容關聯／原生App／VPS遷移；歷史通知／私訊原編號及證據待查驗"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/NPM-V1.0/PLAN.md",
+      "tasks": "projects/NPM-V1.0/tasks.json",
+      "acceptance": "projects/NPM-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/NPM-V1.0/STATUS.md",
+      "references": [
+        "projects/NPM-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/NPM-V1.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/NPM-V1.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; NPM applicability independently verified",
+      "next_phase": "B01 NPM68 盤點部分、NPM69 遷移規劃（B07收尾，不重複工號）",
+      "platform_exceptions": [
+        {
+          "platform": "Android/FCM",
+          "scope": "正式憑證接入及實機推播",
+          "status": "NOT_VERIFIED",
+          "reason": "既定保留原生App工程；本輪完成事件格式、裝置管理、API合約及相容接口；Android適用功能實測仍需記錄"
+        },
+        {
+          "platform": "iOS",
+          "scope": "實際建置及推播實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "缺設備，保留設計及通訊協議規格"
+        }
+      ],
+      "requirements": [
+        "完整十八節與72項原編號、17類原驗收及所有散列規格、八批、兩份原附件不可縮減",
+        "通知／私訊獨立業務，共用連線、事件、計數、推播，同一事件不重複未讀",
+        "桌面雙欄／選用第三欄、手機獨立聊天室，通知預覽與完整清單分工",
+        "12類事件、聚合限制、12類訊息及真實送出／送達／已讀狀態、離線冪等與安全深層連結",
+        "隱私偏好、勿擾、封鎖、檢舉、附件安全、普通CMS不得任意閱私訊、不冒充E2EE且不降級既有加密政策",
+        "共用SSO與權限、媒體、SMTP、物件儲存、24元件／14底層候選先遷移回歸再清理；不新增競爭系統",
+        "NPM68/69前期盤點與後期遷移收尾，單一工號只計一次",
+        "真實基線、實測效能、Android實測與iOS/FCM分列",
+        "不新增付費服務或幕前AI、禁止MVP、展示或部分通過即完工",
+        "實查VPS遷移與部署互斥鎖、授權、備份、回滾、全量正式複驗"
+      ]
     }
   ]
 }
