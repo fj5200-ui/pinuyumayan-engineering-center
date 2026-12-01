@@ -581,8 +581,45 @@
       "remaining and blockers",
       "scope locks and resource before/after",
       "release/rollback status",
-      "next ready tasks"
+      "next ready tasks",
+      "actual elapsed and cumulative execution/wait durations",
+      "rolling ETA by active batch, stage, active project, production release and final acceptance",
+      "previous ETA delta, assumptions, confidence and blockers",
+      "verified next scheduled run time"
     ],
-    "privacy": "Public repository: sanitized evidence only. Never write credentials, private user data, private logs, host secrets or backup locations."
+    "privacy": "Public repository: sanitized evidence only. Never write credentials, private user data, private logs, host secrets or backup locations.",
+    "eta": {
+      "required_every_run": true,
+      "timezone": "Asia/Taipei",
+      "utc_offset": "+08:00",
+      "scopes": [
+        "current_batch",
+        "current_stage",
+        "each_active_project",
+        "all_work_to_production_release",
+        "all_work_to_production_verification_and_closure"
+      ],
+      "fields": [
+        "remaining_work",
+        "estimated_remaining_duration_range",
+        "estimated_completion_datetime_range",
+        "actual_elapsed_work",
+        "actual_wait_time",
+        "cumulative_elapsed",
+        "previous_estimate",
+        "change_from_previous",
+        "change_reason",
+        "confidence",
+        "basis",
+        "assumptions",
+        "blockers",
+        "updated_at",
+        "next_scheduled_run_verified"
+      ],
+      "method": "Use observed complexity-weighted throughput and task critical path, verified parallel capacity and actual schedule cadence; include migrations, tests, remediation, release gates and observation windows; distinguish effort from wall-clock duration.",
+      "unknown": "Use PENDING_ESTIMATE or BLOCKED with explicit reasons and conditional ranges only where supported; never fabricate dates or imply an unenabled schedule is active.",
+      "persist": true,
+      "release_vs_long_term_observation_separate": true
+    }
   }
 }
