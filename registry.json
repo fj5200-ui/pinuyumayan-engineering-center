@@ -611,6 +611,82 @@
         "Android 實際驗收，iOS 暫緩實機分列",
         "全量驗收、備份、回滾及正式複驗，不能部分通過即完工"
       ]
+    },
+    {
+      "id": "SOC-VNext",
+      "name": "社群系統全面升級重構工程",
+      "version": "VNext",
+      "priority": 11,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "SOC-N01–SOC-N72",
+      "tasks_total": 72,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 19,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "Community V6.0：SC01–SC104、SC105–SC152、SC153–SC200、SC201–SC256（完整舊原文、實際證據待 SOC-N01）",
+        "NAD18；NAD01–NAD28",
+        "RIF13；PDS V5 與後續版本",
+        "AV V3（會員頭像）",
+        "APP44–APP59",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0（影音）",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "CMS、全站整合、原生App、郵件、VPS遷移"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/SOC-VNext/PLAN.md",
+      "tasks": "projects/SOC-VNext/tasks.json",
+      "acceptance": "projects/SOC-VNext/ACCEPTANCE.md",
+      "status_file": "projects/SOC-VNext/STATUS.md",
+      "references": [
+        "projects/SOC-VNext/references/bob.today_元件指令大全 (1).md",
+        "projects/SOC-VNext/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/SOC-VNext/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; SOC applicability separately verified; see source version distinction",
+      "next_phase": "B01 SOC-N01–SOC-N06",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "編譯及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；SOC-N68 保留功能、設計與API規格"
+        },
+        {
+          "platform": "Android/FCM",
+          "scope": "真實FCM推播介接",
+          "status": "NOT_VERIFIED",
+          "reason": "原生App工程處理；本輪共用事件與通知介面相容性，Android實際建置驗收仍必須記錄"
+        }
+      ],
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始規格優先於索引；保留舊SC01–256",
+        "FB／X雙版型單一資料／API／事件／偏好；禁止未授權FB常駐抓取",
+        "24小時限動、60秒影片、到期撤權；回覆進共用私訊",
+        "通知與私訊共用事件；受控加密與E2EE衝突查驗；私訊不得交外部AI或讓一般CMS管理員閱讀",
+        "部落及社團資格、推薦授權與隱私、不推斷族籍",
+        "CMS統一SSO與一小時敏感操作政策，內容關聯與全站共用服務",
+        "VPS遷移及發布互斥鎖實時核對",
+        "Android真實驗收、iOS及FCM分列未驗證",
+        "實測、正式複驗、備份與回滾證據"
+      ]
     }
   ]
 }

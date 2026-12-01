@@ -1,0 +1,2936 @@
+{
+  "project_id": "SOC-VNext",
+  "total": 72,
+  "phase_count": 12,
+  "batch_count": 12,
+  "category_count": 12,
+  "priority": 11,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "原12批保留，第十二批內分SOC-N67–70、N71–72兩步。初始依賴與逐項驗收映射為匯出補充，不替代原規格；先核實實際舊工程、安全、共用服務、依賴與基線。登錄非施工／正式部署授權。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "第一批：現況盤點與架構治理",
+      "task_range": "SOC-N01、SOC-N02、SOC-N03、SOC-N04、SOC-N05、SOC-N06",
+      "tasks": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "第二批：視覺設計與共用操作元件",
+      "task_range": "SOC-N07、SOC-N08、SOC-N09、SOC-N10、SOC-N11、SOC-N12",
+      "tasks": [
+        "SOC-N07",
+        "SOC-N08",
+        "SOC-N09",
+        "SOC-N10",
+        "SOC-N11",
+        "SOC-N12"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "第三批：社群首頁與動態牆",
+      "task_range": "SOC-N13、SOC-N14、SOC-N15、SOC-N16、SOC-N17、SOC-N18",
+      "tasks": [
+        "SOC-N13",
+        "SOC-N14",
+        "SOC-N15",
+        "SOC-N16",
+        "SOC-N17",
+        "SOC-N18"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "第四批：貼文與互動功能",
+      "task_range": "SOC-N19、SOC-N20、SOC-N21、SOC-N22、SOC-N23、SOC-N24",
+      "tasks": [
+        "SOC-N19",
+        "SOC-N20",
+        "SOC-N21",
+        "SOC-N22",
+        "SOC-N23",
+        "SOC-N24"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "第五批：會員關係、部落與社團",
+      "task_range": "SOC-N25、SOC-N26、SOC-N27、SOC-N28、SOC-N29、SOC-N30",
+      "tasks": [
+        "SOC-N25",
+        "SOC-N26",
+        "SOC-N27",
+        "SOC-N28",
+        "SOC-N29",
+        "SOC-N30"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "第六批：限時動態",
+      "task_range": "SOC-N31、SOC-N32、SOC-N33、SOC-N34、SOC-N35、SOC-N36",
+      "tasks": [
+        "SOC-N31",
+        "SOC-N32",
+        "SOC-N33",
+        "SOC-N34",
+        "SOC-N35",
+        "SOC-N36"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "第七批：通知中心與即時推播",
+      "task_range": "SOC-N37、SOC-N38、SOC-N39、SOC-N40、SOC-N41、SOC-N42",
+      "tasks": [
+        "SOC-N37",
+        "SOC-N38",
+        "SOC-N39",
+        "SOC-N40",
+        "SOC-N41",
+        "SOC-N42"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B08",
+      "name": "第八批：私人訊息系統",
+      "task_range": "SOC-N43、SOC-N44、SOC-N45、SOC-N46、SOC-N47、SOC-N48",
+      "tasks": [
+        "SOC-N43",
+        "SOC-N44",
+        "SOC-N45",
+        "SOC-N46",
+        "SOC-N47",
+        "SOC-N48"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B09",
+      "name": "第九批：內容整合、搜尋與推薦演算法",
+      "task_range": "SOC-N49、SOC-N50、SOC-N51、SOC-N52、SOC-N53、SOC-N54",
+      "tasks": [
+        "SOC-N49",
+        "SOC-N50",
+        "SOC-N51",
+        "SOC-N52",
+        "SOC-N53",
+        "SOC-N54"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B10",
+      "name": "第十批：CMS 社群管理與安全治理",
+      "task_range": "SOC-N55、SOC-N56、SOC-N57、SOC-N58、SOC-N59、SOC-N60",
+      "tasks": [
+        "SOC-N55",
+        "SOC-N56",
+        "SOC-N57",
+        "SOC-N58",
+        "SOC-N59",
+        "SOC-N60"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B11",
+      "name": "第十一批：效能、即時架構與基礎服務",
+      "task_range": "SOC-N61、SOC-N62、SOC-N63、SOC-N64、SOC-N65、SOC-N66",
+      "tasks": [
+        "SOC-N61",
+        "SOC-N62",
+        "SOC-N63",
+        "SOC-N64",
+        "SOC-N65",
+        "SOC-N66"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B12",
+      "name": "第十二批：原生 App、整合清理及正式發布",
+      "task_range": "SOC-N67、SOC-N68、SOC-N69、SOC-N70、SOC-N71、SOC-N72",
+      "tasks": [
+        "SOC-N67",
+        "SOC-N68",
+        "SOC-N69",
+        "SOC-N70",
+        "SOC-N71",
+        "SOC-N72"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "SOC-N01",
+      "title": "既有工程盤點",
+      "name": "既有工程盤點",
+      "specification": "核對 SC01–SC256 原始規格、施工紀錄及驗收證據",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "requirements": [
+        "核對 SC01–SC256 原始規格、施工紀錄及驗收證據",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "取得舊256項規格及實際證據，逐項建立保留／回歸／接續映射；缺件列明，不冒稱完成。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n01",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N02",
+      "title": "路由盤點",
+      "name": "路由盤點",
+      "specification": "建立所有前台、CMS、App 頁面及入口清單",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "requirements": [
+        "建立所有前台、CMS、App 頁面及入口清單",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "路由清冊覆蓋第三節全部12類前台、CMS、App介面；列入口、角色、異常與狀態。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n02",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N03",
+      "title": "元件盤點",
+      "name": "元件盤點",
+      "specification": "識別重複 UI、Hook、Store、樣式與服務",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "requirements": [
+        "識別重複 UI、Hook、Store、樣式與服務",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "元件、Hook、Store、樣式、服務及引用清冊具證據，涵蓋第十二節25類候選。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n03",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N04",
+      "title": "API 與資料盤點",
+      "name": "API 與資料盤點",
+      "specification": "確認資料表、API、索引、媒體及事件相依性",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "requirements": [
+        "確認資料表、API、索引、媒體及事件相依性",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "實際資料表、API、索引、媒體、事件及安全相依有清冊；不臆造架構。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n04",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N05",
+      "title": "效能基線",
+      "name": "效能基線",
+      "specification": "記錄動態牆、聊天室、通知與媒體的現行效能",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "requirements": [
+        "記錄動態牆、聊天室、通知與媒體的現行效能",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "記錄十三節全部基線及可比較測試條件，真實與合成數據分列。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n05",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N06",
+      "title": "工程隔離",
+      "name": "工程隔離",
+      "specification": "建立獨立工作分支、隔離資料庫、測試媒體及發布鎖",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "requirements": [
+        "建立獨立工作分支、隔離資料庫、測試媒體及發布鎖",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "確認獨立分支、隔離資料庫／媒體、遷移與全站發布鎖，不觸及未授權正式資料。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n06",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N07",
+      "title": "社群設計語言",
+      "name": "社群設計語言",
+      "specification": "沿用全站 Design Tokens、字體、配色及資訊層級",
+      "category": "視覺設計與共用操作元件",
+      "batch": "B02",
+      "requirements": [
+        "沿用全站 Design Tokens、字體、配色及資訊層級",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "比對核准 Design Tokens、深淺色、字體與自然資訊層級；無無效模板或裝飾。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n07",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N08",
+      "title": "FB／X 雙版型",
+      "name": "FB／X 雙版型",
+      "specification": "重構雙版型呈現層，共用功能與資料",
+      "category": "視覺設計與共用操作元件",
+      "batch": "B02",
+      "requirements": [
+        "重構雙版型呈現層，共用功能與資料",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "FB／X兩版型第四節九項差異及共用契約實測；切換保留位置、條件、草稿及互動。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n08",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N09",
+      "title": "響應式框架",
+      "name": "響應式框架",
+      "specification": "桌面分欄、平板自適應、手機單欄",
+      "category": "視覺設計與共用操作元件",
+      "batch": "B02",
+      "requirements": [
+        "桌面分欄、平板自適應、手機單欄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "桌面、平板、手機布局及必要觸控/鍵盤操作符合PDS，無溢位。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n09",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N10",
+      "title": "共用互動元件",
+      "name": "共用互動元件",
+      "specification": "統一頭像、按讚、收藏、留言、選單、狀態標記",
+      "category": "視覺設計與共用操作元件",
+      "batch": "B02",
+      "requirements": [
+        "統一頭像、按讚、收藏、留言、選單、狀態標記",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "第七節標準貼文、四項操作及十類頭像行為一致，共用核心與必要變體。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n10",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N11",
+      "title": "全域動效",
+      "name": "全域動效",
+      "specification": "統一操作回饋、頁面轉場、浮層、即時更新",
+      "category": "視覺設計與共用操作元件",
+      "batch": "B02",
+      "requirements": [
+        "統一操作回饋、頁面轉場、浮層、即時更新",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "第六節15項參考、7個動效時長及減少動效實測；無阻塞或跳位。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n11",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N12",
+      "title": "狀態與無障礙",
+      "name": "狀態與無障礙",
+      "specification": "完善骨架屏、離線、空狀態、錯誤及降低動效",
+      "category": "視覺設計與共用操作元件",
+      "batch": "B02",
+      "requirements": [
+        "完善骨架屏、離線、空狀態、錯誤及降低動效",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "骨架、空、離線、錯誤與無權限可用，鍵盤、焦點、讀屏、對比、多語與降低動效。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n12",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N13",
+      "title": "社群首頁",
+      "name": "社群首頁",
+      "specification": "去除大型 Hero、重複標題與無效導引區塊",
+      "category": "社群首頁與動態牆",
+      "batch": "B03",
+      "requirements": [
+        "去除大型 Hero、重複標題與無效導引區塊",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "首屏直接提供有效動態，去除大型Hero、重複標題及無效導引。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n13",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N14",
+      "title": "動態分頁",
+      "name": "動態分頁",
+      "specification": "整合推薦、好友、追蹤、最新及部落動態",
+      "category": "社群首頁與動態牆",
+      "batch": "B03",
+      "requirements": [
+        "整合推薦、好友、追蹤、最新及部落動態",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "推薦、好友、追蹤、最新及部落分頁真實可用，權限與返回狀態正確。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n14",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N15",
+      "title": "貼文串流",
+      "name": "貼文串流",
+      "specification": "游標分頁、去重、分批載入、閱讀位置保留",
+      "category": "社群首頁與動態牆",
+      "batch": "B03",
+      "requirements": [
+        "游標分頁、去重、分批載入、閱讀位置保留",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "游標分批載入、去重、快速捲動與返回位置、錯誤重試及長列表記憶體實測。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n15",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N16",
+      "title": "社群側欄",
+      "name": "社群側欄",
+      "specification": "整合部落入口、社團、活動與推薦內容",
+      "category": "社群首頁與動態牆",
+      "batch": "B03",
+      "requirements": [
+        "整合部落入口、社團、活動與推薦內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "部落、社團、活動與推薦入口正確、權限有效、無重複功能。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n16",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N17",
+      "title": "個人化偏好",
+      "name": "個人化偏好",
+      "specification": "記錄版型、排序、靜音與內容興趣",
+      "category": "社群首頁與動態牆",
+      "batch": "B03",
+      "requirements": [
+        "記錄版型、排序、靜音與內容興趣",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "既有會員偏好保存、重設與跨裝置同步，切換不遺失狀態。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n17",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N18",
+      "title": "首頁社群整合",
+      "name": "首頁社群整合",
+      "specification": "全站首頁直接讀取共用社群資料，排除測試及限制內容",
+      "category": "社群首頁與動態牆",
+      "batch": "B03",
+      "requirements": [
+        "全站首頁直接讀取共用社群資料，排除測試及限制內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "首頁共用正式社群資料，排除測試和限制內容，與HP工程回歸。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n18",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N19",
+      "title": "發文編輯器",
+      "name": "發文編輯器",
+      "specification": "文字、圖片、影片、音訊、連結、主題標籤、部落標記",
+      "category": "貼文與互動功能",
+      "batch": "B04",
+      "requirements": [
+        "文字、圖片、影片、音訊、連結、主題標籤、部落標記",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有指定內容類型可預覽、發布，媒體及文化授權正確。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n19",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N20",
+      "title": "草稿及發布",
+      "name": "草稿及發布",
+      "specification": "自動儲存、發布預覽、編輯、失敗重試及防重複送出",
+      "category": "貼文與互動功能",
+      "batch": "B04",
+      "requirements": [
+        "自動儲存、發布預覽、編輯、失敗重試及防重複送出",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "草稿自動保存、預覽、編輯、失敗重試與冪等，保留更新時間及治理紀錄。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n20",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N21",
+      "title": "貼文可見性",
+      "name": "貼文可見性",
+      "specification": "公開、好友、追蹤者、指定部落、社團、自訂名單及本人",
+      "category": "貼文與互動功能",
+      "batch": "B04",
+      "requirements": [
+        "公開、好友、追蹤者、指定部落、社團、自訂名單及本人",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "全部7種可見範圍、不同角色與直接URL／引用／搜尋／快取負向測試，禁止洩漏。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n21",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N22",
+      "title": "留言與回覆",
+      "name": "留言與回覆",
+      "specification": "多層回覆、排序、提及會員、編輯、刪除、載入更多",
+      "category": "貼文與互動功能",
+      "batch": "B04",
+      "requirements": [
+        "多層回覆、排序、提及會員、編輯、刪除、載入更多",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "多層回覆、排序、提及、編輯、刪除、分批載入及權限實測。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n22",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N23",
+      "title": "互動與分享",
+      "name": "互動與分享",
+      "specification": "表情回應、收藏、分享、引用貼文及互動名單",
+      "category": "貼文與互動功能",
+      "batch": "B04",
+      "requirements": [
+        "表情回應、收藏、分享、引用貼文及互動名單",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "表情、收藏、分享、引用與名單實測，樂觀更新失敗回滾，原文權限同步。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n23",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N24",
+      "title": "媒體處理",
+      "name": "媒體處理",
+      "specification": "多圖排列、燈箱、共用播放器、附件權限、來源與授權",
+      "category": "貼文與互動功能",
+      "batch": "B04",
+      "requirements": [
+        "多圖排列、燈箱、共用播放器、附件權限、來源與授權",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "多圖比例／燈箱／共用播放器／附件存取／授權，刪除或撤權後失效。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n24",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N25",
+      "title": "會員關係",
+      "name": "會員關係",
+      "specification": "好友邀請、接受、拒絕、取消、共同好友、單向追蹤",
+      "category": "會員關係、部落與社團",
+      "batch": "B05",
+      "requirements": [
+        "好友邀請、接受、拒絕、取消、共同好友、單向追蹤",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "邀請完整狀態、共同好友、單向追蹤及封鎖競態實測。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n25",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N26",
+      "title": "公開檔案",
+      "name": "公開檔案",
+      "specification": "整合封面、頭像、個人資料、貼文、好友、追蹤及可見性",
+      "category": "會員關係、部落與社團",
+      "batch": "B05",
+      "requirements": [
+        "整合封面、頭像、個人資料、貼文、好友、追蹤及可見性",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "共用會員檔案與頭像，依可見性遮蔽資料，與IAM及AV V3回歸。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n26",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N27",
+      "title": "部落社群",
+      "name": "部落社群",
+      "specification": "串聯既有公開部落、部落動態、公告及社群入口",
+      "category": "會員關係、部落與社團",
+      "batch": "B05",
+      "requirements": [
+        "串聯既有公開部落、部落動態、公告及社群入口",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "全部公開部落關聯、動態、公告及入口真實可用，文化敏感資訊不洩漏。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n27",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N28",
+      "title": "部落資格",
+      "name": "部落資格",
+      "specification": "正式成員申請、審核、資格撤銷與權限同步",
+      "category": "會員關係、部落與社團",
+      "batch": "B05",
+      "requirements": [
+        "正式成員申請、審核、資格撤銷與權限同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "資格申請、審核、撤銷、權限與快取同步，不以推薦偏好推斷身分。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n28",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N29",
+      "title": "社團系統",
+      "name": "社團系統",
+      "specification": "公開／私人社團、加入審核、角色權限、置頂及公告",
+      "category": "會員關係、部落與社團",
+      "batch": "B05",
+      "requirements": [
+        "公開／私人社團、加入審核、角色權限、置頂及公告",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "公開／私人社團、審核、角色、置頂、公告及非成員拒絕存取。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n29",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N30",
+      "title": "關係管理",
+      "name": "關係管理",
+      "specification": "封鎖、解除雙向追蹤、取消好友、靜音及互動限制",
+      "category": "會員關係、部落與社團",
+      "batch": "B05",
+      "requirements": [
+        "封鎖、解除雙向追蹤、取消好友、靜音及互動限制",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "封鎖、解除雙向追蹤、取消好友、靜音、互動限制跨貼文／私訊／通知一致。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n30",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N31",
+      "title": "限時動態列表",
+      "name": "限時動態列表",
+      "specification": "已觀看／未觀看、發布入口、雙版型共用資料",
+      "category": "限時動態",
+      "batch": "B06",
+      "requirements": [
+        "已觀看／未觀看、發布入口、雙版型共用資料",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "已觀看及未觀看狀態、發布入口、橫向列表與雙版型共用資料。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n31",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N32",
+      "title": "動態觀看器",
+      "name": "動態觀看器",
+      "specification": "全螢幕觀看、進度條、暫停、上一則、下一則及退出",
+      "category": "限時動態",
+      "batch": "B06",
+      "requirements": [
+        "全螢幕觀看、進度條、暫停、上一則、下一則及退出",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "全螢幕進度、暫停、上一／下一、滑動退出、靜音、回覆、預載及背景暫停。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n32",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N33",
+      "title": "動態編輯器",
+      "name": "動態編輯器",
+      "specification": "圖片、文字、影片、裁切、預覽及背景調整",
+      "category": "限時動態",
+      "batch": "B06",
+      "requirements": [
+        "圖片、文字、影片、裁切、預覽及背景調整",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "圖片／文字／影片、裁切、預覽、背景；單段影片60秒既有規格核實。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n33",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N34",
+      "title": "動態互動",
+      "name": "動態互動",
+      "specification": "表情回應、私人回覆、觀看名單及分享權限",
+      "category": "限時動態",
+      "batch": "B06",
+      "requirements": [
+        "表情回應、私人回覆、觀看名單及分享權限",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "回應、觀看名單、分享權限及私人回覆導入共用私訊，不建立平行聊天。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n34",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N35",
+      "title": "生命週期",
+      "name": "生命週期",
+      "specification": "伺服器判定 24 小時到期、提前刪除、個人封存",
+      "category": "限時動態",
+      "batch": "B06",
+      "requirements": [
+        "伺服器判定 24 小時到期、提前刪除、個人封存",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "24小時伺服器到期、提前刪除、個人封存，時鐘及重啟不影響到期。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n35",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N36",
+      "title": "動態安全",
+      "name": "動態安全",
+      "specification": "可見性、觀看權限、媒體快取隔離及到期撤銷",
+      "category": "限時動態",
+      "batch": "B06",
+      "requirements": [
+        "可見性、觀看權限、媒體快取隔離及到期撤銷",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "到期／撤權後原媒體URL、快取與搜尋均不能繞過存取；負向測試。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n36",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N37",
+      "title": "統一通知中心",
+      "name": "統一通知中心",
+      "specification": "整合社群、私人訊息、活動、消息、服務及系統通知",
+      "category": "通知中心與即時推播",
+      "batch": "B07",
+      "requirements": [
+        "整合社群、私人訊息、活動、消息、服務及系統通知",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有指定通知種類在同一資料與頁面服務呈現。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n37",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N38",
+      "title": "即時通知事件",
+      "name": "即時通知事件",
+      "specification": "沿用共用事件串流、事件去重、斷線重連及補同步",
+      "category": "通知中心與即時推播",
+      "batch": "B07",
+      "requirements": [
+        "沿用共用事件串流、事件去重、斷線重連及補同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "事件ID、游標、去重、重連、補同步及失敗重試，無遺漏。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n38",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N39",
+      "title": "未讀管理",
+      "name": "未讀管理",
+      "specification": "未讀數量、單則已讀、分類全部已讀、跨裝置同步",
+      "category": "通知中心與即時推播",
+      "batch": "B07",
+      "requirements": [
+        "未讀數量、單則已讀、分類全部已讀、跨裝置同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "單則／分類全部已讀、數量、跨裝置及事件競態一致。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n39",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N40",
+      "title": "通知偏好",
+      "name": "通知偏好",
+      "specification": "類型開關、靜音時段、摘要頻率及裝置管理",
+      "category": "通知中心與即時推播",
+      "batch": "B07",
+      "requirements": [
+        "類型開關、靜音時段、摘要頻率及裝置管理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "類型、靜音、摘要、裝置設定可儲存，必要安全通知依原政策。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n40",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N41",
+      "title": "推播整合",
+      "name": "推播整合",
+      "specification": "Web Push、原生 App 推播介面、深連結及敏感資訊遮蔽",
+      "category": "通知中心與即時推播",
+      "batch": "B07",
+      "requirements": [
+        "Web Push、原生 App 推播介面、深連結及敏感資訊遮蔽",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "Web Push、App介面、深連結、隱私預覽；FCM真實接入另列原生App交接及未驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n41",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": "FCM真實介接在原生App工程，保留相容性及待驗證記錄。"
+    },
+    {
+      "id": "SOC-N42",
+      "title": "通知治理",
+      "name": "通知治理",
+      "specification": "同類通知聚合、過期處理、權限複驗及發送紀錄",
+      "category": "通知中心與即時推播",
+      "batch": "B07",
+      "requirements": [
+        "同類通知聚合、過期處理、權限複驗及發送紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "聚合、過期、開啟前重新授權、發送紀錄與失敗治理。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n42",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N43",
+      "title": "對話中心",
+      "name": "對話中心",
+      "specification": "對話列表、搜尋、置頂、封存、靜音及未讀",
+      "category": "私人訊息系統",
+      "batch": "B08",
+      "requirements": [
+        "對話列表、搜尋、置頂、封存、靜音及未讀",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "對話列表、搜尋、置頂、封存、靜音、未讀及訊息請求，非參與者拒絕。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n43",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N44",
+      "title": "即時聊天室",
+      "name": "即時聊天室",
+      "specification": "文字、圖片、影片、語音訊息、文件與引用回覆",
+      "category": "私人訊息系統",
+      "batch": "B08",
+      "requirements": [
+        "文字、圖片、影片、語音訊息、文件與引用回覆",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "指定六類媒體／引用回覆、固定輸入區、有效附件權限及雙端同步。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n44",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N45",
+      "title": "訊息生命週期",
+      "name": "訊息生命週期",
+      "specification": "傳送中、已送達、已讀、失敗重試、撤回及刪除規則",
+      "category": "私人訊息系統",
+      "batch": "B08",
+      "requirements": [
+        "傳送中、已送達、已讀、失敗重試、撤回及刪除規則",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "發送／送達／已讀／失敗／重試／撤回／刪除完整狀態機及跨端一致。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n45",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N46",
+      "title": "群組通訊",
+      "name": "群組通訊",
+      "specification": "群組建立、成員管理、角色權限、退出及邀請",
+      "category": "私人訊息系統",
+      "batch": "B08",
+      "requirements": [
+        "群組建立、成員管理、角色權限、退出及邀請",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "群組建立、角色、成員加入／退出、歷史與附件授權依既有規格實測。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n46",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N47",
+      "title": "通訊同步",
+      "name": "通訊同步",
+      "specification": "訊息序號、離線暫存、冪等重送、跨裝置及重連補同步",
+      "category": "私人訊息系統",
+      "batch": "B08",
+      "requirements": [
+        "訊息序號、離線暫存、冪等重送、跨裝置及重連補同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "服務端序號、離線暫存、冪等重送、重連補同步與跨端無遺漏／重複。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n47",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N48",
+      "title": "私訊安全",
+      "name": "私訊安全",
+      "specification": "受控儲存加密、附件授權、訊息請求、封鎖及稽核",
+      "category": "私人訊息系統",
+      "batch": "B08",
+      "requirements": [
+        "受控儲存加密、附件授權、訊息請求、封鎖及稽核",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "受控儲存加密、TLS、授權、封鎖、稽核；核對E2EE歷史衝突，禁止降級或虛報；普通管理員不得閱私訊。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n48",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N49",
+      "title": "社群搜尋",
+      "name": "社群搜尋",
+      "specification": "中文、族語、別名、會員、貼文、部落及社團",
+      "category": "內容整合、搜尋與推薦演算法",
+      "batch": "B09",
+      "requirements": [
+        "中文、族語、別名、會員、貼文、部落及社團",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "中文、族語、別名與會員／貼文／部落／社團／標籤搜尋，先授權後返回。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n49",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N50",
+      "title": "內容關聯",
+      "name": "內容關聯",
+      "specification": "整合文化、部落、影音、族語、人物、活動及文章關聯",
+      "category": "內容整合、搜尋與推薦演算法",
+      "batch": "B09",
+      "requirements": [
+        "整合文化、部落、影音、族語、人物、活動及文章關聯",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有既有文化關聯真實可查，使用共用CMS關聯，撤回同步失效。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n50",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N51",
+      "title": "推薦演算法",
+      "name": "推薦演算法",
+      "specification": "興趣、追蹤、部落偏好、時效性及內容多樣性",
+      "category": "內容整合、搜尋與推薦演算法",
+      "batch": "B09",
+      "requirements": [
+        "興趣、追蹤、部落偏好、時效性及內容多樣性",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "推薦先授權過濾，興趣與部落偏好、時效性、多樣性；不推斷族籍、不分析私訊。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n51",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N52",
+      "title": "熱門內容",
+      "name": "熱門內容",
+      "specification": "排除異常互動、洗讚、重複分享及低品質內容",
+      "category": "內容整合、搜尋與推薦演算法",
+      "batch": "B09",
+      "requirements": [
+        "排除異常互動、洗讚、重複分享及低品質內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "異常互動、洗讚、重複分享及低品質內容排除策略可核查且不捏造熱度。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n52",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N53",
+      "title": "推薦控制",
+      "name": "推薦控制",
+      "specification": "不感興趣、減少此類內容、關閉個人化及偏好重設",
+      "category": "內容整合、搜尋與推薦演算法",
+      "batch": "B09",
+      "requirements": [
+        "不感興趣、減少此類內容、關閉個人化及偏好重設",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "不感興趣、減少內容、關閉個人化、重設與時間排序可用且跨端一致。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n53",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N54",
+      "title": "跨模組分享",
+      "name": "跨模組分享",
+      "specification": "共用內容預覽、深連結、原文權限及刪除同步",
+      "category": "內容整合、搜尋與推薦演算法",
+      "batch": "B09",
+      "requirements": [
+        "共用內容預覽、深連結、原文權限及刪除同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "共用預覽、深連結、原文授權、刪除及撤回同步，無重複資料源。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n54",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N55",
+      "title": "社群管理中心",
+      "name": "社群管理中心",
+      "specification": "營運總覽、待審核事項、真實統計及管理導覽",
+      "category": "CMS 社群管理與安全治理",
+      "batch": "B10",
+      "requirements": [
+        "營運總覽、待審核事項、真實統計及管理導覽",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "八類CMS入口、真實統計、待審事項及權限，無假數字。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n55",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N56",
+      "title": "內容管理",
+      "name": "內容管理",
+      "specification": "貼文、留言、限時動態、社團、部落社群及批次操作",
+      "category": "CMS 社群管理與安全治理",
+      "batch": "B10",
+      "requirements": [
+        "貼文、留言、限時動態、社團、部落社群及批次操作",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "貼文、留言、動態、部落及社團全量管理、搜尋、複合篩選、批次、縮圖及安全匯出。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n56",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N57",
+      "title": "檢舉與申訴",
+      "name": "檢舉與申訴",
+      "specification": "檢舉分類、案件分派、證據、處置、通知及申訴",
+      "category": "CMS 社群管理與安全治理",
+      "batch": "B10",
+      "requirements": [
+        "檢舉分類、案件分派、證據、處置、通知及申訴",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "完整檢舉、分派、證據、處置、通知及申訴；只處理主動提交且授權證據。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n57",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N58",
+      "title": "文化內容治理",
+      "name": "文化內容治理",
+      "specification": "祭儀禁忌、文化敏感資訊、授權、部落資格及公開範圍",
+      "category": "CMS 社群管理與安全治理",
+      "batch": "B10",
+      "requirements": [
+        "祭儀禁忌、文化敏感資訊、授權、部落資格及公開範圍",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "文化敏感資訊、禁忌、授權及資格治理，未授權不得公開或推薦。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n58",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N59",
+      "title": "權限與隱私",
+      "name": "權限與隱私",
+      "specification": "RBAC、物件層授權、管理員操作稽核、資料保留與刪除",
+      "category": "CMS 社群管理與安全治理",
+      "batch": "B10",
+      "requirements": [
+        "RBAC、物件層授權、管理員操作稽核、資料保留與刪除",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "RBAC及物件層負向測試、資料保留/刪除、稽核、SSO、一小時敏感操作依核准風險政策。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n59",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N60",
+      "title": "營運設定",
+      "name": "營運設定",
+      "specification": "發文限制、媒體限制、推薦權重、通知規則及功能配置",
+      "category": "CMS 社群管理與安全治理",
+      "batch": "B10",
+      "requirements": [
+        "發文限制、媒體限制、推薦權重、通知規則及功能配置",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "配置草稿、預覽、發布、版本、回復及發文/媒體/推薦/通知規則生效。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n60",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N61",
+      "title": "前端效能",
+      "name": "前端效能",
+      "specification": "JS/CSS 拆分、按需載入、列表渲染及記憶體治理",
+      "category": "效能、即時架構與基礎服務",
+      "batch": "B11",
+      "requirements": [
+        "JS/CSS 拆分、按需載入、列表渲染及記憶體治理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "前端資源、按需載入、列表記憶體與CWV基線／修正後證據，不隱藏功能作弊。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n61",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N62",
+      "title": "資料庫效能",
+      "name": "資料庫效能",
+      "specification": "查詢分析、索引、游標分頁、N+1 查詢與計數優化",
+      "category": "效能、即時架構與基礎服務",
+      "batch": "B11",
+      "requirements": [
+        "查詢分析、索引、游標分頁、N+1 查詢與計數優化",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "查詢計畫、索引、分頁、N+1、計數及P95改善，記錄資料與併發條件。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n62",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N63",
+      "title": "快取治理",
+      "name": "快取治理",
+      "specification": "公開與私人快取分離、失效機制及權限變更同步",
+      "category": "效能、即時架構與基礎服務",
+      "batch": "B11",
+      "requirements": [
+        "公開與私人快取分離、失效機制及權限變更同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "公私快取隔離、撤權與刪除失效、負向存取及跨裝置一致。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n63",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N64",
+      "title": "即時通訊效能",
+      "name": "即時通訊效能",
+      "specification": "連線複用、心跳、重連退避、事件排序及流量限制",
+      "category": "效能、即時架構與基礎服務",
+      "batch": "B11",
+      "requirements": [
+        "連線複用、心跳、重連退避、事件排序及流量限制",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "連線複用、心跳、退避、事件排序、流量限制、P95及重連故障注入。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n64",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N65",
+      "title": "媒體效能",
+      "name": "媒體效能",
+      "specification": "物件儲存、縮圖、圖片壓縮、影片處理及斷點續傳",
+      "category": "效能、即時架構與基礎服務",
+      "batch": "B11",
+      "requirements": [
+        "物件儲存、縮圖、圖片壓縮、影片處理及斷點續傳",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "物件儲存、縮圖、壓縮、影片與斷點續傳，授權、失效及資源不過載。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n65",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N66",
+      "title": "服務監控",
+      "name": "服務監控",
+      "specification": "API 延遲、佇列積壓、推播失敗、資源用量及異常告警",
+      "category": "效能、即時架構與基礎服務",
+      "batch": "B11",
+      "requirements": [
+        "API 延遲、佇列積壓、推播失敗、資源用量及異常告警",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "API延遲、佇列、推播、資源及告警有實際監控與測試證據。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n66",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N67",
+      "title": "Android 社群整合",
+      "name": "Android 社群整合",
+      "specification": "原生介面、手勢、深連結、聊天及跨裝置同步",
+      "category": "原生 App、整合清理及正式發布",
+      "batch": "B12",
+      "requirements": [
+        "原生介面、手勢、深連結、聊天及跨裝置同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "Android真實建置與裝置／模擬器驗收、原生操作、深連結與跨端同步；FCM另列交接。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n67",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": "FCM真實介接在原生App工程，保留相容性及待驗證記錄。"
+    },
+    {
+      "id": "SOC-N68",
+      "title": "iOS 規格同步",
+      "name": "iOS 規格同步",
+      "specification": "保留功能、設計與 API 規格，不虛報編譯或實機驗收",
+      "category": "原生 App、整合清理及正式發布",
+      "batch": "B12",
+      "requirements": [
+        "保留功能、設計與 API 規格，不虛報編譯或實機驗收",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "iOS功能、設計、API規格相容性審查；編譯／實機NOT_VERIFIED，不計已實測。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n68",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": "設計／API規格須實查；iOS編譯與實機獨立 NOT_VERIFIED。"
+    },
+    {
+      "id": "SOC-N69",
+      "title": "重複元件清理",
+      "name": "重複元件清理",
+      "specification": "整合舊元件、重複路由、API、事件、資料來源及樣式",
+      "category": "原生 App、整合清理及正式發布",
+      "batch": "B12",
+      "requirements": [
+        "整合舊元件、重複路由、API、事件、資料來源及樣式",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "25類候選逐一核對引用、必要變體、遷移、回歸及授權清理，保留證據。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n69",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N70",
+      "title": "資料遷移",
+      "name": "資料遷移",
+      "specification": "保留正式資料、會員關係、互動及訊息歷史，驗證回滾",
+      "category": "原生 App、整合清理及正式發布",
+      "batch": "B12",
+      "requirements": [
+        "保留正式資料、會員關係、互動及訊息歷史，驗證回滾",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "備份、正式資料與會員／互動／訊息歷史對帳、相容性、遷移及回滾演練。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n70",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N71",
+      "title": "全量驗收",
+      "name": "全量驗收",
+      "specification": "功能、視覺、權限、安全、效能、無障礙及跨模組回歸",
+      "category": "原生 App、整合清理及正式發布",
+      "batch": "B12",
+      "requirements": [
+        "功能、視覺、權限、安全、效能、無障礙及跨模組回歸",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N01",
+        "SOC-N02",
+        "SOC-N03",
+        "SOC-N04",
+        "SOC-N05",
+        "SOC-N06",
+        "SOC-N07",
+        "SOC-N08",
+        "SOC-N09",
+        "SOC-N10",
+        "SOC-N11",
+        "SOC-N12",
+        "SOC-N13",
+        "SOC-N14",
+        "SOC-N15",
+        "SOC-N16",
+        "SOC-N17",
+        "SOC-N18",
+        "SOC-N19",
+        "SOC-N20",
+        "SOC-N21",
+        "SOC-N22",
+        "SOC-N23",
+        "SOC-N24",
+        "SOC-N25",
+        "SOC-N26",
+        "SOC-N27",
+        "SOC-N28",
+        "SOC-N29",
+        "SOC-N30",
+        "SOC-N31",
+        "SOC-N32",
+        "SOC-N33",
+        "SOC-N34",
+        "SOC-N35",
+        "SOC-N36",
+        "SOC-N37",
+        "SOC-N38",
+        "SOC-N39",
+        "SOC-N40",
+        "SOC-N41",
+        "SOC-N42",
+        "SOC-N43",
+        "SOC-N44",
+        "SOC-N45",
+        "SOC-N46",
+        "SOC-N47",
+        "SOC-N48",
+        "SOC-N49",
+        "SOC-N50",
+        "SOC-N51",
+        "SOC-N52",
+        "SOC-N53",
+        "SOC-N54",
+        "SOC-N55",
+        "SOC-N56",
+        "SOC-N57",
+        "SOC-N58",
+        "SOC-N59",
+        "SOC-N60",
+        "SOC-N61",
+        "SOC-N62",
+        "SOC-N63",
+        "SOC-N64",
+        "SOC-N65",
+        "SOC-N66",
+        "SOC-N67",
+        "SOC-N68",
+        "SOC-N69",
+        "SOC-N70"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "19條原清單、72項適用任務、散列閘門、跨模組回歸與實證，未通過不得當完成。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n71",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SOC-N72",
+      "title": "正式發布",
+      "name": "正式發布",
+      "specification": "取得發布授權、備份、部署、正式環境複驗及回滾管理",
+      "category": "原生 App、整合清理及正式發布",
+      "batch": "B12",
+      "requirements": [
+        "取得發布授權、備份、部署、正式環境複驗及回滾管理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 與相關原始核准規格必讀，不縮減或重複施工"
+      ],
+      "dependencies": [
+        "SOC-N71"
+      ],
+      "dependency_note": "匯出初始閘門：盤點／隔離後按原批次及實際契約依賴排程；安全、效能、無障礙、遷移及回滾自前期協同，不機械等待；任何同批或跨模組實際依賴由總控核實。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "讀取最新 registry、工作與部署鎖，正式寫入另需部署授權",
+        "不改寫其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "正式發布授權、鎖、備份、版本、回滾、部署及正式環境全量複驗，重大退化依授權回滾。",
+      "acceptance_ref": "ACCEPTANCE.md#soc-n72",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    }
+  ]
+}

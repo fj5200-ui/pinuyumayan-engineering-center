@@ -106,3 +106,13 @@ HP 先從 HP01–02 開始，依 DSU、SCF 與各業務模組契約整合，不�
 - `projects/IAM-VNext/references/`、`projects/IAM-VNext/references.json`：兩份原附件完整位元組、雜湊及共用九站索引定位。
 
 先 IAM01–06，依七個原施工步驟與真實依賴；相對優先 10 為登錄建議。保留單一 SSO V3.2、統一會員 ID 及權限、既有 SMTP 輪替、敏感操作 1 小時、既有 OIDC 輪替及資料，依場景統一頭像；不得另建 IdP 或繞過驗證，Android 實測、iOS 暫緩分列；登錄不等同施工、正式發布或新排程授權。
+
+## SOC VNext｜（11）社群系統全面升級重構工程
+
+- `projects/SOC-VNext/PLAN.md`：完整十七節、SOC-N01–SOC-N72、原 SC01–SC256 關聯、12 批（末批兩步）、8 業務模組、12 類頁面、FB／X 雙版型及圖形示意文字化、15 項參考元件、7 項動效、10 頭像場景、限時動態、通知／私訊、推薦公式、8 CMS 入口、25 整併候選、3+10 效能目標、19 條原驗收及全部補充指示。
+- `projects/SOC-VNext/tasks.json`：72 項機器可讀任務、原批次、初始依賴、逐項驗收與狀態／證據欄位。
+- `projects/SOC-VNext/ACCEPTANCE.md`：19 條原驗收、72 項逐項索引及全部散列閘門。
+- `projects/SOC-VNext/STATUS.md`：實際進度、SC01–SC256 歷史原文及證據待核對、限制及交接。
+- `projects/SOC-VNext/references/`、`projects/SOC-VNext/references.json`：共用九站與 NAD 原文 Git blob；本輪 Library 五站版本差異說明及共用索引定位。
+
+先 SOC-N01–06，相對優先11為登錄建議；保留256項舊工號、原72項與全部規格。統一FB／X資料與共用服務，限時動態、通知、私訊、資格、推薦與文化隱私全量治理；未授權FB抓取不恢復，受控加密及E2EE歷史衝突須查驗，不降級。Android實測、iOS與FCM按原規劃分列。登錄不等同施工、正式發布或新排程授權。
