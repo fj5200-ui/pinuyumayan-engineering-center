@@ -761,6 +761,75 @@
         "不新增付費服務或幕前AI、禁止MVP、展示或部分通過即完工",
         "實查VPS遷移與部署互斥鎖、授權、備份、回滾、全量正式複驗"
       ]
+    },
+    {
+      "id": "CII-V2",
+      "name": "內容與資訊整合全面升級工程",
+      "version": "2",
+      "priority": 13,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "CII-R2-01–CII-R2-80",
+      "tasks_total": 80,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 26,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "既有內容與資訊整合工程、全站最終整合（原編號與歷史證據待 CII-R2-01 核對）",
+        "PDS V5 及後續版本",
+        "RIF",
+        "NAD01–NAD28、NAD19、NAD21",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "SOC-VNext",
+        "通知與私人訊息、CMS、原生App、全站整合、VPS遷移、Cloudflare"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/CII-V2/PLAN.md",
+      "tasks": "projects/CII-V2/tasks.json",
+      "acceptance": "projects/CII-V2/ACCEPTANCE.md",
+      "status_file": "projects/CII-V2/STATUS.md",
+      "references": [
+        "projects/CII-V2/references/bob.today_元件指令大全 (1).md",
+        "projects/CII-V2/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/CII-V2/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; CII applicability separately verified",
+      "next_phase": "B01 CII-R2-01 現況盤點，協同 CII-R2-65、CII-R2-73",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "實際裝置驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；保留設計規格與API相容性，分開記錄"
+        }
+      ],
+      "requirements": [
+        "完整原17節、80項、26條原驗收、20類頁面、全部散列技術規格與示意文字化不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始附件與完整規格優先於索引；依九站與NAD核定適用性",
+        "單一內容關聯與分類、搜尋、收藏、推薦、CMS治理服務；不重建其他專業功能",
+        "公開索引不含私人／未公開／受限內容；每次存取即時檢查權限與發布狀態",
+        "偏好初始35/25/15/15/10，比例40–70%及多樣性、冷啟動、真實推薦理由、尊重隱私不推斷族別血緣身分",
+        "CMS原編輯頁關聯、來源、授權、人工核實及批次復原",
+        "VPS遷移及其他正式發布互斥鎖實時核對；不擅自新增付費服務及幕前AI",
+        "Android真實驗收、iOS暫緩實機分列",
+        "實測、全量正式複驗及回滾證據分開記錄"
+      ]
     }
   ]
 }

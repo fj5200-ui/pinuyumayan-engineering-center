@@ -1,0 +1,33 @@
+{
+  "source_files": [
+    {
+      "path": "references/bob.today_元件指令大全 (1).md",
+      "git_blob_sha": "33f2b6002785ee9a87b4d245aebb0a6bfc6a591e",
+      "sha256": "f56e90ecbfcacaeababc92cc3f4a441bd72c2e0f6475c9ee4ea7646f2b93ca11",
+      "bytes": 224830,
+      "items": 1028
+    },
+    {
+      "path": "references/去除AI感指令(1).md",
+      "git_blob_sha": "159153650d345faed56c499bfd37953f7a1e9122",
+      "sha256": "cdeeaa3bc36991917011a1ff4c25e9464f3f85664d5f40e3609e469df0679580",
+      "bytes": 20305,
+      "range": "NAD01–NAD28"
+    }
+  ],
+  "catalog_index": "../DSU-V1.0/bob-catalog-index.json",
+  "catalog_counts": {
+    "layout": 169,
+    "ui": 150,
+    "style": 63,
+    "type": 108,
+    "flow": 102,
+    "chart": 103,
+    "feel": 94,
+    "copy": 120,
+    "3d": 119
+  },
+  "catalog_classification": "PENDING_REVIEW",
+  "catalog_classified": 0,
+  "notes": "本次兩份原附件從上傳檔位元組實際計算 SHA256、Git blob SHA 和長度，與既有工程保存的 blobs 完全一致；沿用原始 blob；共用索引僅定位，CII 適用性須獨立核定，不機械套全部效果。"
+}

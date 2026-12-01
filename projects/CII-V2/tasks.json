@@ -1,0 +1,2979 @@
+{
+  "project_id": "CII-V2",
+  "total": 80,
+  "phase_count": 8,
+  "batch_count": 8,
+  "category_count": 10,
+  "priority": 13,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "完整保留原80項和八階段。八階段任務分配、初始依賴、逐項驗收為匯出補充建議，不取代PLAN及原26條驗收；先CII-R2-01，並行核對65、73；依實際相依協調。登錄非施工／正式部署授權。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "階段 1：現況盤點及資料規格",
+      "description": "路由、元件、API、資料模型、效能基線",
+      "task_range": "CII-R2-01、CII-R2-65、CII-R2-73",
+      "tasks": [
+        "CII-R2-01",
+        "CII-R2-65",
+        "CII-R2-73"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "階段 2：內容關聯與分類治理",
+      "description": "統一識別、關聯模型、標籤、資料遷移",
+      "task_range": "CII-R2-17、CII-R2-18、CII-R2-19、CII-R2-20、CII-R2-21、CII-R2-22、CII-R2-23、CII-R2-25、CII-R2-26、CII-R2-75",
+      "tasks": [
+        "CII-R2-17",
+        "CII-R2-18",
+        "CII-R2-19",
+        "CII-R2-20",
+        "CII-R2-21",
+        "CII-R2-22",
+        "CII-R2-23",
+        "CII-R2-25",
+        "CII-R2-26",
+        "CII-R2-75"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "階段 3：搜尋及 CMS 基礎整合",
+      "description": "索引、管理介面、權限、內容發布同步",
+      "task_range": "CII-R2-09、CII-R2-10、CII-R2-11、CII-R2-12、CII-R2-13、CII-R2-14、CII-R2-15、CII-R2-16、CII-R2-57、CII-R2-58、CII-R2-59、CII-R2-60、CII-R2-62、CII-R2-63、CII-R2-64、CII-R2-67",
+      "tasks": [
+        "CII-R2-09",
+        "CII-R2-10",
+        "CII-R2-11",
+        "CII-R2-12",
+        "CII-R2-13",
+        "CII-R2-14",
+        "CII-R2-15",
+        "CII-R2-16",
+        "CII-R2-57",
+        "CII-R2-58",
+        "CII-R2-59",
+        "CII-R2-60",
+        "CII-R2-62",
+        "CII-R2-63",
+        "CII-R2-64",
+        "CII-R2-67"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "階段 4：探索頁面與個人內容服務",
+      "description": "視覺重構、收藏、瀏覽紀錄、分享",
+      "task_range": "CII-R2-02、CII-R2-03、CII-R2-04、CII-R2-05、CII-R2-06、CII-R2-07、CII-R2-08、CII-R2-24、CII-R2-27、CII-R2-28、CII-R2-29、CII-R2-30、CII-R2-31、CII-R2-32、CII-R2-41、CII-R2-42、CII-R2-43、CII-R2-44、CII-R2-45、CII-R2-46、CII-R2-47、CII-R2-48",
+      "tasks": [
+        "CII-R2-02",
+        "CII-R2-03",
+        "CII-R2-04",
+        "CII-R2-05",
+        "CII-R2-06",
+        "CII-R2-07",
+        "CII-R2-08",
+        "CII-R2-24",
+        "CII-R2-27",
+        "CII-R2-28",
+        "CII-R2-29",
+        "CII-R2-30",
+        "CII-R2-31",
+        "CII-R2-32",
+        "CII-R2-41",
+        "CII-R2-42",
+        "CII-R2-43",
+        "CII-R2-44",
+        "CII-R2-45",
+        "CII-R2-46",
+        "CII-R2-47",
+        "CII-R2-48"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "階段 5：個人化推薦",
+      "description": "偏好模型、推薦排序、規則管理、多樣性",
+      "task_range": "CII-R2-33、CII-R2-34、CII-R2-35、CII-R2-36、CII-R2-37、CII-R2-38、CII-R2-39、CII-R2-40、CII-R2-61",
+      "tasks": [
+        "CII-R2-33",
+        "CII-R2-34",
+        "CII-R2-35",
+        "CII-R2-36",
+        "CII-R2-37",
+        "CII-R2-38",
+        "CII-R2-39",
+        "CII-R2-40",
+        "CII-R2-61"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "階段 6：動效、效能及程式治理",
+      "description": "共用元件遷移、效能修復、舊程式清理",
+      "task_range": "CII-R2-49、CII-R2-50、CII-R2-51、CII-R2-52、CII-R2-53、CII-R2-54、CII-R2-55、CII-R2-56、CII-R2-66、CII-R2-68、CII-R2-69、CII-R2-70、CII-R2-71、CII-R2-72、CII-R2-74、CII-R2-76",
+      "tasks": [
+        "CII-R2-49",
+        "CII-R2-50",
+        "CII-R2-51",
+        "CII-R2-52",
+        "CII-R2-53",
+        "CII-R2-54",
+        "CII-R2-55",
+        "CII-R2-56",
+        "CII-R2-66",
+        "CII-R2-68",
+        "CII-R2-69",
+        "CII-R2-70",
+        "CII-R2-71",
+        "CII-R2-72",
+        "CII-R2-74",
+        "CII-R2-76"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "階段 7：全量驗收",
+      "description": "Web、CMS、Android、資料及資安測試",
+      "task_range": "CII-R2-77、CII-R2-78",
+      "tasks": [
+        "CII-R2-77",
+        "CII-R2-78"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B08",
+      "name": "階段 8：正式發布及正式站複驗",
+      "description": "備份、部署鎖、版本核對、正式環境驗證",
+      "task_range": "CII-R2-79、CII-R2-80",
+      "tasks": [
+        "CII-R2-79",
+        "CII-R2-80"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CII-R2-01",
+      "title": "全量現況盤點",
+      "name": "全量現況盤點",
+      "specification": "盤點所有內容路由、元件、資料模型、API、CMS 欄位及既有工程",
+      "category": "視覺與資訊架構",
+      "batch": "B01",
+      "requirements": [
+        "盤點所有內容路由、元件、資料模型、API、CMS 欄位及既有工程",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "完整盤點清冊涵蓋20類範圍、舊工程及實際證據，確認衝突與缺件，不臆測現況。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-01",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-02",
+      "title": "資訊架構重構",
+      "name": "資訊架構重構",
+      "specification": "統一內容分類、探索入口及跨頁導覽層級",
+      "category": "視覺與資訊架構",
+      "batch": "B04",
+      "requirements": [
+        "統一內容分類、探索入口及跨頁導覽層級",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "檢查所有入口及現有路由，無重複入口、無死路，既有業務功能保留。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-02",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-03",
+      "title": "視覺版型重構",
+      "name": "視覺版型重構",
+      "specification": "依搜尋、策展、閱讀、資料管理分別設計",
+      "category": "視覺與資訊架構",
+      "batch": "B04",
+      "requirements": [
+        "依搜尋、策展、閱讀、資料管理分別設計",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "各版型具獨立任務與可用資訊密度，依附錄示意實作而非共用巨大Hero。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-03",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-04",
+      "title": "內容物件視覺統一",
+      "name": "內容物件視覺統一",
+      "specification": "統一封面、標題、分類、來源、日期及操作層級",
+      "category": "視覺與資訊架構",
+      "batch": "B04",
+      "requirements": [
+        "統一封面、標題、分類、來源、日期及操作層級",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "各內容類型欄位、日期、標題及操作層級一致，適用 variants 保留。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-04",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-05",
+      "title": "圖片比例管理",
+      "name": "圖片比例管理",
+      "specification": "依內容類型設定比例、焦點裁切及 CMS 控制",
+      "category": "視覺與資訊架構",
+      "batch": "B04",
+      "requirements": [
+        "依內容類型設定比例、焦點裁切及 CMS 控制",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "驗證封面、背景、裁切、比例、遮罩、圖說、alt、來源授權及CMS預覽。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-05",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-06",
+      "title": "字體與多語排版",
+      "name": "字體與多語排版",
+      "specification": "中文、族語羅馬字及其他支援語言正確混排",
+      "category": "視覺與資訊架構",
+      "batch": "B04",
+      "requirements": [
+        "中文、族語羅馬字及其他支援語言正確混排",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "驗證長字串、羅馬字、語言切換與原始拼寫；不擅改族語。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-06",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-07",
+      "title": "響應式與深淺色",
+      "name": "響應式與深淺色",
+      "specification": "重新設計手機資訊排序及深色表面層級",
+      "category": "視覺與資訊架構",
+      "batch": "B04",
+      "requirements": [
+        "重新設計手機資訊排序及深色表面層級",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "代表性寬度及深淺色、觸控、資訊次序與無障礙通過。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-07",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-08",
+      "title": "去 AI 感全面精修",
+      "name": "去 AI 感全面精修",
+      "specification": "移除裝飾性標籤、巨大卡片、重複標題及空泛文案",
+      "category": "視覺與資訊架構",
+      "batch": "B04",
+      "requirements": [
+        "移除裝飾性標籤、巨大卡片、重複標題及空泛文案",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依 NAD 全量核對，真實內容優先、無無效裝飾或重複資訊、不犧牲功能。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-08",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-09",
+      "title": "統一搜尋入口",
+      "name": "統一搜尋入口",
+      "specification": "導覽列、手機搜尋及 App 共用搜尋服務",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "導覽列、手機搜尋及 App 共用搜尋服務",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "各入口、角色、深連結共享搜尋契約；不重複建服務。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-09",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-10",
+      "title": "搜尋索引整合",
+      "name": "搜尋索引整合",
+      "specification": "整合文化、部落、影音、族語、活動、消息等公開內容",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "整合文化、部落、影音、族語、活動、消息等公開內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-17"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "核准的所有公開內容入索引，更新下架同步，權限隔離，無重複。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-10",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-11",
+      "title": "多語搜尋",
+      "name": "多語搜尋",
+      "specification": "支援中文、族語、英文、別名及歷史名稱",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "支援中文、族語、英文、別名及歷史名稱",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-10"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "多語及別名測試集通過，索引正規化不改寫顯示原文。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-11",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-12",
+      "title": "搜尋建議",
+      "name": "搜尋建議",
+      "specification": "最近搜尋、即時建議、同義詞、相近關鍵字",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "最近搜尋、即時建議、同義詞、相近關鍵字",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-10"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "搜尋前、輸入、載入、有結果、無結果皆完整；私人歷史隔離。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-12",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-13",
+      "title": "複合篩選",
+      "name": "複合篩選",
+      "specification": "內容類型、部落、方言、分類、日期、標籤",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "內容類型、部落、方言、分類、日期、標籤",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-10",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "多條件組合、計數、清除、零結果及手機面板正確。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-13",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-14",
+      "title": "搜尋排序",
+      "name": "搜尋排序",
+      "specification": "相關程度、發布時間、熱門程度等有效排序",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "相關程度、發布時間、熱門程度等有效排序",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-10"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "正式標題/別名等匹配優先；排序有真實資料、穩定且不被個人化遮蔽。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-14",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-15",
+      "title": "搜尋狀態保存",
+      "name": "搜尋狀態保存",
+      "specification": "URL State、返回位置、篩選、分頁、取消請求",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "URL State、返回位置、篩選、分頁、取消請求",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-09"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "300ms防抖、取消或丟棄舊回應、返回位置與URL可重現。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-15",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-16",
+      "title": "搜尋品質驗證",
+      "name": "搜尋品質驗證",
+      "specification": "無結果率、錯誤率、延遲、重複結果、權限隔離",
+      "category": "全站搜尋",
+      "batch": "B03",
+      "requirements": [
+        "無結果率、錯誤率、延遲、重複結果、權限隔離",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-09",
+        "CII-R2-10",
+        "CII-R2-11",
+        "CII-R2-12",
+        "CII-R2-13",
+        "CII-R2-14",
+        "CII-R2-15"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "保存資料規模、併發、延遲及品質證據；零未授權/重複/測試資料。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-16",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-17",
+      "title": "統一內容識別",
+      "name": "統一內容識別",
+      "specification": "建立或沿用跨模組唯一識別與內容類型映射",
+      "category": "跨模組內容關聯",
+      "batch": "B02",
+      "requirements": [
+        "建立或沿用跨模組唯一識別與內容類型映射",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "穩定唯一識別與類型映射、沿用既有模型，歷史資料可回查。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-17",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-18",
+      "title": "關聯資料模型",
+      "name": "關聯資料模型",
+      "specification": "支援一對多、多對多及具方向性的內容關係",
+      "category": "跨模組內容關聯",
+      "batch": "B02",
+      "requirements": [
+        "支援一對多、多對多及具方向性的內容關係",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-17"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依實際資料庫契約驗證關聯基數、方向、唯一性及遷移回滾。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-18",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-19",
+      "title": "關聯類型管理",
+      "name": "關聯類型管理",
+      "specification": "定義部落、方言、人物、地點、祭典等語意關聯",
+      "category": "跨模組內容關聯",
+      "batch": "B02",
+      "requirements": [
+        "定義部落、方言、人物、地點、祭典等語意關聯",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-17"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有原關聯類型矩陣可表達，來源、授權與人工確認具備。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-19",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-20",
+      "title": "雙向關聯查詢",
+      "name": "雙向關聯查詢",
+      "specification": "從部落找影音，也能從影音回查部落",
+      "category": "跨模組內容關聯",
+      "batch": "B02",
+      "requirements": [
+        "從部落找影音，也能從影音回查部落",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-18",
+        "CII-R2-19"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "各類合法雙向查詢及權限、下架狀態正常。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-20",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-21",
+      "title": "人工關聯管理",
+      "name": "人工關聯管理",
+      "specification": "CMS 可搜尋、選取、排序、移除及預覽關聯",
+      "category": "跨模組內容關聯",
+      "batch": "B02",
+      "requirements": [
+        "CMS 可搜尋、選取、排序、移除及預覽關聯",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-18",
+        "CII-R2-19"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "可在原模組編輯器設定與預覽，資料及稽核一致。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-21",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-22",
+      "title": "自動關聯建議",
+      "name": "自動關聯建議",
+      "specification": "依已確認的分類、標籤、實體識別提供建議",
+      "category": "跨模組內容關聯",
+      "batch": "B02",
+      "requirements": [
+        "依已確認的分類、標籤、實體識別提供建議",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-19",
+        "CII-R2-25",
+        "CII-R2-26"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "建議來自已核實資料，未確認文化歸屬不會自動發布。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-22",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-23",
+      "title": "關聯完整性檢查",
+      "name": "關聯完整性檢查",
+      "specification": "檢查失效、重複、孤立、錯誤與跨權限關聯",
+      "category": "跨模組內容關聯",
+      "batch": "B02",
+      "requirements": [
+        "檢查失效、重複、孤立、錯誤與跨權限關聯",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-18",
+        "CII-R2-19"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "檢查報告可定位修復、失效關聯未處理為0，無權限洩漏。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-23",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-24",
+      "title": "跨模組相關內容",
+      "name": "跨模組相關內容",
+      "specification": "統一相關內容元件，依頁面任務顯示不同資訊",
+      "category": "跨模組內容關聯",
+      "batch": "B04",
+      "requirements": [
+        "統一相關內容元件，依頁面任務顯示不同資訊",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-20",
+        "CII-R2-21",
+        "CII-R2-23"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "相關內容使用共用服務、正確語意、空狀態及可用路由，不寫死。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-24",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-25",
+      "title": "統一分類系統",
+      "name": "統一分類系統",
+      "specification": "建立共用分類治理，保留各模組專屬分類",
+      "category": "分類與內容探索",
+      "batch": "B02",
+      "requirements": [
+        "建立共用分類治理，保留各模組專屬分類",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "共用與專屬分類可並存，引用遷移、無損與一致性驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-25",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-26",
+      "title": "標籤治理",
+      "name": "標籤治理",
+      "specification": "合併重複、同義及失效標籤",
+      "category": "分類與內容探索",
+      "batch": "B02",
+      "requirements": [
+        "合併重複、同義及失效標籤",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "合併前影響預覽、遷移引用、歷史別名及回滾可驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-26",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-27",
+      "title": "部落內容索引",
+      "name": "部落內容索引",
+      "specification": "每個公開部落可彙整其跨模組相關內容",
+      "category": "分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "每個公開部落可彙整其跨模組相關內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-20",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "全部公開部落可查，關聯資料、發布狀態及正確來源驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-27",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-28",
+      "title": "四方言索引",
+      "name": "四方言索引",
+      "specification": "整合南王、知本、建和、西群相關資訊",
+      "category": "分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "整合南王、知本、建和、西群相關資訊",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-20",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "四方言均可搜尋、篩選、關聯，原拼寫及各自資料維持。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-28",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-29",
+      "title": "人物內容索引",
+      "name": "人物內容索引",
+      "specification": "串聯已公開人物、文化故事及歷史資料",
+      "category": "分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "串聯已公開人物、文化故事及歷史資料",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-20",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "僅已公開核實人物，授權及關係驗證；不猜測身分。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-29",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-30",
+      "title": "文化主題策展",
+      "name": "文化主題策展",
+      "specification": "支援祭儀、歌謠、歷史、傳統技藝等主題",
+      "category": "分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "支援祭儀、歌謠、歷史、傳統技藝等主題",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-20",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "主題頁呈現真實素材、跨模組關聯、圖文及可用連結。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-30",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-31",
+      "title": "最新與熱門資訊",
+      "name": "最新與熱門資訊",
+      "specification": "使用統一資料來源、真實統計及適用時間範圍",
+      "category": "分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "使用統一資料來源、真實統計及適用時間範圍",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-17",
+        "CII-R2-10"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "日期排序與統計來源可核實，不用假數字、不重複。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-31",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-32",
+      "title": "內容集合管理",
+      "name": "內容集合管理",
+      "specification": "CMS 可建立、排序、排程及發布主題集合",
+      "category": "分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "CMS 可建立、排序、排程及發布主題集合",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "建立、編輯、預覽、排程、發布、撤回及索引快取一致。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-32",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-33",
+      "title": "使用者行為資料",
+      "name": "使用者行為資料",
+      "specification": "記錄獲允許的瀏覽、收藏、有效閱讀及明確偏好",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "記錄獲允許的瀏覽、收藏、有效閱讀及明確偏好",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "獲允許事件、去重、隱私隔離、時間衰減、可刪除／關閉。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-33",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-34",
+      "title": "偏好模型",
+      "name": "偏好模型",
+      "specification": "建立部落、方言、文化主題及內容類型偏好",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "建立部落、方言、文化主題及內容類型偏好",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-33"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "偏好可設定及重設，不將瀏覽偏好推斷為族別血緣或實際身分。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-34",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-35",
+      "title": "推薦排序",
+      "name": "推薦排序",
+      "specification": "綜合偏好、內容關聯、時效及內容品質",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "綜合偏好、內容關聯、時效及內容品質",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-34",
+        "CII-R2-24"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依原5權重建議可調與驗證，先權限過濾，重要公告不被壓過。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-35",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-36",
+      "title": "推薦多樣性",
+      "name": "推薦多樣性",
+      "specification": "避免單一部落、主題或內容類型壟斷",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "避免單一部落、主題或內容類型壟斷",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-35"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "原比例模型及候選不足降級有效，保留非偏好探索機會。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-36",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-37",
+      "title": "冷啟動策略",
+      "name": "冷啟動策略",
+      "specification": "新會員、訪客及無紀錄使用者採策展與公開內容",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "新會員、訪客及無紀錄使用者採策展與公開內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-35"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "訪客及無紀錄情況仍有真實策展，無虛構填充。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-37",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-38",
+      "title": "推薦理由",
+      "name": "推薦理由",
+      "specification": "提供真實且可理解的內容推薦原因",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "提供真實且可理解的內容推薦原因",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-35"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "理由由實際訊號生成，不虛構、不暴露私人行為，不新增幕前AI。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-38",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-39",
+      "title": "個人化管理",
+      "name": "個人化管理",
+      "specification": "支援關閉推薦、設定偏好、重設紀錄及不感興趣",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "支援關閉推薦、設定偏好、重設紀錄及不感興趣",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-34"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "選擇可撤回、關閉後改採非個人化，重設後資料與跨端一致。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-39",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-40",
+      "title": "推薦品質監控",
+      "name": "推薦品質監控",
+      "specification": "檢查重複推薦、多樣性、內容覆蓋及實際互動",
+      "category": "個人化推薦演算法",
+      "batch": "B05",
+      "requirements": [
+        "檢查重複推薦、多樣性、內容覆蓋及實際互動",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-35",
+        "CII-R2-36",
+        "CII-R2-37",
+        "CII-R2-38",
+        "CII-R2-39"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "真實品質統計、去重、覆蓋及多樣性報告，調整有證據。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-40",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-41",
+      "title": "統一收藏服務",
+      "name": "統一收藏服務",
+      "specification": "全模組共用收藏資料及 API",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "全模組共用收藏資料及 API",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "收藏唯一性、授權、冪等、樂觀更新與失敗回滾、跨模組一致。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-41",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-42",
+      "title": "收藏中心重構",
+      "name": "收藏中心重構",
+      "specification": "支援內容分類、搜尋、排序及批次移除",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "支援內容分類、搜尋、排序及批次移除",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-41"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "各類收藏列表、批次、空/錯誤、深淺色及返回狀態正常。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-42",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-43",
+      "title": "自訂收藏集合",
+      "name": "自訂收藏集合",
+      "specification": "會員可依主題整理私人收藏",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "會員可依主題整理私人收藏",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-41"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "建立、排序、移除與私人集合權限隔離，保留既有資料。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-43",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-44",
+      "title": "瀏覽紀錄",
+      "name": "瀏覽紀錄",
+      "specification": "跨模組紀錄、日期分組、個別及批次清除",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "跨模組紀錄、日期分組、個別及批次清除",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-17"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "記錄、分組、個別/批次清除及隱私隔離，具真實事件來源。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-44",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-45",
+      "title": "繼續瀏覽",
+      "name": "繼續瀏覽",
+      "specification": "保留適用的閱讀位置、影音播放位置",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "保留適用的閱讀位置、影音播放位置",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-44"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "回到適用閱讀/播放位置，沿用播放核心，不重建播放器。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-45",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-46",
+      "title": "跨裝置同步",
+      "name": "跨裝置同步",
+      "specification": "Web 與原生 App 同步會員內容狀態",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "Web 與原生 App 同步會員內容狀態",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-41",
+        "CII-R2-44",
+        "CII-R2-45"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "同帳號跨端同步，衝突、登出、私有快取及未授權存取測試。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-46",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-47",
+      "title": "分享與深層連結",
+      "name": "分享與深層連結",
+      "specification": "統一分享入口、OG 預覽、App Deep Link",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "統一分享入口、OG 預覽、App Deep Link",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-17"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "公開連結、OG、Web/App deep link、登入返回及權限正常。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-47",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-48",
+      "title": "失效內容處理",
+      "name": "失效內容處理",
+      "specification": "內容下架、刪除或失去權限時正確更新",
+      "category": "收藏、紀錄與分享",
+      "batch": "B04",
+      "requirements": [
+        "內容下架、刪除或失去權限時正確更新",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-41",
+        "CII-R2-44",
+        "CII-R2-47"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "收藏、歷史、分享、推薦及快取不再洩漏下架或無權限內容。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-48",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-49",
+      "title": "全站搜尋動效",
+      "name": "全站搜尋動效",
+      "specification": "搜尋展開、焦點、建議清單及關閉轉場",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "搜尋展開、焦點、建議清單及關閉轉場",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-09",
+        "CII-R2-12"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "沿用全站動畫管理，搜尋聚焦、關閉、鍵盤與減動效皆正常。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-49",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-50",
+      "title": "分類切換動效",
+      "name": "分類切換動效",
+      "specification": "分頁底線與選取指示器平滑移動",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "分頁底線與選取指示器平滑移動",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-02"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "分類底線、內容狀態一致；切換不延遲資料、不抖動。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-50",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-51",
+      "title": "篩選重排動效",
+      "name": "篩選重排動效",
+      "specification": "篩選及排序後採適度 FLIP 動畫",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "篩選及排序後採適度 FLIP 動畫",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-13"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "重排不遮蔽或移動焦點，效能正常，降低動效可用。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-51",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-52",
+      "title": "內容轉場",
+      "name": "內容轉場",
+      "specification": "封面至詳細頁的共用元素轉場與返回還原",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "封面至詳細頁的共用元素轉場與返回還原",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-03"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "跨頁及回上一頁位置正確，快速切換可中斷、無阻塞。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-52",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-53",
+      "title": "收藏操作回饋",
+      "name": "收藏操作回饋",
+      "specification": "即時收藏、取消收藏及失敗回滾",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "即時收藏、取消收藏及失敗回滾",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-41"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "立即可見回饋、服務端確認及錯誤回滾，無假成功。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-53",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-54",
+      "title": "行動裝置操作",
+      "name": "行動裝置操作",
+      "specification": "Bottom Sheet、下拉更新、安全區、返回鍵",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "Bottom Sheet、下拉更新、安全區、返回鍵",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-03"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "真實手機操作、焦點、關閉、返回、安全區及觸控可用。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-54",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-55",
+      "title": "完整異常狀態",
+      "name": "完整異常狀態",
+      "specification": "骨架屏、空結果、離線、逾時、無權限",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "骨架屏、空結果、離線、逾時、無權限",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-09"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有異常有真實狀態及下一步，無永不結束載入或全頁遮罩。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-55",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-56",
+      "title": "無障礙與降低動效",
+      "name": "無障礙與降低動效",
+      "specification": "鍵盤、焦點、螢幕報讀及 Reduced Motion",
+      "category": "操作及動態效果",
+      "batch": "B06",
+      "requirements": [
+        "鍵盤、焦點、螢幕報讀及 Reduced Motion",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-03"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "WCAG 2.2 AA目標、自動與人工檢查及減動效全量驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-56",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-57",
+      "title": "CMS 整合管理入口",
+      "name": "CMS 整合管理入口",
+      "specification": "依操作任務分組，避免重複管理頁",
+      "category": "CMS 內容整合",
+      "batch": "B03",
+      "requirements": [
+        "依操作任務分組，避免重複管理頁",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "九類入口可用，沿用既有CMS框架及SSO權限，不重複管理頁。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-57",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-58",
+      "title": "共用關聯編輯器",
+      "name": "共用關聯編輯器",
+      "specification": "搜尋、選取、即時縮圖、排序與關聯預覽",
+      "category": "CMS 內容整合",
+      "batch": "B03",
+      "requirements": [
+        "搜尋、選取、即時縮圖、排序與關聯預覽",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-18",
+        "CII-R2-21"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "八類欄位可在原編輯頁完成設定、預覽與保存，縮圖即時。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-58",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-59",
+      "title": "分類標籤管理器",
+      "name": "分類標籤管理器",
+      "specification": "分類階層、合併、別名及引用影響檢查",
+      "category": "CMS 內容整合",
+      "batch": "B03",
+      "requirements": [
+        "分類階層、合併、別名及引用影響檢查",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-25",
+        "CII-R2-26"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "分類樹、別名、合併與引用影響檢查正確，無損與可回滾。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-59",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-60",
+      "title": "搜尋索引控制台",
+      "name": "搜尋索引控制台",
+      "specification": "索引狀態、重建、同義詞與失敗紀錄",
+      "category": "CMS 內容整合",
+      "batch": "B03",
+      "requirements": [
+        "索引狀態、重建、同義詞與失敗紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-10"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "可查真實狀態與失敗、重建不影響存取控制，重試可追溯。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-60",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-61",
+      "title": "推薦規則控制台",
+      "name": "推薦規則控制台",
+      "specification": "權重、推薦比例、排除規則及結果模擬",
+      "category": "CMS 內容整合",
+      "batch": "B05",
+      "requirements": [
+        "權重、推薦比例、排除規則及結果模擬",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-35",
+        "CII-R2-36"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "規則可編輯、預覽、校驗與稽核；模擬和實際結果區分。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-61",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-62",
+      "title": "內容品質控制台",
+      "name": "內容品質控制台",
+      "specification": "缺封面、缺來源、缺關聯、重複內容檢查",
+      "category": "CMS 內容整合",
+      "batch": "B03",
+      "requirements": [
+        "缺封面、缺來源、缺關聯、重複內容檢查",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-23"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "報告具真實來源、可定位及修復，文化資料不自動杜撰。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-62",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-63",
+      "title": "批次及匯入匯出",
+      "name": "批次及匯入匯出",
+      "specification": "批次關聯、分類修復、資料預檢及復原",
+      "category": "CMS 內容整合",
+      "batch": "B03",
+      "requirements": [
+        "批次關聯、分類修復、資料預檢及復原",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-58",
+        "CII-R2-59"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "大資料量預檢、批次、權限、進度、錯誤、復原及稽核通過。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-63",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-64",
+      "title": "權限、審核與稽核",
+      "name": "權限、審核與稽核",
+      "specification": "沿用 SSO、角色權限、版本及操作紀錄",
+      "category": "CMS 內容整合",
+      "batch": "B03",
+      "requirements": [
+        "沿用 SSO、角色權限、版本及操作紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "角色矩陣、審核發布/撤回、版本及稽核正常，無未授權操作。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-64",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-65",
+      "title": "效能基線與瓶頸盤點",
+      "name": "效能基線與瓶頸盤點",
+      "specification": "記錄搜尋、推薦、API、SQL、JS/CSS 實際效能",
+      "category": "效能及安全",
+      "batch": "B01",
+      "requirements": [
+        "記錄搜尋、推薦、API、SQL、JS/CSS 實際效能",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "保存可比較基線、資料量、併發、裝置及實測方法。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-65",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-66",
+      "title": "資料庫與索引優化",
+      "name": "資料庫與索引優化",
+      "specification": "查詢計畫、複合索引、批次查詢、移除 N+1",
+      "category": "效能及安全",
+      "batch": "B06",
+      "requirements": [
+        "查詢計畫、複合索引、批次查詢、移除 N+1",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "保存EXPLAIN/實測前後、索引與N+1檢查，資料一致。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-66",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-67",
+      "title": "搜尋索引增量同步",
+      "name": "搜尋索引增量同步",
+      "specification": "建立、更新、發布、下架後可靠同步",
+      "category": "效能及安全",
+      "batch": "B03",
+      "requirements": [
+        "建立、更新、發布、下架後可靠同步",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-10"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "一般發布索引同步P95≤60秒初始目標；下架/撤權即時存取檢查。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-67",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-68",
+      "title": "統一快取策略",
+      "name": "統一快取策略",
+      "specification": "公開資料與私人資料隔離、失效及更新",
+      "category": "效能及安全",
+      "batch": "B06",
+      "requirements": [
+        "公開資料與私人資料隔離、失效及更新",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "快取隔離、失效、重登出、撤權及跨帳號洩漏為0。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-68",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-69",
+      "title": "前端資源最佳化",
+      "name": "前端資源最佳化",
+      "specification": "路由分割、圖片延遲載入、字型及依賴清理",
+      "category": "效能及安全",
+      "batch": "B06",
+      "requirements": [
+        "路由分割、圖片延遲載入、字型及依賴清理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "Web Vitals與資源實測達目標或依證據處理差異，無功能退化。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-69",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-70",
+      "title": "推薦資源最佳化",
+      "name": "推薦資源最佳化",
+      "specification": "預先計算、候選集限制、非同步更新及降級",
+      "category": "效能及安全",
+      "batch": "B06",
+      "requirements": [
+        "預先計算、候選集限制、非同步更新及降級",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-35"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "候選集、快取/降級與權限正確，推薦API P95≤500ms初始目標。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-70",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-71",
+      "title": "資安與隱私保護",
+      "name": "資安與隱私保護",
+      "specification": "權限驗證、查詢限制、輸入清理、防快取洩漏",
+      "category": "效能及安全",
+      "batch": "B06",
+      "requirements": [
+        "權限驗證、查詢限制、輸入清理、防快取洩漏",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "未授權內容與私人資料洩漏0，查詢限制及輸入測試，撤權即時生效。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-71",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-72",
+      "title": "SEO 與內容可索引性",
+      "name": "SEO 與內容可索引性",
+      "specification": "Canonical、Sitemap、多語網址、結構化資料",
+      "category": "效能及安全",
+      "batch": "B06",
+      "requirements": [
+        "Canonical、Sitemap、多語網址、結構化資料",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "僅公開內容可被索引，canonical、sitemap、語言路由與結構資料驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-72",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-73",
+      "title": "重複 UI 元件盤點",
+      "name": "重複 UI 元件盤點",
+      "specification": "建立元件引用、責任及替代關係清單",
+      "category": "元件治理及正式驗收",
+      "batch": "B01",
+      "requirements": [
+        "建立元件引用、責任及替代關係清單",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "原20類整併候選核對實際引用、保留variants、確定canonical。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-73",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-74",
+      "title": "重複功能服務整合",
+      "name": "重複功能服務整合",
+      "specification": "統一搜尋、分類、收藏、關聯、推薦服務",
+      "category": "元件治理及正式驗收",
+      "batch": "B06",
+      "requirements": [
+        "統一搜尋、分類、收藏、關聯、推薦服務",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-73"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "同責任單一服務、兼容既有呼叫及跨工程契約，無重複施工。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-74",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-75",
+      "title": "舊資料與設定遷移",
+      "name": "舊資料與設定遷移",
+      "specification": "保留歷史資料、CMS 設定及舊網址相容",
+      "category": "元件治理及正式驗收",
+      "batch": "B02",
+      "requirements": [
+        "保留歷史資料、CMS 設定及舊網址相容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-17",
+        "CII-R2-18",
+        "CII-R2-25"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "備份、遷移映射、數量核對、舊網址/設定及回滾測試通過。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-75",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-76",
+      "title": "失效程式清理",
+      "name": "失效程式清理",
+      "specification": "移除已確認無引用的元件、樣式、API 及依賴",
+      "category": "元件治理及正式驗收",
+      "batch": "B06",
+      "requirements": [
+        "移除已確認無引用的元件、樣式、API 及依賴",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-74",
+        "CII-R2-75"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "引用已遷移、測試通過、確認無使用才刪除，保留證據。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-76",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-77",
+      "title": "原生 App 整合",
+      "name": "原生 App 整合",
+      "specification": "Android 實際建置及驗證，iOS 保留相容規範",
+      "category": "元件治理及正式驗收",
+      "batch": "B07",
+      "requirements": [
+        "Android 實際建置及驗證，iOS 保留相容規範",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-09",
+        "CII-R2-24",
+        "CII-R2-35",
+        "CII-R2-41",
+        "CII-R2-46",
+        "CII-R2-47"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "Android真實建置與搜尋、收藏、關聯及推薦驗證；iOS實機NOT_VERIFIED分列。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-77",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-78",
+      "title": "全量回歸測試",
+      "name": "全量回歸測試",
+      "specification": "單元、整合、端對端、視覺及無障礙驗收",
+      "category": "元件治理及正式驗收",
+      "batch": "B07",
+      "requirements": [
+        "單元、整合、端對端、視覺及無障礙驗收",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-02",
+        "CII-R2-03",
+        "CII-R2-04",
+        "CII-R2-05",
+        "CII-R2-06",
+        "CII-R2-07",
+        "CII-R2-08",
+        "CII-R2-09",
+        "CII-R2-10",
+        "CII-R2-11",
+        "CII-R2-12",
+        "CII-R2-13",
+        "CII-R2-14",
+        "CII-R2-15",
+        "CII-R2-16",
+        "CII-R2-17",
+        "CII-R2-18",
+        "CII-R2-19",
+        "CII-R2-20",
+        "CII-R2-21",
+        "CII-R2-22",
+        "CII-R2-23",
+        "CII-R2-24",
+        "CII-R2-25",
+        "CII-R2-26",
+        "CII-R2-27",
+        "CII-R2-28",
+        "CII-R2-29",
+        "CII-R2-30",
+        "CII-R2-31",
+        "CII-R2-32",
+        "CII-R2-33",
+        "CII-R2-34",
+        "CII-R2-35",
+        "CII-R2-36",
+        "CII-R2-37",
+        "CII-R2-38",
+        "CII-R2-39",
+        "CII-R2-40",
+        "CII-R2-41",
+        "CII-R2-42",
+        "CII-R2-43",
+        "CII-R2-44",
+        "CII-R2-45",
+        "CII-R2-46",
+        "CII-R2-47",
+        "CII-R2-48",
+        "CII-R2-49",
+        "CII-R2-50",
+        "CII-R2-51",
+        "CII-R2-52",
+        "CII-R2-53",
+        "CII-R2-54",
+        "CII-R2-55",
+        "CII-R2-56",
+        "CII-R2-57",
+        "CII-R2-58",
+        "CII-R2-59",
+        "CII-R2-60",
+        "CII-R2-61",
+        "CII-R2-62",
+        "CII-R2-63",
+        "CII-R2-64",
+        "CII-R2-65",
+        "CII-R2-66",
+        "CII-R2-67",
+        "CII-R2-68",
+        "CII-R2-69",
+        "CII-R2-70",
+        "CII-R2-71",
+        "CII-R2-72",
+        "CII-R2-73",
+        "CII-R2-74",
+        "CII-R2-75",
+        "CII-R2-76",
+        "CII-R2-77"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "80項適用任務及26原驗收、全部散列閘門與跨工程回歸，不部分通過即完工。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-78",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-79",
+      "title": "正式部署與回滾",
+      "name": "正式部署與回滾",
+      "specification": "備份、相容性檢查、部署鎖、版本切換及回滾",
+      "category": "元件治理及正式驗收",
+      "batch": "B08",
+      "requirements": [
+        "備份、相容性檢查、部署鎖、版本切換及回滾",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-78"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "實查授權、部署互斥鎖、備份與資料庫相容、版本、回滾能力後正式發布。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-79",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "CII-R2-80",
+      "title": "正式環境複驗",
+      "name": "正式環境複驗",
+      "specification": "正式資料、功能、權限、效能及監控全量驗收",
+      "category": "元件治理及正式驗收",
+      "batch": "B08",
+      "requirements": [
+        "正式資料、功能、權限、效能及監控全量驗收",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、references 及相關舊核准工程必讀；不得縮減、重複施工或以索引取代原規格"
+      ],
+      "dependencies": [
+        "CII-R2-01",
+        "CII-R2-79"
+      ],
+      "dependency_note": "匯出補充的初始依賴與八階段分配為建議；依實際跨工程契約調整，不可機械等待。安全、權限、效能、無障礙、資料遷移及回滾從前期設計與實作，CII-R2-71 不得延至最後才提供安全控制；CII-R2-79/80 為部署及正式複驗，iOS既定暫緩分列。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離及部署互斥鎖；正式寫入另需部署授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "核實正式版本、全功能與資料、權限、效能、監控及回滾證據，重大退化依授權回滾。",
+      "acceptance_ref": "ACCEPTANCE.md#cii-r2-80",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    }
+  ]
+}
