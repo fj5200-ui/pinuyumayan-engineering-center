@@ -7,13 +7,16 @@
   "orchestrator": "ORCHESTRATOR.md",
   "execution_policy": {
     "mode": "single_orchestrator",
-    "registration_only": true,
-    "schedule_created": false,
-    "execution_authorization": "VERIFY_EXISTING_OR_OBTAIN_EXPLICIT_AUTHORIZATION",
+    "registration_only": false,
+    "schedule_created": true,
+    "execution_authorization": "AUTHORIZED_2026_12_02_SUBJECT_TO_GATES",
     "production_deploy_requires_authorization": true,
     "deployment_lock_required": true,
     "existing_migration_lock": "VERIFY_LIVE_STATE",
-    "no_duplicate_work": true
+    "no_duplicate_work": true,
+    "current_scope": "G00_PREFLIGHT_ONLY_UNTIL_TARGET_PATCH_AND_MANDATORY_GATES_PASS",
+    "dns_cutover_authorized": false,
+    "l1_os_patch_excluded": true
   },
   "projects": [
     {
@@ -1047,7 +1050,7 @@
       "priority": 17,
       "priority_status": "PROPOSED",
       "registered_on": "2026-12-01",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "task_range": "INF-R01–INF-R120",
       "tasks_total": 120,
       "implementation_passed": 0,
@@ -1091,9 +1094,9 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "B01 INF-R01–11 現況盤點、原工程及重置前安全關卡；同步61–68必要重置備份/還原、101/107基線、113/114鎖及安全前置",
-      "execution_authorized": false,
-      "deployment_authorized": false,
+      "next_phase": "G00: initial inventory and target OS patch jobs underway; pending complete security/boot/service/backup and required gate evidence. L1 excluded from OS updates.",
+      "execution_authorized": true,
+      "deployment_authorized": true,
       "platform_exceptions": [
         {
           "platform": "iOS",
