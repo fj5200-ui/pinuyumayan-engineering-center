@@ -656,7 +656,8 @@
       "verified next scheduled run time",
       "L1 upgrade mode status, actual activation time, public route gate verification, real admin entry/CMS verification, expected reopening time range and recovery/blockers",
       "four-VPS per-host role, actual utilization and remaining headroom; distinguish L1 transitional host",
-      "PAI MT/TTS/STT by dialect and model version, actual GPU/CPU/Modal cost and budget, language review blockers and rolling ETA"
+      "PAI MT/TTS/STT by dialect and model version, actual GPU/CPU/Modal cost and budget, language review blockers and rolling ETA",
+      "mandatory per-run ETA for every G00–G07 stage and overall project, including total expected calendar duration, remaining duration and Taiwan-time completion date range, implementation/release/reopening/final closure separately"
     ],
     "privacy": "Public repository: sanitized evidence only. Never write credentials, private user data, private logs, host secrets or backup locations.",
     "eta": {
@@ -668,7 +669,10 @@
         "current_stage",
         "each_active_project",
         "all_work_to_production_release",
-        "all_work_to_production_verification_and_closure"
+        "all_work_to_production_verification_and_closure",
+        "all_stages_G00_to_G07_individually",
+        "all_work_to_implementation_completion",
+        "public_site_reopening"
       ],
       "fields": [
         "remaining_work",
@@ -690,7 +694,55 @@
       "method": "Use observed complexity-weighted throughput and task critical path, verified parallel capacity and actual schedule cadence; include migrations, tests, remediation, release gates and observation windows; distinguish effort from wall-clock duration.",
       "unknown": "Use PENDING_ESTIMATE or BLOCKED with explicit reasons and conditional ranges only where supported; never fabricate dates or imply an unenabled schedule is active.",
       "persist": true,
-      "release_vs_long_term_observation_separate": true
+      "release_vs_long_term_observation_separate": true,
+      "stage_forecast": {
+        "required_every_run": true,
+        "stage_ids": [
+          "G00",
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07"
+        ],
+        "fields": [
+          "stage_status",
+          "actual_elapsed_if_started",
+          "estimated_total_calendar_duration_range",
+          "estimated_remaining_calendar_duration_range",
+          "estimated_start_datetime_range_if_pending",
+          "estimated_completion_datetime_range",
+          "change_from_previous",
+          "confidence",
+          "blocking_dependencies"
+        ],
+        "completed_stage": "Report verified actual start/end/duration and zero remaining; never replace actuals with estimates.",
+        "pending_stage": "Forecast conditional start and completion if supported; otherwise PENDING_ESTIMATE with missing basis.",
+        "aggregation": "Calculate overall calendar ETA from critical path, safe concurrency and external waiting; do not sum overlapping stage durations or double-count projects participating in several stages."
+      },
+      "overall_forecast": {
+        "required_every_run": true,
+        "show_at_top": true,
+        "fields": [
+          "elapsed_since_actual_start",
+          "estimated_total_calendar_duration_range",
+          "estimated_remaining_calendar_duration_range",
+          "estimated_completion_datetime_range",
+          "change_from_previous",
+          "confidence",
+          "assumptions",
+          "blockers"
+        ],
+        "milestones": [
+          "all_implementation_complete",
+          "Z1_production_release",
+          "public_site_reopening_and_L1_upgrade_mode_exit",
+          "all_applicable_production_verification_and_final_closure"
+        ],
+        "rule": "Always state both how long remains and forecast completion date/time in Asia/Taipei for each milestone; distinguish release and final closure including applicable long-term observation. Do not fabricate if no execution baseline or authorization."
+      }
     }
   },
   "infrastructure_topology": {
