@@ -1,0 +1,3579 @@
+{
+  "project_id": "OBS-V1.0",
+  "original_acceptance_total": 10,
+  "original_acceptance_verified": 0,
+  "original_acceptance": [
+    {
+      "id": "A01",
+      "text": "所有正式服務均已登錄並完成真實資料採集。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A02",
+      "text": "核心 API 可由指標追蹤至對應請求及日誌。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A03",
+      "text": "監控中斷時正確顯示未知或資料過期狀態。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A04",
+      "text": "P0–P3 告警經過實際觸發與通知投遞測試。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A05",
+      "text": "維運操作具備權限、執行鎖、操作紀錄與安全限制。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A06",
+      "text": "備份實際還原成功，且具完整驗收證據。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A07",
+      "text": "監控服務故障不影響主要網站服務。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A08",
+      "text": "公開狀態頁具備獨立運作能力。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A09",
+      "text": "不存在模擬監控數據、無效按鈕、重複系統及未接入的正式功能。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A10",
+      "text": "所有工程完成正式發布及正式環境複驗，不得以部分通過結案。",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    }
+  ],
+  "slo_targets": [
+    {
+      "id": "SLO01",
+      "metric": "核心網站可用率",
+      "target": "≥99.9%",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO02",
+      "metric": "核心 API 可用率",
+      "target": "≥99.9%",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO03",
+      "metric": "一般讀取 API P95",
+      "target": "≤300 ms",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO04",
+      "metric": "一般寫入 API P95",
+      "target": "≤500 ms",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO05",
+      "metric": "全站搜尋 P95",
+      "target": "≤800 ms",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO06",
+      "metric": "自有服務非預期錯誤率",
+      "target": "≤0.1%",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO07",
+      "metric": "LCP（P75）",
+      "target": "≤2.5 秒",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO08",
+      "metric": "INP（P75）",
+      "target": "≤200 ms",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO09",
+      "metric": "CLS（P75）",
+      "target": "≤0.1",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO10",
+      "metric": "重大異常偵測",
+      "target": "≤2 分鐘",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SLO11",
+      "metric": "告警觸發至首次通知",
+      "target": "≤60 秒",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "additional_gates": [
+    {
+      "id": "G01",
+      "text": "完整正式產品；不接受MVP、展示、空白監控面板、模擬監控數據或部分通過結案。各工程共享監控來源、事件編號、服務識別及權限，不重建競爭系統。",
+      "scope": "OBS01–OBS160"
+    },
+    {
+      "id": "G02",
+      "text": "架構與技術選型、部署位置、門檻、保存週期、SLO、RPO/RTO屬建議；核對新VPS配置、實際服務清冊、故障域、舊監控及基線；同其他工程已核准值衝突時保留原值與差異、核准後整合。",
+      "scope": "OBS01–OBS08、OBS45–OBS54、OBS89–OBS98、OBS107–OBS128"
+    },
+    {
+      "id": "G03",
+      "text": "共用設計系統，高資訊密度，無多餘大型卡片、過度圓角、無意義漸層、裝飾圖示、重複標題及大留白。局部更新、縮放游標、跨圖表同步、低動效、背景節流；重要告警文字加圖示及適當顏色、不持續閃爍或無限脈衝；中斷標過期與最後更新，不維持綠色正常。深淺色、響應式、無障礙、跨服務搜尋、時間範圍、權限、URL狀態、指標跳轉日誌/Trace/發布/事故。",
+      "scope": "OBS09–OBS26、OBS156"
+    },
+    {
+      "id": "G04",
+      "text": "所有正式服務真實採集與業務層合成測試；HTTP 200但族語音檔無法播放須判異常。真實RUM與合成資料分開、不得把未接入當健康。",
+      "scope": "OBS06–OBS07、OBS27–OBS44、OBS149"
+    },
+    {
+      "id": "G05",
+      "text": "VPS告警按原7組門檻及持續時間、實際負載與服務品質判定；Linux以可用記憶體為主，不將正常檔案快取當異常；採集器與告警投遞自監控。",
+      "scope": "OBS45–OBS54"
+    },
+    {
+      "id": "G06",
+      "text": "外部服務低成本、低頻率探測，不製造不必要交易，不大量呼叫付費AI/TTS，不因故障自動啟用停用付費供應商；依正式帳戶及配額驗證。",
+      "scope": "OBS55–OBS62"
+    },
+    {
+      "id": "G07",
+      "text": "原P0–P3事故分級、去重、上游關聯、抑制、維護靜默、通知重試及Burn Rate多時間視窗；告警停止不得自動結案，受影響服務及實際使用流程須複驗，保留時間軸、RCA、MTTA/MTTR及改善追蹤。",
+      "scope": "OBS63–OBS74、OBS151"
+    },
+    {
+      "id": "G08",
+      "text": "Runbook限權、有限次數復原、執行鎖、Dry Run、審計、回滾；依原10類操作權限執行。不得任意Shell或無限重啟；不確認用途不得清理Docker Volume、資料庫、使用者媒體、備份；每次清理記錄前後容量、使用率、釋出量及服務複驗。重大異動、重置、永久刪除人工核准；DNS依部署授權。",
+      "scope": "OBS75–OBS88、OBS129–OBS136、OBS153"
+    },
+    {
+      "id": "G09",
+      "text": "備份須Checksum、隔離還原、資料一致性及實際服務啟動；依原4組RPO/RTO及真實演練證據校準；S3與跨主機副本、WAL、配置、保存及過期告警；備份成功不代表可還原。",
+      "scope": "OBS89–OBS98、OBS154"
+    },
+    {
+      "id": "G10",
+      "text": "公開狀態頁獨立故障域及備援，與CMS共享事故來源；顯示90日歷史、最後更新、維護公告、事故及訂閱；資訊分級，不公開內部IP、主機名稱、金鑰、資料庫結構、詳細漏洞、私人資料；正式站故障仍可開啟。",
+      "scope": "OBS99–OBS106"
+    },
+    {
+      "id": "G11",
+      "text": "原11項SLO、30日錯誤預算公式、報表與趨勢；依服務分類、流量與量測邊界核定；Core Web Vitals手機/桌面實際使用者P75分列；外部AI長生成、媒體上傳、批量匯入不得套用一般API延遲門檻；不以測試資料冒充正式RUM。",
+      "scope": "OBS107–OBS116"
+    },
+    {
+      "id": "G12",
+      "text": "原11組採集保存配置；批量、低成功請求採樣、優先錯誤/慢請求、上限與配額、歷史降採樣、快取、虛擬列表、圖表懶載入、SSE節流、背壓、壓力與成本；使用者ID、郵件、Trace ID、完整URL不得作無界索引標籤；非同步遙測中斷不得阻塞正式API或造成主服務崩潰。",
+      "scope": "OBS117–OBS128、OBS155"
+    },
+    {
+      "id": "G13",
+      "text": "統一SSO/RBAC、敏感操作二次驗證、加密與端點保護、審計、查詢與匯出權限及保存刪除；應用端與採集器雙重去敏，定期查自動插樁；禁止密碼、OTP、Session Token、API Key、私人訊息本文、私人錄音、未授權個資；不得提供任意Shell公開API。安全及採集器保護自Phase01開始。",
+      "scope": "OBS129–OBS136、OBS157"
+    },
+    {
+      "id": "G14",
+      "text": "12項整併對象保留；先依賴盤點、資料遷移、功能等效驗證、回滾與正式複驗，再核准退役。不得直接刪除仍被引用的監控。退役前正式複驗可作子里程碑，不記最終PASS，退役後再全量驗收。",
+      "scope": "OBS137–OBS148、OBS158"
+    },
+    {
+      "id": "G15",
+      "text": "原14階段與160工號不變；安全、無障礙、效能、整併盤點及備份自前期開始。故障注入、壓力測試與破壞性還原優先隔離環境；正式只執行已授權、風險可控且可回滾的測試。",
+      "scope": "OBS149–OBS160"
+    },
+    {
+      "id": "G16",
+      "text": "單一總控、最新registry、完整PLAN及真實依賴；核對現有工作與鎖、授權、備份、版本、回滾，禁止重複施工。正式發布後全量複驗，iOS缺環境獨立NOT_VERIFIED，Android真實驗收；公開repo不得存秘密或私人日誌。登錄不新增實作、部署、重置、退役、DNS或排程授權。",
+      "scope": "OBS01–OBS160"
+    }
+  ],
+  "thresholds": [
+    {
+      "metric": "CPU 持續使用率",
+      "warning": "75%",
+      "critical": "90%"
+    },
+    {
+      "metric": "RAM 使用率",
+      "warning": "80%",
+      "critical": "90%"
+    },
+    {
+      "metric": "磁碟使用率",
+      "warning": "70%",
+      "critical": "85%"
+    },
+    {
+      "metric": "Inode 使用率",
+      "warning": "75%",
+      "critical": "90%"
+    },
+    {
+      "metric": "憑證剩餘有效期",
+      "warning": "30 天",
+      "critical": "7 天"
+    },
+    {
+      "metric": "預測磁碟耗盡時間",
+      "warning": "14 天內",
+      "critical": "3 天內"
+    },
+    {
+      "metric": "容器異常重啟",
+      "warning": "3 次／10 分鐘",
+      "critical": "5 次／10 分鐘"
+    }
+  ],
+  "recovery_objectives": [
+    {
+      "data": "核心會員及交易性資料",
+      "rpo": "15 分鐘",
+      "rto": "60 分鐘"
+    },
+    {
+      "data": "CMS 及文化內容",
+      "rpo": "1 小時",
+      "rto": "2 小時"
+    },
+    {
+      "data": "媒體與物件儲存",
+      "rpo": "24 小時",
+      "rto": "4 小時"
+    },
+    {
+      "data": "系統設定及部署配置",
+      "rpo": "每次重大變更",
+      "rto": "60 分鐘"
+    }
+  ],
+  "collection_retention": [
+    {
+      "item": "核心服務指標採集",
+      "configuration": "15–30 秒"
+    },
+    {
+      "item": "VPS 資源採集",
+      "configuration": "30 秒"
+    },
+    {
+      "item": "非核心服務健康檢查",
+      "configuration": "60 秒"
+    },
+    {
+      "item": "外部服務檢查",
+      "configuration": "1–5 分鐘，依成本調整"
+    },
+    {
+      "item": "原始 Metrics",
+      "configuration": "30 日"
+    },
+    {
+      "item": "聚合歷史指標",
+      "configuration": "180–365 日"
+    },
+    {
+      "item": "一般營運日誌",
+      "configuration": "14–30 日"
+    },
+    {
+      "item": "詳細除錯日誌",
+      "configuration": "1–3 日"
+    },
+    {
+      "item": "錯誤日誌",
+      "configuration": "30–90 日"
+    },
+    {
+      "item": "分散式追蹤",
+      "configuration": "7–14 日"
+    },
+    {
+      "item": "事故處置及審計紀錄",
+      "configuration": "依資安治理保存政策"
+    }
+  ],
+  "task_acceptance_total": 160,
+  "task_acceptance": [
+    {
+      "task_id": "OBS01",
+      "original_requirement": "統一可觀測性架構",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "統一可觀測性架構",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS02",
+      "original_requirement": "OpenTelemetry 遙測標準",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "OpenTelemetry 遙測標準",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS03",
+      "original_requirement": "全站 Metrics 指標中心",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "全站 Metrics 指標中心",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS04",
+      "original_requirement": "全站 Logs 集中日誌中心",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "全站 Logs 集中日誌中心",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS05",
+      "original_requirement": "Distributed Tracing 分散式追蹤",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "Distributed Tracing 分散式追蹤",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS06",
+      "original_requirement": "RUM 真實使用者監測",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "RUM 真實使用者監測",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS07",
+      "original_requirement": "Synthetic Monitoring 合成監測",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "Synthetic Monitoring 合成監測",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS08",
+      "original_requirement": "服務拓樸與相依關係圖",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G02"
+      ],
+      "acceptance_criteria": [
+        "服務拓樸與相依關係圖",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集配置、真實信號樣本、關聯查詢及隔離測試"
+      ],
+      "required_evidence": "採集配置、真實信號樣本、關聯查詢及隔離測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS09",
+      "original_requirement": "營運維護總覽 Dashboard",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "營運維護總覽 Dashboard",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS10",
+      "original_requirement": "即時服務狀態中心",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "即時服務狀態中心",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS11",
+      "original_requirement": "VPS 資源管理介面",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "VPS 資源管理介面",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS12",
+      "original_requirement": "容器與服務管理介面",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "容器與服務管理介面",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS13",
+      "original_requirement": "資料庫監控介面",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "資料庫監控介面",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS14",
+      "original_requirement": "日誌搜尋與分析介面",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "日誌搜尋與分析介面",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS15",
+      "original_requirement": "API 效能分析介面",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "API 效能分析介面",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS16",
+      "original_requirement": "告警及事故管理介面",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "告警及事故管理介面",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS17",
+      "original_requirement": "備份及復原管理介面",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "備份及復原管理介面",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS18",
+      "original_requirement": "維護排程與操作紀錄",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "維護排程與操作紀錄",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS19",
+      "original_requirement": "自訂時間範圍與監控篩選器",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "自訂時間範圍與監控篩選器",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS20",
+      "original_requirement": "響應式、深淺色及無障礙適配",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "響應式、深淺色及無障礙適配",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS21",
+      "original_requirement": "即時數值局部更新，不重新渲染整頁",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "即時數值局部更新，不重新渲染整頁",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS22",
+      "original_requirement": "圖表縮放、時間游標及跨圖表時間同步",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "圖表縮放、時間游標及跨圖表時間同步",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS23",
+      "original_requirement": "服務拓樸異常節點定位與展開",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "服務拓樸異常節點定位與展開",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS24",
+      "original_requirement": "告警展開、合併及事故時間軸轉場",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "告警展開、合併及事故時間軸轉場",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS25",
+      "original_requirement": "骨架屏、離線、過期資料及錯誤狀態",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "骨架屏、離線、過期資料及錯誤狀態",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS26",
+      "original_requirement": "低動效模式、背景分頁節流及動畫治理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "低動效模式、背景分頁節流及動畫治理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "真實資料介接、頁面截圖、互動/無障礙/響應式測試"
+      ],
+      "required_evidence": "真實資料介接、頁面截圖、互動/無障礙/響應式測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS27",
+      "original_requirement": "網站前台：頁面載入、資源錯誤、JS 異常",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "網站前台：頁面載入、資源錯誤、JS 異常",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS28",
+      "original_requirement": "全後台 CMS：操作延遲、儲存失敗、內容發布",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "全後台 CMS：操作延遲、儲存失敗、內容發布",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS29",
+      "original_requirement": "API：請求量、錯誤率、P50/P95/P99 延遲",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "API：請求量、錯誤率、P50/P95/P99 延遲",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS30",
+      "original_requirement": "會員與認證：登入、SSO、Token 更新、驗證異常",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "會員與認證：登入、SSO、Token 更新、驗證異常",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS31",
+      "original_requirement": "文化探索：內容載入、圖片、資料關聯",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "文化探索：內容載入、圖片、資料關聯",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS32",
+      "original_requirement": "部落地圖：圖磚、座標、地理查詢效能",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "部落地圖：圖磚、座標、地理查詢效能",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS33",
+      "original_requirement": "影音典藏：播放成功率、緩衝、媒體失效",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "影音典藏：播放成功率、緩衝、媒體失效",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS34",
+      "original_requirement": "族語學習：語料 API、音檔、TTS、播放延遲",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "族語學習：語料 API、音檔、TTS、播放延遲",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS35",
+      "original_requirement": "活動與最新消息：排程發布、內容更新、失效連結",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "活動與最新消息：排程發布、內容更新、失效連結",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS36",
+      "original_requirement": "全站搜尋：搜尋延遲、索引同步、無結果比例",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "全站搜尋：搜尋延遲、索引同步、無結果比例",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS37",
+      "original_requirement": "社群系統：貼文、留言、媒體上傳、限時動態",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "社群系統：貼文、留言、媒體上傳、限時動態",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS38",
+      "original_requirement": "私人訊息：訊息投遞、同步、重複或遺失",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "私人訊息：訊息投遞、同步、重複或遺失",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS39",
+      "original_requirement": "通知中心：推播成功率、延遲、積壓",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "通知中心：推播成功率、延遲、積壓",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS40",
+      "original_requirement": "原生 App：崩潰、ANR、啟動速度、版本分布",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "原生 App：崩潰、ANR、啟動速度、版本分布",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS41",
+      "original_requirement": "PostgreSQL：慢查詢、鎖定、連線池、交易異常",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "PostgreSQL：慢查詢、鎖定、連線池、交易異常",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS42",
+      "original_requirement": "快取系統：命中率、記憶體、淘汰率",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "快取系統：命中率、記憶體、淘汰率",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS43",
+      "original_requirement": "非同步任務：任務積壓、失敗、重試及執行時間",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "非同步任務：任務積壓、失敗、重試及執行時間",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS44",
+      "original_requirement": "S3 物件儲存：容量、讀寫延遲、可用性、物件完整性",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "S3 物件儲存：容量、讀寫延遲、可用性、物件完整性",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "服務清冊、真實遙測及業務層正常/異常探測證據"
+      ],
+      "required_evidence": "服務清冊、真實遙測及業務層正常/異常探測證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS45",
+      "original_requirement": "VPS 統一資源採集：CPU、RAM、Swap、Load Average",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "VPS 統一資源採集：CPU、RAM、Swap、Load Average",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS46",
+      "original_requirement": "磁碟健康監測：容量、Inode、IOPS、I/O Wait",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "磁碟健康監測：容量、Inode、IOPS、I/O Wait",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS47",
+      "original_requirement": "網路品質監測：延遲、丟包、流量、連線數",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "網路品質監測：延遲、丟包、流量、連線數",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS48",
+      "original_requirement": "Docker 監控：CPU、RAM、重啟、OOM、健康狀態",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "Docker 監控：CPU、RAM、重啟、OOM、健康狀態",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS49",
+      "original_requirement": "程序生命週期監控：殭屍程序、異常退出、資源洩漏",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "程序生命週期監控：殭屍程序、異常退出、資源洩漏",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS50",
+      "original_requirement": "DNS 與 CDN 監控：DNS 解析、回源錯誤、快取命中率",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "DNS 與 CDN 監控：DNS 解析、回源錯誤、快取命中率",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS51",
+      "original_requirement": "TLS 憑證監控：到期時間、更新失敗、憑證鏈",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "TLS 憑證監控：到期時間、更新失敗、憑證鏈",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS52",
+      "original_requirement": "主機時間同步：NTP、時間偏移、跨服務時間一致性",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "主機時間同步：NTP、時間偏移、跨服務時間一致性",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS53",
+      "original_requirement": "容量趨勢分析：磁碟成長速度、資源耗盡預測",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "容量趨勢分析：磁碟成長速度、資源耗盡預測",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS54",
+      "original_requirement": "監控系統自我監控：採集器失效、資料中斷、告警投遞失敗",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G05"
+      ],
+      "acceptance_criteria": [
+        "監控系統自我監控：採集器失效、資料中斷、告警投遞失敗",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "資源採集與閾值觸發、主機及採集器失效測試"
+      ],
+      "required_evidence": "資源採集與閾值觸發、主機及採集器失效測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS55",
+      "original_requirement": "SMTP 供應商可用性、寄送量及失敗率",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "SMTP 供應商可用性、寄送量及失敗率",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS56",
+      "original_requirement": "AI Gateway 可用性、模型健康及 Token 用量",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "AI Gateway 可用性、模型健康及 Token 用量",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS57",
+      "original_requirement": "外部 API 配額、速率限制與延遲",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "外部 API 配額、速率限制與延遲",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS58",
+      "original_requirement": "Modal、TTS、族語外部服務成本監控",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "Modal、TTS、族語外部服務成本監控",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS59",
+      "original_requirement": "YouTube 等外部影音有效性監控",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "YouTube 等外部影音有效性監控",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS60",
+      "original_requirement": "外部服務憑證及金鑰到期監控",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "外部服務憑證及金鑰到期監控",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS61",
+      "original_requirement": "供應商故障切換及復原紀錄",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "供應商故障切換及復原紀錄",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS62",
+      "original_requirement": "外部服務費用預警與月度統計",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G06"
+      ],
+      "acceptance_criteria": [
+        "外部服務費用預警與月度統計",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "脫敏供應商健康、額度、限流、費用及切換測試"
+      ],
+      "required_evidence": "脫敏供應商健康、額度、限流、費用及切換測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS63",
+      "original_requirement": "全站統一告警規則引擎",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "全站統一告警規則引擎",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS64",
+      "original_requirement": "P0–P3 異常事件分級",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "P0–P3 異常事件分級",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS65",
+      "original_requirement": "相同事件自動去重",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "相同事件自動去重",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS66",
+      "original_requirement": "上游故障與下游告警關聯",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "上游故障與下游告警關聯",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS67",
+      "original_requirement": "告警風暴抑制",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "告警風暴抑制",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS68",
+      "original_requirement": "維護期間靜默與例外管理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "維護期間靜默與例外管理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS69",
+      "original_requirement": "告警通知路由及失敗重試",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "告警通知路由及失敗重試",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS70",
+      "original_requirement": "事故建立及負責人管理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "事故建立及負責人管理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS71",
+      "original_requirement": "事故時間軸與處置紀錄",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "事故時間軸與處置紀錄",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS72",
+      "original_requirement": "事故根因分析 RCA",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "事故根因分析 RCA",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS73",
+      "original_requirement": "MTTA、MTTR 及事故統計",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "MTTA、MTTR 及事故統計",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS74",
+      "original_requirement": "事故復原複驗及後續改善追蹤",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "事故復原複驗及後續改善追蹤",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "實際告警事件、分級去重、路由投遞及復原證據"
+      ],
+      "required_evidence": "實際告警事件、分級去重、路由投遞及復原證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS75",
+      "original_requirement": "統一 Runbook 維運程序庫",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "統一 Runbook 維運程序庫",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS76",
+      "original_requirement": "自動化健康檢查",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "自動化健康檢查",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS77",
+      "original_requirement": "異常服務有限次數復原",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "異常服務有限次數復原",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS78",
+      "original_requirement": "無用容器與過期映像清理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "無用容器與過期映像清理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS79",
+      "original_requirement": "過期建置快取治理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "過期建置快取治理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS80",
+      "original_requirement": "日誌輪替與保存週期管理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "日誌輪替與保存週期管理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS81",
+      "original_requirement": "暫存檔與失效資源清理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "暫存檔與失效資源清理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS82",
+      "original_requirement": "磁碟空間安全釋出",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "磁碟空間安全釋出",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS83",
+      "original_requirement": "資料庫維護排程",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "資料庫維護排程",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS84",
+      "original_requirement": "軟體更新及安全修補管理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "軟體更新及安全修補管理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS85",
+      "original_requirement": "定期維運任務管理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "定期維運任務管理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS86",
+      "original_requirement": "維運操作鎖與相互排斥機制",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "維運操作鎖與相互排斥機制",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS87",
+      "original_requirement": "維運 Dry Run 預演",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "維運 Dry Run 預演",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS88",
+      "original_requirement": "維運結果複驗、審計及回滾",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G08"
+      ],
+      "acceptance_criteria": [
+        "維運結果複驗、審計及回滾",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據"
+      ],
+      "required_evidence": "Runbook、Dry Run、授權/鎖、前後狀態與回滾證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS89",
+      "original_requirement": "全站統一備份狀態中心",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "全站統一備份狀態中心",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS90",
+      "original_requirement": "PostgreSQL 備份與 WAL 保存監控",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "PostgreSQL 備份與 WAL 保存監控",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS91",
+      "original_requirement": "S3 備份及跨主機副本監控",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "S3 備份及跨主機副本監控",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS92",
+      "original_requirement": "程式碼與系統配置備份監控",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "程式碼與系統配置備份監控",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS93",
+      "original_requirement": "備份 Checksum 完整性驗證",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "備份 Checksum 完整性驗證",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS94",
+      "original_requirement": "備份保留週期及容量治理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "備份保留週期及容量治理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS95",
+      "original_requirement": "定期隔離環境還原測試",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "定期隔離環境還原測試",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS96",
+      "original_requirement": "RPO／RTO 指標追蹤",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "RPO／RTO 指標追蹤",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS97",
+      "original_requirement": "災難復原演練與故障域切換驗證",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "災難復原演練與故障域切換驗證",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS98",
+      "original_requirement": "備份失敗、過期及還原失敗告警",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "備份失敗、過期及還原失敗告警",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警"
+      ],
+      "required_evidence": "備份清冊/Checksum、隔離還原、RPO/RTO測量與告警",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS99",
+      "original_requirement": "公開系統狀態頁重構",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "公開系統狀態頁重構",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS100",
+      "original_requirement": "公開服務健康狀態",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "公開服務健康狀態",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS101",
+      "original_requirement": "90 日服務可用性歷史",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "90 日服務可用性歷史",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS102",
+      "original_requirement": "歷史事故公告",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "歷史事故公告",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS103",
+      "original_requirement": "計畫性維護公告",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "計畫性維護公告",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS104",
+      "original_requirement": "事故處置進度公告",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "事故處置進度公告",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS105",
+      "original_requirement": "系統狀態訂閱與通知",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "系統狀態訂閱與通知",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS106",
+      "original_requirement": "獨立故障域狀態頁及備援",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G10"
+      ],
+      "acceptance_criteria": [
+        "獨立故障域狀態頁及備援",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "獨立故障域探測、公開狀態、歷史公告及資訊分級測試"
+      ],
+      "required_evidence": "獨立故障域探測、公開狀態、歷史公告及資訊分級測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS107",
+      "original_requirement": "全站 SLI 服務品質指標",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "全站 SLI 服務品質指標",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS108",
+      "original_requirement": "SLO 服務品質目標管理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "SLO 服務品質目標管理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS109",
+      "original_requirement": "Error Budget 錯誤預算管理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "Error Budget 錯誤預算管理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS110",
+      "original_requirement": "每日營運報告",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "每日營運報告",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS111",
+      "original_requirement": "每週服務品質報告",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "每週服務品質報告",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS112",
+      "original_requirement": "每月成本與資源使用報告",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "每月成本與資源使用報告",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS113",
+      "original_requirement": "版本發布前後效能比較",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "版本發布前後效能比較",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS114",
+      "original_requirement": "長期容量與費用趨勢",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "長期容量與費用趨勢",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS115",
+      "original_requirement": "功能異常率及使用品質分析",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "功能異常率及使用品質分析",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS116",
+      "original_requirement": "營運報告匯出與歷史版本保存",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G11"
+      ],
+      "acceptance_criteria": [
+        "營運報告匯出與歷史版本保存",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "SLI分母/分子、量測邊界、SLO與報表樣本及證據"
+      ],
+      "required_evidence": "SLI分母/分子、量測邊界、SLO與報表樣本及證據",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS117",
+      "original_requirement": "遙測資料批量傳輸",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "遙測資料批量傳輸",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS118",
+      "original_requirement": "分散式追蹤採樣策略",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "分散式追蹤採樣策略",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS119",
+      "original_requirement": "Metrics 標籤基數治理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "Metrics 標籤基數治理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS120",
+      "original_requirement": "日誌索引與查詢效能治理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "日誌索引與查詢效能治理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS121",
+      "original_requirement": "監控資料分層保存",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "監控資料分層保存",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS122",
+      "original_requirement": "歷史指標降採樣與聚合",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "歷史指標降採樣與聚合",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS123",
+      "original_requirement": "營運 Dashboard 查詢快取",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "營運 Dashboard 查詢快取",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS124",
+      "original_requirement": "日誌虛擬列表與分頁",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "日誌虛擬列表與分頁",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS125",
+      "original_requirement": "圖表元件延遲載入",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "圖表元件延遲載入",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS126",
+      "original_requirement": "即時更新節流及 SSE 整合",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "即時更新節流及 SSE 整合",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS127",
+      "original_requirement": "採集器資源限制與背壓機制",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "採集器資源限制與背壓機制",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS128",
+      "original_requirement": "監控系統壓力測試與成本控制",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "監控系統壓力測試與成本控制",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證"
+      ],
+      "required_evidence": "採集/保留配置、壓測資源數據、斷流背壓與非阻塞驗證",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS129",
+      "original_requirement": "統一 SSO 身分驗證",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "統一 SSO 身分驗證",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS130",
+      "original_requirement": "營運管理 RBAC 權限矩陣",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "營運管理 RBAC 權限矩陣",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS131",
+      "original_requirement": "高風險操作二次驗證",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "高風險操作二次驗證",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS132",
+      "original_requirement": "遙測敏感資料遮蔽",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "遙測敏感資料遮蔽",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS133",
+      "original_requirement": "監控傳輸加密及端點保護",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "監控傳輸加密及端點保護",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS134",
+      "original_requirement": "維運操作完整審計",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "維運操作完整審計",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS135",
+      "original_requirement": "日誌查詢及匯出權限",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "日誌查詢及匯出權限",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS136",
+      "original_requirement": "遙測保存、刪除及存取治理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "遙測保存、刪除及存取治理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試"
+      ],
+      "required_evidence": "RBAC矩陣、遮蔽/加密/授權/稽核及安全測試",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS137",
+      "original_requirement": "多套健康檢查：統一健康檢查規範",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "多套健康檢查：統一健康檢查規範",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS138",
+      "original_requirement": "多套主機監控採集器：統一採集架構",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "多套主機監控採集器：統一採集架構",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS139",
+      "original_requirement": "重複容器監控工具：統一容器監控來源",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "重複容器監控工具：統一容器監控來源",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS140",
+      "original_requirement": "分散式文字日誌管理：集中日誌中心",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "分散式文字日誌管理：集中日誌中心",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS141",
+      "original_requirement": "重複營運 Dashboard：CMS 統一營運入口",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "重複營運 Dashboard：CMS 統一營運入口",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS142",
+      "original_requirement": "多套告警規則：統一告警引擎",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "多套告警規則：統一告警引擎",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS143",
+      "original_requirement": "重複通知管道實作：共用通知服務",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "重複通知管道實作：共用通知服務",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS144",
+      "original_requirement": "重複維護腳本：Runbook 程序庫",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "重複維護腳本：Runbook 程序庫",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS145",
+      "original_requirement": "分散式備份檢查介面：統一備份狀態中心",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "分散式備份檢查介面：統一備份狀態中心",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS146",
+      "original_requirement": "重複排程管理功能：統一排程註冊與治理",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "重複排程管理功能：統一排程註冊與治理",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS147",
+      "original_requirement": "重複圖表、狀態及時間篩選元件：全站共用元件",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "重複圖表、狀態及時間篩選元件：全站共用元件",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS148",
+      "original_requirement": "舊監控程式、失效 API 與過期配置：清理及退役紀錄",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "舊監控程式、失效 API 與過期配置：清理及退役紀錄",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "依賴清冊、替代與遷移、引用核對、回滾及正式複驗"
+      ],
+      "required_evidence": "依賴清冊、替代與遷移、引用核對、回滾及正式複驗",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS149",
+      "original_requirement": "全站服務監控覆蓋率驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G04"
+      ],
+      "acceptance_criteria": [
+        "全站服務監控覆蓋率驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS150",
+      "original_requirement": "Metrics、Logs、Traces 關聯驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G02",
+        "G04",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "Metrics、Logs、Traces 關聯驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS151",
+      "original_requirement": "告警觸發、去重、通知及復原驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "告警觸發、去重、通知及復原驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS152",
+      "original_requirement": "故障注入與服務降級測試",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G04",
+        "G07"
+      ],
+      "acceptance_criteria": [
+        "故障注入與服務降級測試",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS153",
+      "original_requirement": "自動維運安全與回滾驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G08",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "自動維運安全與回滾驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS154",
+      "original_requirement": "備份及實際還原驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G09"
+      ],
+      "acceptance_criteria": [
+        "備份及實際還原驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS155",
+      "original_requirement": "監控效能與資源占用驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G12"
+      ],
+      "acceptance_criteria": [
+        "監控效能與資源占用驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS156",
+      "original_requirement": "CMS 視覺、響應式、深淺色及無障礙驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G03"
+      ],
+      "acceptance_criteria": [
+        "CMS 視覺、響應式、深淺色及無障礙驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS157",
+      "original_requirement": "權限矩陣與敏感資料外洩檢查",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G13"
+      ],
+      "acceptance_criteria": [
+        "權限矩陣與敏感資料外洩檢查",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS158",
+      "original_requirement": "舊監控工具及重複元件清理驗收",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "舊監控工具及重複元件清理驗收",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS159",
+      "original_requirement": "正式環境部署與服務切換",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G02",
+        "G08",
+        "G09",
+        "G13",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "正式環境部署與服務切換",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    },
+    {
+      "task_id": "OBS160",
+      "original_requirement": "正式環境全量複驗及工程結案",
+      "gate_ids": [
+        "G01",
+        "G16",
+        "G15",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12",
+        "G13",
+        "G14"
+      ],
+      "acceptance_criteria": [
+        "正式環境全量複驗及工程結案",
+        "按 PLAN 原規格及全部適用散列閘門驗證正常、異常、去敏、權限、效能、恢復及相關依賴，留存測試證據；不適用須據實說明。",
+        "實作及正式環境複驗分列；沒有證據不得記 PASS。",
+        "對應原驗收項的全量實測、版本、部署或回滾紀錄"
+      ],
+      "required_evidence": "對應原驗收項的全量實測、版本、部署或回滾紀錄",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": []
+    }
+  ],
+  "note": "原10條結案條件不改；OBS149–OBS160仍是原始12個驗收/發布工號，不與10條重複計數。G01–G16與SLO索引為匯出補充映射，不是新增工程。所有數值為初始設計目標非實測。"
+}
