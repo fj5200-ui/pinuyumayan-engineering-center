@@ -1,0 +1,66 @@
+{
+  "project_id": "PAI-V1.0",
+  "verified_on": "2026-12-02",
+  "models": {
+    "MT": {
+      "primary_candidate": "ILRDF/nllb-600m-formosan-all-finetune-v3",
+      "primary_status": "UNVERIFIED_REPOSITORY_ACCESS",
+      "fallback_candidate": "ILRDF/nllb-600m-formosan-all-finetune-v2",
+      "fallback_status": "PUBLIC_MODEL_CARD_FOUND",
+      "fallback_url": "https://huggingface.co/ILRDF/nllb-600m-formosan-all-finetune-v2",
+      "note": "原提案V3保留候選，本次未能重新取得其模型頁；V2存在且標示CC BY-NC 4.0，但四方言token、雙向支援、版本及實際品質須下載後核對；不得宣稱V3已核實或V2已通過。"
+    },
+    "TTS": {
+      "candidate": "ILRDF/chatterbox-formosan-all-finetune",
+      "url": "https://huggingface.co/ILRDF/chatterbox-formosan-all-finetune",
+      "status": "MODEL_CARD_DIALECT_TAGS_VERIFIED_INFERENCE_NOT_TESTED",
+      "license": "CC BY-NC 4.0",
+      "note": "原始文件確認四方言、G2P、IPA、方言tag、參考錄音及24kHz輸出；使用原作者FormosanTTS實作，固定revision、相依與校驗；授權錄音才可複製聲音。"
+    },
+    "STT": {
+      "candidate": "ILRDF/whisper-large-v2-formosan-lang-tokens-ct2",
+      "url": "https://huggingface.co/ILRDF/whisper-large-v2-formosan-lang-tokens-ct2",
+      "source_model": "ILRDF/whisper-large-v2-formosan-lang-tokens",
+      "source_url": "https://huggingface.co/ILRDF/whisper-large-v2-formosan-lang-tokens",
+      "status": "MODEL_CARD_DIALECT_TOKENS_VERIFIED_INFERENCE_NOT_TESTED",
+      "license": "CC BY-NC 4.0",
+      "note": "CT2 float16轉換；原模型新增四方言token。驗證CT2/faster-whisper自訂token實際相容性，必要時使用原Transformers模型明確decoder prefix；不可假定標準Whisper language參數支援。模型存取、權限及授權實測前均未驗。"
+    }
+  },
+  "dialects": [
+    {
+      "name": "南王",
+      "code": "pyu-x-pym",
+      "mt_candidate": "pyu_Nanw",
+      "tts_tag": "[fm_puyuma_nanwang]",
+      "stt_token": "<|pyu-x-pym|>",
+      "stt_token_id": 51889
+    },
+    {
+      "name": "知本",
+      "code": "pyu-x-ktrp",
+      "mt_candidate": "pyu_Zhib",
+      "tts_tag": "[fm_puyuma_zhiben]",
+      "stt_token": "<|pyu-x-ktrp|>",
+      "stt_token_id": 51887
+    },
+    {
+      "name": "建和",
+      "code": "pyu-x-ksvk",
+      "mt_candidate": "pyu_Jian",
+      "tts_tag": "[fm_puyuma_jianhe]",
+      "stt_token": "<|pyu-x-ksvk|>",
+      "stt_token_id": 51886
+    },
+    {
+      "name": "西群",
+      "code": "pyu-x-mkzy",
+      "mt_candidate": "pyu_Xiqu",
+      "tts_tag": "[fm_puyuma_xiqun]",
+      "stt_token": "<|pyu-x-mkzy|>",
+      "stt_token_id": 51888
+    }
+  ],
+  "all_inference_status": "NOT_VERIFIED",
+  "license_gate": "Verify exact model terms and noncommercial use, attribution, access and voice consent before deployment. No secrets or private data."
+}

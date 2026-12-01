@@ -22,3 +22,7 @@ B01 FINT01–10：先 FINT01 讀取全部 27 大工程最新完整規格及核�
 
 ## 使用者指示
 見 USER-INSTRUCTIONS.md 原文。全部原規格與技術條件見 PLAN.md、ACCEPTANCE.md 及所有已登錄原責任工程。不得只讀索引、擅自縮減或重複施工。
+
+
+## 第29工程增補
+依最新registry納入 [PAI V1.0增補驗收](extensions/PAI-V1.0.md)。原120工號、30原驗收與原27上游快照保留；新一輪全量結案須額外涵蓋PAI全部96工項與32驗收，實際狀態PENDING。

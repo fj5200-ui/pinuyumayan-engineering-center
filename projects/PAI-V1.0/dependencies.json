@@ -1,0 +1,897 @@
+{
+  "project_id": "PAI-V1.0",
+  "status": "PROPOSED_TASK_LEVEL_DAG",
+  "note": "同工程depends_on為初始先後；跨工程是契約/協作，不是全部工程結案前置。正式發版與後驗分列；不得創造循環。",
+  "tasks": [
+    {
+      "id": "PAI01",
+      "depends_on": []
+    },
+    {
+      "id": "PAI02",
+      "depends_on": [
+        "PAI01"
+      ]
+    },
+    {
+      "id": "PAI03",
+      "depends_on": [
+        "PAI01"
+      ]
+    },
+    {
+      "id": "PAI04",
+      "depends_on": [
+        "PAI01"
+      ]
+    },
+    {
+      "id": "PAI05",
+      "depends_on": [
+        "PAI01"
+      ]
+    },
+    {
+      "id": "PAI06",
+      "depends_on": [
+        "PAI04"
+      ]
+    },
+    {
+      "id": "PAI07",
+      "depends_on": [
+        "PAI03",
+        "PAI05"
+      ]
+    },
+    {
+      "id": "PAI08",
+      "depends_on": [
+        "PAI03",
+        "PAI07"
+      ]
+    },
+    {
+      "id": "PAI09",
+      "depends_on": [
+        "PAI04",
+        "PAI05",
+        "PAI06",
+        "PAI07"
+      ]
+    },
+    {
+      "id": "PAI10",
+      "depends_on": [
+        "PAI01"
+      ]
+    },
+    {
+      "id": "PAI11",
+      "depends_on": [
+        "PAI09",
+        "PAI10"
+      ]
+    },
+    {
+      "id": "PAI12",
+      "depends_on": [
+        "PAI01",
+        "PAI02",
+        "PAI03",
+        "PAI04",
+        "PAI05",
+        "PAI06",
+        "PAI07",
+        "PAI08",
+        "PAI09",
+        "PAI10",
+        "PAI11"
+      ]
+    },
+    {
+      "id": "PAI13",
+      "depends_on": [
+        "PAI02",
+        "PAI04",
+        "PAI11",
+        "PAI12"
+      ]
+    },
+    {
+      "id": "PAI14",
+      "depends_on": [
+        "PAI03",
+        "PAI12",
+        "PAI13"
+      ]
+    },
+    {
+      "id": "PAI15",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14"
+      ]
+    },
+    {
+      "id": "PAI16",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI17",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI18",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI19",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI20",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI21",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI22",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI23",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI24",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI25",
+      "depends_on": [
+        "PAI13",
+        "PAI14",
+        "PAI03",
+        "PAI11",
+        "PAI12"
+      ]
+    },
+    {
+      "id": "PAI26",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI27",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI28",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI29",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI30",
+      "depends_on": [
+        "PAI07",
+        "PAI08",
+        "PAI25"
+      ]
+    },
+    {
+      "id": "PAI31",
+      "depends_on": [
+        "PAI19",
+        "PAI30"
+      ]
+    },
+    {
+      "id": "PAI32",
+      "depends_on": [
+        "PAI16",
+        "PAI25"
+      ]
+    },
+    {
+      "id": "PAI33",
+      "depends_on": [
+        "PAI10",
+        "PAI25",
+        "PAI26"
+      ]
+    },
+    {
+      "id": "PAI34",
+      "depends_on": [
+        "PAI09",
+        "PAI11",
+        "PAI26",
+        "PAI27",
+        "PAI28",
+        "PAI29"
+      ]
+    },
+    {
+      "id": "PAI35",
+      "depends_on": [
+        "PAI19",
+        "PAI31",
+        "PAI34"
+      ]
+    },
+    {
+      "id": "PAI36",
+      "depends_on": [
+        "PAI26",
+        "PAI27",
+        "PAI28",
+        "PAI29",
+        "PAI30",
+        "PAI31",
+        "PAI32",
+        "PAI33",
+        "PAI34",
+        "PAI35"
+      ]
+    },
+    {
+      "id": "PAI37",
+      "depends_on": [
+        "PAI13",
+        "PAI14",
+        "PAI08",
+        "PAI06",
+        "PAI11"
+      ]
+    },
+    {
+      "id": "PAI38",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI39",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI40",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI41",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ]
+    },
+    {
+      "id": "PAI42",
+      "depends_on": [
+        "PAI08",
+        "PAI37"
+      ]
+    },
+    {
+      "id": "PAI43",
+      "depends_on": [
+        "PAI06",
+        "PAI18",
+        "PAI37"
+      ]
+    },
+    {
+      "id": "PAI44",
+      "depends_on": [
+        "PAI05",
+        "PAI18",
+        "PAI38",
+        "PAI39",
+        "PAI40",
+        "PAI41",
+        "PAI42",
+        "PAI43"
+      ]
+    },
+    {
+      "id": "PAI45",
+      "depends_on": [
+        "PAI18",
+        "PAI38",
+        "PAI39",
+        "PAI40",
+        "PAI41"
+      ]
+    },
+    {
+      "id": "PAI46",
+      "depends_on": [
+        "PAI16",
+        "PAI37",
+        "PAI43"
+      ]
+    },
+    {
+      "id": "PAI47",
+      "depends_on": [
+        "PAI09",
+        "PAI11",
+        "PAI38",
+        "PAI39",
+        "PAI40",
+        "PAI41",
+        "PAI45"
+      ]
+    },
+    {
+      "id": "PAI48",
+      "depends_on": [
+        "PAI44",
+        "PAI45",
+        "PAI46",
+        "PAI47"
+      ]
+    },
+    {
+      "id": "PAI49",
+      "depends_on": [
+        "PAI13",
+        "PAI14",
+        "PAI03",
+        "PAI11"
+      ]
+    },
+    {
+      "id": "PAI50",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ]
+    },
+    {
+      "id": "PAI51",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ]
+    },
+    {
+      "id": "PAI52",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ]
+    },
+    {
+      "id": "PAI53",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ]
+    },
+    {
+      "id": "PAI54",
+      "depends_on": [
+        "PAI49",
+        "PAI21"
+      ]
+    },
+    {
+      "id": "PAI55",
+      "depends_on": [
+        "PAI54"
+      ]
+    },
+    {
+      "id": "PAI56",
+      "depends_on": [
+        "PAI50",
+        "PAI51",
+        "PAI52",
+        "PAI53",
+        "PAI54"
+      ]
+    },
+    {
+      "id": "PAI57",
+      "depends_on": [
+        "PAI10",
+        "PAI49",
+        "PAI50"
+      ]
+    },
+    {
+      "id": "PAI58",
+      "depends_on": [
+        "PAI09",
+        "PAI11",
+        "PAI50",
+        "PAI51",
+        "PAI52",
+        "PAI53",
+        "PAI56"
+      ]
+    },
+    {
+      "id": "PAI59",
+      "depends_on": [
+        "PAI06",
+        "PAI18",
+        "PAI20",
+        "PAI54"
+      ]
+    },
+    {
+      "id": "PAI60",
+      "depends_on": [
+        "PAI50",
+        "PAI51",
+        "PAI52",
+        "PAI53",
+        "PAI58",
+        "PAI59"
+      ]
+    },
+    {
+      "id": "PAI61",
+      "depends_on": [
+        "PAI10",
+        "PAI12",
+        "PAI15"
+      ]
+    },
+    {
+      "id": "PAI62",
+      "depends_on": [
+        "PAI10",
+        "PAI12",
+        "PAI33",
+        "PAI57"
+      ]
+    },
+    {
+      "id": "PAI63",
+      "depends_on": [
+        "PAI04",
+        "PAI05",
+        "PAI18"
+      ]
+    },
+    {
+      "id": "PAI64",
+      "depends_on": [
+        "PAI05",
+        "PAI10",
+        "PAI18"
+      ]
+    },
+    {
+      "id": "PAI65",
+      "depends_on": [
+        "PAI02",
+        "PAI10",
+        "PAI13",
+        "PAI23",
+        "PAI24"
+      ]
+    },
+    {
+      "id": "PAI66",
+      "depends_on": [
+        "PAI65"
+      ]
+    },
+    {
+      "id": "PAI67",
+      "depends_on": [
+        "PAI24",
+        "PAI65"
+      ]
+    },
+    {
+      "id": "PAI68",
+      "depends_on": [
+        "PAI67"
+      ]
+    },
+    {
+      "id": "PAI69",
+      "depends_on": [
+        "PAI23",
+        "PAI61",
+        "PAI62",
+        "PAI65",
+        "PAI68"
+      ]
+    },
+    {
+      "id": "PAI70",
+      "depends_on": [
+        "PAI16",
+        "PAI23",
+        "PAI69"
+      ]
+    },
+    {
+      "id": "PAI71",
+      "depends_on": [
+        "PAI33",
+        "PAI46",
+        "PAI57",
+        "PAI66",
+        "PAI67",
+        "PAI69",
+        "PAI70"
+      ]
+    },
+    {
+      "id": "PAI72",
+      "depends_on": [
+        "PAI63",
+        "PAI64",
+        "PAI65",
+        "PAI68",
+        "PAI70",
+        "PAI71"
+      ]
+    },
+    {
+      "id": "PAI73",
+      "depends_on": [
+        "PAI12",
+        "PAI15",
+        "PAI20"
+      ]
+    },
+    {
+      "id": "PAI74",
+      "depends_on": [
+        "PAI13",
+        "PAI20",
+        "PAI73"
+      ]
+    },
+    {
+      "id": "PAI75",
+      "depends_on": [
+        "PAI19",
+        "PAI35",
+        "PAI73"
+      ]
+    },
+    {
+      "id": "PAI76",
+      "depends_on": [
+        "PAI44",
+        "PAI46",
+        "PAI73"
+      ]
+    },
+    {
+      "id": "PAI77",
+      "depends_on": [
+        "PAI55",
+        "PAI58",
+        "PAI59",
+        "PAI73"
+      ]
+    },
+    {
+      "id": "PAI78",
+      "depends_on": [
+        "PAI16",
+        "PAI24",
+        "PAI73"
+      ]
+    },
+    {
+      "id": "PAI79",
+      "depends_on": [
+        "PAI67",
+        "PAI68",
+        "PAI73"
+      ]
+    },
+    {
+      "id": "PAI80",
+      "depends_on": [
+        "PAI34",
+        "PAI47",
+        "PAI58",
+        "PAI73"
+      ]
+    },
+    {
+      "id": "PAI81",
+      "depends_on": [
+        "PAI36",
+        "PAI48",
+        "PAI60",
+        "PAI75",
+        "PAI76",
+        "PAI77"
+      ]
+    },
+    {
+      "id": "PAI82",
+      "depends_on": [
+        "PAI36",
+        "PAI48",
+        "PAI60",
+        "PAI81"
+      ]
+    },
+    {
+      "id": "PAI83",
+      "depends_on": [
+        "PAI60",
+        "PAI81",
+        "PAI82"
+      ]
+    },
+    {
+      "id": "PAI84",
+      "depends_on": [
+        "PAI73",
+        "PAI81",
+        "PAI82",
+        "PAI83"
+      ]
+    },
+    {
+      "id": "PAI85",
+      "depends_on": [
+        "PAI36",
+        "PAI48",
+        "PAI60",
+        "PAI71",
+        "PAI82",
+        "PAI83",
+        "PAI84"
+      ]
+    },
+    {
+      "id": "PAI86",
+      "depends_on": [
+        "PAI34",
+        "PAI47",
+        "PAI58",
+        "PAI85"
+      ]
+    },
+    {
+      "id": "PAI87",
+      "depends_on": [
+        "PAI20",
+        "PAI21",
+        "PAI22",
+        "PAI23",
+        "PAI59",
+        "PAI85"
+      ]
+    },
+    {
+      "id": "PAI88",
+      "depends_on": [
+        "PAI68",
+        "PAI70",
+        "PAI79",
+        "PAI85"
+      ]
+    },
+    {
+      "id": "PAI89",
+      "depends_on": [
+        "PAI64",
+        "PAI72",
+        "PAI85"
+      ]
+    },
+    {
+      "id": "PAI90",
+      "depends_on": [
+        "PAI85",
+        "PAI86",
+        "PAI87",
+        "PAI88",
+        "PAI89"
+      ]
+    },
+    {
+      "id": "PAI91",
+      "depends_on": [
+        "PAI90"
+      ]
+    },
+    {
+      "id": "PAI92",
+      "depends_on": [
+        "PAI91"
+      ]
+    },
+    {
+      "id": "PAI93",
+      "depends_on": [
+        "PAI91",
+        "PAI92"
+      ]
+    },
+    {
+      "id": "PAI94",
+      "depends_on": [
+        "PAI92",
+        "PAI93"
+      ]
+    },
+    {
+      "id": "PAI95",
+      "depends_on": [
+        "PAI94"
+      ]
+    },
+    {
+      "id": "PAI96",
+      "depends_on": [
+        "PAI92",
+        "PAI93",
+        "PAI95"
+      ]
+    }
+  ],
+  "cross_project_contracts": [
+    {
+      "project": "ESI-V1",
+      "contract": "共用AI Gateway、provider及費用",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "LL-V8.0",
+      "contract": "四方言、語料、共用播放器、私人錄音",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "INF-V2",
+      "contract": "四VPS容量、備份與鎖",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "NSR-V1.0",
+      "contract": "共用架構、worker及隔離",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "DBM-V1.0",
+      "contract": "語料、版本、備份及資料契約",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "BAPI-V1.0",
+      "contract": "API、隊列、快取",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "IAM-VNext",
+      "contract": "SSO/RBAC",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "ADM-V9",
+      "contract": "CMS共用管理",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "DSU-V1.0",
+      "contract": "設計元件",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "SCF-V1.0",
+      "contract": "框架/播放器",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "SDG-V1.1",
+      "contract": "一般資安及資料治理，不恢復取消項",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "AQM-V1.0",
+      "contract": "品質與測試",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "CICD-V1.0",
+      "contract": "統一發布與回滾",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "OBS-V1.0",
+      "contract": "觀測、成本及效能",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "APP-V1.0",
+      "contract": "Android實測與iOS契約",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    },
+    {
+      "project": "FINT-V1.0",
+      "contract": "跨模組正式複驗、結案",
+      "edge_type": "COORDINATION_OR_VERIFIED_CONTRACT_READINESS"
+    }
+  ]
+}

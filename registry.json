@@ -2090,6 +2090,45 @@
         "實作、測試、正式部署、正式複驗結果分開；證據保存原工號、程式版本、測試環境、結果、缺陷、正式版本及證據引用。不得以提交、HTTP 200、容器已啟動、可開頁面、測試環境或人工勾選冒充正式完成。公共 GitHub 不存 API Key、密碼、私人訊息、個資備份或未去敏日誌。",
         "本次僅匯出登錄；不新增施工、排程、正式發布、重置、DNS 切換或退役授權。未實查主機、正式功能、歷史證據或備份還原，不得捏造進度。"
       ]
+    },
+    {
+      "id": "PAI-V1.0",
+      "name": "卑南族 AI 語言智慧引擎全面建構",
+      "version": "1.0",
+      "priority": 29,
+      "priority_status": "REGISTERED",
+      "execution_priority": "P0_FOUNDATION_AND_DIALECT_QUALITY_GATES",
+      "registered_on": "2026-12-02",
+      "status": "PENDING",
+      "task_range": "PAI01–PAI96",
+      "tasks_total": 96,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 32,
+      "acceptance_verified": 0,
+      "plan": "projects/PAI-V1.0/PLAN.md",
+      "tasks": "projects/PAI-V1.0/tasks.json",
+      "acceptance": "projects/PAI-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/PAI-V1.0/STATUS.md",
+      "dependencies_file": "projects/PAI-V1.0/dependencies.json",
+      "references": [
+        "projects/PAI-V1.0/models.json"
+      ],
+      "next_phase": "B01 PAI01–12：先既有AI資產、模型與授權、四方言、語料、容量及品質基線；與原工程協同。",
+      "requirements": [
+        "四方言MT雙向、TTS、STT完整正式能力，不恢復取消字幕、不新增前台AI聊天",
+        "沿用四台VPS及既有AI Gateway，Modal按需且付費必須有明確授權",
+        "模型支援不等於正式品質驗收；V3候選未能重新取得頁面，V2備選",
+        "全部適用工項及32項正式驗收；原工號及28大工程規格不縮減"
+      ],
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "status": "NOT_VERIFIED",
+          "scope": "建置及實機",
+          "reason": "既定暫緩，保留API、設計與補驗"
+        }
+      ]
     }
   ]
 }

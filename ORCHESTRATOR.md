@@ -316,3 +316,8 @@ B01 FINT01–10：先 FINT01 讀取全部 27 大工程最新完整規格及核�
 ## UEO REBUILD V2 四台 VPS 配置核對
 
 以 MASTER-CONTROL.md 第9節及 control/master.json 的 infrastructure_topology 核定目標角色；Z1正式、W1開發、S3物件、Android／備份為最終四台，L1僅過渡。NSR-V1.0 的 W1 公開應用提案保留原文但不可覆蓋已接受的目標角色；先實查主機及資料庫、快取、Worker 實際部署位置，再按 INF/NSR/DBM/BAPI 工程核定。資源最大化保留故障及尖峰餘裕，逐機實測回報，不擅重置、切流或清理必要資料。原工程與啟動授權閘門不變。
+
+
+## 10. 第29大工程｜PAI V1.0 卑南族 AI 語言智慧引擎
+
+依使用者「納入」，新增 PAI01–PAI96、32項工程驗收，原28工程不縮減。最新登錄合計 29 工程、2684 有效工項、891 工程驗收（另8取消工項及原附加閘門保留）。讀取 projects/PAI-V1.0/PLAN.md、tasks.json、ACCEPTANCE.md、acceptance.json、STATUS.md、models.json、dependencies.json 及 execution-state.json。FINT 必須讀取 projects/FINT-V1.0/extensions/PAI-V1.0.md。先四方言、模型權限/授權、資料及資源基線，再依G01/G03/G04/G06/G07真實契約協同；不等前28工程全部完工。MT雙向、TTS、STT四方言共16能力驗收＋16共用閘門；V3候選未重新取得模型頁、V2已確認模型卡但實際品質未驗；TTS/STT標記已核實不等於可用。Z1輕量共用Gateway、W1隔離CPU推論、S3資產、Android驗收與備份、Modal按需GPU且付費必須核實授權及預算，不增加第五台VPS。幕後AI，不新增聊天機器人；保留已取消字幕及既有資料/權限規範。每輪回報分方言實測、版本、資源、費用、阻塞與估時。全部適用必要正式複驗前不可全站結案。此次僅登錄不啟動施工/部署/重置/付費/排程。

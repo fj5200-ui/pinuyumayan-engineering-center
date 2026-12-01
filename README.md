@@ -296,3 +296,8 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/FINT-V1.0/evidence/`、`projects/FINT-V1.0/defects/`、`projects/FINT-V1.0/releases/`、`projects/FINT-V1.0/rollbacks/`、`projects/FINT-V1.0/reports/`：後續去敏紀錄目錄，目前無真實施工證據。
 
 第28項為最終結案工程；FINT01–10 與基線、契約、品質前置。登錄快照 28 大工程、2,588 有效工項、859 條登錄驗收，另含全部散列附加規格；SDG41–48 取消不復工。FINT 不重複實作，原責任工程修復、FINT 複驗。全量正式環境驗收方可結案；iOS 暫緩建置/實機分列。登錄不等於施工、正式發布、重置、退役、切 DNS 或排程授權。
+
+
+## 10. 第29大工程｜PAI V1.0 卑南族 AI 語言智慧引擎
+
+依使用者「納入」，新增 PAI01–PAI96、32項工程驗收，原28工程不縮減。最新登錄合計 29 工程、2684 有效工項、891 工程驗收（另8取消工項及原附加閘門保留）。讀取 projects/PAI-V1.0/PLAN.md、tasks.json、ACCEPTANCE.md、acceptance.json、STATUS.md、models.json、dependencies.json 及 execution-state.json。FINT 必須讀取 projects/FINT-V1.0/extensions/PAI-V1.0.md。先四方言、模型權限/授權、資料及資源基線，再依G01/G03/G04/G06/G07真實契約協同；不等前28工程全部完工。MT雙向、TTS、STT四方言共16能力驗收＋16共用閘門；V3候選未重新取得模型頁、V2已確認模型卡但實際品質未驗；TTS/STT標記已核實不等於可用。Z1輕量共用Gateway、W1隔離CPU推論、S3資產、Android驗收與備份、Modal按需GPU且付費必須核實授權及預算，不增加第五台VPS。幕後AI，不新增聊天機器人；保留已取消字幕及既有資料/權限規範。每輪回報分方言實測、版本、資源、費用、阻塞與估時。全部適用必要正式複驗前不可全站結案。此次僅登錄不啟動施工/部署/重置/付費/排程。

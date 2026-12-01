@@ -1,0 +1,2513 @@
+{
+  "project_id": "PAI-V1.0",
+  "total": 96,
+  "batch_count": 8,
+  "status": "PENDING",
+  "tasks": [
+    {
+      "id": "PAI01",
+      "task_id": "PAI01",
+      "title": "既有AI資產盤點",
+      "requirements": "盤點既有Modal部署、翻譯/TTS/STT程式、模型、音檔、成本及已完成工程證據，避免重複合成或搬移。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC18"
+      ]
+    },
+    {
+      "id": "PAI02",
+      "task_id": "PAI02",
+      "title": "四方言模型來源核實",
+      "requirements": "核對模型卡、下載權限、實際revision、license、訓練資料限制及執行相依；V3未核實，V2為備選。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI01"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC17"
+      ]
+    },
+    {
+      "id": "PAI03",
+      "task_id": "PAI03",
+      "title": "方言代碼登錄",
+      "requirements": "建立單一四方言代碼對照；逐一驗證MT tokenizer、TTS tag、STT token，不使用猜測代碼。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI01"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC17"
+      ]
+    },
+    {
+      "id": "PAI04",
+      "task_id": "PAI04",
+      "title": "資料來源與授權清冊",
+      "requirements": "逐源記錄語料、錄音、參考音檔及使用目的；非商業限制與再分發條件列發布閘門。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI01"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC17"
+      ]
+    },
+    {
+      "id": "PAI05",
+      "task_id": "PAI05",
+      "title": "既有語料繼承",
+      "requirements": "核對現有新API、完整資料庫、語料及S3音檔的可讀性、校驗與還原；不恢復已淘汰語料。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI01"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC18"
+      ]
+    },
+    {
+      "id": "PAI06",
+      "task_id": "PAI06",
+      "title": "錄音同意與用途限制",
+      "requirements": "確認聲音複製、錄音處理及外部運算同意、撤回及資料保存；未授權不執行。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI04"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC19"
+      ]
+    },
+    {
+      "id": "PAI07",
+      "task_id": "PAI07",
+      "title": "原始語料正規化",
+      "requirements": "保留原文與正規化副本、方言、來源、版本、異體與校訂記錄；不得用AI內容覆蓋原始資料。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI03",
+        "PAI05"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC18"
+      ]
+    },
+    {
+      "id": "PAI08",
+      "task_id": "PAI08",
+      "title": "方言正字法與G2P契約",
+      "requirements": "整理四方言羅馬字、標點、數字、未知字元與音素映射，由合格方言審閱者核對。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI03",
+        "PAI07"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC18"
+      ]
+    },
+    {
+      "id": "PAI09",
+      "task_id": "PAI09",
+      "title": "基準測試集建立",
+      "requirements": "建立獨立留出集、人工標註、多說話者/情境、授權與版本，檢查訓練重疊，不洩漏私密錄音。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI04",
+        "PAI05",
+        "PAI06",
+        "PAI07"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC18"
+      ]
+    },
+    {
+      "id": "PAI10",
+      "task_id": "PAI10",
+      "title": "四台VPS容量基線",
+      "requirements": "實查CPU/RAM/磁碟/IOPS/頻寬及現有工作，評估W1量化推論與GPU需求。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI01"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC25"
+      ]
+    },
+    {
+      "id": "PAI11",
+      "task_id": "PAI11",
+      "title": "品質與成本閘門定義",
+      "requirements": "分方言/方向訂人審及自動評估門檻、實測成本與預算上限；無核准值不冒稱合格。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI09",
+        "PAI10"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC18"
+      ]
+    },
+    {
+      "id": "PAI12",
+      "task_id": "PAI12",
+      "title": "單一責任及介面契約",
+      "requirements": "與ESI、LL、BAPI、INF、IAM、ADM、APP、DBM、SDG、OBS、AQM、CICD、FINT核對既有共用能力及責任。",
+      "batch": "B01",
+      "category": "盤點、語料與授權",
+      "priority": "P0",
+      "depends_on": [
+        "PAI01",
+        "PAI02",
+        "PAI03",
+        "PAI04",
+        "PAI05",
+        "PAI06",
+        "PAI07",
+        "PAI08",
+        "PAI09",
+        "PAI10",
+        "PAI11"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI13",
+      "task_id": "PAI13",
+      "title": "模型登錄與版本固定",
+      "requirements": "記錄來源、revision、hash、runtime、依賴鎖與授權；禁自動切至未知模型。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI02",
+        "PAI04",
+        "PAI11",
+        "PAI12"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC17"
+      ]
+    },
+    {
+      "id": "PAI14",
+      "task_id": "PAI14",
+      "title": "推論Adapter契約",
+      "requirements": "統一MT/TTS/STT內部adapter、明確方言與模型版本、可取消、錯誤碼及結果格式。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI03",
+        "PAI12",
+        "PAI13"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI15",
+      "task_id": "PAI15",
+      "title": "共用AI Gateway串接",
+      "requirements": "沿用ESI既有幕後Gateway、認證與服務登錄；不新增競爭入口；族語專用服務可用內部非LLM協定，不假冒OpenAI相容。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI16",
+      "task_id": "PAI16",
+      "title": "請求與佇列冪等",
+      "requirements": "使用既有任務佇列、任務ID、去重、超時、取消、有限重試與死信；避免重複計費。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC21"
+      ]
+    },
+    {
+      "id": "PAI17",
+      "task_id": "PAI17",
+      "title": "結果快取及隔離",
+      "requirements": "按任務/文字/方言/模型/聲線/權限及版本分鍵，私人內容不得共用公開快取。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC21"
+      ]
+    },
+    {
+      "id": "PAI18",
+      "task_id": "PAI18",
+      "title": "語料與模型S3資產契約",
+      "requirements": "沿用媒體庫、私有物件與簽名權限；授權允許才存模型副本；保留hash與生命週期。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI19",
+      "task_id": "PAI19",
+      "title": "翻譯記憶庫資料契約",
+      "requirements": "保存來源、雙向、方言、人工校訂、版本與批准狀態；人工校訂優先，追蹤來源。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI20",
+      "task_id": "PAI20",
+      "title": "權限與金鑰管理",
+      "requirements": "沿用SSO/RBAC、敏感重驗及既有秘密管理；最小權限，不寫憑證入公開Git。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI21",
+      "task_id": "PAI21",
+      "title": "輸入防護與配額",
+      "requirements": "驗證文字/音訊類型、尺寸、時長、方言、身份與速率，限制資源濫用。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI22",
+      "task_id": "PAI22",
+      "title": "安全運行與供應鏈",
+      "requirements": "隔離模型執行、固定可信runtime、掃描相依及模型檔，限制網路與可執行程式。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI23",
+      "task_id": "PAI23",
+      "title": "服務降級與錯誤契約",
+      "requirements": "無模型、無額度、超時、錯方言或未授權時明確不可用；不用其他方言或虛假結果填補。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC21"
+      ]
+    },
+    {
+      "id": "PAI24",
+      "task_id": "PAI24",
+      "title": "追蹤與成本事件契約",
+      "requirements": "使用OBS既有指標與trace，記錄耗時、冷啟動、GPU時間、成本、結果及錯誤；不記私密內容。",
+      "batch": "B02",
+      "category": "共用API、模型與資料平台",
+      "priority": "P0",
+      "depends_on": [
+        "PAI12",
+        "PAI13",
+        "PAI14",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC30"
+      ]
+    },
+    {
+      "id": "PAI25",
+      "task_id": "PAI25",
+      "title": "MT基礎模型載入",
+      "requirements": "核實候選模型與實際方言token，評估V3/V2，建立繁中與四方言明確雙向解碼；未驗候選不得上線。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI13",
+        "PAI14",
+        "PAI03",
+        "PAI11",
+        "PAI12"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI26",
+      "task_id": "PAI26",
+      "title": "南王雙向MT實作",
+      "requirements": "實際驗證繁中→南王及南王→繁中，保留正字法及原文，禁止以其他方言替代。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC01",
+        "PAI-AC02"
+      ]
+    },
+    {
+      "id": "PAI27",
+      "task_id": "PAI27",
+      "title": "知本雙向MT實作",
+      "requirements": "實際驗證繁中→知本及知本→繁中，保留正字法及原文，禁止以其他方言替代。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC05",
+        "PAI-AC06"
+      ]
+    },
+    {
+      "id": "PAI28",
+      "task_id": "PAI28",
+      "title": "建和雙向MT實作",
+      "requirements": "實際驗證繁中→建和及建和→繁中，保留正字法及原文，禁止以其他方言替代。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC09",
+        "PAI-AC10"
+      ]
+    },
+    {
+      "id": "PAI29",
+      "task_id": "PAI29",
+      "title": "西群雙向MT實作",
+      "requirements": "實際驗證繁中→西群及西群→繁中，保留正字法及原文，禁止以其他方言替代。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI25",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC13",
+        "PAI-AC14"
+      ]
+    },
+    {
+      "id": "PAI30",
+      "task_id": "PAI30",
+      "title": "MT正規化與分句",
+      "requirements": "處理長文、專名、數字、標點、未知詞及原文段落對應，禁止憑空補義。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI07",
+        "PAI08",
+        "PAI25"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI31",
+      "task_id": "PAI31",
+      "title": "翻譯記憶及詞典優先",
+      "requirements": "優先使用適用且核准的方言翻譯記憶與詞條；提供人工審核及撤回。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI19",
+        "PAI30"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI32",
+      "task_id": "PAI32",
+      "title": "MT批量與單筆運行",
+      "requirements": "沿用任務佇列，支援批次、單筆、重試、取消及部分結果；逐條追溯。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI16",
+        "PAI25"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI33",
+      "task_id": "PAI33",
+      "title": "MT CPU量化測試",
+      "requirements": "實測W1可用CPU量化、延遲、RAM及品質差異；不搶占CI；必要時經授權用GPU。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI10",
+        "PAI25",
+        "PAI26"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI34",
+      "task_id": "PAI34",
+      "title": "MT獨立品質評測",
+      "requirements": "分四方言及八方向回報chrF/BLEU等與人工語意、詞彙、方言正確性，不能以自動分數代替人審。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI09",
+        "PAI11",
+        "PAI26",
+        "PAI27",
+        "PAI28",
+        "PAI29"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC01",
+        "PAI-AC02",
+        "PAI-AC05",
+        "PAI-AC06",
+        "PAI-AC09",
+        "PAI-AC10",
+        "PAI-AC13",
+        "PAI-AC14"
+      ]
+    },
+    {
+      "id": "PAI35",
+      "task_id": "PAI35",
+      "title": "MT人工校訂與來源標記",
+      "requirements": "以草稿、審核、核准、發布區別；人工與AI結果可追溯、不自動覆寫已核准內容。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI19",
+        "PAI31",
+        "PAI34"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI36",
+      "task_id": "PAI36",
+      "title": "MT整合回歸",
+      "requirements": "驗證八方向、錯碼、空文本、長文、重複請求、離線、版本回滾與既有語料相容。",
+      "batch": "B03",
+      "category": "MT雙向機器翻譯",
+      "priority": "P0",
+      "depends_on": [
+        "PAI26",
+        "PAI27",
+        "PAI28",
+        "PAI29",
+        "PAI30",
+        "PAI31",
+        "PAI32",
+        "PAI33",
+        "PAI34",
+        "PAI35"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22"
+      ]
+    },
+    {
+      "id": "PAI37",
+      "task_id": "PAI37",
+      "title": "Chatterbox runtime驗證",
+      "requirements": "固定FormosanTTS、G2P、dialect_tags、24kHz輸出，測試GPU依賴及模型可用性。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI13",
+        "PAI14",
+        "PAI08",
+        "PAI06",
+        "PAI11"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23"
+      ]
+    },
+    {
+      "id": "PAI38",
+      "task_id": "PAI38",
+      "title": "南王TTS實作",
+      "requirements": "使用pyu-x-pym、[fm_puyuma_nanwang]及已授權方言參考音，實測字詞、句子、音素與音檔。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC03"
+      ]
+    },
+    {
+      "id": "PAI39",
+      "task_id": "PAI39",
+      "title": "知本TTS實作",
+      "requirements": "使用pyu-x-ktrp、[fm_puyuma_zhiben]及已授權方言參考音，實測字詞、句子、音素與音檔。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC07"
+      ]
+    },
+    {
+      "id": "PAI40",
+      "task_id": "PAI40",
+      "title": "建和TTS實作",
+      "requirements": "使用pyu-x-ksvk、[fm_puyuma_jianhe]及已授權方言參考音，實測字詞、句子、音素與音檔。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC11"
+      ]
+    },
+    {
+      "id": "PAI41",
+      "task_id": "PAI41",
+      "title": "西群TTS實作",
+      "requirements": "使用pyu-x-mkzy、[fm_puyuma_xiqun]及已授權方言參考音，實測字詞、句子、音素與音檔。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI37",
+        "PAI06",
+        "PAI08"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC15"
+      ]
+    },
+    {
+      "id": "PAI42",
+      "task_id": "PAI42",
+      "title": "TTS音素與錯字處理",
+      "requirements": "驗證四方言G2P及IPA輸入；數字/異體/未知字元先處理或明確拒絕，不能靜默錯讀。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI08",
+        "PAI37"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23"
+      ]
+    },
+    {
+      "id": "PAI43",
+      "task_id": "PAI43",
+      "title": "TTS聲線與同意管理",
+      "requirements": "只使用明確授權參考聲音；限制上傳、選用及撤回；禁止任意複製第三人聲音。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI06",
+        "PAI18",
+        "PAI37"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC19"
+      ]
+    },
+    {
+      "id": "PAI44",
+      "task_id": "PAI44",
+      "title": "缺失音檔補齊",
+      "requirements": "從語料ID與方言清點缺檔、異常與重複，優先保留真人錄音；僅經授權合成缺口，保留生成標示。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI05",
+        "PAI18",
+        "PAI38",
+        "PAI39",
+        "PAI40",
+        "PAI41",
+        "PAI42",
+        "PAI43"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23"
+      ]
+    },
+    {
+      "id": "PAI45",
+      "task_id": "PAI45",
+      "title": "TTS音檔品質與儲存",
+      "requirements": "測試完整性、靜音/截斷、音量與編碼；透過共用媒體庫/S3版本化及簽名存取，避免無效重算。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI18",
+        "PAI38",
+        "PAI39",
+        "PAI40",
+        "PAI41"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23"
+      ]
+    },
+    {
+      "id": "PAI46",
+      "task_id": "PAI46",
+      "title": "TTS單筆與批次推論",
+      "requirements": "支援單句/批量合成、佇列、去重、可取消，實測GPU時間及成本。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI16",
+        "PAI37",
+        "PAI43"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23"
+      ]
+    },
+    {
+      "id": "PAI47",
+      "task_id": "PAI47",
+      "title": "四方言人工語音驗收",
+      "requirements": "分方言驗證發音、語意一致、自然度與聲線同意；自動CER或MOS proxy僅參考。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI09",
+        "PAI11",
+        "PAI38",
+        "PAI39",
+        "PAI40",
+        "PAI41",
+        "PAI45"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC03",
+        "PAI-AC07",
+        "PAI-AC11",
+        "PAI-AC15"
+      ]
+    },
+    {
+      "id": "PAI48",
+      "task_id": "PAI48",
+      "title": "共用播放器整合",
+      "requirements": "與LL、SCF協同逐句UI播放器、下一段預載、快取、失敗及真實音檔，不恢復取消字幕。",
+      "batch": "B04",
+      "category": "TTS語音合成",
+      "priority": "P0",
+      "depends_on": [
+        "PAI44",
+        "PAI45",
+        "PAI46",
+        "PAI47"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23"
+      ]
+    },
+    {
+      "id": "PAI49",
+      "task_id": "PAI49",
+      "title": "Whisper CT2 runtime驗證",
+      "requirements": "實測CT2自訂decoder token支援；若不相容改原Transformers明確prefix；禁止套用錯誤標準語言碼。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI13",
+        "PAI14",
+        "PAI03",
+        "PAI11"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC24"
+      ]
+    },
+    {
+      "id": "PAI50",
+      "task_id": "PAI50",
+      "title": "南王STT實作",
+      "requirements": "使用<|pyu-x-pym|>（原模型ID 51889，部署版本須再核實），驗證輸入音訊與正確方言轉錄。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC04"
+      ]
+    },
+    {
+      "id": "PAI51",
+      "task_id": "PAI51",
+      "title": "知本STT實作",
+      "requirements": "使用<|pyu-x-ktrp|>（原模型ID 51887，部署版本須再核實），驗證輸入音訊與正確方言轉錄。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC08"
+      ]
+    },
+    {
+      "id": "PAI52",
+      "task_id": "PAI52",
+      "title": "建和STT實作",
+      "requirements": "使用<|pyu-x-ksvk|>（原模型ID 51886，部署版本須再核實），驗證輸入音訊與正確方言轉錄。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC12"
+      ]
+    },
+    {
+      "id": "PAI53",
+      "task_id": "PAI53",
+      "title": "西群STT實作",
+      "requirements": "使用<|pyu-x-mkzy|>（原模型ID 51888，部署版本須再核實），驗證輸入音訊與正確方言轉錄。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI49",
+        "PAI09"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC16"
+      ]
+    },
+    {
+      "id": "PAI54",
+      "task_id": "PAI54",
+      "title": "錄音處理管線",
+      "requirements": "依實際模型規範解碼、重採樣、VAD/分段、長度及噪聲處理，保留原錄音存取隔離。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI49",
+        "PAI21"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC24"
+      ]
+    },
+    {
+      "id": "PAI55",
+      "task_id": "PAI55",
+      "title": "長音訊與分段時間",
+      "requirements": "明確轉錄、段落與可用時間資訊契約；不捏造時間戳，不重新引入已取消字幕工程。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI54"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC24"
+      ]
+    },
+    {
+      "id": "PAI56",
+      "task_id": "PAI56",
+      "title": "STT錯誤及不確定性",
+      "requirements": "測試噪聲、靜音、錯方言、混語與截斷；不足信心標需人審，不強行辨識。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI50",
+        "PAI51",
+        "PAI52",
+        "PAI53",
+        "PAI54"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC24"
+      ]
+    },
+    {
+      "id": "PAI57",
+      "task_id": "PAI57",
+      "title": "STT CPU/GPU量化測試",
+      "requirements": "比較W1 CT2 CPU INT8與Modal GPU等可行運行型態、延遲、RAM、準確度與成本。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI10",
+        "PAI49",
+        "PAI50"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC24"
+      ]
+    },
+    {
+      "id": "PAI58",
+      "task_id": "PAI58",
+      "title": "四方言STT獨立評測",
+      "requirements": "每方言及情境WER/CER、插入/刪除/替換與人工抽驗；發布門檻經基線核定。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI09",
+        "PAI11",
+        "PAI50",
+        "PAI51",
+        "PAI52",
+        "PAI53",
+        "PAI56"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC04",
+        "PAI-AC08",
+        "PAI-AC12",
+        "PAI-AC16"
+      ]
+    },
+    {
+      "id": "PAI59",
+      "task_id": "PAI59",
+      "title": "錄音保存與刪除",
+      "requirements": "私密錄音、轉錄與暫存只供授權用途；明確保存期限、刪除及外部處理同意。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI06",
+        "PAI18",
+        "PAI20",
+        "PAI54"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC19",
+        "PAI-AC24"
+      ]
+    },
+    {
+      "id": "PAI60",
+      "task_id": "PAI60",
+      "title": "學習錄音比對整合",
+      "requirements": "接入既有私人錄音；STT文字對照僅練習回饋，不冒充語音評分或發音正確率。",
+      "batch": "B05",
+      "category": "STT語音辨識",
+      "priority": "P0",
+      "depends_on": [
+        "PAI50",
+        "PAI51",
+        "PAI52",
+        "PAI53",
+        "PAI58",
+        "PAI59"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC24"
+      ]
+    },
+    {
+      "id": "PAI61",
+      "task_id": "PAI61",
+      "title": "Z1輕量AI入口",
+      "requirements": "正式Z1只承擔共用Gateway、認證、配額及必要任務協調，不以大型模型占用正式流量資源。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI10",
+        "PAI12",
+        "PAI15"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC25"
+      ]
+    },
+    {
+      "id": "PAI62",
+      "task_id": "PAI62",
+      "title": "W1資源隔離",
+      "requirements": "限制CPU/RAM/IO/並行，工程建置與QA優先；低負載才運行經測試的MT/STT。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI10",
+        "PAI12",
+        "PAI33",
+        "PAI57"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC25"
+      ]
+    },
+    {
+      "id": "PAI63",
+      "task_id": "PAI63",
+      "title": "S3版本資產與生命週期",
+      "requirements": "維護語料、已授權音檔、模型/雜湊及備份索引；防止公開私有資料或重複模型副本。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI04",
+        "PAI05",
+        "PAI18"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC25"
+      ]
+    },
+    {
+      "id": "PAI64",
+      "task_id": "PAI64",
+      "title": "Android獨立復原及驗收",
+      "requirements": "保留Android建置及模擬器容量，獨立還原資料，禁止AI背景工作擠占備份。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI05",
+        "PAI10",
+        "PAI18"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC25"
+      ]
+    },
+    {
+      "id": "PAI65",
+      "task_id": "PAI65",
+      "title": "Modal按需部署契約",
+      "requirements": "沿用既有Modal服務與秘密配置，評估L4及其他適配GPU、冷啟動、掛載、固定模型revision。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI02",
+        "PAI10",
+        "PAI13",
+        "PAI23",
+        "PAI24"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC26"
+      ]
+    },
+    {
+      "id": "PAI66",
+      "task_id": "PAI66",
+      "title": "GPU自動伸縮與停機",
+      "requirements": "按需啟動、空閒縮至零、限並行與最大容器；實查現行供應商支援及費用。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI65"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC26"
+      ]
+    },
+    {
+      "id": "PAI67",
+      "task_id": "PAI67",
+      "title": "費用帳本與預算",
+      "requirements": "使用既有ESI成本治理、實際帳單、CPU/RAM/GPU時間、儲存及網路；不以舊試算冒充現價。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI24",
+        "PAI65"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC26"
+      ]
+    },
+    {
+      "id": "PAI68",
+      "task_id": "PAI68",
+      "title": "付費啟用與停損",
+      "requirements": "免費優先，付費預設停用，僅經既有有效或新增明確預算授權才執行；超限停止派工。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI67"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC26"
+      ]
+    },
+    {
+      "id": "PAI69",
+      "task_id": "PAI69",
+      "title": "請求路由與優先順序",
+      "requirements": "依能力、方言、已驗品質、資源、預算及隱私路由；禁止未授權跨服務轉移資料。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI23",
+        "PAI61",
+        "PAI62",
+        "PAI65",
+        "PAI68"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC21"
+      ]
+    },
+    {
+      "id": "PAI70",
+      "task_id": "PAI70",
+      "title": "背壓與故障演練",
+      "requirements": "測試Modal斷線、限額、冷啟動、W1壓力、S3故障，保護Z1正式服務及原內容可用性。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI16",
+        "PAI23",
+        "PAI69"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC21",
+        "PAI-AC26"
+      ]
+    },
+    {
+      "id": "PAI71",
+      "task_id": "PAI71",
+      "title": "端到端效能基線",
+      "requirements": "依任務長度、冷暖啟動、p50/p95、RTF、吞吐及費用逐模型實測，依INF/OBS門檻核定。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI33",
+        "PAI46",
+        "PAI57",
+        "PAI66",
+        "PAI67",
+        "PAI69",
+        "PAI70"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC25",
+        "PAI-AC30"
+      ]
+    },
+    {
+      "id": "PAI72",
+      "task_id": "PAI72",
+      "title": "版本部署與獨立還原",
+      "requirements": "用既有CICD、部署鎖、不可變產物、S3授權模型及安全備份，實測版本回滾及恢復。",
+      "batch": "B06",
+      "category": "四台VPS與Modal運算調度",
+      "priority": "P0",
+      "depends_on": [
+        "PAI63",
+        "PAI64",
+        "PAI65",
+        "PAI68",
+        "PAI70",
+        "PAI71"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC31"
+      ]
+    },
+    {
+      "id": "PAI73",
+      "task_id": "PAI73",
+      "title": "AI管理中心資訊架構",
+      "requirements": "沿用ADM/DSU/SCF設計與導航，緊湊、深淺色、響應式、無障礙；不另建管理登入。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI12",
+        "PAI15",
+        "PAI20"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI74",
+      "task_id": "PAI74",
+      "title": "模型與方言設定介面",
+      "requirements": "展示真實版本、支援與健康狀態、方言配置、啟停與權限；未驗不顯示正常。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI13",
+        "PAI20",
+        "PAI73"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI75",
+      "task_id": "PAI75",
+      "title": "語料及翻譯校訂介面",
+      "requirements": "沿用CMS語料與內容關聯，管理來源、差異、人工批准、版本及批量匯入匯出。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI19",
+        "PAI35",
+        "PAI73"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC22",
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI76",
+      "task_id": "PAI76",
+      "title": "TTS任務及缺檔介面",
+      "requirements": "真實缺檔與已完成數、合成佇列、成本確認、取消與音檔預覽；防止重複付費。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI44",
+        "PAI46",
+        "PAI73"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23",
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI77",
+      "task_id": "PAI77",
+      "title": "STT轉錄及審閱介面",
+      "requirements": "受控錄音上傳、分段轉錄、人工修正、刪除與權限，不外洩原始錄音。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI55",
+        "PAI58",
+        "PAI59",
+        "PAI73"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC24",
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI78",
+      "task_id": "PAI78",
+      "title": "任務調度管理介面",
+      "requirements": "共用任務狀態、骨架屏、SSE/局部更新、進度與失敗；僅真實進度。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI16",
+        "PAI24",
+        "PAI73"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI79",
+      "task_id": "PAI79",
+      "title": "運算與成本管理介面",
+      "requirements": "GPU/CPU、資源、實際費用、額度、停損與審計，串接ESI及OBS現有介面。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI67",
+        "PAI68",
+        "PAI73"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI80",
+      "task_id": "PAI80",
+      "title": "品質與人工驗收中心",
+      "requirements": "分方言/模型/方向指標、標註樣本、缺陷及審核紀錄，實測與未驗明確分離。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI34",
+        "PAI47",
+        "PAI58",
+        "PAI73"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC27"
+      ]
+    },
+    {
+      "id": "PAI81",
+      "task_id": "PAI81",
+      "title": "族語學習內容串接",
+      "requirements": "以已核准的詞句與音檔提供服務；保留逐句播放器、原真人音源、私人錄音及方言選擇。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI36",
+        "PAI48",
+        "PAI60",
+        "PAI75",
+        "PAI76",
+        "PAI77"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC23",
+        "PAI-AC28"
+      ]
+    },
+    {
+      "id": "PAI82",
+      "task_id": "PAI82",
+      "title": "網站與CMS組合流程",
+      "requirements": "驗證MT→TTS、STT→MT與語料校訂；模型幕後運行，不新增前台AI聊天機器人或公開模型控制台。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI36",
+        "PAI48",
+        "PAI60",
+        "PAI81"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC28"
+      ]
+    },
+    {
+      "id": "PAI83",
+      "task_id": "PAI83",
+      "title": "Android實際功能驗收",
+      "requirements": "接入現有APP API與權限，測試錄音權限、回饋、播放、錯誤及網路；實際建置安裝模擬器。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI60",
+        "PAI81",
+        "PAI82"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC29"
+      ]
+    },
+    {
+      "id": "PAI84",
+      "task_id": "PAI84",
+      "title": "跨平台一致與無障礙",
+      "requirements": "iOS保留契約/規格、既定建置實測NOT_VERIFIED；驗證Web/Android無障礙、低動效、響應式。",
+      "batch": "B07",
+      "category": "CMS、網站與App整合",
+      "priority": "P1",
+      "depends_on": [
+        "PAI73",
+        "PAI81",
+        "PAI82",
+        "PAI83"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC27",
+        "PAI-AC29"
+      ]
+    },
+    {
+      "id": "PAI85",
+      "task_id": "PAI85",
+      "title": "端到端驗收矩陣",
+      "requirements": "整合四方言MT八方向、TTS四方言、STT四方言及共用閘門；逐一實測並保留版本。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI36",
+        "PAI48",
+        "PAI60",
+        "PAI71",
+        "PAI82",
+        "PAI83",
+        "PAI84"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC28",
+        "PAI-AC32"
+      ]
+    },
+    {
+      "id": "PAI86",
+      "task_id": "PAI86",
+      "title": "語言品質獨立審核",
+      "requirements": "取得各方言具資格人員的審閱證據及留出樣本；未取得不得假PASS或聲稱權威翻譯。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI34",
+        "PAI47",
+        "PAI58",
+        "PAI85"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC01",
+        "PAI-AC02",
+        "PAI-AC03",
+        "PAI-AC04",
+        "PAI-AC05",
+        "PAI-AC06",
+        "PAI-AC07",
+        "PAI-AC08",
+        "PAI-AC09",
+        "PAI-AC10",
+        "PAI-AC11",
+        "PAI-AC12",
+        "PAI-AC13",
+        "PAI-AC14",
+        "PAI-AC15",
+        "PAI-AC16",
+        "PAI-AC32"
+      ]
+    },
+    {
+      "id": "PAI87",
+      "task_id": "PAI87",
+      "title": "安全與隱私回歸",
+      "requirements": "驗證RBAC、限流、輸入、私密錄音、外部傳輸、撤回、日誌去敏及金鑰安全。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI20",
+        "PAI21",
+        "PAI22",
+        "PAI23",
+        "PAI59",
+        "PAI85"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC19",
+        "PAI-AC20"
+      ]
+    },
+    {
+      "id": "PAI88",
+      "task_id": "PAI88",
+      "title": "成本與故障回歸",
+      "requirements": "驗證預算拒絕、取消、重試冪等、超限停損與供應商斷線，避免重複計費。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI68",
+        "PAI70",
+        "PAI79",
+        "PAI85"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC21",
+        "PAI-AC26"
+      ]
+    },
+    {
+      "id": "PAI89",
+      "task_id": "PAI89",
+      "title": "資料一致性及備份還原",
+      "requirements": "驗證S3/DB/語料/模型revision可讀、授權範圍、獨立還原、回滾資料相容。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI64",
+        "PAI72",
+        "PAI85"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC31"
+      ]
+    },
+    {
+      "id": "PAI90",
+      "task_id": "PAI90",
+      "title": "正式部署前閘門",
+      "requirements": "適用必要測試、人審、授權、成本、備份、獨立還原與實際鎖均通過；不要求尚未發布的正式複驗作前置。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI85",
+        "PAI86",
+        "PAI87",
+        "PAI88",
+        "PAI89"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC17",
+        "PAI-AC31"
+      ]
+    },
+    {
+      "id": "PAI91",
+      "task_id": "PAI91",
+      "title": "正式版本發布",
+      "requirements": "經授權由單一CICD發布、記錄不可變版本及受控路由；不影響L1升級模式與管理入口。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI90"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC31"
+      ]
+    },
+    {
+      "id": "PAI92",
+      "task_id": "PAI92",
+      "title": "正式環境四方言複驗",
+      "requirements": "於已授權正式環境逐一核驗16條方言能力、組合流程、版本與功能權限，不注入公開測試資料。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI91"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC01",
+        "PAI-AC02",
+        "PAI-AC03",
+        "PAI-AC04",
+        "PAI-AC05",
+        "PAI-AC06",
+        "PAI-AC07",
+        "PAI-AC08",
+        "PAI-AC09",
+        "PAI-AC10",
+        "PAI-AC11",
+        "PAI-AC12",
+        "PAI-AC13",
+        "PAI-AC14",
+        "PAI-AC15",
+        "PAI-AC16",
+        "PAI-AC28",
+        "PAI-AC29",
+        "PAI-AC31",
+        "PAI-AC32"
+      ]
+    },
+    {
+      "id": "PAI93",
+      "task_id": "PAI93",
+      "title": "正式效能及營運監測",
+      "requirements": "實測正式AI/API、成本、資源與故障，保護正式核心；未達長期觀測窗口獨立標未驗。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI91",
+        "PAI92"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC30"
+      ]
+    },
+    {
+      "id": "PAI94",
+      "task_id": "PAI94",
+      "title": "舊重複服務整併及回滾",
+      "requirements": "完成等效替代正式複驗後依授權整併重複adapter、佇列、播放器及模型；保留資料與復原。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI92",
+        "PAI93"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC31"
+      ]
+    },
+    {
+      "id": "PAI95",
+      "task_id": "PAI95",
+      "title": "退役後全量回歸",
+      "requirements": "實測全部適用功能及舊入口相容、成本與版本回滾；不將退役前結果當最終完成。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI94"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC31",
+        "PAI-AC32"
+      ]
+    },
+    {
+      "id": "PAI96",
+      "task_id": "PAI96",
+      "title": "FINT交接及結案",
+      "requirements": "將PAI原工號、32項驗收及分方言證據納入FINT新增追蹤；全量正式通過才結案，iOS既定例外另列。",
+      "batch": "B08",
+      "category": "全量品質、正式發布及營運",
+      "priority": "P0",
+      "depends_on": [
+        "PAI92",
+        "PAI93",
+        "PAI95"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "acceptance_ids": [
+        "PAI-AC32"
+      ]
+    }
+  ]
+}

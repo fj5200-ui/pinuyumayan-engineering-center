@@ -9,18 +9,25 @@
   "protocol": "ORCHESTRATOR.md",
   "runbook": "MASTER-CONTROL.md",
   "snapshot_audit": {
-    "project_count": 28,
-    "task_records": 2596,
-    "active_tasks": 2588,
+    "project_count": 29,
+    "task_records": 2692,
+    "active_tasks": 2684,
     "cancelled_tasks": 8,
-    "original_acceptance_count": 859,
+    "original_acceptance_count": 891,
     "registered_implementation_passed": 0,
     "registered_production_passed": 0,
     "registered_acceptance_verified": 0,
-    "task_files_parsed": 28,
+    "task_files_parsed": 29,
     "within_project_duplicate_ids": 0,
     "missing_task_ids": 0,
-    "scope": "Registry totals and task file structure/count audit; not full semantic requirement traceability, actual VPS evidence, or formal DAG proof."
+    "scope": "Previous verified 28-project structural audit plus new PAI generated task file and registry totals at this commit; original files preserved. Full semantic traceability, live runtime, and cross-project DAG remain unverified.",
+    "prior_snapshot_preserved": {
+      "source_commit": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
+      "project_count": 28,
+      "task_records": 2596,
+      "active_tasks": 2588,
+      "original_acceptance_count": 859
+    }
   },
   "projects": [
     {
@@ -414,6 +421,20 @@
       "status_file": "projects/FINT-V1.0/STATUS.md",
       "initial_step": "B01 FINT01–10：先 FINT01 讀取全部 27 大工程最新完整規格及核對原編號、FINT02/06/08 核對歷史與實際服務/施工/鎖；同步基線、依賴、品質安全及退役盤點。依原九批與真實相依、授權協同；先前置後正式發布及全量複驗，不另建排程。",
       "source": "registry.json"
+    },
+    {
+      "id": "PAI-V1.0",
+      "registration_order": 29,
+      "name": "卑南族 AI 語言智慧引擎全面建構",
+      "task_range": "PAI01–PAI96",
+      "active_count": 96,
+      "original_acceptance_count": 32,
+      "plan": "projects/PAI-V1.0/PLAN.md",
+      "tasks": "projects/PAI-V1.0/tasks.json",
+      "acceptance": "projects/PAI-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/PAI-V1.0/STATUS.md",
+      "initial_step": "B01 PAI01–12：先既有AI資產、模型與授權、四方言、語料、容量及品質基線；與原工程協同。",
+      "source": "registry.json"
     }
   ],
   "groups": [
@@ -425,7 +446,8 @@
         "INF-V2",
         "FINT-V1.0",
         "NSR-V1.0",
-        "DBM-V1.0"
+        "DBM-V1.0",
+        "PAI-V1.0"
       ],
       "milestone": "原始規格完整核對、舊功能/資料/版本/服務清冊；備份獨立還原、授權及重置狀態證據。未過不可重置、切換或新基建施工。",
       "kind": "preflight"
@@ -441,7 +463,8 @@
         "SDG-V1.1",
         "AQM-V1.0",
         "CICD-V1.0",
-        "OBS-V1.0"
+        "OBS-V1.0",
+        "PAI-V1.0"
       ],
       "milestone": "依核准拓撲、資料契約、API、權限、測試、供應鏈、部署、監控及復原建立可測環境；安全、品質與觀測在第一天前置。",
       "kind": "foundation"
@@ -463,7 +486,8 @@
         "IAM-VNext",
         "CII-V2",
         "ADM-V9",
-        "ESI-V1"
+        "ESI-V1",
+        "PAI-V1.0"
       ],
       "milestone": "單一會員權限、資料/內容關聯、CMS與外部服務契約；先交付可被業務使用的介面，不要求整個工程先結案。",
       "kind": "shared"
@@ -477,7 +501,8 @@
         "AV-V6.0",
         "LL-V8.0",
         "EV-V7.0",
-        "NEWS-V1.0"
+        "NEWS-V1.0",
+        "PAI-V1.0"
       ],
       "milestone": "各內容模組真實資料、頁面、搜尋、CMS、共同播放器/地圖/語料及遷移等效驗證。",
       "kind": "domain"
@@ -499,7 +524,8 @@
       "projects": [
         "HP-V8.0",
         "SEO-V1.0",
-        "APP-V1.0"
+        "APP-V1.0",
+        "PAI-V1.0"
       ],
       "milestone": "首頁整合真實資料、SEO規格先期協作、Android實際建置安裝測試；iOS既定實測暫緩獨立NOT_VERIFIED。",
       "kind": "integration"
@@ -515,7 +541,8 @@
         "SDG-V1.1",
         "LSI-V1.0",
         "INF-V2",
-        "DBM-V1.0"
+        "DBM-V1.0",
+        "PAI-V1.0"
       ],
       "milestone": "先完整適用必要的部署前閘門、備份/復原/授權/鎖，再正式發布與複驗；已獲授權且替代驗證後才退役舊元件，退役後全量回歸。長期觀測未達窗口據實列未驗。",
       "kind": "release"
@@ -579,6 +606,16 @@
         "verified_reopening"
       ],
       "additional_acceptance_not_in_original_counts": true
+    },
+    "pai": {
+      "required": true,
+      "project_id": "PAI-V1.0",
+      "phase": "G00/G01 early contracts, G03/G04 integration, G06 Android, G07 formal verification",
+      "status": "PENDING",
+      "models": "projects/PAI-V1.0/models.json",
+      "acceptance": "projects/PAI-V1.0/acceptance.json",
+      "fint_extension": "projects/FINT-V1.0/extensions/PAI-V1.0.md",
+      "requirement": "All 16 dialect-direction/capability tests and 16 shared checks require evidence; release-before-production-verification distinction; no paid GPU without budget authorization; no fifth long-term VPS."
     }
   },
   "cancelled": [
@@ -612,7 +649,8 @@
       "previous ETA delta, assumptions, confidence and blockers",
       "verified next scheduled run time",
       "L1 upgrade mode status, actual activation time, public route gate verification, real admin entry/CMS verification, expected reopening time range and recovery/blockers",
-      "four-VPS per-host role, actual utilization and remaining headroom; distinguish L1 transitional host"
+      "four-VPS per-host role, actual utilization and remaining headroom; distinguish L1 transitional host",
+      "PAI MT/TTS/STT by dialect and model version, actual GPU/CPU/Modal cost and budget, language review blockers and rolling ETA"
     ],
     "privacy": "Public repository: sanitized evidence only. Never write credentials, private user data, private logs, host secrets or backup locations.",
     "eta": {
@@ -699,6 +737,14 @@
       "projects/INF-V2/PLAN.md",
       "projects/NSR-V1.0/PLAN.md",
       "control/L1-UPGRADE-MODE.md"
-    ]
+    ],
+    "ai": {
+      "Z1": "Shared lightweight AI gateway, authentication, quota and coordination",
+      "W1": "Isolated engineering, MT/STT lightweight inference only after benchmark",
+      "S3": "Authorized model archives, corpus and audio assets, private backups",
+      "Android": "App validation, independent backups and restore",
+      "Modal": "On-demand GPU; actual cost and prior explicit authorization required; scale to zero",
+      "new_vps_authorized": false
+    }
   }
 }
