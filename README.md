@@ -15,3 +15,13 @@
 以 Git commit 為持久化版本。讀取 registry 後，必須讀取完整 PLAN、ACCEPTANCE、STATUS 與 references，不可只讀摘要或 tasks.json。登錄不代表授權施工或正式發布；以實際授權及部署鎖為準。不提交密鑰、登入憑證、私人資料或主機操作秘密。本 repository 目前為公開，任何敏感資料不得寫入。
 
 工程 DSU V1.0：DSU01–DSU96；關聯 NAD01–NAD28、PDS V5 及後續版本、RIF、UI01–UI119、FIX01–FIX20。其他工程的實際規格和進度需另行匯入，不可推定已存在或已完成。
+
+## SCF V1.0｜全站共用框架全面升級
+
+- `projects/SCF-V1.0/PLAN.md`：完整 12 節工程規劃、SCF01–SCF96、28 種共用能力、補充技術規範及施工批次。
+- `projects/SCF-V1.0/tasks.json`：96 條逐項任務、相依及進度。
+- `projects/SCF-V1.0/ACCEPTANCE.md`：原對話 49 條驗收及各節補充條件。
+- `projects/SCF-V1.0/STATUS.md`：真實狀態、限制與接續規則。
+- `projects/SCF-V1.0/references/`、`projects/SCF-V1.0/references.json`：兩份完整原文及雜湊核對；九站共用定位索引見 DSU 原索引，不繼承其驗收狀態。
+
+SCF 以 RIF01–RIF20、PDS、NAD 為基礎，與 DSU 協同，框架運行與服務介接由 SCF 負責；設計與外觀由 DSU 負責。先從 SCF01–08 盤點，登錄不等同授權施工。

@@ -64,6 +64,58 @@
         "原始檔與完整規格優先於索引",
         "實測、正式複驗與回滾證據必須分開記錄"
       ]
+    },
+    {
+      "id": "SCF-V1.0",
+      "name": "全站共用框架全面升級",
+      "version": "1.0",
+      "priority": 2,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "SCF01–SCF96",
+      "tasks_total": 96,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 49,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "RIF01–RIF20",
+        "PDS V5 及後續版本",
+        "NAD01–NAD28",
+        "DSU-V1.0"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/SCF-V1.0/PLAN.md",
+      "tasks": "projects/SCF-V1.0/tasks.json",
+      "acceptance": "projects/SCF-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/SCF-V1.0/STATUS.md",
+      "references": [
+        "projects/SCF-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/SCF-V1.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/SCF-V1.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; SCF applicability separately verified",
+      "next_phase": "SCF01–SCF08",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；保留介面及服務契約規範"
+        }
+      ],
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔與完整規格優先於索引",
+        "跨工程共用契約、單一責任、禁止重複施工",
+        "實測、正式複驗與回滾證據必須分開記錄"
+      ]
     }
   ]
 }

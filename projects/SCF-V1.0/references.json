@@ -1,0 +1,31 @@
+{
+  "source_files": [
+    {
+      "path": "references/bob.today_元件指令大全 (1).md",
+      "git_blob_sha": "33f2b6002785ee9a87b4d245aebb0a6bfc6a591e",
+      "bytes": 224830,
+      "items": 1028
+    },
+    {
+      "path": "references/去除AI感指令(1).md",
+      "git_blob_sha": "159153650d345faed56c499bfd37953f7a1e9122",
+      "bytes": 20305,
+      "range": "NAD01–NAD28"
+    }
+  ],
+  "catalog_index": "../DSU-V1.0/bob-catalog-index.json",
+  "catalog_counts": {
+    "layout": 169,
+    "ui": 150,
+    "style": 63,
+    "type": 108,
+    "flow": 102,
+    "chart": 103,
+    "feel": 94,
+    "copy": 120,
+    "3d": 119
+  },
+  "catalog_classification": "PENDING_REVIEW",
+  "catalog_classified": 0,
+  "notes": "原附件 blob SHA 已與本次對話上傳檔案逐位元核對。SCF 直接保存相同 Git blob（不新增重複物件），不刪減任何原文。共用 DSU 九站索引僅供逐項定位，不能當作 SCF 已適用、已實作或已驗收證據。總控依 SCF01–08 盤點選用情境，記錄原項目鍵及適用性／關聯工程／證據；保留 NAD 全文。"
+}
