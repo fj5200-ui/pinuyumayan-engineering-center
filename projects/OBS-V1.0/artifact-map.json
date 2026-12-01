@@ -1,0 +1,22 @@
+{
+  "project_id": "OBS-V1.0",
+  "canonical_root": "projects/OBS-V1.0/",
+  "original_sections": 19,
+  "original_task_range": "OBS01–OBS160",
+  "original_acceptance": 10,
+  "files": {
+    "PLAN.md": "完整19節原規劃、所有工號及原圖形互動示意文字化",
+    "tasks.json": "160原工號、14階段、原規格、初始依賴、進度及證據",
+    "specifications.json": "原架構、技術、各表格、門檻、流程、版型與公式",
+    "ACCEPTANCE.md": "10原結案、12原驗收工號及散列閘門",
+    "acceptance.json": "10原結案、11 SLO、160逐項映射及16補充閘門",
+    "STATUS.md": "真實進度、限制及接續",
+    "execution-state.json": "機器可讀初始施工狀態",
+    "requirements.json": "原使用者兩則指示與強制閘門",
+    "dependencies.json": "跨工程契約、逐項依賴與原14階段",
+    "references.json": "既有共用規範及原引用待核對入口",
+    "USER-INSTRUCTIONS.md": "本對話使用者原指示",
+    "artifact-map.json": "檔案契約"
+  },
+  "note": "圖形及互動示意文字化；無本對話新附件，不建立假證據或實際排程。"
+}
