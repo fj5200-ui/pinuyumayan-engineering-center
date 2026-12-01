@@ -407,6 +407,75 @@
         "Android 實際建置及驗收；iOS 暫緩分列",
         "實測、正式複驗與回滾證據必須分開記錄"
       ]
+    },
+    {
+      "id": "EV-V7.0",
+      "name": "活動消息全面升級重構工程",
+      "version": "7.0",
+      "priority": 8,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "EV68–EV139",
+      "tasks_total": 72,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 72,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "V5、V5.1、V6；EV01–EV67、E01–E12（完整歷史規格與證據待核對）",
+        "PDS V5 及新版",
+        "RIF V6 及新版",
+        "NAD01–NAD10、NAD16、NAD21、NAD24–NAD28",
+        "ADM78–ADM79",
+        "FIA91、FIA109–FIA116",
+        "APP-22–APP-27",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "會員、社群、最新消息、通知、郵件、VPS 遷移"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/EV-V7.0/PLAN.md",
+      "tasks": "projects/EV-V7.0/tasks.json",
+      "acceptance": "projects/EV-V7.0/ACCEPTANCE.md",
+      "status_file": "projects/EV-V7.0/STATUS.md",
+      "references": [
+        "projects/EV-V7.0/references/bob.today_元件指令大全 (1).md",
+        "projects/EV-V7.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/EV-V7.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; EV applicability separately verified",
+      "next_phase": "B01 EV68–EV73 現況盤點、基線及隔離",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；保留設計與 API 相容性，分開記錄"
+        }
+      ],
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔與完整規格優先於索引",
+        "共用日期/日曆、真實活動、全部公開部落及文化限制",
+        "三種報名模式，資訊展示預設、站內需主辦授權；不新增金流售票",
+        "伺服器交易一致、候補、ICS、通知及會員同步；無超額、重複或遺失",
+        "CMS 內容關聯與即時縮圖、真實統計、公開權限",
+        "共用契約、單一責任、禁止重複施工",
+        "VPS 遷移與正式部署互斥鎖須實時核對",
+        "Android 實際建置及驗收；iOS 暫緩分列",
+        "正式複驗與回滾證據，不能部分通過即完工"
+      ]
     }
   ]
 }

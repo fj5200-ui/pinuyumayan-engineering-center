@@ -1,0 +1,2344 @@
+{
+  "project_id": "EV-V7.0",
+  "total": 72,
+  "phase_count": 9,
+  "batch_count": 9,
+  "priority": 8,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "原9階段管理批次；初始依賴為匯出建議，依 EV68–73 實際核對調整，允許依相依性隔離協同；所有散列規格與原文必讀。登錄非施工/部署授權。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "現況盤點與架構治理",
+      "task_range": "EV68–EV73",
+      "tasks": [
+        "EV68",
+        "EV69",
+        "EV70",
+        "EV71",
+        "EV72",
+        "EV73"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "視覺設計全面重構",
+      "task_range": "EV74–EV85",
+      "tasks": [
+        "EV74",
+        "EV75",
+        "EV76",
+        "EV77",
+        "EV78",
+        "EV79",
+        "EV80",
+        "EV81",
+        "EV82",
+        "EV83",
+        "EV84",
+        "EV85"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "全站動態效果整合",
+      "task_range": "EV86–EV93",
+      "tasks": [
+        "EV86",
+        "EV87",
+        "EV88",
+        "EV89",
+        "EV90",
+        "EV91",
+        "EV92",
+        "EV93"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "操作介面與使用流程",
+      "task_range": "EV94–EV101",
+      "tasks": [
+        "EV94",
+        "EV95",
+        "EV96",
+        "EV97",
+        "EV98",
+        "EV99",
+        "EV100",
+        "EV101"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "活動系統功能全面升級",
+      "task_range": "EV102–EV115",
+      "tasks": [
+        "EV102",
+        "EV103",
+        "EV104",
+        "EV105",
+        "EV106",
+        "EV107",
+        "EV108",
+        "EV109",
+        "EV110",
+        "EV111",
+        "EV112",
+        "EV113",
+        "EV114",
+        "EV115"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "活動 CMS 全面升級",
+      "task_range": "EV116–EV125",
+      "tasks": [
+        "EV116",
+        "EV117",
+        "EV118",
+        "EV119",
+        "EV120",
+        "EV121",
+        "EV122",
+        "EV123",
+        "EV124",
+        "EV125"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "效能及資料安全優化",
+      "task_range": "EV126–EV131",
+      "tasks": [
+        "EV126",
+        "EV127",
+        "EV128",
+        "EV129",
+        "EV130",
+        "EV131"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B08",
+      "name": "重複元件與功能整併",
+      "task_range": "EV132–EV135",
+      "tasks": [
+        "EV132",
+        "EV133",
+        "EV134",
+        "EV135"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B09",
+      "name": "全量驗收及正式發布",
+      "task_range": "EV136–EV139",
+      "tasks": [
+        "EV136",
+        "EV137",
+        "EV138",
+        "EV139"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "EV68",
+      "title": "既有工程盤點",
+      "specification": "核對 EV01–EV67、E01–E12、歷史分支、提交及驗收證據",
+      "acceptance": "既有工程、分支及驗收紀錄完成核對",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "name": "既有工程盤點",
+      "requirements": [
+        "核對 EV01–EV67、E01–E12、歷史分支、提交及驗收證據",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV68",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV69",
+      "title": "全頁面盤點",
+      "specification": "掃描前台、CMS、App 路由、入口及異常頁面",
+      "acceptance": "所有活動路由及介面完成盤點",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "name": "全頁面盤點",
+      "requirements": [
+        "掃描前台、CMS、App 路由、入口及異常頁面",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV68"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV69",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV70",
+      "title": "元件與依賴盤點",
+      "specification": "盤點 JS、CSS、動畫、日期元件、報名元件及第三方依賴",
+      "acceptance": "重複元件及依賴清單完整",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "name": "元件與依賴盤點",
+      "requirements": [
+        "盤點 JS、CSS、動畫、日期元件、報名元件及第三方依賴",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV68"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV70",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV71",
+      "title": "資料完整性盤點",
+      "specification": "核對活動、分類、部落、場次、報名、媒體及內容關聯",
+      "acceptance": "活動、場次、報名及關聯資料完整",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "name": "資料完整性盤點",
+      "requirements": [
+        "核對活動、分類、部落、場次、報名、媒體及內容關聯",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV68"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV71",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV72",
+      "title": "視覺與效能基線",
+      "specification": "建立桌面、手機、深淺色、不同會員權限的前後比較基準",
+      "acceptance": "取得視覺及效能比較基線",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "name": "視覺與效能基線",
+      "requirements": [
+        "建立桌面、手機、深淺色、不同會員權限的前後比較基準",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV69",
+        "EV70",
+        "EV71"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV72",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV73",
+      "title": "工程隔離",
+      "specification": "建立獨立分支、工作區、測試環境及部署互斥機制",
+      "acceptance": "隔離分支與部署互斥機制有效",
+      "category": "現況盤點與架構治理",
+      "batch": "B01",
+      "name": "工程隔離",
+      "requirements": [
+        "建立獨立分支、工作區、測試環境及部署互斥機制",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV68"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV73",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV74",
+      "title": "主頁布局重構",
+      "specification": "採策展式布局，縮減無效首屏空間",
+      "acceptance": "活動主頁完成重構",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "主頁布局重構",
+      "requirements": [
+        "採策展式布局，縮減無效首屏空間",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV69",
+        "EV72",
+        "EV73",
+        "EV79"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV74",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV75",
+      "title": "精選活動重構",
+      "specification": "支援主精選、圖文及一般精選版型，不強制輪播",
+      "acceptance": "精選活動版型及空資料布局正常",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "精選活動重構",
+      "requirements": [
+        "支援主精選、圖文及一般精選版型，不強制輪播",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV74",
+        "EV84"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV75",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV76",
+      "title": "活動卡片重構",
+      "specification": "建立統一日期、封面、名稱、地點及狀態層級",
+      "acceptance": "活動卡片資訊層級及封面正常",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "活動卡片重構",
+      "requirements": [
+        "建立統一日期、封面、名稱、地點及狀態層級",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV79",
+        "EV84",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV76",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV77",
+      "title": "活動清單重構",
+      "specification": "支援緊湊列表、日期分組與卡片檢視",
+      "acceptance": "活動列表及日期分組正常",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "活動清單重構",
+      "requirements": [
+        "支援緊湊列表、日期分組與卡片檢視",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV76"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV77",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV78",
+      "title": "活動日曆重構",
+      "specification": "年月切換、日期選取、當日活動及議程檢視",
+      "acceptance": "日曆及議程檢視正常",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "活動日曆重構",
+      "requirements": [
+        "年月切換、日期選取、當日活動及議程檢視",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV79",
+        "EV102",
+        "EV103"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV78",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV79",
+      "title": "共用日期元件",
+      "specification": "與首頁今日卑南及其他日曆統一；保留年份與月日層級",
+      "acceptance": "共用日期元件及年月日配置正確",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "共用日期元件",
+      "requirements": [
+        "與首頁今日卑南及其他日曆統一；保留年份與月日層級",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV70",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV79",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV80",
+      "title": "詳細頁重構",
+      "specification": "建立閱讀內容及參與資訊雙欄布局",
+      "acceptance": "活動詳細頁布局完整",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "詳細頁重構",
+      "requirements": [
+        "建立閱讀內容及參與資訊雙欄布局",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV76",
+        "EV84",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV80",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV81",
+      "title": "場次及議程設計",
+      "specification": "共用時間軸、場次選取及活動時間呈現",
+      "acceptance": "多場次及議程介面正常",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "場次及議程設計",
+      "requirements": [
+        "共用時間軸、場次選取及活動時間呈現",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV103"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV81",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV82",
+      "title": "報名介面重構",
+      "specification": "報名、候補、取消、結果、憑證及歷史紀錄介面",
+      "acceptance": "報名、候補、取消及憑證介面完整",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "報名介面重構",
+      "requirements": [
+        "報名、候補、取消、結果、憑證及歷史紀錄介面",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV105",
+        "EV106",
+        "EV107",
+        "EV108",
+        "EV109"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV82",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV83",
+      "title": "歷史與限定活動頁",
+      "specification": "歷史活動典藏及期間限定專頁模板",
+      "acceptance": "歷史及限定活動頁正常",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "歷史與限定活動頁",
+      "requirements": [
+        "歷史活動典藏及期間限定專頁模板",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV80"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV83",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV84",
+      "title": "圖片與文化素材",
+      "specification": "封面比例、背景、焦點裁切、遮罩、圖說及授權",
+      "acceptance": "真實素材、裁切、遮罩及授權正確",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "圖片與文化素材",
+      "requirements": [
+        "封面比例、背景、焦點裁切、遮罩、圖說及授權",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV84",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV85",
+      "title": "全裝置視覺一致性",
+      "specification": "深淺色、中文、族語、多語及響應式版面",
+      "acceptance": "深淺色、多語及全裝置布局正常",
+      "category": "視覺設計全面重構",
+      "batch": "B02",
+      "name": "全裝置視覺一致性",
+      "requirements": [
+        "深淺色、中文、族語、多語及響應式版面",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV74",
+        "EV76",
+        "EV78",
+        "EV80",
+        "EV82",
+        "EV83"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV85",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV86",
+      "title": "動畫管理整合",
+      "specification": "全部使用全站動畫管理機制與核准 Motion Tokens",
+      "acceptance": "接入全站動畫管理機制",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "動畫管理整合",
+      "requirements": [
+        "全部使用全站動畫管理機制與核准 Motion Tokens",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV70",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV86",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV87",
+      "title": "卡片互動動效",
+      "specification": "Hover、Press、Focus、Selected 狀態自然過渡",
+      "acceptance": "卡片互動與焦點回饋正常",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "卡片互動動效",
+      "requirements": [
+        "Hover、Press、Focus、Selected 狀態自然過渡",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV76",
+        "EV86"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV87",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV88",
+      "title": "詳細頁共用元素轉場",
+      "specification": "支援封面與詳細頁轉場，低效能裝置使用簡化方案",
+      "acceptance": "詳細頁轉場及降級正常",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "詳細頁共用元素轉場",
+      "requirements": [
+        "支援封面與詳細頁轉場，低效能裝置使用簡化方案",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV80",
+        "EV86"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV88",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV89",
+      "title": "日曆切換動效",
+      "specification": "年月、日期選取及議程切換，不阻塞操作",
+      "acceptance": "日期及日曆切換正常",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "日曆切換動效",
+      "requirements": [
+        "年月、日期選取及議程切換，不阻塞操作",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV78",
+        "EV86"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV89",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV90",
+      "title": "篩選及排序動效",
+      "specification": "使用 FLIP 或輕量過渡，維持捲動位置",
+      "acceptance": "篩選排序動效不造成跳動",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "篩選及排序動效",
+      "requirements": [
+        "使用 FLIP 或輕量過渡，維持捲動位置",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV95",
+        "EV96",
+        "EV86"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV90",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV91",
+      "title": "浮層與底部面板",
+      "specification": "統一 Modal、Drawer、Popover、Bottom Sheet",
+      "acceptance": "浮層開關及焦點還原正常",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "浮層與底部面板",
+      "requirements": [
+        "統一 Modal、Drawer、Popover、Bottom Sheet",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV86"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV91",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV92",
+      "title": "載入與操作回饋",
+      "specification": "骨架屏、圖片載入、收藏及表單送出狀態",
+      "acceptance": "骨架屏及操作回饋完整",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "載入與操作回饋",
+      "requirements": [
+        "骨架屏、圖片載入、收藏及表單送出狀態",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV86"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV92",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV93",
+      "title": "動效降級",
+      "specification": "降低動效、背景暫停、動畫取消及低效能裝置策略",
+      "acceptance": "降低動效及中斷處理正常",
+      "category": "全站動態效果整合",
+      "batch": "B03",
+      "name": "動效降級",
+      "requirements": [
+        "降低動效、背景暫停、動畫取消及低效能裝置策略",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV86",
+        "EV87",
+        "EV88",
+        "EV89",
+        "EV90",
+        "EV91",
+        "EV92"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV93",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV94",
+      "title": "搜尋介面",
+      "specification": "中文、族語、別名、主辦單位及地點搜尋",
+      "acceptance": "中文、族語、別名及主辦搜尋正常",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "搜尋介面",
+      "requirements": [
+        "中文、族語、別名、主辦單位及地點搜尋",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV94",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV95",
+      "title": "複合篩選",
+      "specification": "部落、分類、日期、活動狀態、參與方式及公開限制",
+      "acceptance": "複合篩選及所有公開部落可選",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "複合篩選",
+      "requirements": [
+        "部落、分類、日期、活動狀態、參與方式及公開限制",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV94"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV95",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV96",
+      "title": "排序與檢視",
+      "specification": "近期、發布時間、歷史活動及推薦排序",
+      "acceptance": "排序及檢視切換正常",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "排序與檢視",
+      "requirements": [
+        "近期、發布時間、歷史活動及推薦排序",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV95"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV96",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV97",
+      "title": "手機篩選器",
+      "specification": "共用底部面板、已選條件、結果數量及清除功能",
+      "acceptance": "手機篩選面板正常",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "手機篩選器",
+      "requirements": [
+        "共用底部面板、已選條件、結果數量及清除功能",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV95",
+        "EV91"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV97",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV98",
+      "title": "查詢狀態保存",
+      "specification": "URL 參數、篩選、排序、日曆月份及返回位置",
+      "acceptance": "網址狀態及返回位置保留",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "查詢狀態保存",
+      "requirements": [
+        "URL 參數、篩選、排序、日曆月份及返回位置",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV94",
+        "EV95",
+        "EV96",
+        "EV78"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV98",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV99",
+      "title": "主要操作整合",
+      "specification": "活動詳情、收藏、分享、報名及加入日曆集中呈現",
+      "acceptance": "收藏、分享、報名入口無重複",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "主要操作整合",
+      "requirements": [
+        "活動詳情、收藏、分享、報名及加入日曆集中呈現",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV80",
+        "EV105",
+        "EV113"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV99",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV100",
+      "title": "狀態介面完整化",
+      "specification": "載入、無資料、無結果、逾時、離線、錯誤及權限不足",
+      "acceptance": "所有空狀態及異常流程可用",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "狀態介面完整化",
+      "requirements": [
+        "載入、無資料、無結果、逾時、離線、錯誤及權限不足",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV69",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV100",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV101",
+      "title": "操作與文案精修",
+      "specification": "鍵盤操作、焦點、觸控區域、台灣用語及明確按鈕名稱",
+      "acceptance": "鍵盤、觸控及介面文案完成驗收",
+      "category": "操作介面與使用流程",
+      "batch": "B04",
+      "name": "操作與文案精修",
+      "requirements": [
+        "鍵盤操作、焦點、觸控區域、台灣用語及明確按鈕名稱",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV94",
+        "EV95",
+        "EV97",
+        "EV99",
+        "EV100"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV101",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV102",
+      "title": "活動生命週期",
+      "specification": "建立一致的活動開始、結束、延期、取消及封存規則",
+      "acceptance": "活動生命週期及狀態轉移正確",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "活動生命週期",
+      "requirements": [
+        "建立一致的活動開始、結束、延期、取消及封存規則",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV102",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV103",
+      "title": "多場次活動",
+      "specification": "支援同一活動多日期、多場次、不同地點及獨立名額",
+      "acceptance": "多場次時間、地點、名額正確",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "多場次活動",
+      "requirements": [
+        "支援同一活動多日期、多場次、不同地點及獨立名額",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV103",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV104",
+      "title": "重複活動",
+      "specification": "支援年度或週期活動，個別場次可以獨立異動",
+      "acceptance": "週期活動及單次異動正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "重複活動",
+      "requirements": [
+        "支援年度或週期活動，個別場次可以獨立異動",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV103"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV104",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV105",
+      "title": "報名模式管理",
+      "specification": "資訊展示、外部報名、站內報名三種模式",
+      "acceptance": "三種報名模式及預設關閉正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "報名模式管理",
+      "requirements": [
+        "資訊展示、外部報名、站內報名三種模式",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV115"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV105",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV106",
+      "title": "報名流程",
+      "specification": "真實資格驗證、報名期限、欄位、結果及報名紀錄",
+      "acceptance": "真實報名及資格驗證正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "報名流程",
+      "requirements": [
+        "真實資格驗證、報名期限、欄位、結果及報名紀錄",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV105",
+        "EV103",
+        "EV131"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV106",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV107",
+      "title": "名額與候補",
+      "specification": "防止超額報名、候補順序及名額釋出通知",
+      "acceptance": "候補及並行報名無超額",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "名額與候補",
+      "requirements": [
+        "防止超額報名、候補順序及名額釋出通知",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV106",
+        "EV128"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV107",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV108",
+      "title": "報名取消與異動",
+      "specification": "依活動規則執行取消、修改、延期及重新確認",
+      "acceptance": "取消、改期及個人報名異動正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "報名取消與異動",
+      "requirements": [
+        "依活動規則執行取消、修改、延期及重新確認",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV106",
+        "EV107"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV108",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV109",
+      "title": "活動憑證與簽到",
+      "specification": "整合既有憑證及簽到需求，驗證有效性與重複使用",
+      "acceptance": "活動憑證及簽到防重複正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "活動憑證與簽到",
+      "requirements": [
+        "整合既有憑證及簽到需求，驗證有效性與重複使用",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV106",
+        "EV131"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV109",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV110",
+      "title": "行事曆整合",
+      "specification": "ICS 檔案、行事曆訂閱及活動異動同步",
+      "acceptance": "ICS 及行事曆異動同步正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "行事曆整合",
+      "requirements": [
+        "ICS 檔案、行事曆訂閱及活動異動同步",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV103",
+        "EV108"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV110",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV111",
+      "title": "活動通知",
+      "specification": "活動提醒、報名結果、異動及取消通知",
+      "acceptance": "活動通知及寄送狀態正確",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "活動通知",
+      "requirements": [
+        "活動提醒、報名結果、異動及取消通知",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV106",
+        "EV107",
+        "EV108"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV111",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV112",
+      "title": "我的活動",
+      "specification": "整合會員活動紀錄、已報名、候補及歷史活動",
+      "acceptance": "我的活動及跨裝置紀錄正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "我的活動",
+      "requirements": [
+        "整合會員活動紀錄、已報名、候補及歷史活動",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV106",
+        "EV107",
+        "EV108",
+        "EV111"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV112",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV113",
+      "title": "收藏與分享",
+      "specification": "共用收藏、分享預覽、深層連結及跨裝置同步",
+      "acceptance": "收藏、分享及深層連結正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "收藏與分享",
+      "requirements": [
+        "共用收藏、分享預覽、深層連結及跨裝置同步",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV73",
+        "EV102"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV113",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV114",
+      "title": "個人化活動推薦",
+      "specification": "串接全站偏好演算法、部落偏好及內容相關性",
+      "acceptance": "個人化推薦與多樣性正常",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "個人化活動推薦",
+      "requirements": [
+        "串接全站偏好演算法、部落偏好及內容相關性",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV122"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV114",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV115",
+      "title": "文化使用限制",
+      "specification": "參與資格、文化禁忌、攝影限制、資訊可見性與來源查核",
+      "acceptance": "文化限制、參與資格及來源正確",
+      "category": "活動系統功能全面升級",
+      "batch": "B05",
+      "name": "文化使用限制",
+      "requirements": [
+        "參與資格、文化禁忌、攝影限制、資訊可見性與來源查核",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV115",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV116",
+      "title": "活動管理主頁",
+      "specification": "月曆與資料列表切換、活動搜尋、狀態篩選",
+      "acceptance": "活動管理列表、月曆及搜尋正常",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "活動管理主頁",
+      "requirements": [
+        "月曆與資料列表切換、活動搜尋、狀態篩選",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV116",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV117",
+      "title": "活動編輯器",
+      "specification": "分組欄位、條件式表單、草稿儲存與版本管理",
+      "acceptance": "編輯器、草稿及版本管理正常",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "活動編輯器",
+      "requirements": [
+        "分組欄位、條件式表單、草稿儲存與版本管理",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV105",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV117",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV118",
+      "title": "場次管理",
+      "specification": "多場次、場地、時間、名額、衝突檢查",
+      "acceptance": "多場次與衝突檢查正常",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "場次管理",
+      "requirements": [
+        "多場次、場地、時間、名額、衝突檢查",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV103",
+        "EV104"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV118",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV119",
+      "title": "報名及候補管理",
+      "specification": "報名名單、資格、候補、取消、簽到及權限",
+      "acceptance": "報名名單及角色權限正確",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "報名及候補管理",
+      "requirements": [
+        "報名名單、資格、候補、取消、簽到及權限",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV106",
+        "EV107",
+        "EV108",
+        "EV109"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV119",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV120",
+      "title": "主辦與來源管理",
+      "specification": "主辦單位、聯絡方式、正式來源、外部連結查核",
+      "acceptance": "主辦、活動來源及外部連結有效",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "主辦與來源管理",
+      "requirements": [
+        "主辦單位、聯絡方式、正式來源、外部連結查核",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV120",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV121",
+      "title": "活動素材與版型",
+      "specification": "封面、背景、裁切、遮罩、顯示位置及即時縮圖",
+      "acceptance": "即時縮圖、背景、遮罩及預覽正常",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "活動素材與版型",
+      "requirements": [
+        "封面、背景、裁切、遮罩、顯示位置及即時縮圖",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV84",
+        "EV117"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV121",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV122",
+      "title": "跨模組內容關聯",
+      "specification": "部落、人物、文化、影音、族語、新聞及地圖關聯",
+      "acceptance": "跨 CMS 內容關聯及公開限制正常",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "跨模組內容關聯",
+      "requirements": [
+        "部落、人物、文化、影音、族語、新聞及地圖關聯",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV122",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV123",
+      "title": "審核與排程發布",
+      "specification": "預覽、定時發布、下架、修訂及活動異動",
+      "acceptance": "審核、排程、下架及修訂正常",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "審核與排程發布",
+      "requirements": [
+        "預覽、定時發布、下架、修訂及活動異動",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV117",
+        "EV120",
+        "EV122"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV123",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV124",
+      "title": "批次與匯入匯出",
+      "specification": "分類、狀態、匯入驗證、重複資料識別及受控匯出",
+      "acceptance": "批次操作及匯入匯出正常",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "批次與匯入匯出",
+      "requirements": [
+        "分類、狀態、匯入驗證、重複資料識別及受控匯出",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV117",
+        "EV131"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV124",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV125",
+      "title": "統計與稽核",
+      "specification": "活動、報名、候補、簽到、失敗通知及操作紀錄",
+      "acceptance": "統計與稽核紀錄正確",
+      "category": "活動 CMS 全面升級",
+      "batch": "B06",
+      "name": "統計與稽核",
+      "requirements": [
+        "活動、報名、候補、簽到、失敗通知及操作紀錄",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV119",
+        "EV123"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV125",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV126",
+      "title": "前端資源優化",
+      "specification": "JS/CSS 分割、路由按需載入、移除重複依賴",
+      "acceptance": "JS/CSS 及依賴完成優化",
+      "category": "效能及資料安全優化",
+      "batch": "B07",
+      "name": "前端資源優化",
+      "requirements": [
+        "JS/CSS 分割、路由按需載入、移除重複依賴",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV70",
+        "EV72",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV126",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV127",
+      "title": "圖片與影音效能",
+      "specification": "響應式圖片、物件儲存、快取、延遲載入及封面預留尺寸",
+      "acceptance": "圖片、影音及物件儲存正常",
+      "category": "效能及資料安全優化",
+      "batch": "B07",
+      "name": "圖片與影音效能",
+      "requirements": [
+        "響應式圖片、物件儲存、快取、延遲載入及封面預留尺寸",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV72",
+        "EV84"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV127",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV128",
+      "title": "API 與資料庫優化",
+      "specification": "查詢索引、區間查詢、搜尋、防止 N+1、分頁及名額交易",
+      "acceptance": "API、索引及報名交易驗收通過",
+      "category": "效能及資料安全優化",
+      "batch": "B07",
+      "name": "API 與資料庫優化",
+      "requirements": [
+        "查詢索引、區間查詢、搜尋、防止 N+1、分頁及名額交易",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV72",
+        "EV102",
+        "EV103"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV128",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV129",
+      "title": "快取及資料同步",
+      "specification": "CDN、快取失效、重新驗證、發布異動及跨模組同步",
+      "acceptance": "快取失效及跨模組同步正確",
+      "category": "效能及資料安全優化",
+      "batch": "B07",
+      "name": "快取及資料同步",
+      "requirements": [
+        "CDN、快取失效、重新驗證、發布異動及跨模組同步",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV102",
+        "EV72"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV129",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV130",
+      "title": "日曆與大資料量",
+      "specification": "按日期區間載入、請求取消、列表虛擬化及查詢去重",
+      "acceptance": "大量資料、日曆區間與競態測試通過",
+      "category": "效能及資料安全優化",
+      "batch": "B07",
+      "name": "日曆與大資料量",
+      "requirements": [
+        "按日期區間載入、請求取消、列表虛擬化及查詢去重",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV78",
+        "EV94",
+        "EV128"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV130",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV131",
+      "title": "資安與監控",
+      "specification": "RBAC、個資保護、限流、輸入驗證、稽核、錯誤及效能監控",
+      "acceptance": "安全、權限、個資及監控驗收通過",
+      "category": "效能及資料安全優化",
+      "batch": "B07",
+      "name": "資安與監控",
+      "requirements": [
+        "RBAC、個資保護、限流、輸入驗證、稽核、錯誤及效能監控",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV131",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV132",
+      "title": "共用 UI 元件整併",
+      "specification": "活動卡片、按鈕、表單、日期、標籤、浮層及骨架屏",
+      "acceptance": "所有同作用 UI 元件完成遷移",
+      "category": "重複元件與功能整併",
+      "batch": "B08",
+      "name": "共用 UI 元件整併",
+      "requirements": [
+        "活動卡片、按鈕、表單、日期、標籤、浮層及骨架屏",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV70",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV132",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV133",
+      "title": "系統功能整併",
+      "specification": "搜尋、收藏、通知、媒體、內容關聯及推薦服務",
+      "acceptance": "重複系統功能完成整併",
+      "category": "重複元件與功能整併",
+      "batch": "B08",
+      "name": "系統功能整併",
+      "requirements": [
+        "搜尋、收藏、通知、媒體、內容關聯及推薦服務",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV70",
+        "EV71",
+        "EV73"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV133",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV134",
+      "title": "失效與重複程式清理",
+      "specification": "舊樣式、無引用元件、重複 API、假資料及未使用依賴",
+      "acceptance": "失效程式及正式站測試資料清理完成",
+      "category": "重複元件與功能整併",
+      "batch": "B08",
+      "name": "失效與重複程式清理",
+      "requirements": [
+        "舊樣式、無引用元件、重複 API、假資料及未使用依賴",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV132",
+        "EV133",
+        "EV85",
+        "EV93",
+        "EV101",
+        "EV125",
+        "EV126",
+        "EV127",
+        "EV128",
+        "EV129",
+        "EV130",
+        "EV131"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV134",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV135",
+      "title": "相容性及遷移驗證",
+      "specification": "舊網址、資料遷移、功能回歸、引用清零及回滾",
+      "acceptance": "相容性、資料完整性及遷移回歸通過",
+      "category": "重複元件與功能整併",
+      "batch": "B08",
+      "name": "相容性及遷移驗證",
+      "requirements": [
+        "舊網址、資料遷移、功能回歸、引用清零及回滾",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV134"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV135",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV136",
+      "title": "全量功能及視覺回歸",
+      "specification": "前台、CMS、權限、深淺色、多語、所有活動狀態及異常流程",
+      "acceptance": "全量功能及視覺回歸通過",
+      "category": "全量驗收及正式發布",
+      "batch": "B09",
+      "name": "全量功能及視覺回歸",
+      "requirements": [
+        "前台、CMS、權限、深淺色、多語、所有活動狀態及異常流程",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV68",
+        "EV69",
+        "EV70",
+        "EV71",
+        "EV72",
+        "EV73",
+        "EV74",
+        "EV75",
+        "EV76",
+        "EV77",
+        "EV78",
+        "EV79",
+        "EV80",
+        "EV81",
+        "EV82",
+        "EV83",
+        "EV84",
+        "EV85",
+        "EV86",
+        "EV87",
+        "EV88",
+        "EV89",
+        "EV90",
+        "EV91",
+        "EV92",
+        "EV93",
+        "EV94",
+        "EV95",
+        "EV96",
+        "EV97",
+        "EV98",
+        "EV99",
+        "EV100",
+        "EV101",
+        "EV102",
+        "EV103",
+        "EV104",
+        "EV105",
+        "EV106",
+        "EV107",
+        "EV108",
+        "EV109",
+        "EV110",
+        "EV111",
+        "EV112",
+        "EV113",
+        "EV114",
+        "EV115",
+        "EV116",
+        "EV117",
+        "EV118",
+        "EV119",
+        "EV120",
+        "EV121",
+        "EV122",
+        "EV123",
+        "EV124",
+        "EV125",
+        "EV126",
+        "EV127",
+        "EV128",
+        "EV129",
+        "EV130",
+        "EV131",
+        "EV132",
+        "EV133",
+        "EV134",
+        "EV135"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV136",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV137",
+      "title": "Android 與跨模組驗收",
+      "specification": "真實 Android 建置測試、深層連結、活動同步及 App 操作",
+      "acceptance": "Android 與跨模組驗收完成",
+      "category": "全量驗收及正式發布",
+      "batch": "B09",
+      "name": "Android 與跨模組驗收",
+      "requirements": [
+        "真實 Android 建置測試、深層連結、活動同步及 App 操作",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV136"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV137",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV138",
+      "title": "正式環境發布",
+      "specification": "備份、遷移、版本檢查、部署鎖、正式發布及回滾準備",
+      "acceptance": "正式部署、備份及回滾條件符合",
+      "category": "全量驗收及正式發布",
+      "batch": "B09",
+      "name": "正式環境發布",
+      "requirements": [
+        "備份、遷移、版本檢查、部署鎖、正式發布及回滾準備",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV136",
+        "EV137"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV138",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    },
+    {
+      "id": "EV139",
+      "title": "正式站複驗",
+      "specification": "正式 API、頁面、CMS、資料、效能、安全及監控證據",
+      "acceptance": "正式站全量複驗並保留證據",
+      "category": "全量驗收及正式發布",
+      "batch": "B09",
+      "name": "正式站複驗",
+      "requirements": [
+        "正式 API、頁面、CMS、資料、效能、安全及監控證據",
+        "完整 PLAN.md 對應章節、散列規格、ACCEPTANCE.md、原附件及原核准既有工程均必讀"
+      ],
+      "dependencies": [
+        "EV138"
+      ],
+      "preconditions": [
+        "已取得實作授權、核對原工程及共享契約；正式寫入另查部署互斥鎖"
+      ],
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "acceptance_ref": "ACCEPTANCE.md#EV139",
+      "blockers": [],
+      "commit": null,
+      "release": null,
+      "notes": ""
+    }
+  ]
+}
