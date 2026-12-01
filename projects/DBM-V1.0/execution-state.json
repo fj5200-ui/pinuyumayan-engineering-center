@@ -22,8 +22,20 @@
   "next_phase": "B01 DBM01–08，協同現行備份、LSI/INF、安全與效能前置",
   "blockers": [
     "實際舊資料庫、來源清冊、備份及效能基線尚未核實",
-    "第20項架構工程登錄及契約待核對",
+    "第20項 NSR-V1.0 已登錄，實際架構契約待核對及核定",
     "尚未取得本工程施工及正式切換授權"
   ],
-  "evidence": []
+  "evidence": [],
+  "milestones": [
+    {
+      "id": "PRODUCTION_REVERIFIED",
+      "owner_task": "DBM72",
+      "start_after": [
+        "DBM70"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "完成正式切換後、舊系統退役前的全量正式環境複驗；所有必要功能、權限、資料、媒體及增量同步真實通過。僅里程碑證據，非 DBM72 最終 PASS。"
+    }
+  ]
 }

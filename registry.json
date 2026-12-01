@@ -1384,7 +1384,7 @@
         "INF-V2",
         "APP-V1.0",
         "LSI-V1.0",
-        "第20項新一代系統架構重建（待核對實際登錄及契約）"
+        "NSR-V1.0"
       ],
       "legacy_detail_status": "PENDING_VERIFICATION",
       "plan": "projects/DBM-V1.0/PLAN.md",
@@ -1408,7 +1408,15 @@
         "文化、個資、權限及媒體授權保全",
         "七批、九類、全部散列規格及原示意文字化",
         "P0底層前置；全量遷移、驗收、正式發布及回滾"
-      ]
+      ],
+      "architecture_dependency": {
+        "original_number": 20,
+        "id": "NSR-V1.0",
+        "name": "新一代系統架構重建工程",
+        "plan": "projects/NSR-V1.0/PLAN.md",
+        "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+        "required_contracts": "領域服務與資料庫架構契約"
+      }
     }
   ]
 }

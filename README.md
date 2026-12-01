@@ -219,4 +219,4 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/DBM-V1.0/ACCEPTANCE.md`、`projects/DBM-V1.0/acceptance.json`：14原驗收、6效能、9備份及原散列規格、資料對帳與逐項驗收。
 - `projects/DBM-V1.0/STATUS.md`、`projects/DBM-V1.0/execution-state.json`：實作與正式複驗0/72、限制及接續。
 - 同目錄 requirements/dependencies/performance-budget/references JSON、遷移/品質/安全/備份/切換/回滾政策及資料字典/Schema/映射/報告/證據入口。
-先DBM01–08，協同LSI/INF及現行備份，安全與效能前置，P0不等於第21順位。第20項架構契約待核對；無新增附件，共用設計依DSU/SCF/ADM。保全原始資料、增量同步、S=M+D+E+Q、Q歸零、全量驗收、資料回滾、保留期及正式複驗。登錄不授權施工、重置、正式部署、切DNS或新增排程。
+先DBM01–08，協同LSI/INF及現行備份，安全與效能前置，P0不等於第21順位。第20項 NSR-V1.0 已登錄、架構契約待核對；無新增附件，共用設計依DSU/SCF/ADM。保全原始資料、增量同步、S=M+D+E+Q、Q歸零、全量驗收、資料回滾、保留期及正式複驗。登錄不授權施工、重置、正式部署、切DNS或新增排程。

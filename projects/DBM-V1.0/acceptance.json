@@ -246,5 +246,17 @@
   ],
   "per_task": "tasks.json",
   "additional": "ACCEPTANCE.md",
-  "authoritative": "PLAN.md"
+  "authoritative": "PLAN.md",
+  "milestones": [
+    {
+      "id": "PRODUCTION_REVERIFIED",
+      "owner_task": "DBM72",
+      "start_after": [
+        "DBM70"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "完成正式切換後、舊系統退役前的全量正式環境複驗；所有必要功能、權限、資料、媒體及增量同步真實通過。僅里程碑證據，非 DBM72 最終 PASS。"
+    }
+  ]
 }

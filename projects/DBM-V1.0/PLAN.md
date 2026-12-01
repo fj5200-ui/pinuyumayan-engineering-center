@@ -439,4 +439,4 @@ Git 僅保存工程規格、遷移程式、去識別化報告及驗收證據，�
 ---
 
 ## 匯出交接（不修改原十五節）
-採既有工程中心 projects/DBM-V1.0/ 與 JSON 登錄契約；PLAN.md 對應 master-plan.md、tasks.json 對應 tasks.yaml、requirements.json / dependencies.json / performance-budget.json / acceptance.json 對應原 YAML。各政策及目錄均另建入口，權威全文為本文件，圖形及互動示意轉成可讀技術規格，示意數字不作實測。原對話無新附件；全站共用設計規範依 DSU/SCF/ADM 的既有 references，無需複製附件或冒稱本輪新上傳。第20項架構工程登錄待核對，保留依賴，不因未登錄而取消。新增機器索引、相依建議與安全閘門是為後續總控落實原規劃，不新增施工授權。原規劃所述 PostgreSQL 技術限制待按實際版本核對官方文件（見 references.json）。
+採既有工程中心 projects/DBM-V1.0/ 與 JSON 登錄契約；PLAN.md 對應 master-plan.md、tasks.json 對應 tasks.yaml、requirements.json / dependencies.json / performance-budget.json / acceptance.json 對應原 YAML。各政策及目錄均另建入口，權威全文為本文件，圖形及互動示意轉成可讀技術規格，示意數字不作實測。原對話無新附件；全站共用設計規範依 DSU/SCF/ADM 的既有 references，無需複製附件或冒稱本輪新上傳。第20項架構工程 NSR-V1.0 已登錄，保留實際契約待核對相依性。新增機器索引、相依建議與安全閘門是為後續總控落實原規劃，不新增施工授權。原規劃所述 PostgreSQL 技術限制待按實際版本核對官方文件（見 references.json）。
