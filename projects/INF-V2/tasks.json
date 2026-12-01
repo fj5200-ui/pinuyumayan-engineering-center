@@ -220,7 +220,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-0400.md",
         "evidence/ueo/2026-12-02-0500.md",
-        "evidence/ueo/2026-12-02-0600.md"
+        "evidence/ueo/2026-12-02-0600.md",
+        "evidence/ueo/2026-12-02-0700.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -241,6 +242,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "W1 and Z1 SSH host identity verification now fails; accessible three host inventories rechecked; full cost/inventory reconciliation outstanding."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Accessible host inventories resampled; W1/Z1 identity still blocked."
         }
       ],
       "release": null,
@@ -343,7 +349,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-0400.md",
         "evidence/ueo/2026-12-02-0500.md",
-        "evidence/ueo/2026-12-02-0600.md"
+        "evidence/ueo/2026-12-02-0600.md",
+        "evidence/ueo/2026-12-02-0700.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -364,6 +371,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Updated S3/Android/L1 instantaneous CPU/RAM/disk/I/O samples; W1/Z1 unavailable; sustained/network baseline pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Fresh point-in-time sample on S3/Android/L1; sustained IOPS/network baseline pending."
         }
       ],
       "release": null,
@@ -588,7 +600,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-0400.md",
         "evidence/ueo/2026-12-02-0500.md",
-        "evidence/ueo/2026-12-02-0600.md"
+        "evidence/ueo/2026-12-02-0600.md",
+        "evidence/ueo/2026-12-02-0700.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -609,14 +622,19 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "S3/Android original jobs exit 0, no reboot marker, package audit clean; stale service binaries remain. W1/Z1 SSH identity failure blocks original job/boot verification. Android ADB offline/absent and authenticated S3 read not verified."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "W1/Z1 trust remains blocked; S3/Android no reboot marker, clean dpkg audit, 2/3 residual upgrades. Android ADB reconnect unsuccessful; isolated non-wipe service recovery initiated, boot pending."
         }
       ],
       "release": null,
       "rollback": null,
       "blockers": [
-        "W1 and Z1 SSH host identity failures; trusted fingerprint and connector trust must be restored before original job and kernel verification.",
-        "S3/Android outdated service binaries, fresh vulnerability reconciliation and authenticated storage access pending.",
-        "Android ADB offline/absent; active client ownership and safe recovery pending."
+        "W1/Z1 trusted SSH identity failure; original jobs and kernel unverified.",
+        "S3 authenticated object read and stale service/CVE review pending.",
+        "Android ADB targeted reconnect failed; dedicated non-wipe service recovery in progress; boot not verified."
       ],
       "next_task": null
     },
