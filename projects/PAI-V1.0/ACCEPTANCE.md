@@ -18,7 +18,7 @@
 - [ ] **PAI-AC14 西群：族語→繁中MT**：獨立留出集、語意完整、無捏造，人審與核准門檻達標，正式複驗。（PAI29、PAI34、PAI86、PAI92）
 - [ ] **PAI-AC15 西群：TTS**：使用已核實方言及授權聲線，字詞句音素與自然度人審、音檔完整、正式播放複驗。（PAI41、PAI47、PAI86、PAI92）
 - [ ] **PAI-AC16 西群：STT**：實際方言token、留出錄音、人審與分方言WER/CER門檻達標，正式複驗。（PAI53、PAI58、PAI86、PAI92）
-- [ ] **PAI-AC17 模型來源、權限及授權**：逐模型確切revision/hash、tokenizer、運行權限與合法用途已核對，未驗V3不放行。（PAI02、PAI03、PAI04、PAI13、PAI90）
+- [ ] **PAI-AC17 模型來源、權限及授權**：逐模型確切revision/hash、tokenizer、運行權限與合法用途已核對，V3模型來源已核實；未完成實際下載、版本校驗、權限及品質驗證不得放行。（PAI02、PAI03、PAI04、PAI13、PAI90）
 - [ ] **PAI-AC18 四方言語料與正字法**：真實資料繼承、來源、版本、G2P、分方言及獨立測試集核對；原資料不覆寫。（PAI05、PAI07、PAI08、PAI09、PAI01、PAI11）
 - [ ] **PAI-AC19 聲線授權及私人錄音**：聲音同意、用途、撤回、錄音刪除與私人存取實測。（PAI06、PAI43、PAI59、PAI87）
 - [ ] **PAI-AC20 統一Gateway、API與身份**：沿用既有Gateway、SSO/RBAC與權限，無重複核心、未授權拒絕。（PAI12、PAI14、PAI15、PAI20、PAI21、PAI87、PAI18、PAI22）

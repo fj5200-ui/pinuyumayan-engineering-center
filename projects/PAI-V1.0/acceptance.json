@@ -232,7 +232,7 @@
     {
       "id": "PAI-AC17",
       "title": "模型來源、權限及授權",
-      "criterion": "逐模型確切revision/hash、tokenizer、運行權限與合法用途已核對，未驗V3不放行。",
+      "criterion": "逐模型確切revision/hash、tokenizer、運行權限與合法用途已核對，V3模型來源已核實；未完成實際下載、版本校驗、權限及品質驗證不得放行。",
       "task_ids": [
         "PAI02",
         "PAI03",

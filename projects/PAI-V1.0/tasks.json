@@ -29,7 +29,7 @@
       "id": "PAI02",
       "task_id": "PAI02",
       "title": "四方言模型來源核實",
-      "requirements": "核對模型卡、下載權限、實際revision、license、訓練資料限制及執行相依；V3未核實，V2為備選。",
+      "requirements": "核對模型卡、下載權限、實際revision、license、訓練資料限制及執行相依；V3模型庫及四方言雙向支援已核實，V3優先、V2備選；實際下載、revision/hash及推論仍待驗。",
       "batch": "B01",
       "category": "盤點、語料與授權",
       "priority": "P0",

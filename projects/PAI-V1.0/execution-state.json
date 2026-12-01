@@ -14,10 +14,15 @@
   "first_batch": "PAI01–PAI12",
   "blockers": [
     "Model access and exact revisions not tested",
-    "MT V3 public model page not reverified",
     "Independent dialect test sets, human reviewers and thresholds pending",
     "Live VPS resource and Modal budget/authorization verification pending",
     "Overall UEO execution authorization pending"
   ],
-  "evidence": []
+  "evidence": [],
+  "source_verification": {
+    "mt_v3": "VERIFIED_PUBLIC_REPOSITORY_MODEL_CARD_DIALECT_SUPPORT",
+    "weights": "LISTED_NOT_DOWNLOADED",
+    "inference": "NOT_VERIFIED",
+    "verification_date": "2026-12-02"
+  }
 }

@@ -5,9 +5,9 @@
 
 ## 架構與模型
 Z1：共用 AI Gateway、認證、配額、結果快取及調度；W1：模型開發、資料處理、輕量 CPU MT/STT 推論及測試；S3 VPS：語料、音檔、經授權可存模型與備份；Android VPS：App 實際建置/模擬器及獨立備份/還原；Modal：按需 GPU TTS/STT 與必要 MT。實際模型落點依負載、IOPS、RAM、品質、費用及復原核定；不擅調正式 Z1、不干擾備份與 Android。L1僅過渡；沿用升級模式管理入口閘門。詳見 models.json。
-MT V3 為原提案候選，本次公開查證未取得該頁；已取得 ILRDF V2 模型卡，列備選，四方言代碼仍需 tokenizer 與實際推論確認。Chatterbox 原作者模型卡確認四方言 G2P/IPA/tag 與24kHz輸出；Whisper原模型卡確認四方言token，CT2為float16轉換，實測自訂token支援再選runtime。不得把模型卡指標當本站品質。CC BY-NC 4.0模型使用、衍生物、模型副本及聲線均依實際授權核對；不得擅購服務或上傳私人錄音。
+MT V3 已透過 Hugging Face 模型庫直接核實，官方模型卡確認繁中與42方言雙向翻譯，含卑南四方言；官方Space預設V3。以V3為優先部署測試模型、V2為備選。V3須沿用作者 formosan_translate.py 的 tokenizer 載入方式保留 byte fallback；長文先分句。模型庫存在與文件支援已核實，權重尚未下載或推論，確切revision/hash、實際執行與品質仍待驗。Chatterbox 原作者模型卡確認四方言 G2P/IPA/tag 與24kHz輸出；Whisper原模型卡確認四方言token，CT2為float16轉換，實測自訂token支援再選runtime。不得把模型卡指標當本站品質。CC BY-NC 4.0模型使用、衍生物、模型副本及聲線均依實際授權核對；不得擅購服務或上傳私人錄音。
 
-| 方言 | MT候選代碼（待核對） | 語音代碼 | TTS tag | STT token |
+| 方言 | MT V3官方方言標記 | 語音代碼 | TTS tag | STT token |
 |---|---|---|---|---|
 | 南王 | pyu_Nanw | pyu-x-pym | [fm_puyuma_nanwang] | <\|pyu-x-pym\|> |
 | 知本 | pyu_Zhib | pyu-x-ktrp | [fm_puyuma_zhiben] | <\|pyu-x-ktrp\|> |
@@ -25,7 +25,7 @@ MT V3 為原提案候選，本次公開查證未取得該頁；已取得 ILRDF V
 ## 全量工程（PAI01–PAI96）
 ### B01 盤點、語料與授權｜P0
 - PAI01 既有AI資產盤點：盤點既有Modal部署、翻譯/TTS/STT程式、模型、音檔、成本及已完成工程證據，避免重複合成或搬移。
-- PAI02 四方言模型來源核實：核對模型卡、下載權限、實際revision、license、訓練資料限制及執行相依；V3未核實，V2為備選。
+- PAI02 四方言模型來源核實：核對模型卡、下載權限、實際revision、license、訓練資料限制及執行相依；V3模型庫及四方言雙向支援已核實，V3優先、V2備選；實際下載、revision/hash及推論仍待驗。
 - PAI03 方言代碼登錄：建立單一四方言代碼對照；逐一驗證MT tokenizer、TTS tag、STT token，不使用猜測代碼。
 - PAI04 資料來源與授權清冊：逐源記錄語料、錄音、參考音檔及使用目的；非商業限制與再分發條件列發布閘門。
 - PAI05 既有語料繼承：核對現有新API、完整資料庫、語料及S3音檔的可讀性、校驗與還原；不恢復已淘汰語料。

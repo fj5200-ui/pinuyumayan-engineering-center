@@ -4,11 +4,52 @@
   "models": {
     "MT": {
       "primary_candidate": "ILRDF/nllb-600m-formosan-all-finetune-v3",
-      "primary_status": "UNVERIFIED_REPOSITORY_ACCESS",
+      "primary_status": "PUBLIC_REPOSITORY_MODEL_CARD_AND_DIALECT_SUPPORT_VERIFIED_INFERENCE_NOT_TESTED",
       "fallback_candidate": "ILRDF/nllb-600m-formosan-all-finetune-v2",
-      "fallback_status": "PUBLIC_MODEL_CARD_FOUND",
+      "fallback_status": "PUBLIC_MODEL_CARD_AND_FOUR_DIALECT_TOKENS_VERIFIED_INFERENCE_NOT_TESTED",
       "fallback_url": "https://huggingface.co/ILRDF/nllb-600m-formosan-all-finetune-v2",
-      "note": "原提案V3保留候選，本次未能重新取得其模型頁；V2存在且標示CC BY-NC 4.0，但四方言token、雙向支援、版本及實際品質須下載後核對；不得宣稱V3已核實或V2已通過。"
+      "note": "優先V3；已由Hugging Face模型庫直接核實公開非gated儲存庫、README、model.safetensors清單（2,461,608,288 bytes）、官方雙向翻譯Space原始碼及四方言代碼；V2保留備選。V3依作者FormosanTranslator方式載入tokenizer以保留byte fallback，長文分句。未下載權重、未執行推論；revision/hash、實際權限、效能、授權適用及人審待驗。",
+      "primary_url": "https://huggingface.co/ILRDF/nllb-600m-formosan-all-finetune-v3",
+      "model_repository_updated_at": "2026-11-18T10:36:54.000Z",
+      "license": "CC BY-NC 4.0",
+      "source_files": [
+        "README.md",
+        "dialects.json",
+        "formosan_translate.py",
+        "tokenizer.json",
+        "model.safetensors"
+      ],
+      "official_demo": "https://huggingface.co/spaces/ILRDF/formosan-translation",
+      "published_benchmark": {
+        "metric": "BLEU",
+        "scope": "Model author V3 sentence test; not platform measured quality or accuracy percentage",
+        "dialects": [
+          {
+            "dialect": "南王",
+            "sample_count": 1347,
+            "pyu_to_zh": 51.35,
+            "zh_to_pyu": 50.36
+          },
+          {
+            "dialect": "知本",
+            "sample_count": 741,
+            "pyu_to_zh": 58.8,
+            "zh_to_pyu": 44.02
+          },
+          {
+            "dialect": "建和",
+            "sample_count": 748,
+            "pyu_to_zh": 56.61,
+            "zh_to_pyu": 47.6
+          },
+          {
+            "dialect": "西群",
+            "sample_count": 755,
+            "pyu_to_zh": 58.69,
+            "zh_to_pyu": 46.81
+          }
+        ]
+      }
     },
     "TTS": {
       "candidate": "ILRDF/chatterbox-formosan-all-finetune",
@@ -34,7 +75,9 @@
       "mt_candidate": "pyu_Nanw",
       "tts_tag": "[fm_puyuma_nanwang]",
       "stt_token": "<|pyu-x-pym|>",
-      "stt_token_id": 51889
+      "stt_token_id": 51889,
+      "mt_token_verified_from_v3_model_card": "pyu_Nanw",
+      "mt_support_verified": true
     },
     {
       "name": "知本",
@@ -42,7 +85,9 @@
       "mt_candidate": "pyu_Zhib",
       "tts_tag": "[fm_puyuma_zhiben]",
       "stt_token": "<|pyu-x-ktrp|>",
-      "stt_token_id": 51887
+      "stt_token_id": 51887,
+      "mt_token_verified_from_v3_model_card": "pyu_Zhib",
+      "mt_support_verified": true
     },
     {
       "name": "建和",
@@ -50,7 +95,9 @@
       "mt_candidate": "pyu_Jian",
       "tts_tag": "[fm_puyuma_jianhe]",
       "stt_token": "<|pyu-x-ksvk|>",
-      "stt_token_id": 51886
+      "stt_token_id": 51886,
+      "mt_token_verified_from_v3_model_card": "pyu_Jian",
+      "mt_support_verified": true
     },
     {
       "name": "西群",
@@ -58,7 +105,9 @@
       "mt_candidate": "pyu_Xiqu",
       "tts_tag": "[fm_puyuma_xiqun]",
       "stt_token": "<|pyu-x-mkzy|>",
-      "stt_token_id": 51888
+      "stt_token_id": 51888,
+      "mt_token_verified_from_v3_model_card": "pyu_Xiqu",
+      "mt_support_verified": true
     }
   ],
   "all_inference_status": "NOT_VERIFIED",

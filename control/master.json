@@ -615,7 +615,13 @@
       "models": "projects/PAI-V1.0/models.json",
       "acceptance": "projects/PAI-V1.0/acceptance.json",
       "fint_extension": "projects/FINT-V1.0/extensions/PAI-V1.0.md",
-      "requirement": "All 16 dialect-direction/capability tests and 16 shared checks require evidence; release-before-production-verification distinction; no paid GPU without budget authorization; no fifth long-term VPS."
+      "requirement": "All 16 dialect-direction/capability tests and 16 shared checks require evidence; release-before-production-verification distinction; no paid GPU without budget authorization; no fifth long-term VPS.",
+      "model_source_verification": {
+        "MT": "V3 verified primary; V2 fallback",
+        "TTS": "Chatterbox dialect tags verified",
+        "STT": "Whisper original tokens and CT2 conversion verified",
+        "inference": "NOT_VERIFIED"
+      }
     }
   },
   "cancelled": [
