@@ -1256,6 +1256,92 @@
         "實測、正式複驗與回滾證據分開記錄",
         "原始附件、完整PLAN優先於索引"
       ]
+    },
+    {
+      "id": "NSR-V1.0",
+      "name": "新一代系統架構重建工程",
+      "version": "1.0",
+      "priority": 20,
+      "priority_status": "PROPOSED",
+      "execution_priority": "P0_PREREQUISITE",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "NSR01–NSR96",
+      "tasks_total": 96,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 25,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "PDS V5 及後續版本",
+        "RIF",
+        "NAD01–NAD28",
+        "INF01–INF15（舊遷移維持暫停）",
+        "LSI09 核對所有歷史工程及證據"
+      ],
+      "related_projects": [
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "SOC-VNext",
+        "NPM-V1.0",
+        "CII-V2",
+        "SSU-V1.0",
+        "ADM-V9",
+        "ESI-V1",
+        "INF-V2",
+        "APP-V1.0",
+        "LSI-V1.0"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/NSR-V1.0/PLAN.md",
+      "tasks": "projects/NSR-V1.0/tasks.json",
+      "acceptance": "projects/NSR-V1.0/ACCEPTANCE.md",
+      "machine_acceptance": "projects/NSR-V1.0/acceptance.json",
+      "status_file": "projects/NSR-V1.0/STATUS.md",
+      "specifications": "projects/NSR-V1.0/specifications.json",
+      "references": [
+        "projects/NSR-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/NSR-V1.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/NSR-V1.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; NSR applicability separately verified",
+      "next_phase": "階段0 現有備份查驗；階段1 NSR01–08、33–40與81–88盤點部分，NSR89–91/72/79前置協作；INF-V2、LSI-V1.0 P0協同",
+      "platform_exceptions": [
+        {
+          "platform": "Android",
+          "scope": "實際建置及驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "尚未施工"
+        },
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩，保留設計及API契約"
+        }
+      ],
+      "requirements": [
+        "完整原十五節、96項工號、25條驗收及所有散列規格不得縮減",
+        "P0架構基礎，不是第20施工順位",
+        "與前19項單一責任、禁止重複施工",
+        "W1/Z1備份獨立還原、明確授權及部署互斥鎖",
+        "全量正式產品、非MVP或展示版",
+        "增量資料一致性及可執行回滾、正式複驗、獨立退役授權",
+        "原附件及完整PLAN優先於索引",
+        "技術、主機、效能、推薦權重均待核定，非實測"
+      ]
     }
   ]
 }

@@ -1,0 +1,888 @@
+{
+  "project_id": "NSR-V1.0",
+  "original_acceptance_count": 25,
+  "verified": 0,
+  "items": [
+    {
+      "id": "A01",
+      "category": "核心架構與功能",
+      "condition": "96 項工程全部具備實作與驗收證據",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A02",
+      "category": "核心架構與功能",
+      "condition": "前 19 項工程需求完整繼承",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A03",
+      "category": "核心架構與功能",
+      "condition": "模組責任及資料契約正確",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A04",
+      "category": "核心架構與功能",
+      "condition": "共用服務無未處理的重複實作",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A05",
+      "category": "核心架構與功能",
+      "condition": "所有 API 與操作流程正常",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A06",
+      "category": "視覺與操作品質",
+      "condition": "Design Tokens 與設計系統全量整合",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A07",
+      "category": "視覺與操作品質",
+      "condition": "bob.today 1,028 項規格完成適用性分類",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A08",
+      "category": "視覺與操作品質",
+      "condition": "NAD01–NAD28 全量驗收",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A09",
+      "category": "視覺與操作品質",
+      "condition": "深淺色、多語及響應式驗收",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A10",
+      "category": "視覺與操作品質",
+      "condition": "降低動效、鍵盤操作及 WCAG 2.2 AA 驗收",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A11",
+      "category": "資料與資訊安全",
+      "condition": "舊資料完整遷移並比對校驗結果",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A12",
+      "category": "資料與資訊安全",
+      "condition": "SSO、權限矩陣及金鑰輪替正常",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A13",
+      "category": "資料與資訊安全",
+      "condition": "私有資料未被公開快取或搜尋索引收錄",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A14",
+      "category": "資料與資訊安全",
+      "condition": "測試資料未進入正式環境",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A15",
+      "category": "資料與資訊安全",
+      "condition": "資安掃描與備份還原測試完成",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A16",
+      "category": "效能與維運",
+      "condition": "Web 核心效能及 API 壓力測試完成",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A17",
+      "category": "效能與維運",
+      "condition": "資料庫與主機效能達到核准門檻",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A18",
+      "category": "效能與維運",
+      "condition": "服務健康檢查及告警正常",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A19",
+      "category": "效能與維運",
+      "condition": "背景任務及外部服務容錯正常",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A20",
+      "category": "效能與維運",
+      "condition": "災難復原及回滾演練通過",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A21",
+      "category": "正式發布",
+      "condition": "正式版本與 Git 提交紀錄一致",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A22",
+      "category": "正式發布",
+      "condition": "正式環境所有核心路由及角色複驗",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A23",
+      "category": "正式發布",
+      "condition": "Android 實際建置及測試完成",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A24",
+      "category": "正式發布",
+      "condition": "iOS 實際驗證範圍與阻塞項目分開記錄",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    },
+    {
+      "id": "A25",
+      "category": "正式發布",
+      "condition": "工程總控、發布與退役紀錄完整",
+      "status": "PENDING",
+      "verified": false,
+      "evidence": []
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "LCP",
+      "target": "≤ 2.5 秒",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "INP",
+      "target": "≤ 200 ms",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "CLS",
+      "target": "≤ 0.1",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "一般快取型 API P95",
+      "target": "200 ms 以內",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "一般資料查詢 API P95",
+      "target": "500 ms 以內",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "全站搜尋 API P95",
+      "target": "500 ms 以內",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "一般互動視覺回饋",
+      "target": "100 ms 以內",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "主機正常磁碟使用率",
+      "target": "70% 以下",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "主機磁碟警告門檻",
+      "target": "75%",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "主機磁碟重大警告",
+      "target": "85%",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "核心服務可用率 SLO",
+      "target": "每月 99.9%",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "資料庫備份 RPO",
+      "target": "15 分鐘以內",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    },
+    {
+      "metric": "核心服務復原 RTO",
+      "target": "2 小時以內",
+      "status": "NOT_VERIFIED",
+      "target_status": "PROPOSED",
+      "evidence": []
+    }
+  ],
+  "gates": [
+    "現有備份獨立還原與重置明確授權",
+    "跨工程功能繼承、單一責任及隔離鎖",
+    "資料遷移演練、資料校驗與權限一致",
+    "預發布全量驗收及發布授權",
+    "單一寫入權責、增量同步、可回滾及正式流量切換授權",
+    "正式全量複驗與穩定觀察",
+    "舊系統退役獨立授權"
+  ],
+  "task_acceptance": [
+    {
+      "id": "NSR01",
+      "condition": "建立完整前端、後端、資料、服務、基礎設施及外部整合架構圖；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR02",
+      "condition": "依文化、地圖、影音、族語、會員、社群等業務領域劃分責任；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR03",
+      "condition": "分離 Presentation、Application、Domain、Infrastructure；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR04",
+      "condition": "統一認證、權限、搜尋、快取、媒體、通知及事件服務；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR05",
+      "condition": "建立一致的原始碼、測試、設定、遷移及文件目錄；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR06",
+      "condition": "禁止循環依賴、跨模組直接修改資料及任意引用內部實作；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR07",
+      "condition": "統一開發、測試、預發布及正式環境配置，隔離金鑰與資料；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR08",
+      "condition": "建立 ADR、技術選型、依賴矩陣、功能責任表及架構變更紀錄；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR09",
+      "condition": "繼承既有設計系統，集中管理顏色、字型、間距、圓角、陰影及動效；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR10",
+      "condition": "Web、CMS、Android、iOS 共用語意化設計規格；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR11",
+      "condition": "統一容器、網格、分欄、內容寬度及響應式規格；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR12",
+      "condition": "透過受驗證的區塊配置控制前台版型、圖片、排序、焦點及遮罩；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR13",
+      "condition": "統一淺色、深色、跟隨系統、高對比及主題切換；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR14",
+      "condition": "中文、族語羅馬字及其他既有語言共用排版與語系載入機制；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR15",
+      "condition": "統一圖示庫、素材引用、文化來源、授權及替代文字；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR16",
+      "condition": "建立去除 AI 感檢查、視覺回歸及元件規格檢查；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR17",
+      "condition": "繼承並重構既有動畫管理機制；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR18",
+      "condition": "統一動效時間、緩動曲線、位移、縮放及透明度；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR19",
+      "condition": "管理路由切換、詳細頁進入及返回位置；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR20",
+      "condition": "統一 Modal、Drawer、Bottom Sheet、Popover；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR21",
+      "condition": "統一 Hover、Press、Focus、收藏及成功失敗回饋；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR22",
+      "condition": "依實際內容版型建立 Skeleton，處理載入失敗與逾時；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR23",
+      "condition": "地圖、播放器、App 滑動及原生觸覺回饋；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR24",
+      "condition": "離屏停止、背景暫停、低效能裝置降級、降低動效支援；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR25",
+      "condition": "集中處理 API 路由、身分、權限、限流及請求識別；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR26",
+      "condition": "建立 OpenAPI 文件、型別定義、請求及回應驗證；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR27",
+      "condition": "維持舊版 App 與現有客戶端必要相容性；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR28",
+      "condition": "建立錯誤代碼、使用者文案、追蹤編號及重試策略；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR29",
+      "condition": "建立 Repository、交易管理及資料查詢規範；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR30",
+      "condition": "發布、收藏、分類、搜尋及權限判斷不得重複實作；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR31",
+      "condition": "統一 Feature Flags、功能啟停、維護狀態與依賴檢查；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR32",
+      "condition": "建立 Domain Events、Transactional Outbox、事件去重及可靠傳遞；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR33",
+      "condition": "重新核對資料表、主鍵、外鍵、索引、唯一性及約束；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR34",
+      "condition": "統一內容 ID、Slug、語言、發布狀態、來源及版本；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR35",
+      "condition": "建立部落、人物、祭典、景點、影音、族語、活動及文章關聯；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR36",
+      "condition": "合併意義相同的分類、標籤及資料字典；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR37",
+      "condition": "草稿、待審核、排程發布、已發布、封存、垃圾桶及永久刪除；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR38",
+      "condition": "內容修訂歷史、操作者紀錄、差異比對及版本還原；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR39",
+      "condition": "建立欄位映射、舊新 ID 對照、增量同步及可重複執行的遷移程式；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR40",
+      "condition": "資料筆數、校驗值、外鍵關聯、媒體檔案及權限一致性驗證；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR41",
+      "condition": "繼承既有 SSO、OIDC、會員帳號及登入狀態；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR42",
+      "condition": "統一角色、資源、操作及資料層級權限；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR43",
+      "condition": "跨裝置登入、權杖更新、登出同步及裝置撤銷；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR44",
+      "condition": "繼承 TOTP、備用驗證方式及敏感操作重新驗證；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR45",
+      "condition": "集中管理金鑰引用、輪替、加密、有效期限及退役；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR46",
+      "condition": "輸入驗證、防注入、限流、跨來源及請求偽造防護；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR47",
+      "condition": "資料最小化、公開範圍、帳號刪除及資料匯出；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR48",
+      "condition": "文化使用限制、非公開內容、敏感地點及媒體存取控制；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR49",
+      "condition": "統一文化、地圖、影音、族語、活動及新聞搜尋；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR50",
+      "condition": "支援中文、族語、羅馬拼音、別名及方言；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR51",
+      "condition": "依使用者偏好、部落、方言、瀏覽及收藏建立推薦；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR52",
+      "condition": "防止單一部落壟斷推薦，提供關閉及重設偏好的功能；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR53",
+      "condition": "圖片、影片、音訊、文件及縮圖集中管理；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR54",
+      "condition": "圖片壓縮、尺寸衍生、封面、音訊處理及背景轉檔；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR55",
+      "condition": "統一播放狀態、音量、播放佇列、預載及跨頁控制；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR56",
+      "condition": "S3、公開快取、私有檔案授權、斷點續傳及 Range Request；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR57",
+      "condition": "統一管理 AI、SMTP、OTP、TTS、翻譯、地圖及其他外部服務；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR58",
+      "condition": "建立供應商相容介面，避免業務程式直接依賴第三方服務；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR59",
+      "condition": "免費優先、付費預設停用、額度管理及預算上限；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR60",
+      "condition": "Timeout、Retry、Backoff、Circuit Breaker、自動切換；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR61",
+      "condition": "匯入、匯出、媒體轉檔、郵件、索引及資料同步；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR62",
+      "condition": "獨立工作程序、工作優先級、資源限制、重試及失敗佇列；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR63",
+      "condition": "統一 WebSocket／SSE 連線、心跳、斷線重連及事件續傳；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR64",
+      "condition": "統一站內通知、原生 App 推播、郵件及通知偏好；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR65",
+      "condition": "瀏覽器、CDN、應用程式、Redis 相容快取及查詢快取治理；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR66",
+      "condition": "依內容 ID、版本、語系、發布狀態及權限管理快取；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR67",
+      "condition": "慢查詢、索引、連線池、N+1 查詢及交易效能優化；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR68",
+      "condition": "Route-based Code Splitting、Tree Shaking、CSS 及 JS 精簡；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR69",
+      "condition": "圖片、地圖、播放器、圖表及非首屏模組延遲載入；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR70",
+      "condition": "Debounce、Throttle、請求合併、取消、去重及競態控制；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR71",
+      "condition": "Cursor Pagination、Virtual List、批次載入及記憶體管理；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR72",
+      "condition": "建立各頁面、API、資料庫、App 及主機效能基線與發布門檻；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR73",
+      "condition": "統一 Docker 映像、Compose 配置、服務命名及版本；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR74",
+      "condition": "公開入口、內部 API、資料庫、快取及管理網路分離；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR75",
+      "condition": "Startup、Readiness、Liveness、Graceful Shutdown；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR76",
+      "condition": "結構化日誌、Request ID、敏感資料遮蔽、輪替及保留政策；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR77",
+      "condition": "CPU、RAM、磁碟、網路、API、資料庫、Worker 及分散式追蹤；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR78",
+      "condition": "告警分級、去重、抑制、事件關聯及恢復通知；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR79",
+      "condition": "PostgreSQL、S3、設定及必要金鑰的獨立備份、加密及還原演練；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR80",
+      "condition": "CMS 統一整合主機、容器、服務、部署、備份及外部服務狀態；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR81",
+      "condition": "建立元件名稱、功能、版本、變體、依賴及使用位置；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR82",
+      "condition": "合併語意相同的按鈕、選單、表單、日曆、提示及播放器元件；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR83",
+      "condition": "合併多套認證、通知、搜尋、媒體、快取及外部服務實作；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR84",
+      "condition": "淘汰經確認冗餘的資料表、標籤、分類及關聯實作；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR85",
+      "condition": "移除未使用路由、死程式、失效功能及無效資源；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR86",
+      "condition": "淘汰重複功能套件、過期依賴及具有未解決風險的元件；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR87",
+      "condition": "正式環境排除 QA 帳號、測試貼文、假資料及測試服務；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR88",
+      "condition": "建立 Deprecated 清單、相容轉接層、遷移證據及正式退役條件；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR89",
+      "condition": "納入前 19 項工程及本次 96 項工程，保留原始規格；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR90",
+      "condition": "建立工程依賴圖、工作佇列、隔離分支、資源鎖及部署鎖；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR91",
+      "condition": "單元、整合、API 契約、E2E、視覺、效能及安全測試；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR92",
+      "condition": "使用備份進行還原及完整遷移，驗證舊新資料一致性；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR93",
+      "condition": "使用正式配置的隔離環境，驗證所有核心功能；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR94",
+      "condition": "增量同步、寫入切換、資料校驗、DNS／流量切換及回滾；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR95",
+      "condition": "核對實際版本、全部路由、角色、資料、API、效能及監控；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "NSR96",
+      "condition": "通過穩定觀察、備份驗證及退役審核後，回收舊系統資源；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "status": "PENDING",
+      "evidence": []
+    }
+  ],
+  "notes": "原25條人工確認不等於實際證據。完整散列驗收見 ACCEPTANCE.md 及 PLAN.md。"
+}
