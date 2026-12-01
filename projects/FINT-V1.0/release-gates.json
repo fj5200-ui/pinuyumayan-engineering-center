@@ -1,0 +1,264 @@
+{
+  "project_id": "FINT-V1.0",
+  "total": 8,
+  "verified": 0,
+  "status": "NOT_VERIFIED",
+  "gates": [
+    {
+      "id": "G01",
+      "name": "工程規格完整性",
+      "condition": "全部原規劃、補充指示、驗收矩陣完整",
+      "task_ids": [
+        "FINT01",
+        "FINT02",
+        "FINT03",
+        "FINT04",
+        "FINT05",
+        "FINT06",
+        "FINT07",
+        "FINT08",
+        "FINT09",
+        "FINT10"
+      ],
+      "depends_on": [],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    },
+    {
+      "id": "G02",
+      "name": "基礎設施與資料",
+      "condition": "主機、資料遷移、備份及獨立還原通過",
+      "task_ids": [
+        "FINT11",
+        "FINT12",
+        "FINT13",
+        "FINT14",
+        "FINT15",
+        "FINT16",
+        "FINT17",
+        "FINT18",
+        "FINT19",
+        "FINT20",
+        "FINT107"
+      ],
+      "depends_on": [
+        "G01"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    },
+    {
+      "id": "G03",
+      "name": "功能與跨模組整合",
+      "condition": "所有必要頁面、服務及操作流程通過",
+      "task_ids": [
+        "FINT21",
+        "FINT22",
+        "FINT23",
+        "FINT24",
+        "FINT25",
+        "FINT26",
+        "FINT27",
+        "FINT28",
+        "FINT29",
+        "FINT30",
+        "FINT31",
+        "FINT32",
+        "FINT33",
+        "FINT34",
+        "FINT35",
+        "FINT36",
+        "FINT37",
+        "FINT38",
+        "FINT39",
+        "FINT40",
+        "FINT41",
+        "FINT42",
+        "FINT43",
+        "FINT44",
+        "FINT45",
+        "FINT46",
+        "FINT47",
+        "FINT48",
+        "FINT49",
+        "FINT50",
+        "FINT51",
+        "FINT52",
+        "FINT53",
+        "FINT54",
+        "FINT55",
+        "FINT56",
+        "FINT57",
+        "FINT58",
+        "FINT59",
+        "FINT60",
+        "FINT61",
+        "FINT62",
+        "FINT63",
+        "FINT64",
+        "FINT65",
+        "FINT66",
+        "FINT67",
+        "FINT68",
+        "FINT69",
+        "FINT70",
+        "FINT71",
+        "FINT72",
+        "FINT73",
+        "FINT74",
+        "FINT75",
+        "FINT76",
+        "FINT77",
+        "FINT78",
+        "FINT79",
+        "FINT80"
+      ],
+      "depends_on": [
+        "G02"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    },
+    {
+      "id": "G04",
+      "name": "品質、資安與效能",
+      "condition": "必要測試通過，無未解決重大缺陷",
+      "task_ids": [
+        "FINT81",
+        "FINT82",
+        "FINT83",
+        "FINT84",
+        "FINT85",
+        "FINT86",
+        "FINT87",
+        "FINT88",
+        "FINT89",
+        "FINT90",
+        "FINT91",
+        "FINT92",
+        "FINT93",
+        "FINT94",
+        "FINT95",
+        "FINT96",
+        "FINT97",
+        "FINT98",
+        "FINT99",
+        "FINT100"
+      ],
+      "depends_on": [
+        "G03"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    },
+    {
+      "id": "G05",
+      "name": "正式發布授權",
+      "condition": "核對版本、部署鎖、授權與回滾方案",
+      "task_ids": [
+        "FINT106",
+        "FINT107",
+        "FINT108"
+      ],
+      "depends_on": [
+        "G04"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    },
+    {
+      "id": "G06",
+      "name": "正式部署",
+      "condition": "使用已驗證不可變建置產物",
+      "task_ids": [
+        "FINT109",
+        "FINT110"
+      ],
+      "depends_on": [
+        "G05"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    },
+    {
+      "id": "G07",
+      "name": "正式環境全量複驗",
+      "condition": "公開正式網域及實際服務完成驗收",
+      "task_ids": [
+        "FINT111",
+        "FINT112",
+        "FINT113",
+        "FINT114",
+        "FINT115",
+        "FINT116",
+        "FINT117",
+        "FINT118"
+      ],
+      "depends_on": [
+        "G06"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    },
+    {
+      "id": "G08",
+      "name": "退役與最終結案",
+      "condition": "必要退役、回歸、證據、交接與穩定性通過",
+      "task_ids": [
+        "FINT101",
+        "FINT102",
+        "FINT103",
+        "FINT104",
+        "FINT105",
+        "FINT119",
+        "FINT120"
+      ],
+      "depends_on": [
+        "G07"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "authorized": false
+    }
+  ],
+  "observation": [
+    {
+      "name": "發布後立即驗收",
+      "description": "正式版本、公開網域、登入、API、CMS、播放器與核心流程。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "30 分鐘觀察",
+      "description": "錯誤率、CPU、記憶體、磁碟、容器、連線及告警。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "24 小時觀察",
+      "description": "背景任務、排程、通知、資料同步、資源增長與服務穩定性。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "72 小時穩定性複驗",
+      "description": "確認無持續異常、記憶體洩漏及重大功能退化。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "30 日營運品質追蹤",
+      "description": "依真實 RUM、可用率及錯誤預算評估長期 SLO。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "note": "八原閘門不可縮減。任一必要閘門未通過不得進入依賴階段；發布前先測驗證環境適用要求，正式複驗在 G07/G08；避免要求發布前已有未來正式證據。觀察週期是原建議、非完工承諾，長期 SLO 另依實際窗口追蹤。失敗停止衝突施工並依已授權安全回滾，不可逆 DB 先查相容與還原。"
+}

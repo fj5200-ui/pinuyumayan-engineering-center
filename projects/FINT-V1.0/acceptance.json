@@ -1,0 +1,1940 @@
+{
+  "project_id": "FINT-V1.0",
+  "original_total": 30,
+  "acceptance_total": 30,
+  "acceptance_verified": 0,
+  "status": "NOT_VERIFIED",
+  "acceptance": [
+    {
+      "id": "FINT-AC01",
+      "category": "工程完整性",
+      "title": "前 27 大工程與第 28 大工程完整登錄",
+      "task_ids": [
+        "FINT01",
+        "FINT02",
+        "FINT03",
+        "FINT04"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC02",
+      "category": "工程完整性",
+      "title": "2,588 項有效工項均可追蹤",
+      "task_ids": [
+        "FINT03",
+        "FINT118"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC03",
+      "category": "工程完整性",
+      "title": "原 829 條驗收及散列規格無遺漏",
+      "task_ids": [
+        "FINT04",
+        "FINT118"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC04",
+      "category": "工程完整性",
+      "title": "歷史功能及補充指示完成繼承核對",
+      "task_ids": [
+        "FINT02",
+        "FINT06",
+        "FINT17",
+        "FINT102"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC05",
+      "category": "工程完整性",
+      "title": "跨工程缺陷與施工責任明確",
+      "task_ids": [
+        "FINT05",
+        "FINT07",
+        "FINT09"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC06",
+      "category": "前台與業務功能",
+      "title": "全站設計系統、共用元件與動效通過",
+      "task_ids": [
+        "FINT21",
+        "FINT22",
+        "FINT23",
+        "FINT24",
+        "FINT25",
+        "FINT29",
+        "FINT30"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC07",
+      "category": "前台與業務功能",
+      "title": "所有前台頁面及詳細功能通過",
+      "task_ids": [
+        "FINT31",
+        "FINT32",
+        "FINT33",
+        "FINT34",
+        "FINT35",
+        "FINT36",
+        "FINT37",
+        "FINT38",
+        "FINT39",
+        "FINT40"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC08",
+      "category": "前台與業務功能",
+      "title": "響應式、深淺色、多語及無障礙通過",
+      "task_ids": [
+        "FINT26",
+        "FINT27",
+        "FINT28",
+        "FINT77",
+        "FINT88"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC09",
+      "category": "前台與業務功能",
+      "title": "全站內容關聯、搜尋、收藏及推薦通過",
+      "task_ids": [
+        "FINT41",
+        "FINT42",
+        "FINT43",
+        "FINT44",
+        "FINT45",
+        "FINT46",
+        "FINT47",
+        "FINT48",
+        "FINT49",
+        "FINT50"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC10",
+      "category": "前台與業務功能",
+      "title": "會員、社群、通知與私訊通過",
+      "task_ids": [
+        "FINT51",
+        "FINT52",
+        "FINT53",
+        "FINT54",
+        "FINT55",
+        "FINT56",
+        "FINT57",
+        "FINT58",
+        "FINT59",
+        "FINT60"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC11",
+      "category": "CMS、外部服務與 App",
+      "title": "所有 CMS 管理功能通過",
+      "task_ids": [
+        "FINT61",
+        "FINT63",
+        "FINT64",
+        "FINT65"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC12",
+      "category": "CMS、外部服務與 App",
+      "title": "前台視覺配置與 CMS 同步通過",
+      "task_ids": [
+        "FINT31",
+        "FINT62",
+        "FINT63",
+        "FINT64"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC13",
+      "category": "CMS、外部服務與 App",
+      "title": "SMTP、AI、S3 等必要外部服務通過",
+      "task_ids": [
+        "FINT14",
+        "FINT66",
+        "FINT67",
+        "FINT68",
+        "FINT70"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC14",
+      "category": "CMS、外部服務與 App",
+      "title": "四方言語料與音檔功能通過",
+      "task_ids": [
+        "FINT18",
+        "FINT35",
+        "FINT69"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC15",
+      "category": "CMS、外部服務與 App",
+      "title": "Android 建置及適用裝置驗收通過",
+      "task_ids": [
+        "FINT71",
+        "FINT72",
+        "FINT73",
+        "FINT74",
+        "FINT75"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC16",
+      "category": "資料、基礎設施與資安",
+      "title": "iOS 未驗證範圍獨立保留",
+      "task_ids": [
+        "FINT76"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC17",
+      "category": "資料、基礎設施與資安",
+      "title": "新舊資料遷移與一致性通過",
+      "task_ids": [
+        "FINT16",
+        "FINT17",
+        "FINT18",
+        "FINT114"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC18",
+      "category": "資料、基礎設施與資安",
+      "title": "主機、容器、網路及基礎設施通過",
+      "task_ids": [
+        "FINT12",
+        "FINT13",
+        "FINT15",
+        "FINT19",
+        "FINT20",
+        "FINT97"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC19",
+      "category": "資料、基礎設施與資安",
+      "title": "備份及獨立還原取得證據",
+      "task_ids": [
+        "FINT11",
+        "FINT14",
+        "FINT107"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC20",
+      "category": "資料、基礎設施與資安",
+      "title": "資安、授權及資料隱私通過",
+      "task_ids": [
+        "FINT54",
+        "FINT60",
+        "FINT81",
+        "FINT82",
+        "FINT83",
+        "FINT84",
+        "FINT85",
+        "FINT117"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC21",
+      "category": "品質與維運",
+      "title": "全量必要自動化測試通過",
+      "task_ids": [
+        "FINT86",
+        "FINT87",
+        "FINT88",
+        "FINT89",
+        "FINT90"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC22",
+      "category": "品質與維運",
+      "title": "SEO 與對外曝光驗收通過",
+      "task_ids": [
+        "FINT78",
+        "FINT79",
+        "FINT80"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC23",
+      "category": "品質與維運",
+      "title": "效能達成核定發布門檻",
+      "task_ids": [
+        "FINT91",
+        "FINT92",
+        "FINT93",
+        "FINT94",
+        "FINT95",
+        "FINT96",
+        "FINT97",
+        "FINT116"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC24",
+      "category": "品質與維運",
+      "title": "可觀測性、告警及復原機制通過",
+      "task_ids": [
+        "FINT98",
+        "FINT99",
+        "FINT100"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC25",
+      "category": "品質與維運",
+      "title": "重複元件安全整併與退役完成",
+      "task_ids": [
+        "FINT101",
+        "FINT102",
+        "FINT103",
+        "FINT104",
+        "FINT105",
+        "FINT119"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC26",
+      "category": "正式發布與結案",
+      "title": "正式發布授權及互斥鎖驗證",
+      "task_ids": [
+        "FINT08",
+        "FINT108"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC27",
+      "category": "正式發布與結案",
+      "title": "正式產物版本及回滾能力通過",
+      "task_ids": [
+        "FINT106",
+        "FINT107",
+        "FINT109",
+        "FINT110"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC28",
+      "category": "正式發布與結案",
+      "title": "正式環境全量複驗通過",
+      "task_ids": [
+        "FINT111",
+        "FINT112",
+        "FINT113",
+        "FINT114",
+        "FINT115",
+        "FINT116",
+        "FINT117",
+        "FINT118",
+        "FINT119"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC29",
+      "category": "正式發布與結案",
+      "title": "必要穩定性觀察及證據完整",
+      "task_ids": [
+        "FINT100",
+        "FINT116",
+        "FINT119"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    },
+    {
+      "id": "FINT-AC30",
+      "category": "正式發布與結案",
+      "title": "最終驗收報告與維運交接完成",
+      "task_ids": [
+        "FINT118",
+        "FINT119",
+        "FINT120"
+      ],
+      "status": "NOT_VERIFIED",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "note": "原總體驗收；不取代前27大工程全部原始及散列驗收。FINT-AC16 是 iOS 未驗證範圍獨立保留之核對，不把建置或實機記作已通過。"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "M01",
+      "name": "核心網站可用率",
+      "target": "≥ 99.9%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M02",
+      "name": "核心 API 可用率",
+      "target": "≥ 99.9%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M03",
+      "name": "LCP（P75）",
+      "target": "≤ 2.5 秒",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M04",
+      "name": "INP（P75）",
+      "target": "≤ 200 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M05",
+      "name": "CLS（P75）",
+      "target": "≤ 0.1",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M06",
+      "name": "一般讀取 API（P95）",
+      "target": "≤ 300 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M07",
+      "name": "一般寫入 API（P95）",
+      "target": "≤ 500 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M08",
+      "name": "全站搜尋（P95）",
+      "target": "≤ 800 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M09",
+      "name": "自有服務非預期錯誤率",
+      "target": "≤ 0.1%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M10",
+      "name": "重大異常偵測",
+      "target": "≤ 2 分鐘",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M11",
+      "name": "告警至首次通知",
+      "target": "≤ 60 秒",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M12",
+      "name": "必要端對端測試",
+      "target": "100% 通過",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M13",
+      "name": "適用必要驗收條件",
+      "target": "100% 通過",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M14",
+      "name": "未解決重大缺陷",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M15",
+      "name": "未授權付費支出",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "M16",
+      "name": "正式環境非必要測試資料",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    }
+  ],
+  "scattered_gates": [
+    {
+      "id": "FINT-GATE01",
+      "text": "完整正式產品、非 MVP、展示版或功能骨架；適用必要工程皆須正式發布及正式複驗，禁止部分通過結案。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE02",
+      "text": "原十四節、120 工號、12 類、9 批、30 條原驗收、24 整併對象、15 跨模組情境、16 項指標、5 個觀察節點、8 個發布閘門及全部散列規格均不得縮減；前 27 大工程完整原規劃與 829 原驗收及附加閘門保留。2,468/829/2,588/859 為登錄快照，後續必須重新讀取最新 registry 並對照修訂；不得將索引或固定數字當完整覆蓋。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE03",
+      "text": "統一總控、既有 CMS/CICD/AQM/OBS 管理中心、各原責任工程修復，FINT 複驗；同一跨工程缺陷唯一責任，不重複建置。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE04",
+      "text": "FINT01–10 及基線、契約、安全、效能、測試工作自重建初期協同。第 28 項為登錄序號、最終結案工程，不是所有工作最後才開始；依真實 DAG、底層前置、授權、隔離與鎖調度。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE05",
+      "text": "維持 W1/Z1 重置前備份與獨立還原前提，重置不因登錄自動授權；L1、S3、Android/備份 VPS 保留既定服務；不得擅切 DNS；實查既有備份、遷移、OIDC 輪替及部署鎖，不干擾既有任務。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE06",
+      "text": "全站真實 CMS 驅動、內容關聯、個人化推薦、統一 SSO/RBAC、SMTP 未設定停用信箱驗證、已啟用故障不假驗證、一小時敏感操作策略；保留高風險額外重驗；只幕後 AI，免費優先，付費預設停用，不因故障開啟未授權付費服務。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE07",
+      "text": "全部公開部落、四方言、真實語料及音檔、共用播放器、逐句 UI 播放、連播；不恢復已取消字幕、未授權 FB 長駐抓取、SDG41–48；其他原模組的公開限制、存取與授權規則不取消。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE08",
+      "text": "Bob.today 九站 1028 條逐項核定適用性而非全數強制使用；NAD01–NAD28 原規格完整保留；高資訊密度，SSE、骨架屏、局部更新、收合與平滑進度，禁止虛假進度、無意義閃爍、裝飾卡片與整頁更新。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE09",
+      "text": "Android 實際建置、安裝、模擬器與功能證據，實體裝置與模擬器分列；iOS 既定暫緩建置及實機標 NOT_VERIFIED，保留完整規格與補驗。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE10",
+      "text": "沿用 OBS 核心目標及各原工程更嚴格的適用標準；數值為目標非實測，依服務類型、VPS、流量及基線核定；30日 SLO 未足觀測資料標待量測，不以短期或合成資料冒充長期 RUM。30分鐘、24小時、72小時、30日為本次觀察建議，非工期或硬性新授權。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE11",
+      "text": "壓測、故障注入及破壞性還原優先隔離；正式測試須已授權、風險可控且可回復；正式環境無非必要測試資料，不刪除必要測試或降標；必要備援、獨立故障域、資料安全隔離不退役。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE12",
+      "text": "退役前確認替代、功能等效、無必要引用、回滾與必要授權；FINT103–105 可先盤點，需部署後退役者先正式複驗子里程碑，退役後全量回歸，不把子里程碑算最終 PASS。禁止循環相依及不經核准破壞性操作。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE13",
+      "text": "正式前核對全部必要閘門、已驗證不可變產物、授權、鎖、備份、獨立還原與回滾；失敗停止衝突施工保留證據及已授權回滾；不可逆 DB 遷移須先確認資料相容與復原，不盲目回舊版。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE14",
+      "text": "實作、測試、正式部署、正式複驗結果分開；證據保存原工號、程式版本、測試環境、結果、缺陷、正式版本及證據引用。不得以提交、HTTP 200、容器已啟動、可開頁面、測試環境或人工勾選冒充正式完成。公共 GitHub 不存 API Key、密碼、私人訊息、個資備份或未去敏日誌。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT-GATE15",
+      "text": "本次僅匯出登錄；不新增施工、排程、正式發布、重置、DNS 切換或退役授權。未實查主機、正式功能、歷史證據或備份還原，不得捏造進度。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "per_task": [
+    {
+      "id": "FINT01",
+      "criteria": [
+        "核對全部 27 大工程完整原始規劃",
+        "對照最新 registry、完整 PLAN、tasks、ACCEPTANCE、STATUS、引用原文及修訂；逐案記錄路徑、版本及缺漏。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT02",
+      "criteria": [
+        "核對歷次舊工程編號、補充指示及修訂紀錄",
+        "保留舊編號與歷史指示原文、變更原因、證據，不以舊通過當本輪通過。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT03",
+      "criteria": [
+        "建立 2,468 項前置工程需求追蹤矩陣",
+        "逐項需求與來源、責任工程、測試、證據雙向映射，核對數目及漏項。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT04",
+      "criteria": [
+        "匯整全部 829 項原驗收條件及散列附加規格",
+        "逐條原驗收及散列規格雙向映射，數量不取代內容。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT05",
+      "criteria": [
+        "建立跨工程相依關係與循環依賴檢查",
+        "DAG 循環檢查及真實相依、跨工程契約、阻塞及處理。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT06",
+      "criteria": [
+        "核對現有程式碼、服務、路由與實際施工紀錄",
+        "實際路由、版本、程式碼、服務與工作紀錄核對。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT07",
+      "criteria": [
+        "整合跨工程缺陷編號、施工責任與回歸範圍",
+        "同一缺陷唯一責任、關聯工號、回歸範圍及複驗證據。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT08",
+      "criteria": [
+        "核對單一總控、執行佇列、工作隔離及部署鎖",
+        "核對真實總控授權、排程、鎖、執行佇列及隔離；不假定空閒。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT09",
+      "criteria": [
+        "整合 CMS 全站工程驗收中心及即時狀態",
+        "既有 CMS 介面、真實狀態與資料來源；不另建管理後台。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT10",
+      "criteria": [
+        "建立全站基線、版本快照與最終驗收範圍",
+        "版本快照、效能及功能基線、環境與覆蓋清冊。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT11",
+      "criteria": [
+        "W1、Z1 重置前備份與獨立還原證據核對",
+        "實際備份校驗與獨立還原，重置另需授權。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT12",
+      "criteria": [
+        "核對新一代主機配置、服務分配及故障域",
+        "重置後實際資源、部署拓撲與故障域。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT13",
+      "criteria": [
+        "核對 L1 正式站及新舊環境切換相容性",
+        "L1 現行服務與目標版本、相容性及安全切換前提。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT14",
+      "criteria": [
+        "S3 物件儲存與跨主機備份完整性驗收",
+        "物件清冊、checksum、跨主機副本及還原。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT15",
+      "criteria": [
+        "Android 模擬器及備份 VPS 獨立運作驗收",
+        "指定 VPS 的模擬器、備份服務、隔離與負載。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT16",
+      "criteria": [
+        "PostgreSQL、PostGIS 資料遷移與一致性驗收",
+        "筆數、校驗、約束、空間資料、遷移版本及還原。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT17",
+      "criteria": [
+        "會員、文化內容、社群及歷史資料繼承驗收",
+        "舊新資料與歷史功能完整，無遺失或越權。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT18",
+      "criteria": [
+        "圖片、影音、族語音檔及物件索引完整性驗收",
+        "引用、物件索引與實際可用媒體；失效和缺漏處理。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT19",
+      "criteria": [
+        "網路、防火牆、DNS、TLS、反向代理與 CDN 驗收",
+        "內外網路、TLS、DNS、CDN、權限及切換紀錄。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT20",
+      "criteria": [
+        "容器資源、健康檢查、磁碟空間及復原能力驗收",
+        "真實資源、容器健康與復原、磁碟風險及空間紀錄。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT21",
+      "criteria": [
+        "全站 Design Tokens、色彩及字體一致性",
+        "對照 DSU tokens、色彩、文字及真實畫面。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT22",
+      "criteria": [
+        "全站格線、頁面寬度、資訊密度與版型一致性",
+        "各版型、斷點、格線及高資訊密度。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT23",
+      "criteria": [
+        "頂部導航、手機導航、頁尾及跨頁路由驗收",
+        "跨頁、手機通知與會員入口、路由及頁尾。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT24",
+      "criteria": [
+        "全站按鈕、表單、選單、彈窗及互動狀態驗收",
+        "所有控制元件及正常/異常/禁用/焦點/權限狀態。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT25",
+      "criteria": [
+        "全域動畫管理、轉場及降低動效模式驗收",
+        "共用動畫管理、轉場中斷、降低動效、無效動畫排除。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT26",
+      "criteria": [
+        "骨架屏、錯誤、空資料、離線及權限狀態驗收",
+        "骨架屏及各異常、離線、空資料、無權限。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT27",
+      "criteria": [
+        "深色及淺色模式完整性驗收",
+        "桌面手機及必要頁面的兩主題和對比。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT28",
+      "criteria": [
+        "中文、族語及其他已規劃語系排版驗收",
+        "各語系實際字形、斷行、翻譯與狀態。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT29",
+      "criteria": [
+        "Bob.today 九站 1,028 項元件規範適用性核對",
+        "1028 原條目逐條分類及適用性，不強制套用。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT30",
+      "criteria": [
+        "NAD01–NAD28 去除 AI 感規範及視覺回歸驗收",
+        "NAD01–28 原規格、真實視覺回歸與證據。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT31",
+      "criteria": [
+        "首頁所有區塊、動態資料及 CMS 配置驗收",
+        "所有原首頁區塊及真實 CMS 配置連動。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT32",
+      "criteria": [
+        "文化探索首頁、分類、策展及內容詳細頁驗收",
+        "文化探索所有原規格及子頁，非僅主頁。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT33",
+      "criteria": [
+        "部落地圖、全部公開部落、搜尋及詳細頁驗收",
+        "全部公開部落、地圖/清單同步、搜尋及詳頁。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT34",
+      "criteria": [
+        "影音典藏、燈箱、收錄清單及共用播放器驗收",
+        "實際播放、燈箱、清單、封面/文字入口及唯一播放核心；不恢復已取消字幕。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT35",
+      "criteria": [
+        "族語學習、四方言、逐句播放及連續練習驗收",
+        "四方言實際語料、逐句 UI 播放、預載及練習。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT36",
+      "criteria": [
+        "活動消息、日曆、報名及活動狀態驗收",
+        "活動、日曆、三種報名情境及狀態；原授權限制。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT37",
+      "criteria": [
+        "最新消息、分類、搜尋及詳細頁驗收",
+        "新聞各版型、詳頁、搜尋、分類及原規格。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT38",
+      "criteria": [
+        "關於我們、服務支援、聯絡及意見回饋驗收",
+        "全部支援、聯絡、回饋及關於頁與操作。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT39",
+      "criteria": [
+        "系統狀態、異常頁面及維護公告驗收",
+        "真實狀態來源、異常、維護及降級。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT40",
+      "criteria": [
+        "全站路由及所有實際存在的其他頁面完整核對",
+        "依實際 route inventory 覆蓋所有原規劃及其他子頁。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT41",
+      "criteria": [
+        "全站統一內容識別與分類資料驗收",
+        "統一識別與分類、跨模組 ID 正確。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT42",
+      "criteria": [
+        "CMS 跨模組內容關聯及雙向關聯驗收",
+        "CMS 實際建立修改刪除、雙向關聯與權限。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT43",
+      "criteria": [
+        "文化、部落、影音、族語、活動及消息互連驗收",
+        "六模組互連及公開限制，避免失效引用。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT44",
+      "criteria": [
+        "全站中文、族語、別名搜尋驗收",
+        "中文、族語、別名及權限邊界。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT45",
+      "criteria": [
+        "複合篩選、排序、搜尋索引及資料更新驗收",
+        "組合篩選排序與索引、更新及競態。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT46",
+      "criteria": [
+        "全站統一收藏中心及跨裝置同步驗收",
+        "收藏服務唯一、登入與跨裝置一致。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT47",
+      "criteria": [
+        "個人化推薦與部落偏好演算法驗收",
+        "部落偏好測試、不可覆蓋明確查詢。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT48",
+      "criteria": [
+        "推薦多樣性、冷啟動、關閉及偏好重設驗收",
+        "多樣性、冷啟動、關閉、重設、不得推斷族籍。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT49",
+      "criteria": [
+        "跨頁面深層連結、返回狀態及瀏覽位置驗收",
+        "Web/App 深連結、返回、瀏覽位置及授權。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT50",
+      "criteria": [
+        "內容發布、修改、撤回及各模組同步失效驗收",
+        "發布變更撤回後各端快取、索引、推薦、關聯一致。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT51",
+      "criteria": [
+        "全站統一 SSO、登入、登出及 Session 驗收",
+        "單一 SSO，Session、登入、登出、跨平台。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT52",
+      "criteria": [
+        "註冊、密碼重設、帳戶驗證及 OTP 流程驗收",
+        "註冊重設 OTP、未配置 SMTP 停用驗證、故障不得假驗證。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT53",
+      "criteria": [
+        "OIDC、金鑰輪替及新舊版本相容性核對",
+        "OIDC/JWKS、輪替現況與相容，不擅改既有金鑰。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT54",
+      "criteria": [
+        "RBAC、CMS 權限及敏感操作一小時驗證策略",
+        "伺服器端 RBAC、CMS 共用登入、一小時敏感驗證及高風險另驗。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT55",
+      "criteria": [
+        "會員中心、公開檔案、頭像及隱私設定",
+        "會員中心/公開檔案/頭像及隱私正負向測試。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT56",
+      "criteria": [
+        "FB 與 X 雙社群版型共用資料驗收",
+        "FB/X 同一資料與偏好，不恢復未授權 FB 抓取。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT57",
+      "criteria": [
+        "貼文、留言、互動、追蹤及限時動態驗收",
+        "真實貼文、互動、追蹤及限動各狀態。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT58",
+      "criteria": [
+        "通知中心、即時推播及未讀數同步驗收",
+        "通知來源、即時/重連/未讀一致，裝置推播分列證據。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT59",
+      "criteria": [
+        "私人訊息、送達、已讀及附件功能驗收",
+        "送出/送達/已讀、附件、權限、重試及隱私。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT60",
+      "criteria": [
+        "封鎖、檢舉、隱私與跨裝置登入狀態驗收",
+        "封鎖檢舉、跨裝置及隱私邊界。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT61",
+      "criteria": [
+        "全後台所有導航分類與管理頁面完整性",
+        "依 ADM 完整清冊逐頁及權限驗收。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT62",
+      "criteria": [
+        "前台圖片、版型、遮罩、焦點及視覺配置",
+        "圖片、版型、滿版、遮罩、焦點及前台更新。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT63",
+      "criteria": [
+        "共用媒體庫即時縮圖及媒體引用驗收",
+        "媒體庫即時縮圖、引用與媒體權限。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT64",
+      "criteria": [
+        "草稿、審核、預覽、排程、發布及撤回",
+        "完整工作流、預覽隔離、排程發布及撤回。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT65",
+      "criteria": [
+        "批量操作、匯入匯出及操作復原",
+        "批量、匯入匯出、異常、復原及稽核。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT66",
+      "criteria": [
+        "外部服務分類、憑證管理、額度及稽核",
+        "服務分類、配額、憑證去敏及操作紀錄。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT67",
+      "criteria": [
+        "SMTP 多供應商輪替及真實投遞驗收",
+        "實際可投遞與供應商輪替；不重複未知投遞。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT68",
+      "criteria": [
+        "AI Gateway 模型、費用控制及幕後服務驗收",
+        "僅幕後、原生 OpenAI 相容、免費優先、付費預設停用、無未授權支出。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT69",
+      "criteria": [
+        "Kakarayan API、四方言語料、TTS 及音檔服務",
+        "真實 Kakarayan 四方言、TTS/音檔、缺漏、S3 與來源。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT70",
+      "criteria": [
+        "第三方服務故障、備援、限流及降級驗收",
+        "受控失敗、備援、限流、降級及恢復。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT71",
+      "criteria": [
+        "Android APK、AAB、版本及簽章驗收",
+        "實際 APK/AAB、版本、簽章及校驗。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT72",
+      "criteria": [
+        "指定 Android 模擬器 VPS 安裝與啟動測試",
+        "指定獨立模擬器 VPS 安裝與啟動，非 w1；保留紀錄。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT73",
+      "criteria": [
+        "Android 所有介面及核心功能完整性",
+        "所有原 App 介面與核心流程。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT74",
+      "criteria": [
+        "Android 推播、背景執行、深層連結及離線功能",
+        "實際推播、背景、深連結、離線及裝置能力證據。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT75",
+      "criteria": [
+        "網站與 App 會員、收藏、通知及社群同步",
+        "Web/App 會員、收藏、通知、社群狀態一致。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT76",
+      "criteria": [
+        "iOS 設計、API 契約及建置驗收待辦核對",
+        "iOS 規格與契約保留；缺環境的建置/實機 NOT_VERIFIED，另列補驗。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT77",
+      "criteria": [
+        "桌面、平板、手機及主要瀏覽器相容性",
+        "裝置尺寸、主流瀏覽器與相容性矩陣。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT78",
+      "criteria": [
+        "Sitemap、Robots、Canonical 及網址轉址驗收",
+        "站點地圖、robots、canonical 與真實轉址/狀態碼。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT79",
+      "criteria": [
+        "結構化資料、Meta、Open Graph 及分享預覽",
+        "結構化資料、Meta、OG 與實際分享預覽。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT80",
+      "criteria": [
+        "搜尋引擎可索引性與非公開資料排除驗收",
+        "可索引性、公開與非公開權限負向測試。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT81",
+      "criteria": [
+        "全站身分認證及伺服器端授權驗收",
+        "SSO、Session、後端授權及拒絕越權。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT82",
+      "criteria": [
+        "API 越權、注入、CSRF、XSS 等安全測試",
+        "隔離環境安全負向測試；正式僅受控與授權。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT83",
+      "criteria": [
+        "憑證、秘密、個人資料及日誌去敏驗收",
+        "秘密掃描、日誌遮罩、個資及存取控制。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT84",
+      "criteria": [
+        "第三方依賴、容器漏洞及供應鏈安全驗收",
+        "實際版本、依賴、映像、SBOM、漏洞與供應鏈。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT85",
+      "criteria": [
+        "資料生命週期、保存、刪除及權限驗收",
+        "生命週期、保存刪除及權限；不恢復 SDG41–48。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT86",
+      "criteria": [
+        "單元測試與服務整合測試覆蓋核對",
+        "測試覆蓋及各需求追蹤，不以跳過替代。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT87",
+      "criteria": [
+        "全站端對端、跨模組及異常流程測試",
+        "跨模組 E2E、正常、異常與恢復。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT88",
+      "criteria": [
+        "視覺回歸、鍵盤操作及無障礙驗收",
+        "截圖回歸、鍵盤、讀屏與無障礙；未驗證如實列明。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT89",
+      "criteria": [
+        "併發、競態、冪等及資料一致性測試",
+        "併發、競態、冪等、約束及故障重試。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT90",
+      "criteria": [
+        "未解決缺陷、跳過測試及驗收證據核對",
+        "全部未解缺陷/跳過/Flaky、結果及證據核對。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT91",
+      "criteria": [
+        "前台 Core Web Vitals 及首屏載入驗收",
+        "依核定預算及真實 P75（RUM/合成分列）測量。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT92",
+      "criteria": [
+        "JavaScript、CSS、圖片及字體載入效率",
+        "資源大小、載入、快取、圖片與字體預算。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT93",
+      "criteria": [
+        "API 延遲、吞吐量及資料庫查詢效能",
+        "分服務延遲/吞吐/DB 計畫及基線。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT94",
+      "criteria": [
+        "全站搜尋、地圖及大量資料渲染效能",
+        "搜尋、地圖、長清單效能及正確性。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT95",
+      "criteria": [
+        "音檔、影片及物件儲存傳輸效能",
+        "媒體真實播放、傳輸、快取與故障。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT96",
+      "criteria": [
+        "CMS 大量資料、批量操作及媒體庫效能",
+        "CMS 大量資料、匯入、縮圖與批量性能。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT97",
+      "criteria": [
+        "VPS CPU、RAM、I/O、磁碟及網路效率",
+        "真實主機資源、清理前後及可用容量。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT98",
+      "criteria": [
+        "Metrics、Logs、Traces 及真實服務健康驗收",
+        "服務採集、Trace/Logs/Metrics 關聯、過期/未知狀態。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT99",
+      "criteria": [
+        "告警、事故處理、Runbook 及公開狀態頁驗收",
+        "告警、通知、Runbook、事故、公開狀態及復原。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT100",
+      "criteria": [
+        "長時間穩定性、服務降級及故障復原測試",
+        "受控穩定性、資源增長、故障及恢復；觀察期證據。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT101",
+      "criteria": [
+        "全站重複元件及同功能服務最後盤點",
+        "全部 24 類及實際重複項的引用與 canonical 清冊。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT102",
+      "criteria": [
+        "核對舊功能遷移、新舊功能等效及引用關係",
+        "功能等效、必要備援/隔離保留、遷移及回滾。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT103",
+      "criteria": [
+        "清理無效路由、測試資料及失效配置",
+        "核准後清理測試資料/無效配置及路由，避免正常資料。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT104",
+      "criteria": [
+        "清理已安全取代的舊 JS、CSS 及第三方套件",
+        "引用、替代與回歸、核准後退役舊資源。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT105",
+      "criteria": [
+        "清理無用途容器、映像、腳本及建置快取",
+        "核對用途、鎖、回滾、空間前後，禁止刪必要卷/備份。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT106",
+      "criteria": [
+        "建立正式版本標籤、產物清冊及校驗值",
+        "Tag、Commit、Digest、配置、產物與校驗值。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT107",
+      "criteria": [
+        "正式發布前備份、獨立還原及回滾演練",
+        "可獨立還原、資料相容及實測回滾能力。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT108",
+      "criteria": [
+        "全量發布前品質閘門及部署授權核對",
+        "全量前置品質、授權、鎖及備份，失敗攔截。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT109",
+      "criteria": [
+        "透過統一部署控制器進行正式發布及授權切換",
+        "同一不可變產物透過單一控制器，按已授權範圍切換。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT110",
+      "criteria": [
+        "發布後初步健康檢查、版本核對及異常回滾",
+        "真實版本、健康及核心流程，異常時依授權安全回滾。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT111",
+      "criteria": [
+        "正式網域、DNS、TLS 及實際版本核對",
+        "正式網域、TLS、DNS 及預期 Commit/Digest 一致。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT112",
+      "criteria": [
+        "正式環境全部前台頁面與功能複驗",
+        "正式前台全路由、子頁、狀態、必要流程。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT113",
+      "criteria": [
+        "正式環境 CMS、會員及社群功能複驗",
+        "正式 CMS、會員與社群受控真實流程。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT114",
+      "criteria": [
+        "正式資料、媒體、語料及內容關聯複驗",
+        "正式資料、媒體、四方言及關聯核對。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT115",
+      "criteria": [
+        "正式 API、外部服務及 App 相容性複驗",
+        "正式 API、服務、Android 及版本相容；iOS 例外分列。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT116",
+      "criteria": [
+        "正式效能、資源、監控及穩定性複驗",
+        "正式效能、資源、監控、穩定性及觀察證據。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT117",
+      "criteria": [
+        "正式環境資安及資料外洩檢查",
+        "正式環境受控安全與敏感資料檢查。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT118",
+      "criteria": [
+        "全部原工程編號及驗收證據最終交叉核對",
+        "全部原工號與必要原驗收，逐項真實正式證據。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT119",
+      "criteria": [
+        "修復剩餘缺陷、退役後回歸及最終版本確認",
+        "全部必要退役及剩餘缺陷修復、全量回歸與最終版本；需先發布的退役採子里程碑。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "FINT120",
+      "criteria": [
+        "全量正式驗收報告、維運交接及工程結案",
+        "全部必驗正式通過、核准例外分列，交接與結案報告；無證據不得 COMPLETED。",
+        "依完整 PLAN、原責任工程及適用散列閘門實測；實作、測試、正式部署、正式複驗分列。無證據不得 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "note": "第28項為登錄序號，不是固定施工順位。FINT01–10、基線、契約、安全、效能、測試與整併盤點前置；按真實 DAG 與原責任工程協同。逐號依賴/優先級/驗收映射為匯出初始建議。FINT108 依全部必要前置實測與授權放行，未到正式階段的 production_verified 不作發布前循環阻塞；需要發布後才能退役者，FINT103–105 的盤點/等效/回滾準備前置，實際退役在已授權替代正式初步複驗後，FINT119/120 退役後全量複驗結案。iOS 缺環境之實機及建置 NOT_VERIFIED，僅 FINT76/AC16 的規格與例外記錄可獨立核驗，不能將平台當 PASS。30日 SLO 依實際觀測窗口另記，不拿短期通過替代。登錄非施工或發布授權。"
+}

@@ -286,3 +286,13 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/OBS-V1.0/specifications.json`、`projects/OBS-V1.0/requirements.json`、`projects/OBS-V1.0/dependencies.json`、`projects/OBS-V1.0/USER-INSTRUCTIONS.md`、`projects/OBS-V1.0/references.json`、`projects/OBS-V1.0/artifact-map.json`：完整規格、原使用者指示、跨工程契約、引用待核對與檔案契約；無本對話新附件。
 
 先 OBS01–08，核對既有服務／監控／VPS配置、正式基線及安全備份，與LSI/INF/NSR/BAPI/DBM/SDG/CICD協同，OBS132/133/127等安全去敏、採集器保護、資源背壓及效能自首批；原14階段及真實相依保留。第27項是登錄序號，P0基礎/P1擴充及逐項初始依賴屬建議。統一OpenTelemetry、Metrics/Logs/Traces、RUM/合成測試、CMS原生營運中心、告警事故、有限Runbook、備份實還原、獨立公開狀態、SLO及資源成本治理。避免重複建置，付費探測受控、去敏、監控故障不阻塞主站、不得任意Shell。所有建議門檻與技術選型須依實際基線和故障域核定；跨工程差異保留並核准，不擅自覆寫。整併需盤點、等效遷移、回滾及正式複驗才退役；Android真實驗收，iOS缺環境獨立NOT_VERIFIED。登錄不新增施工、正式部署、重置、切DNS、退役或排程授權。
+
+## FINT V1.0｜（28）全站最終整合與正式環境驗收
+
+- `projects/FINT-V1.0/PLAN.md`：完整14節、FINT01–FINT120、12類、9批、30條原驗收、24整併對象、15跨模組端對端情境、16指標、5觀察節點、8發布閘門、全部散列技術規格及圖形互動示意文字化。
+- `projects/FINT-V1.0/tasks.json`、`projects/FINT-V1.0/ACCEPTANCE.md`、`projects/FINT-V1.0/acceptance.json`：逐項工號、原總體驗收、逐項映射、全部附加條件及初始狀態。
+- `projects/FINT-V1.0/requirements-matrix.json`、`projects/FINT-V1.0/dependencies.json`、`projects/FINT-V1.0/release-gates.json`：前27工程原始入口、初始協作相依與八閘門；索引不代表已建立逐條追蹤或通過驗收。
+- `projects/FINT-V1.0/STATUS.md`、`projects/FINT-V1.0/execution-state.json`、`projects/FINT-V1.0/USER-INSTRUCTIONS.md`、`projects/FINT-V1.0/requirements.json`、`projects/FINT-V1.0/specifications.json`、`projects/FINT-V1.0/references.json`、`projects/FINT-V1.0/artifact-map.json`：實際狀態、使用者原指示、完整技術資料與讀取契約。
+- `projects/FINT-V1.0/evidence/`、`projects/FINT-V1.0/defects/`、`projects/FINT-V1.0/releases/`、`projects/FINT-V1.0/rollbacks/`、`projects/FINT-V1.0/reports/`：後續去敏紀錄目錄，目前無真實施工證據。
+
+第28項為最終結案工程；FINT01–10 與基線、契約、品質前置。登錄快照 28 大工程、2,588 有效工項、859 條登錄驗收，另含全部散列附加規格；SDG41–48 取消不復工。FINT 不重複實作，原責任工程修復、FINT 複驗。全量正式環境驗收方可結案；iOS 暫緩建置/實機分列。登錄不等於施工、正式發布、重置、退役、切 DNS 或排程授權。

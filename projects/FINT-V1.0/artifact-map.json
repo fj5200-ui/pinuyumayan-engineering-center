@@ -1,0 +1,29 @@
+{
+  "project_id": "FINT-V1.0",
+  "canonical_root": "projects/FINT-V1.0/",
+  "original_sections": 14,
+  "original_task_range": "FINT01–FINT120",
+  "original_acceptance": 30,
+  "files": {
+    "PLAN.md": "完整原始工程規劃",
+    "tasks.json": "120 項工程及相依關係",
+    "ACCEPTANCE.md": "完整驗收規格",
+    "acceptance.json": "機器可讀驗收條件",
+    "STATUS.md": "實際施工狀態",
+    "dependencies.json": "跨工程相依",
+    "requirements-matrix.json": "需求與原工號追蹤",
+    "release-gates.json": "正式發布閘門",
+    "execution-state.json": "執行與接續狀態",
+    "USER-INSTRUCTIONS.md": "使用者補充指示",
+    "requirements.json": "原指示與完整散列規格",
+    "specifications.json": "原架構、示意、整併、情境、數值、觀察與狀態",
+    "references.json": "前27工程原始規格及共用原文入口",
+    "artifact-map.json": "檔案契約",
+    "evidence/README.md": "空白紀錄目錄說明，無虛假證據",
+    "defects/README.md": "空白紀錄目錄說明，無虛假證據",
+    "releases/README.md": "空白紀錄目錄說明，無虛假證據",
+    "rollbacks/README.md": "空白紀錄目錄說明，無虛假證據",
+    "reports/README.md": "空白紀錄目錄說明，無虛假證據"
+  },
+  "note": "圖形與互動示意文字化；未新增施工或排程。"
+}

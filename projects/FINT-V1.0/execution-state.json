@@ -1,0 +1,44 @@
+{
+  "project_id": "FINT-V1.0",
+  "status": "PENDING",
+  "planning_status": "PLANNED",
+  "registration_only": true,
+  "total": 120,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_total": 30,
+  "acceptance_verified": 0,
+  "metrics_total": 16,
+  "metrics_verified": 0,
+  "release_gates_total": 8,
+  "release_gates_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "reset_authorized": false,
+  "retirement_authorized": false,
+  "dns_switch_authorized": false,
+  "schedule_created": false,
+  "locks_verified": false,
+  "locks": {
+    "deployment": null,
+    "scope": null,
+    "migration": null
+  },
+  "next_phase": "B01 FINT01–10：先 FINT01 讀取全部 27 大工程最新完整規格及核對原編號、FINT02/06/08 核對歷史與實際服務/施工/鎖；同步基線、依賴、品質安全及退役盤點。依原九批與真實相依、授權協同；先前置後正式發布及全量複驗，不另建排程。",
+  "blockers": [
+    "尚未逐一核實全部 27 大工程完整歷史原文、實際原始碼、正式環境、施工紀錄及各工號驗收證據。",
+    "尚未實查 W1/Z1 重置前備份、獨立還原、新 VPS 配置、實際 L1/S3/Android 服務狀態與遷移、備份、OIDC/部署鎖。",
+    "跨工程需求逐條雙向追蹤、完整原驗收與散列條件映射、正式基線及各項真實測試待施工；現有索引不能當已覆蓋。",
+    "本次僅匯出登錄，未新增實作、發布、重置、退役、DNS 或排程授權。",
+    "Android 尚未實測；iOS 依既定缺環境，建置／實機 NOT_VERIFIED。"
+  ],
+  "evidence": [],
+  "platforms": {
+    "web": "NOT_VERIFIED",
+    "cms": "NOT_VERIFIED",
+    "android": "NOT_VERIFIED",
+    "ios": "NOT_VERIFIED"
+  },
+  "note": "第28項為登錄序號，不是固定施工順位。FINT01–10、基線、契約、安全、效能、測試與整併盤點前置；按真實 DAG 與原責任工程協同。逐號依賴/優先級/驗收映射為匯出初始建議。FINT108 依全部必要前置實測與授權放行，未到正式階段的 production_verified 不作發布前循環阻塞；需要發布後才能退役者，FINT103–105 的盤點/等效/回滾準備前置，實際退役在已授權替代正式初步複驗後，FINT119/120 退役後全量複驗結案。iOS 缺環境之實機及建置 NOT_VERIFIED，僅 FINT76/AC16 的規格與例外記錄可獨立核驗，不能將平台當 PASS。30日 SLO 依實際觀測窗口另記，不拿短期通過替代。登錄非施工或發布授權。",
+  "baseline_registry_commit": "881027f2d4908fd804cf0adc6bef923ce0bde96e"
+}

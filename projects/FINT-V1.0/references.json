@@ -1,0 +1,471 @@
+{
+  "project_id": "FINT-V1.0",
+  "baseline_registry_commit": "881027f2d4908fd804cf0adc6bef923ce0bde96e",
+  "source": "本對話完整14節；無新附件。原圖形與互動示意文字化。",
+  "references": [
+    {
+      "path": "projects/DSU-V1.0/references/bob.today_元件指令大全 (1).md",
+      "scope": "九站1028條原文"
+    },
+    {
+      "path": "projects/DSU-V1.0/references/去除AI感指令.md",
+      "scope": "NAD01–28 原文"
+    },
+    {
+      "path": "projects/DSU-V1.0/bob-catalog-index.json",
+      "scope": "共用定位索引，非 FINT 適用性已核定"
+    },
+    {
+      "path": "ORCHESTRATOR.md",
+      "scope": "單一總控協議"
+    },
+    {
+      "project_id": "DSU-V1.0",
+      "plan": "projects/DSU-V1.0/PLAN.md",
+      "tasks": "projects/DSU-V1.0/tasks.json",
+      "acceptance": "projects/DSU-V1.0/ACCEPTANCE.md",
+      "status": "projects/DSU-V1.0/STATUS.md",
+      "reference_manifest": null,
+      "references": [
+        "projects/DSU-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/DSU-V1.0/references/去除AI感指令.md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "SCF-V1.0",
+      "plan": "projects/SCF-V1.0/PLAN.md",
+      "tasks": "projects/SCF-V1.0/tasks.json",
+      "acceptance": "projects/SCF-V1.0/ACCEPTANCE.md",
+      "status": "projects/SCF-V1.0/STATUS.md",
+      "reference_manifest": "projects/SCF-V1.0/references.json",
+      "references": [
+        "projects/SCF-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/SCF-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "HP-V8.0",
+      "plan": "projects/HP-V8.0/PLAN.md",
+      "tasks": "projects/HP-V8.0/tasks.json",
+      "acceptance": "projects/HP-V8.0/ACCEPTANCE.md",
+      "status": "projects/HP-V8.0/STATUS.md",
+      "reference_manifest": "projects/HP-V8.0/references.json",
+      "references": [
+        "projects/HP-V8.0/references/bob.today_元件指令大全 (1).md",
+        "projects/HP-V8.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "CE-R-V1.0",
+      "plan": "projects/CE-R-V1.0/PLAN.md",
+      "tasks": "projects/CE-R-V1.0/tasks.json",
+      "acceptance": "projects/CE-R-V1.0/ACCEPTANCE.md",
+      "status": "projects/CE-R-V1.0/STATUS.md",
+      "reference_manifest": "projects/CE-R-V1.0/references.json",
+      "references": [
+        "projects/CE-R-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/CE-R-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "TMAP-V1.0",
+      "plan": "projects/TMAP-V1.0/PLAN.md",
+      "tasks": "projects/TMAP-V1.0/tasks.json",
+      "acceptance": "projects/TMAP-V1.0/ACCEPTANCE.md",
+      "status": "projects/TMAP-V1.0/STATUS.md",
+      "reference_manifest": "projects/TMAP-V1.0/references.json",
+      "references": [
+        "projects/TMAP-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/TMAP-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "AV-V6.0",
+      "plan": "projects/AV-V6.0/PLAN.md",
+      "tasks": "projects/AV-V6.0/tasks.json",
+      "acceptance": "projects/AV-V6.0/ACCEPTANCE.md",
+      "status": "projects/AV-V6.0/STATUS.md",
+      "reference_manifest": "projects/AV-V6.0/references.json",
+      "references": [
+        "projects/AV-V6.0/references/bob.today_元件指令大全 (1).md",
+        "projects/AV-V6.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "LL-V8.0",
+      "plan": "projects/LL-V8.0/PLAN.md",
+      "tasks": "projects/LL-V8.0/tasks.json",
+      "acceptance": "projects/LL-V8.0/ACCEPTANCE.md",
+      "status": "projects/LL-V8.0/STATUS.md",
+      "reference_manifest": "projects/LL-V8.0/references.json",
+      "references": [
+        "projects/LL-V8.0/references/bob.today_元件指令大全 (1).md",
+        "projects/LL-V8.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "EV-V7.0",
+      "plan": "projects/EV-V7.0/PLAN.md",
+      "tasks": "projects/EV-V7.0/tasks.json",
+      "acceptance": "projects/EV-V7.0/ACCEPTANCE.md",
+      "status": "projects/EV-V7.0/STATUS.md",
+      "reference_manifest": "projects/EV-V7.0/references.json",
+      "references": [
+        "projects/EV-V7.0/references/bob.today_元件指令大全 (1).md",
+        "projects/EV-V7.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "NEWS-V1.0",
+      "plan": "projects/NEWS-V1.0/PLAN.md",
+      "tasks": "projects/NEWS-V1.0/tasks.json",
+      "acceptance": "projects/NEWS-V1.0/ACCEPTANCE.md",
+      "status": "projects/NEWS-V1.0/STATUS.md",
+      "reference_manifest": "projects/NEWS-V1.0/references.json",
+      "references": [
+        "projects/NEWS-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/NEWS-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "IAM-VNext",
+      "plan": "projects/IAM-VNext/PLAN.md",
+      "tasks": "projects/IAM-VNext/tasks.json",
+      "acceptance": "projects/IAM-VNext/ACCEPTANCE.md",
+      "status": "projects/IAM-VNext/STATUS.md",
+      "reference_manifest": "projects/IAM-VNext/references.json",
+      "references": [
+        "projects/IAM-VNext/references/bob.today_元件指令大全 (1).md",
+        "projects/IAM-VNext/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "SOC-VNext",
+      "plan": "projects/SOC-VNext/PLAN.md",
+      "tasks": "projects/SOC-VNext/tasks.json",
+      "acceptance": "projects/SOC-VNext/ACCEPTANCE.md",
+      "status": "projects/SOC-VNext/STATUS.md",
+      "reference_manifest": "projects/SOC-VNext/references.json",
+      "references": [
+        "projects/SOC-VNext/references/bob.today_元件指令大全 (1).md",
+        "projects/SOC-VNext/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "NPM-V1.0",
+      "plan": "projects/NPM-V1.0/PLAN.md",
+      "tasks": "projects/NPM-V1.0/tasks.json",
+      "acceptance": "projects/NPM-V1.0/ACCEPTANCE.md",
+      "status": "projects/NPM-V1.0/STATUS.md",
+      "reference_manifest": "projects/NPM-V1.0/references.json",
+      "references": [
+        "projects/NPM-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/NPM-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "CII-V2",
+      "plan": "projects/CII-V2/PLAN.md",
+      "tasks": "projects/CII-V2/tasks.json",
+      "acceptance": "projects/CII-V2/ACCEPTANCE.md",
+      "status": "projects/CII-V2/STATUS.md",
+      "reference_manifest": "projects/CII-V2/references.json",
+      "references": [
+        "projects/CII-V2/references/bob.today_元件指令大全 (1).md",
+        "projects/CII-V2/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "SSU-V1.0",
+      "plan": "projects/SSU-V1.0/PLAN.md",
+      "tasks": "projects/SSU-V1.0/tasks.json",
+      "acceptance": "projects/SSU-V1.0/ACCEPTANCE.md",
+      "status": "projects/SSU-V1.0/STATUS.md",
+      "reference_manifest": "projects/SSU-V1.0/references.json",
+      "references": [
+        "projects/SSU-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/SSU-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "ADM-V9",
+      "plan": "projects/ADM-V9/PLAN.md",
+      "tasks": "projects/ADM-V9/tasks.json",
+      "acceptance": "projects/ADM-V9/ACCEPTANCE.md",
+      "status": "projects/ADM-V9/STATUS.md",
+      "reference_manifest": "projects/ADM-V9/references.json",
+      "references": [
+        "projects/ADM-V9/references/bob.today_元件指令大全 (1).md",
+        "projects/ADM-V9/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "ESI-V1",
+      "plan": "projects/ESI-V1/PLAN.md",
+      "tasks": "projects/ESI-V1/tasks.json",
+      "acceptance": "projects/ESI-V1/ACCEPTANCE.md",
+      "status": "projects/ESI-V1/STATUS.md",
+      "reference_manifest": "projects/ESI-V1/references.json",
+      "references": [
+        "projects/DSU-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/DSU-V1.0/references/去除AI感指令.md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "INF-V2",
+      "plan": "projects/INF-V2/PLAN.md",
+      "tasks": "projects/INF-V2/tasks.json",
+      "acceptance": "projects/INF-V2/ACCEPTANCE.md",
+      "status": "projects/INF-V2/STATUS.md",
+      "reference_manifest": "projects/INF-V2/references.json",
+      "references": [
+        "projects/ADM-V9/references/bob.today_元件指令大全 (1).md",
+        "projects/ADM-V9/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "APP-V1.0",
+      "plan": "projects/APP-V1.0/PLAN.md",
+      "tasks": "projects/APP-V1.0/tasks.json",
+      "acceptance": "projects/APP-V1.0/ACCEPTANCE.md",
+      "status": "projects/APP-V1.0/STATUS.md",
+      "reference_manifest": "projects/APP-V1.0/references.json",
+      "references": [
+        "projects/APP-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/APP-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": null,
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "LSI-V1.0",
+      "plan": "projects/LSI-V1.0/PLAN.md",
+      "tasks": "projects/LSI-V1.0/tasks.json",
+      "acceptance": "projects/LSI-V1.0/ACCEPTANCE.md",
+      "status": "projects/LSI-V1.0/STATUS.md",
+      "reference_manifest": "projects/LSI-V1.0/references.json",
+      "references": [
+        "projects/LSI-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/LSI-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": "projects/LSI-V1.0/acceptance.json",
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "NSR-V1.0",
+      "plan": "projects/NSR-V1.0/PLAN.md",
+      "tasks": "projects/NSR-V1.0/tasks.json",
+      "acceptance": "projects/NSR-V1.0/ACCEPTANCE.md",
+      "status": "projects/NSR-V1.0/STATUS.md",
+      "reference_manifest": "projects/NSR-V1.0/references.json",
+      "references": [
+        "projects/NSR-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/NSR-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": "projects/NSR-V1.0/acceptance.json",
+      "requirements": null,
+      "specifications": null,
+      "dependencies": null,
+      "artifact_map": null
+    },
+    {
+      "project_id": "DBM-V1.0",
+      "plan": "projects/DBM-V1.0/PLAN.md",
+      "tasks": "projects/DBM-V1.0/tasks.json",
+      "acceptance": "projects/DBM-V1.0/ACCEPTANCE.md",
+      "status": "projects/DBM-V1.0/STATUS.md",
+      "reference_manifest": "projects/DBM-V1.0/references.json",
+      "references": [],
+      "machine_acceptance": "projects/DBM-V1.0/acceptance.json",
+      "requirements": "projects/DBM-V1.0/requirements.json",
+      "specifications": null,
+      "dependencies": "projects/DBM-V1.0/dependencies.json",
+      "artifact_map": null
+    },
+    {
+      "project_id": "BAPI-V1.0",
+      "plan": "projects/BAPI-V1.0/PLAN.md",
+      "tasks": "projects/BAPI-V1.0/tasks.json",
+      "acceptance": "projects/BAPI-V1.0/ACCEPTANCE.md",
+      "status": "projects/BAPI-V1.0/STATUS.md",
+      "reference_manifest": "projects/BAPI-V1.0/references.json",
+      "references": [
+        "projects/BAPI-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/BAPI-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": "projects/BAPI-V1.0/acceptance.json",
+      "requirements": null,
+      "specifications": "projects/BAPI-V1.0/specifications.json",
+      "dependencies": "projects/BAPI-V1.0/dependencies.json",
+      "artifact_map": null
+    },
+    {
+      "project_id": "SDG-V1.1",
+      "plan": "projects/SDG-V1.1/PLAN.md",
+      "tasks": "projects/SDG-V1.1/tasks.json",
+      "acceptance": "projects/SDG-V1.1/ACCEPTANCE.md",
+      "status": "projects/SDG-V1.1/STATUS.md",
+      "reference_manifest": "projects/SDG-V1.1/references.json",
+      "references": [
+        "projects/SDG-V1.1/references/bob.today_元件指令大全 (1).md",
+        "projects/SDG-V1.1/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": "projects/SDG-V1.1/acceptance.json",
+      "requirements": null,
+      "specifications": "projects/SDG-V1.1/specifications.json",
+      "dependencies": "projects/SDG-V1.1/dependencies.json",
+      "artifact_map": "projects/SDG-V1.1/artifact-map.json"
+    },
+    {
+      "project_id": "AQM-V1.0",
+      "plan": "projects/AQM-V1.0/PLAN.md",
+      "tasks": "projects/AQM-V1.0/tasks.json",
+      "acceptance": "projects/AQM-V1.0/ACCEPTANCE.md",
+      "status": "projects/AQM-V1.0/STATUS.md",
+      "reference_manifest": "projects/AQM-V1.0/references.json",
+      "references": [
+        "projects/AQM-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/AQM-V1.0/references/去除AI感指令(1).md"
+      ],
+      "machine_acceptance": "projects/AQM-V1.0/acceptance.json",
+      "requirements": null,
+      "specifications": "projects/AQM-V1.0/specifications.json",
+      "dependencies": "projects/AQM-V1.0/dependencies.json",
+      "artifact_map": "projects/AQM-V1.0/artifact-map.json"
+    },
+    {
+      "project_id": "CICD-V1.0",
+      "plan": "projects/CICD-V1.0/PLAN.md",
+      "tasks": "projects/CICD-V1.0/tasks.json",
+      "acceptance": "projects/CICD-V1.0/ACCEPTANCE.md",
+      "status": "projects/CICD-V1.0/STATUS.md",
+      "reference_manifest": "projects/CICD-V1.0/references.json",
+      "references": [],
+      "machine_acceptance": "projects/CICD-V1.0/acceptance.json",
+      "requirements": "projects/CICD-V1.0/requirements.json",
+      "specifications": "projects/CICD-V1.0/specifications.json",
+      "dependencies": "projects/CICD-V1.0/dependencies.json",
+      "artifact_map": "projects/CICD-V1.0/artifact-map.json"
+    },
+    {
+      "project_id": "SEO-V1.0",
+      "plan": "projects/SEO-V1.0/PLAN.md",
+      "tasks": "projects/SEO-V1.0/tasks.json",
+      "acceptance": "projects/SEO-V1.0/ACCEPTANCE.md",
+      "status": "projects/SEO-V1.0/STATUS.md",
+      "reference_manifest": "projects/SEO-V1.0/references.json",
+      "references": [],
+      "machine_acceptance": "projects/SEO-V1.0/acceptance.json",
+      "requirements": "projects/SEO-V1.0/requirements.json",
+      "specifications": "projects/SEO-V1.0/specifications.json",
+      "dependencies": "projects/SEO-V1.0/dependencies.json",
+      "artifact_map": "projects/SEO-V1.0/artifact-map.json"
+    },
+    {
+      "project_id": "OBS-V1.0",
+      "plan": "projects/OBS-V1.0/PLAN.md",
+      "tasks": "projects/OBS-V1.0/tasks.json",
+      "acceptance": "projects/OBS-V1.0/ACCEPTANCE.md",
+      "status": "projects/OBS-V1.0/STATUS.md",
+      "reference_manifest": "projects/OBS-V1.0/references.json",
+      "references": [],
+      "machine_acceptance": "projects/OBS-V1.0/acceptance.json",
+      "requirements": "projects/OBS-V1.0/requirements.json",
+      "specifications": "projects/OBS-V1.0/specifications.json",
+      "dependencies": "projects/OBS-V1.0/dependencies.json",
+      "artifact_map": "projects/OBS-V1.0/artifact-map.json"
+    }
+  ],
+  "note": "原責任工程各自原始附件、補充指示、規格及修訂須完整讀取，不以共用索引取代。歷史證據與適用性待核對。"
+}
