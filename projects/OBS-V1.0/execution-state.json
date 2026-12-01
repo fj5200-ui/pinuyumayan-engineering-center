@@ -1,0 +1,39 @@
+{
+  "project_id": "OBS-V1.0",
+  "status": "PENDING",
+  "planning_status": "PLANNED",
+  "registration_only": true,
+  "total": 160,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_total": 10,
+  "acceptance_verified": 0,
+  "metrics_total": 11,
+  "metrics_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "reset_authorized": false,
+  "retirement_authorized": false,
+  "schedule_created": false,
+  "locks_verified": false,
+  "locks": {
+    "deployment": null,
+    "scope": null,
+    "migration": null
+  },
+  "next_phase": "Phase 01 OBS01–OBS08：先 OBS01 核對現況、服務清冊及基線、與 LSI/INF/NSR/BAPI/DBM/SDG/CICD 確認契約；OBS132/133/127 等去敏、傳輸保護、背壓自首批前置，OBS137–148先盤點。依原14階段及真實相依執行。",
+  "blockers": [
+    "尚未查核重置後 VPS 實際資源分配、正式主機與服務清冊、舊監控及現有配置、監控流量基準。",
+    "新架構的實際遙測契約、故障域、資料保存配額、監控成本及 SLO/RPO/RTO 的實測基線未確認。",
+    "本工程尚未取得實作/正式部署授權；既有備份、重置與部署鎖實時狀態尚未核實。",
+    "Android真實介接與崩潰/ANR等監控驗收尚未施工；iOS依既定缺環境獨立NOT_VERIFIED。"
+  ],
+  "evidence": [],
+  "platforms": {
+    "web": "NOT_VERIFIED",
+    "cms": "NOT_VERIFIED",
+    "android": "NOT_VERIFIED",
+    "ios": "NOT_VERIFIED"
+  },
+  "note": "第27項是登錄序號，不是固定施工順位。P0觀測基礎、安全、基線、事故及備份能力宜從新基建前置協同；逐號依賴、驗收證據欄位及P0/P1為匯出初始索引建議，須依真實契約校準。原14階段保留；OBS132/133/127等安全及資源保護自Phase01開始，整併盤點與效能治理從首批開始。OBS137–148可先盤點、準備遷移，實際舊監控退役須確認依賴、替代、回滾、核准及正式複驗；如需先部署替代機制，OBS159及OBS160的退役前複驗作子里程碑不記PASS，退役後再全量複驗，避免循環。登錄不等同施工、正式部署、重置、切DNS、退役或新排程授權。"
+}
