@@ -1,0 +1,1003 @@
+{
+  "project_id": "OBS-V1.0",
+  "source": "PLAN.md 原規劃表格及示意文字化；數值未實測",
+  "original_sections": 19,
+  "original_task_range": "OBS01–OBS160",
+  "directions": [
+    "可觀測性",
+    "基礎設施監控",
+    "異常告警",
+    "自動化維運",
+    "營運分析",
+    "營運可靠性"
+  ],
+  "cross_project_responsibility": [
+    {
+      "name": "01 全站設計系統",
+      "scope": "維運介面沿用統一設計元件",
+      "project_id": "DSU-V1.0"
+    },
+    {
+      "name": "15 全後台 CMS",
+      "scope": "整合營運維護管理中心",
+      "project_id": "ADM-V9"
+    },
+    {
+      "name": "16 外部服務整合",
+      "scope": "監控服務可用性、額度與成本",
+      "project_id": "ESI-V1"
+    },
+    {
+      "name": "17 基礎設施",
+      "scope": "資源採集、容量及主機健康監測",
+      "project_id": "INF-V2"
+    },
+    {
+      "name": "18 原生 App",
+      "scope": "崩潰、效能與 API 錯誤監測",
+      "project_id": "APP-V1.0"
+    },
+    {
+      "name": "20 新一代系統架構",
+      "scope": "全服務統一遙測規範",
+      "project_id": "NSR-V1.0"
+    },
+    {
+      "name": "21 資料庫重構",
+      "scope": "資料庫效能與備份可靠性監測",
+      "project_id": "DBM-V1.0"
+    },
+    {
+      "name": "22 後端服務與 API",
+      "scope": "請求追蹤與服務健康監測",
+      "project_id": "BAPI-V1.0"
+    },
+    {
+      "name": "23 資安與資料治理",
+      "scope": "安全事件串接及遙測資料去敏",
+      "project_id": "SDG-V1.1"
+    },
+    {
+      "name": "24 自動化測試與品質",
+      "scope": "正式環境合成測試與持續驗證",
+      "project_id": "AQM-V1.0"
+    },
+    {
+      "name": "25 CI/CD",
+      "scope": "發布版本、部署事件及回滾監測",
+      "project_id": "CICD-V1.0"
+    },
+    {
+      "name": "26 SEO 與對外曝光",
+      "scope": "真實使用者效能及公開服務狀態",
+      "project_id": "SEO-V1.0"
+    }
+  ],
+  "architecture": {
+    "sources": [
+      "網站前台",
+      "CMS",
+      "原生 App",
+      "外部服務"
+    ],
+    "collector": "後端服務／統一遙測採集（OpenTelemetry · Exporters）",
+    "signals": [
+      "Metrics／效能指標",
+      "Logs／集中日誌",
+      "Traces／請求追蹤"
+    ],
+    "engine": "統一可觀測性與事件引擎（關聯分析 · SLO · 告警去重）",
+    "outputs": [
+      "營運控制台／即時監控",
+      "告警中心／事故管理",
+      "自動化維運／處置與復原"
+    ],
+    "independent": "獨立外部探測／公開系統狀態",
+    "placement": "待實際VPS資源分配及故障域隔離"
+  },
+  "technology": [
+    {
+      "purpose": "遙測採集",
+      "technology": "OpenTelemetry Collector"
+    },
+    {
+      "purpose": "系統指標",
+      "technology": "Prometheus"
+    },
+    {
+      "purpose": "集中日誌",
+      "technology": "Grafana Loki"
+    },
+    {
+      "purpose": "分散式追蹤",
+      "technology": "Grafana Tempo"
+    },
+    {
+      "purpose": "深度監控分析",
+      "technology": "Grafana"
+    },
+    {
+      "purpose": "告警路由",
+      "technology": "Alertmanager"
+    },
+    {
+      "purpose": "VPS 監控",
+      "technology": "Node Exporter"
+    },
+    {
+      "purpose": "容器監控",
+      "technology": "cAdvisor"
+    },
+    {
+      "purpose": "PostgreSQL 監控",
+      "technology": "PostgreSQL Exporter"
+    },
+    {
+      "purpose": "外部網站探測",
+      "technology": "Blackbox Exporter"
+    },
+    {
+      "purpose": "長期資料保存",
+      "technology": "既有 S3 相容物件儲存（依各工具支援方式配置）"
+    },
+    {
+      "purpose": "CMS 維運操作",
+      "technology": "本站原生管理介面"
+    }
+  ],
+  "dashboard": {
+    "title": "營運維護中心",
+    "mock": true,
+    "cards": [
+      [
+        "整體服務狀態",
+        "—",
+        "服務健康檢查"
+      ],
+      [
+        "服務可用率",
+        "— %",
+        "近30日"
+      ],
+      [
+        "待處理事故",
+        "—",
+        "P0/P1/P2/P3"
+      ],
+      [
+        "API 回應時間",
+        "— ms",
+        "P95 延遲"
+      ]
+    ],
+    "hosts": [
+      "W1",
+      "Z1",
+      "L1",
+      "S3 物件儲存",
+      "Android 模擬器 VPS"
+    ],
+    "host_columns": [
+      "CPU",
+      "RAM",
+      "Disk"
+    ],
+    "services": [
+      "網站",
+      "CMS",
+      "API",
+      "PostgreSQL",
+      "快取",
+      "物件儲存",
+      "SMTP",
+      "AI Gateway",
+      "族語服務",
+      "推播",
+      "搜尋",
+      "社群"
+    ],
+    "service_columns": 3,
+    "service_status": "待接入",
+    "timeline": [
+      "故障",
+      "告警",
+      "版本發布",
+      "備份",
+      "維護"
+    ]
+  },
+  "animation": [
+    {
+      "n": 21,
+      "id": "OBS21",
+      "title": "即時數值局部更新，不重新渲染整頁",
+      "detail": null,
+      "category": "視覺介面與動態效果",
+      "heading": "OBS21–OBS26｜動態效果與互動體驗"
+    },
+    {
+      "n": 22,
+      "id": "OBS22",
+      "title": "圖表縮放、時間游標及跨圖表時間同步",
+      "detail": null,
+      "category": "視覺介面與動態效果",
+      "heading": "OBS21–OBS26｜動態效果與互動體驗"
+    },
+    {
+      "n": 23,
+      "id": "OBS23",
+      "title": "服務拓樸異常節點定位與展開",
+      "detail": null,
+      "category": "視覺介面與動態效果",
+      "heading": "OBS21–OBS26｜動態效果與互動體驗"
+    },
+    {
+      "n": 24,
+      "id": "OBS24",
+      "title": "告警展開、合併及事故時間軸轉場",
+      "detail": null,
+      "category": "視覺介面與動態效果",
+      "heading": "OBS21–OBS26｜動態效果與互動體驗"
+    },
+    {
+      "n": 25,
+      "id": "OBS25",
+      "title": "骨架屏、離線、過期資料及錯誤狀態",
+      "detail": null,
+      "category": "視覺介面與動態效果",
+      "heading": "OBS21–OBS26｜動態效果與互動體驗"
+    },
+    {
+      "n": 26,
+      "id": "OBS26",
+      "title": "低動效模式、背景分頁節流及動畫治理",
+      "detail": null,
+      "category": "視覺介面與動態效果",
+      "heading": "OBS21–OBS26｜動態效果與互動體驗"
+    }
+  ],
+  "vps_thresholds": [
+    {
+      "metric": "CPU 持續使用率",
+      "warning": "75%",
+      "critical": "90%"
+    },
+    {
+      "metric": "RAM 使用率",
+      "warning": "80%",
+      "critical": "90%"
+    },
+    {
+      "metric": "磁碟使用率",
+      "warning": "70%",
+      "critical": "85%"
+    },
+    {
+      "metric": "Inode 使用率",
+      "warning": "75%",
+      "critical": "90%"
+    },
+    {
+      "metric": "憑證剩餘有效期",
+      "warning": "30 天",
+      "critical": "7 天"
+    },
+    {
+      "metric": "預測磁碟耗盡時間",
+      "warning": "14 天內",
+      "critical": "3 天內"
+    },
+    {
+      "metric": "容器異常重啟",
+      "warning": "3 次／10 分鐘",
+      "critical": "5 次／10 分鐘"
+    }
+  ],
+  "incident_levels": [
+    {
+      "severity": "P0",
+      "title": "全站重大故障",
+      "definition": "正式站全面中斷、重大資料損毀或確認的重大資安事故"
+    },
+    {
+      "severity": "P1",
+      "title": "核心功能故障",
+      "definition": "會員認證失效、核心 API 大量錯誤、資料庫異常"
+    },
+    {
+      "severity": "P2",
+      "title": "部分功能異常",
+      "definition": "局部服務失效、效能下降、外部服務不可用"
+    },
+    {
+      "severity": "P3",
+      "title": "一般維運提醒",
+      "definition": "容量趨勢、憑證即將到期、例行維護事項"
+    }
+  ],
+  "incident_lifecycle": [
+    "異常偵測",
+    "告警去重與分級",
+    "建立事故及通知",
+    "執行授權的處置程序",
+    "健康檢查與正式環境複驗",
+    "關閉事故及根因分析"
+  ],
+  "automation_authorization": [
+    {
+      "action": "健康檢查",
+      "policy": "自動執行"
+    },
+    {
+      "action": "已核准的過期快取清理",
+      "policy": "自動執行"
+    },
+    {
+      "action": "非核心無狀態服務復原",
+      "policy": "依 Runbook 有限次數執行"
+    },
+    {
+      "action": "日誌保存週期清理",
+      "policy": "依已核准政策執行"
+    },
+    {
+      "action": "核心服務重啟",
+      "policy": "須符合服務維護及復原政策"
+    },
+    {
+      "action": "正式版本回滾",
+      "policy": "依發布鎖及核准回滾規則執行"
+    },
+    {
+      "action": "系統套件升級",
+      "policy": "維護時段與備份驗證後執行"
+    },
+    {
+      "action": "資料庫重大異動",
+      "policy": "人工核准"
+    },
+    {
+      "action": "DNS 切換",
+      "policy": "依部署工程授權"
+    },
+    {
+      "action": "VPS 重置及永久資料刪除",
+      "policy": "必須人工核准"
+    }
+  ],
+  "recovery_objectives": [
+    {
+      "data": "核心會員及交易性資料",
+      "rpo": "15 分鐘",
+      "rto": "60 分鐘"
+    },
+    {
+      "data": "CMS 及文化內容",
+      "rpo": "1 小時",
+      "rto": "2 小時"
+    },
+    {
+      "data": "媒體與物件儲存",
+      "rpo": "24 小時",
+      "rto": "4 小時"
+    },
+    {
+      "data": "系統設定及部署配置",
+      "rpo": "每次重大變更",
+      "rto": "60 分鐘"
+    }
+  ],
+  "public_status": {
+    "mock": true,
+    "history_days": 90,
+    "mock_segments": 45,
+    "services": [
+      "卑南族文化綜合平台",
+      "文化探索與部落地圖",
+      "影音典藏",
+      "族語學習",
+      "會員及社群服務",
+      "通知與私人訊息",
+      "原生 App 服務"
+    ],
+    "default_status": "服務狀態待接入",
+    "last_updated": "—",
+    "maintenance": "尚未接入維護公告資料來源",
+    "incidents": "尚未接入事故紀錄資料來源"
+  },
+  "slo_targets": [
+    {
+      "metric": "核心網站可用率",
+      "target": "≥99.9%",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "核心 API 可用率",
+      "target": "≥99.9%",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "一般讀取 API P95",
+      "target": "≤300 ms",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "一般寫入 API P95",
+      "target": "≤500 ms",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "全站搜尋 P95",
+      "target": "≤800 ms",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "自有服務非預期錯誤率",
+      "target": "≤0.1%",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "LCP（P75）",
+      "target": "≤2.5 秒",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "INP（P75）",
+      "target": "≤200 ms",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "CLS（P75）",
+      "target": "≤0.1",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "重大異常偵測",
+      "target": "≤2 分鐘",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "metric": "告警觸發至首次通知",
+      "target": "≤60 秒",
+      "status": "NOT_VERIFIED"
+    }
+  ],
+  "error_budget": {
+    "window_days": 30,
+    "options_percent": [
+      99,
+      99.9,
+      99.95,
+      99.99
+    ],
+    "default_percent": 99.9,
+    "formula": "30*24*60*(1-SLO/100)",
+    "minutes": [
+      432,
+      43.2,
+      21.6,
+      4.32
+    ],
+    "request_based": "按符合資格的請求數計算錯誤預算"
+  },
+  "collection_retention": [
+    {
+      "item": "核心服務指標採集",
+      "configuration": "15–30 秒"
+    },
+    {
+      "item": "VPS 資源採集",
+      "configuration": "30 秒"
+    },
+    {
+      "item": "非核心服務健康檢查",
+      "configuration": "60 秒"
+    },
+    {
+      "item": "外部服務檢查",
+      "configuration": "1–5 分鐘，依成本調整"
+    },
+    {
+      "item": "原始 Metrics",
+      "configuration": "30 日"
+    },
+    {
+      "item": "聚合歷史指標",
+      "configuration": "180–365 日"
+    },
+    {
+      "item": "一般營運日誌",
+      "configuration": "14–30 日"
+    },
+    {
+      "item": "詳細除錯日誌",
+      "configuration": "1–3 日"
+    },
+    {
+      "item": "錯誤日誌",
+      "configuration": "30–90 日"
+    },
+    {
+      "item": "分散式追蹤",
+      "configuration": "7–14 日"
+    },
+    {
+      "item": "事故處置及審計紀錄",
+      "configuration": "依資安治理保存政策"
+    }
+  ],
+  "consolidation": [
+    {
+      "n": 137,
+      "id": "OBS137",
+      "title": "多套健康檢查",
+      "detail": "統一健康檢查規範",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 138,
+      "id": "OBS138",
+      "title": "多套主機監控採集器",
+      "detail": "統一採集架構",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 139,
+      "id": "OBS139",
+      "title": "重複容器監控工具",
+      "detail": "統一容器監控來源",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 140,
+      "id": "OBS140",
+      "title": "分散式文字日誌管理",
+      "detail": "集中日誌中心",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 141,
+      "id": "OBS141",
+      "title": "重複營運 Dashboard",
+      "detail": "CMS 統一營運入口",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 142,
+      "id": "OBS142",
+      "title": "多套告警規則",
+      "detail": "統一告警引擎",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 143,
+      "id": "OBS143",
+      "title": "重複通知管道實作",
+      "detail": "共用通知服務",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 144,
+      "id": "OBS144",
+      "title": "重複維護腳本",
+      "detail": "Runbook 程序庫",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 145,
+      "id": "OBS145",
+      "title": "分散式備份檢查介面",
+      "detail": "統一備份狀態中心",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 146,
+      "id": "OBS146",
+      "title": "重複排程管理功能",
+      "detail": "統一排程註冊與治理",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 147,
+      "id": "OBS147",
+      "title": "重複圖表、狀態及時間篩選元件",
+      "detail": "全站共用元件",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    },
+    {
+      "n": 148,
+      "id": "OBS148",
+      "title": "舊監控程式、失效 API 與過期配置",
+      "detail": "清理及退役紀錄",
+      "category": "功能整併",
+      "heading": "OBS137–OBS148｜重複元件與功能整併"
+    }
+  ],
+  "cms_navigation": [
+    "營運總覽",
+    "服務健康狀態",
+    "基礎設施與容器",
+    "資料庫與儲存",
+    "API 與請求追蹤",
+    "集中日誌",
+    "前台與 App 效能",
+    "外部服務監控",
+    "告警中心",
+    "事故管理",
+    "自動化維運",
+    "維護排程",
+    "備份與復原",
+    "公開狀態管理",
+    "營運品質與成本",
+    "監控設定與審計"
+  ],
+  "phases": [
+    {
+      "id": "P01",
+      "name": "可觀測性基礎架構",
+      "original_phase": "Phase 01",
+      "original_range": "OBS01–OBS08",
+      "tasks": [
+        "OBS01",
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05",
+        "OBS06",
+        "OBS07",
+        "OBS08"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P02",
+      "name": "VPS 及容器監控",
+      "original_phase": "Phase 02",
+      "original_range": "OBS45–OBS54",
+      "tasks": [
+        "OBS45",
+        "OBS46",
+        "OBS47",
+        "OBS48",
+        "OBS49",
+        "OBS50",
+        "OBS51",
+        "OBS52",
+        "OBS53",
+        "OBS54"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P03",
+      "name": "監控資安與權限",
+      "original_phase": "Phase 03",
+      "original_range": "OBS129–OBS136",
+      "tasks": [
+        "OBS129",
+        "OBS130",
+        "OBS131",
+        "OBS132",
+        "OBS133",
+        "OBS134",
+        "OBS135",
+        "OBS136"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P04",
+      "name": "全站服務遙測接入",
+      "original_phase": "Phase 04",
+      "original_range": "OBS27–OBS44",
+      "tasks": [
+        "OBS27",
+        "OBS28",
+        "OBS29",
+        "OBS30",
+        "OBS31",
+        "OBS32",
+        "OBS33",
+        "OBS34",
+        "OBS35",
+        "OBS36",
+        "OBS37",
+        "OBS38",
+        "OBS39",
+        "OBS40",
+        "OBS41",
+        "OBS42",
+        "OBS43",
+        "OBS44"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P05",
+      "name": "外部服務監控",
+      "original_phase": "Phase 05",
+      "original_range": "OBS55–OBS62",
+      "tasks": [
+        "OBS55",
+        "OBS56",
+        "OBS57",
+        "OBS58",
+        "OBS59",
+        "OBS60",
+        "OBS61",
+        "OBS62"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P06",
+      "name": "告警及事故管理",
+      "original_phase": "Phase 06",
+      "original_range": "OBS63–OBS74",
+      "tasks": [
+        "OBS63",
+        "OBS64",
+        "OBS65",
+        "OBS66",
+        "OBS67",
+        "OBS68",
+        "OBS69",
+        "OBS70",
+        "OBS71",
+        "OBS72",
+        "OBS73",
+        "OBS74"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P07",
+      "name": "備份與災難復原",
+      "original_phase": "Phase 07",
+      "original_range": "OBS89–OBS98",
+      "tasks": [
+        "OBS89",
+        "OBS90",
+        "OBS91",
+        "OBS92",
+        "OBS93",
+        "OBS94",
+        "OBS95",
+        "OBS96",
+        "OBS97",
+        "OBS98"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P08",
+      "name": "自動化維運",
+      "original_phase": "Phase 08",
+      "original_range": "OBS75–OBS88",
+      "tasks": [
+        "OBS75",
+        "OBS76",
+        "OBS77",
+        "OBS78",
+        "OBS79",
+        "OBS80",
+        "OBS81",
+        "OBS82",
+        "OBS83",
+        "OBS84",
+        "OBS85",
+        "OBS86",
+        "OBS87",
+        "OBS88"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P09",
+      "name": "CMS 介面與互動重構",
+      "original_phase": "Phase 09",
+      "original_range": "OBS09–OBS26",
+      "tasks": [
+        "OBS09",
+        "OBS10",
+        "OBS11",
+        "OBS12",
+        "OBS13",
+        "OBS14",
+        "OBS15",
+        "OBS16",
+        "OBS17",
+        "OBS18",
+        "OBS19",
+        "OBS20",
+        "OBS21",
+        "OBS22",
+        "OBS23",
+        "OBS24",
+        "OBS25",
+        "OBS26"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P10",
+      "name": "公開系統狀態頁",
+      "original_phase": "Phase 10",
+      "original_range": "OBS99–OBS106",
+      "tasks": [
+        "OBS99",
+        "OBS100",
+        "OBS101",
+        "OBS102",
+        "OBS103",
+        "OBS104",
+        "OBS105",
+        "OBS106"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P11",
+      "name": "SLO 與營運分析",
+      "original_phase": "Phase 11",
+      "original_range": "OBS107–OBS116",
+      "tasks": [
+        "OBS107",
+        "OBS108",
+        "OBS109",
+        "OBS110",
+        "OBS111",
+        "OBS112",
+        "OBS113",
+        "OBS114",
+        "OBS115",
+        "OBS116"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P12",
+      "name": "可觀測性效能治理",
+      "original_phase": "Phase 12",
+      "original_range": "OBS117–OBS128",
+      "tasks": [
+        "OBS117",
+        "OBS118",
+        "OBS119",
+        "OBS120",
+        "OBS121",
+        "OBS122",
+        "OBS123",
+        "OBS124",
+        "OBS125",
+        "OBS126",
+        "OBS127",
+        "OBS128"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P13",
+      "name": "重複功能整併及舊系統退役",
+      "original_phase": "Phase 13",
+      "original_range": "OBS137–OBS148",
+      "tasks": [
+        "OBS137",
+        "OBS138",
+        "OBS139",
+        "OBS140",
+        "OBS141",
+        "OBS142",
+        "OBS143",
+        "OBS144",
+        "OBS145",
+        "OBS146",
+        "OBS147",
+        "OBS148"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P14",
+      "name": "全量驗收及正式發布",
+      "original_phase": "Phase 14",
+      "original_range": "OBS149–OBS160",
+      "tasks": [
+        "OBS149",
+        "OBS150",
+        "OBS151",
+        "OBS152",
+        "OBS153",
+        "OBS154",
+        "OBS155",
+        "OBS156",
+        "OBS157",
+        "OBS158",
+        "OBS159",
+        "OBS160"
+      ],
+      "priority": "P0"
+    }
+  ],
+  "category_distribution": [
+    {
+      "category": "可觀測性核心架構",
+      "count": 8
+    },
+    {
+      "category": "視覺介面與動態效果",
+      "count": 18
+    },
+    {
+      "category": "全站模組監控",
+      "count": 18
+    },
+    {
+      "category": "基礎設施監控",
+      "count": 10
+    },
+    {
+      "category": "外部服務監控",
+      "count": 8
+    },
+    {
+      "category": "告警與事故管理",
+      "count": 12
+    },
+    {
+      "category": "自動化維運",
+      "count": 14
+    },
+    {
+      "category": "備份與復原",
+      "count": 10
+    },
+    {
+      "category": "公開狀態頁",
+      "count": 8
+    },
+    {
+      "category": "營運品質管理",
+      "count": 10
+    },
+    {
+      "category": "效能治理",
+      "count": 12
+    },
+    {
+      "category": "維運資安",
+      "count": 8
+    },
+    {
+      "category": "功能整併",
+      "count": 12
+    },
+    {
+      "category": "正式驗收與發布",
+      "count": 12
+    }
+  ],
+  "closure_conditions": [
+    "所有正式服務均已登錄並完成真實資料採集。",
+    "核心 API 可由指標追蹤至對應請求及日誌。",
+    "監控中斷時正確顯示未知或資料過期狀態。",
+    "P0–P3 告警經過實際觸發與通知投遞測試。",
+    "維運操作具備權限、執行鎖、操作紀錄與安全限制。",
+    "備份實際還原成功，且具完整驗收證據。",
+    "監控服務故障不影響主要網站服務。",
+    "公開狀態頁具備獨立運作能力。",
+    "不存在模擬監控數據、無效按鈕、重複系統及未接入的正式功能。",
+    "所有工程完成正式發布及正式環境複驗，不得以部分通過結案。"
+  ]
+}
