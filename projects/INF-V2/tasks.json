@@ -6,9 +6,9 @@
   "batch_count": 9,
   "priority": 17,
   "priority_status": "PROPOSED",
-  "status": "PENDING",
-  "execution_authorized": false,
-  "deployment_authorized": false,
+  "status": "IN_PROGRESS",
+  "execution_authorized": true,
+  "deployment_authorized": true,
   "note": "完整原規格見 PLAN；原九批保持，逐號批次分配、優先級與 depends_on 為匯出建議。前置備份、安全、鎖、基線、引用盤點可先行；依真實依賴調整，勿機械等待或重複施工。尤其重置前 INF-R11 查驗已授權備份的實際證據，不以 B04 取代或延後先決關卡；113/114 前期即核對。不得假定授權或恢復舊 INF01–15。",
   "batches": [
     {
@@ -214,15 +214,23 @@
       "description": "核對主機、供應商、CPU、RAM、磁碟、IP、作業系統及租用成本",
       "acceptance": "核對主機、供應商、CPU、RAM、磁碟、IP、作業系統及租用成本；依 PLAN.md 全部適用規格、實測與安全關卡提交可追溯證據。",
       "depends_on": [],
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-0400.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Live host identity and basic inventory observed; full cost and service reconciliation pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -317,15 +325,23 @@
         "INF-R01",
         "INF-R02"
       ],
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-0400.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Live point-in-time memory, disk and load sampled; I/O, network and trends pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -472,15 +488,23 @@
         "INF-R01",
         "INF-R04"
       ],
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-0400.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Existing independent restore evidence found; selected W1/Z1 database manifests rechecked; full scope reconciliation pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -522,15 +546,23 @@
       "depends_on": [
         "INF-R12"
       ],
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-0400.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Authorized target updates in progress; reboot, residual security review, service and access checks pending; L1 excluded."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
