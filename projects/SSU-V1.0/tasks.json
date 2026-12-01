@@ -1,0 +1,4953 @@
+{
+  "project_id": "SSU-V1.0",
+  "total": 130,
+  "phase_count": 13,
+  "batch_count": 13,
+  "category_count": 13,
+  "priority": 14,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "完整保留原130項/13批；相對優先14為登錄建議，原工程風險優先級P1、重大安全缺失P0。原批次不等於硬性順序；先SSU01，RBAC、資料模型、狀態機、共用元件等前置；依實際跨工程契約協調。逐項初始依賴及驗收映射為匯出補充，不取代原PLAN及38條驗收。登錄非施工／正式部署授權。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "基礎架構與資訊整合",
+      "description": "基礎架構與資訊整合",
+      "task_range": "SSU01–SSU10",
+      "tasks": [
+        "SSU01",
+        "SSU02",
+        "SSU03",
+        "SSU04",
+        "SSU05",
+        "SSU06",
+        "SSU07",
+        "SSU08",
+        "SSU09",
+        "SSU10"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "幫助中心與知識庫",
+      "description": "幫助中心與知識庫",
+      "task_range": "SSU11–SSU20",
+      "tasks": [
+        "SSU11",
+        "SSU12",
+        "SSU13",
+        "SSU14",
+        "SSU15",
+        "SSU16",
+        "SSU17",
+        "SSU18",
+        "SSU19",
+        "SSU20"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "聯絡與問題提交",
+      "description": "聯絡與問題提交",
+      "task_range": "SSU21–SSU30",
+      "tasks": [
+        "SSU21",
+        "SSU22",
+        "SSU23",
+        "SSU24",
+        "SSU25",
+        "SSU26",
+        "SSU27",
+        "SSU28",
+        "SSU29",
+        "SSU30"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "使用者案件中心",
+      "description": "使用者案件中心",
+      "task_range": "SSU31–SSU40",
+      "tasks": [
+        "SSU31",
+        "SSU32",
+        "SSU33",
+        "SSU34",
+        "SSU35",
+        "SSU36",
+        "SSU37",
+        "SSU38",
+        "SSU39",
+        "SSU40"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "文化資料、族語與權利支援",
+      "description": "文化資料、族語與權利支援",
+      "task_range": "SSU41–SSU50",
+      "tasks": [
+        "SSU41",
+        "SSU42",
+        "SSU43",
+        "SSU44",
+        "SSU45",
+        "SSU46",
+        "SSU47",
+        "SSU48",
+        "SSU49",
+        "SSU50"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "關於我們與政策頁面",
+      "description": "關於我們與政策頁面",
+      "task_range": "SSU51–SSU60",
+      "tasks": [
+        "SSU51",
+        "SSU52",
+        "SSU53",
+        "SSU54",
+        "SSU55",
+        "SSU56",
+        "SSU57",
+        "SSU58",
+        "SSU59",
+        "SSU60"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "系統狀態與營運透明度",
+      "description": "系統狀態與營運透明度",
+      "task_range": "SSU61–SSU70",
+      "tasks": [
+        "SSU61",
+        "SSU62",
+        "SSU63",
+        "SSU64",
+        "SSU65",
+        "SSU66",
+        "SSU67",
+        "SSU68",
+        "SSU69",
+        "SSU70"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B08",
+      "name": "異常頁面全面重構",
+      "description": "異常頁面全面重構",
+      "task_range": "SSU71–SSU80",
+      "tasks": [
+        "SSU71",
+        "SSU72",
+        "SSU73",
+        "SSU74",
+        "SSU75",
+        "SSU76",
+        "SSU77",
+        "SSU78",
+        "SSU79",
+        "SSU80"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B09",
+      "name": "視覺、動效、介面及文案",
+      "description": "視覺、動效、介面及文案",
+      "task_range": "SSU81–SSU90",
+      "tasks": [
+        "SSU81",
+        "SSU82",
+        "SSU83",
+        "SSU84",
+        "SSU85",
+        "SSU86",
+        "SSU87",
+        "SSU88",
+        "SSU89",
+        "SSU90"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B10",
+      "name": "CMS 服務支援管理",
+      "description": "CMS 服務支援管理",
+      "task_range": "SSU91–SSU100",
+      "tasks": [
+        "SSU91",
+        "SSU92",
+        "SSU93",
+        "SSU94",
+        "SSU95",
+        "SSU96",
+        "SSU97",
+        "SSU98",
+        "SSU99",
+        "SSU100"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B11",
+      "name": "系統功能、安全與資料治理",
+      "description": "系統功能、安全與資料治理",
+      "task_range": "SSU101–SSU110",
+      "tasks": [
+        "SSU101",
+        "SSU102",
+        "SSU103",
+        "SSU104",
+        "SSU105",
+        "SSU106",
+        "SSU107",
+        "SSU108",
+        "SSU109",
+        "SSU110"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B12",
+      "name": "效能及冗餘整合",
+      "description": "效能及冗餘整合",
+      "task_range": "SSU111–SSU120",
+      "tasks": [
+        "SSU111",
+        "SSU112",
+        "SSU113",
+        "SSU114",
+        "SSU115",
+        "SSU116",
+        "SSU117",
+        "SSU118",
+        "SSU119",
+        "SSU120"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B13",
+      "name": "測試、驗收及正式發布",
+      "description": "測試、驗收及正式發布",
+      "task_range": "SSU121–SSU130",
+      "tasks": [
+        "SSU121",
+        "SSU122",
+        "SSU123",
+        "SSU124",
+        "SSU125",
+        "SSU126",
+        "SSU127",
+        "SSU128",
+        "SSU129",
+        "SSU130"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "SSU01",
+      "title": "全量現況盤點",
+      "name": "全量現況盤點",
+      "specification": "掃描既有路由、API、資料庫、CMS、元件與歷史驗收",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "掃描既有路由、API、資料庫、CMS、元件與歷史驗收",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "提供11類目標範圍的實際路由、角色、元件、API、資料庫、CMS、歷史工號/原文/證據、正式環境及效能基線清冊；辨別缺失、相依與鎖，不推定舊工程完成。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu01",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU02",
+      "title": "資訊架構重構",
+      "name": "資訊架構重構",
+      "specification": "建立服務與支援統一入口及分類",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "建立服務與支援統一入口及分類",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "統一服務入口，六組及十一類資訊架構均可查找，無重複入口或死路。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu02",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU03",
+      "title": "路由治理",
+      "name": "路由治理",
+      "specification": "保留舊網址、相容轉址及深層連結",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "保留舊網址、相容轉址及深層連結",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU02"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "舊網址、深層連結、登入後返回與實際HTTP語意回歸，無未核准斷鏈。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu03",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU04",
+      "title": "共用頁面框架",
+      "name": "共用頁面框架",
+      "specification": "整合頁面標題、麵包屑、側欄及內容容器",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "整合頁面標題、麵包屑、側欄及內容容器",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU02"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：整合頁面標題、麵包屑、側欄及內容容器；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu04",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU05",
+      "title": "服務分類字典",
+      "name": "服務分類字典",
+      "specification": "統一問題分類、案件類型及狀態用詞",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "統一問題分類、案件類型及狀態用詞",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：統一問題分類、案件類型及狀態用詞；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu05",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU06",
+      "title": "共用資料模型",
+      "name": "共用資料模型",
+      "specification": "盤點並整合既有案件、知識庫及政策模型",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "盤點並整合既有案件、知識庫及政策模型",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU05"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "證明既有模型盤點、單一責任與遷移相容，無重複建表、資料遺失。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu06",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU07",
+      "title": "會員整合",
+      "name": "會員整合",
+      "specification": "沿用 SSO、會員資料及權限矩陣",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "沿用 SSO、會員資料及權限矩陣",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "SSO、會員ID、RBAC及CMS共用認證；各角色及匿名存取負向測試。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu07",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU08",
+      "title": "全站內容關聯",
+      "name": "全站內容關聯",
+      "specification": "支援案件關聯部落、方言、文章、影音及其他內容",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "支援案件關聯部落、方言、文章、影音及其他內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU07"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "使用全站內容關聯契約，案件關聯部落、方言、文章及影音等，未授權資料不洩漏。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu08",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU09",
+      "title": "多語架構",
+      "name": "多語架構",
+      "specification": "整合全站語言系統、族語字元及翻譯管理",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "整合全站語言系統、族語字元及翻譯管理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU04"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：整合全站語言系統、族語字元及翻譯管理；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu09",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU10",
+      "title": "跨平台介面契約",
+      "name": "跨平台介面契約",
+      "specification": "統一 Web、Android、iOS 的 API、狀態及操作規範",
+      "category": "基礎架構與資訊整合",
+      "batch": "B01",
+      "requirements": [
+        "統一 Web、Android、iOS 的 API、狀態及操作規範",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU07",
+        "SSU09"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "Web/Android/iOS契約版本一致；Android實測，iOS缺環境分列未驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu10",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU11",
+      "title": "支援首頁重構",
+      "name": "支援首頁重構",
+      "specification": "搜尋優先、主題分類、常見問題、案件入口",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "搜尋優先、主題分類、常見問題、案件入口",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU02",
+        "SSU04",
+        "SSU12",
+        "SSU17",
+        "SSU61"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "緊湊首屏、搜尋、六主題、FAQ、系統狀態摘要及案件兩入口均具真實路由，手機重排。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu11",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU12",
+      "title": "幫助中心",
+      "name": "幫助中心",
+      "specification": "依平台功能分類提供操作說明",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "依平台功能分類提供操作說明",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04",
+        "SSU05",
+        "SSU96"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：依平台功能分類提供操作說明；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu12",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU13",
+      "title": "FAQ 重構",
+      "name": "FAQ 重構",
+      "specification": "分組手風琴、問題搜尋、單題直接連結",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "分組手風琴、問題搜尋、單題直接連結",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU12"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "分類、單題可連結、搜尋及預設收合；鍵盤/報讀通過。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu13",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU14",
+      "title": "操作指南",
+      "name": "操作指南",
+      "specification": "提供圖文步驟、真實介面截圖及更新日期",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "提供圖文步驟、真實介面截圖及更新日期",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU12"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：提供圖文步驟、真實介面截圖及更新日期；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu14",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU15",
+      "title": "疑難排解",
+      "name": "疑難排解",
+      "specification": "依問題類型引導逐步檢查",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "依問題類型引導逐步檢查",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU12"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：依問題類型引導逐步檢查；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu15",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU16",
+      "title": "知識庫文章頁",
+      "name": "知識庫文章頁",
+      "specification": "文件式閱讀、頁內目錄、相關文章",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "文件式閱讀、頁內目錄、相關文章",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU12",
+        "SSU14"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "三欄文件閱讀、真實更新日期、頁內目錄、相關文章及問題來源帶入；手機抽屜/底部面板。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu16",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU17",
+      "title": "知識庫搜尋",
+      "name": "知識庫搜尋",
+      "specification": "關鍵字、別名、分類及相關度排序",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "關鍵字、別名、分類及相關度排序",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU12",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "關鍵字、別名、分類、排序、零結果、權限、約300ms防抖與競態測試。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu17",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU18",
+      "title": "搜尋建議",
+      "name": "搜尋建議",
+      "specification": "自動完成、同義詞、常見錯字與零結果引導",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "自動完成、同義詞、常見錯字與零結果引導",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU17"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：自動完成、同義詞、常見錯字與零結果引導；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu18",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU19",
+      "title": "文章有效性回饋",
+      "name": "文章有效性回饋",
+      "specification": "提供「有幫助／沒有幫助」及補充原因",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "提供「有幫助／沒有幫助」及補充原因",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU16",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：提供「有幫助／沒有幫助」及補充原因；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu19",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU20",
+      "title": "跨模組情境支援",
+      "name": "跨模組情境支援",
+      "specification": "由登入、播放、地圖、族語及社群頁面直接進入對應指南",
+      "category": "幫助中心與知識庫",
+      "batch": "B02",
+      "requirements": [
+        "由登入、播放、地圖、族語及社群頁面直接進入對應指南",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU16",
+        "SSU25"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：由登入、播放、地圖、族語及社群頁面直接進入對應指南；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu20",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU21",
+      "title": "聯絡我們頁",
+      "name": "聯絡我們頁",
+      "specification": "顯示已核實的聯絡管道、用途及服務時間",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "顯示已核實的聯絡管道、用途及服務時間",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU02"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "僅顯示經核實的聯絡管道、服務時間；不虛構回覆承諾。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu21",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU22",
+      "title": "統一問題提交入口",
+      "name": "統一問題提交入口",
+      "specification": "整合聯絡、建議、錯誤回報的共用提交流程",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "整合聯絡、建議、錯誤回報的共用提交流程",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU05",
+        "SSU06",
+        "SSU101",
+        "SSU102",
+        "SSU103"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：整合聯絡、建議、錯誤回報的共用提交流程；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu22",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU23",
+      "title": "動態案件表單",
+      "name": "動態案件表單",
+      "specification": "依問題類型顯示對應欄位",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "依問題類型顯示對應欄位",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU22"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "驗證六種原型類型、四方言、條件標籤、來源欄、字數、隱藏欄不驗證不送出，以及新增實際適用欄位。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu23",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU24",
+      "title": "登入與訪客支援",
+      "name": "登入與訪客支援",
+      "specification": "會員自動帶入必要資料，訪客可提交適用案件",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "會員自動帶入必要資料，訪客可提交適用案件",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU07",
+        "SSU22",
+        "SSU103"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "登入及訪客皆依適用政策提交，聯絡方式與身分資料最小化；過期登入保留允許的草稿。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu24",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU25",
+      "title": "問題來源帶入",
+      "name": "問題來源帶入",
+      "specification": "自動帶入來源頁面、內容識別碼及必要版本資訊",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "自動帶入來源頁面、內容識別碼及必要版本資訊",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU08",
+        "SSU22",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：自動帶入來源頁面、內容識別碼及必要版本資訊；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu25",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU26",
+      "title": "附件上傳",
+      "name": "附件上傳",
+      "specification": "支援截圖及核准格式，顯示進度、取消、重試",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "支援截圖及核准格式，顯示進度、取消、重試",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU22",
+        "SSU104"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "允許格式/大小、真實上傳進度、取消、重試；隔離掃描和私有附件權限。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu26",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU27",
+      "title": "表單草稿",
+      "name": "表單草稿",
+      "specification": "支援安全暫存、離開保護及中斷後繼續",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "支援安全暫存、離開保護及中斷後繼續",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU23",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "草稿暫存安全、中斷後復原、未儲存警告、失敗保留輸入；不假稱已儲存。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu27",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU28",
+      "title": "欄位與送出驗證",
+      "name": "欄位與送出驗證",
+      "specification": "即時驗證、錯誤定位、伺服器端再次驗證",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "即時驗證、錯誤定位、伺服器端再次驗證",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU23",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：即時驗證、錯誤定位、伺服器端再次驗證；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu28",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU29",
+      "title": "防止重複提交",
+      "name": "防止重複提交",
+      "specification": "前端鎖定、後端冪等鍵與重複案件提示",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "前端鎖定、後端冪等鍵與重複案件提示",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU22",
+        "SSU28"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "連點、網路逾時、重送同冪等鍵只建立一件案件，測試通知不重複。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu29",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU30",
+      "title": "提交結果頁",
+      "name": "提交結果頁",
+      "specification": "真實案件編號、查詢方式、處理流程及通知設定",
+      "category": "聯絡與問題提交",
+      "batch": "B03",
+      "requirements": [
+        "真實案件編號、查詢方式、處理流程及通知設定",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU29",
+        "SSU107"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "成功只以持久化成立為準，真實案件編號、下一步與查詢方式；郵件失敗不影響案件成立。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu30",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU31",
+      "title": "我的案件",
+      "name": "我的案件",
+      "specification": "顯示個人案件、分類、建立及最後更新時間",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "顯示個人案件、分類、建立及最後更新時間",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU07",
+        "SSU101",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：顯示個人案件、分類、建立及最後更新時間；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu31",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU32",
+      "title": "案件篩選",
+      "name": "案件篩選",
+      "specification": "依狀態、問題類型、日期及案件編號查詢",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "依狀態、問題類型、日期及案件編號查詢",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU31"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：依狀態、問題類型、日期及案件編號查詢；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu32",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU33",
+      "title": "案件詳細頁",
+      "name": "案件詳細頁",
+      "specification": "顯示問題內容、附件及公開處理紀錄",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "顯示問題內容、附件及公開處理紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU31",
+        "SSU104"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "僅授權人可讀案件及公開事件/附件，不顯示內部備註。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu33",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU34",
+      "title": "案件時間軸",
+      "name": "案件時間軸",
+      "specification": "依實際事件呈現受理、補件、回覆與結案",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "依實際事件呈現受理、補件、回覆與結案",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU33",
+        "SSU101"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依真實事件時間軸呈現，不編造百分比。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu34",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU35",
+      "title": "補充資料",
+      "name": "補充資料",
+      "specification": "案件內新增說明及附件，不必建立第二件案件",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "案件內新增說明及附件，不必建立第二件案件",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU33",
+        "SSU26"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：案件內新增說明及附件，不必建立第二件案件；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu35",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU36",
+      "title": "客服回覆",
+      "name": "客服回覆",
+      "specification": "建立與案件關聯的對話紀錄",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "建立與案件關聯的對話紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU33",
+        "SSU94"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "與私人訊息分離案件業務權限與稽核，沿用共用對話、附件與通知能力。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu36",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU37",
+      "title": "即時案件更新",
+      "name": "即時案件更新",
+      "specification": "整合現有即時通知機制",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "整合現有即時通知機制",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU33",
+        "SSU107",
+        "SSU114"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "使用既有即時機制，斷線重連、事件去重、未授權不收取事件。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu37",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU38",
+      "title": "結案及重新開啟",
+      "name": "結案及重新開啟",
+      "specification": "依案件規則處理結案及再次回報",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "依案件規則處理結案及再次回報",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU33",
+        "SSU101"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "合法結案、重新開啟與拒絕非法狀態轉換，留存事件。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu38",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU39",
+      "title": "訪客案件追蹤",
+      "name": "訪客案件追蹤",
+      "specification": "使用高熵查詢憑證及適當驗證，防止案件枚舉",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "使用高熵查詢憑證及適當驗證，防止案件枚舉",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU24",
+        "SSU102",
+        "SSU103"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "高熵且適當驗證的訪客憑證，測試猜號、越權、撤銷及限制。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu39",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU40",
+      "title": "服務滿意度",
+      "name": "服務滿意度",
+      "specification": "結案後自願提供評價及改善意見",
+      "category": "使用者案件中心",
+      "batch": "B04",
+      "requirements": [
+        "結案後自願提供評價及改善意見",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU38"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "自願評價、不強制；有效樣本與比率口徑可查。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu40",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU41",
+      "title": "文化資料更正",
+      "name": "文化資料更正",
+      "specification": "回報文化介紹、人物、歷史及祭典內容問題",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "回報文化介紹、人物、歷史及祭典內容問題",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU08",
+        "SSU23",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：回報文化介紹、人物、歷史及祭典內容問題；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu41",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU42",
+      "title": "部落資料更正",
+      "name": "部落資料更正",
+      "specification": "支援地點、名稱、介紹及地圖資訊修正",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "支援地點、名稱、介紹及地圖資訊修正",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU08",
+        "SSU23",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：支援地點、名稱、介紹及地圖資訊修正；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu42",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU43",
+      "title": "族語資料更正",
+      "name": "族語資料更正",
+      "specification": "關聯詞條、方言、拼寫及翻譯",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "關聯詞條、方言、拼寫及翻譯",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU08",
+        "SSU23",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：關聯詞條、方言、拼寫及翻譯；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu43",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU44",
+      "title": "音檔錯誤回報",
+      "name": "音檔錯誤回報",
+      "specification": "區分無法播放、發音、語意及音檔關聯錯誤",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "區分無法播放、發音、語意及音檔關聯錯誤",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU43"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：區分無法播放、發音、語意及音檔關聯錯誤；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu44",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU45",
+      "title": "影音典藏更正",
+      "name": "影音典藏更正",
+      "specification": "處理標題、收錄資訊、來源及授權問題",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "處理標題、收錄資訊、來源及授權問題",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU08",
+        "SSU23",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：處理標題、收錄資訊、來源及授權問題；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu45",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU46",
+      "title": "著作權申訴",
+      "name": "著作權申訴",
+      "specification": "支援權利主張、相關內容、證明及聯絡資料",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "支援權利主張、相關內容、證明及聯絡資料",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU23",
+        "SSU104",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "權利申訴證據與聯絡資料受控，人工審查，政策依據可追溯。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu46",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU47",
+      "title": "文化敏感內容通報",
+      "name": "文化敏感內容通報",
+      "specification": "由具權限人員人工查核並決定適當處理",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "由具權限人員人工查核並決定適當處理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU41",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "具權限人員人工確認文化限制，不由AI判斷真實性或申訴成立。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu47",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU48",
+      "title": "隱私權請求",
+      "name": "隱私權請求",
+      "specification": "依核准政策處理資料查詢、更正、匯出及刪除請求",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "依核准政策處理資料查詢、更正、匯出及刪除請求",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU07",
+        "SSU102",
+        "SSU105",
+        "SSU106"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "核准政策的查詢、更正、匯出、刪除流程及身份/權限、稽核保全。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu48",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU49",
+      "title": "內容暫停公開機制",
+      "name": "內容暫停公開機制",
+      "specification": "經授權審核後執行限制或下架，保留稽核證據",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "經授權審核後執行限制或下架，保留稽核證據",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU46",
+        "SSU47",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "經授權人工審核才暫停或下架，與權威內容發布/快取/索引同步，保留稽核。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu49",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU50",
+      "title": "更正與處理回覆",
+      "name": "更正與處理回覆",
+      "specification": "記錄處理依據、關聯版本、結果及對外說明",
+      "category": "文化資料、族語與權利支援",
+      "batch": "B05",
+      "requirements": [
+        "記錄處理依據、關聯版本、結果及對外說明",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU41",
+        "SSU42",
+        "SSU43",
+        "SSU44",
+        "SSU45",
+        "SSU46",
+        "SSU47",
+        "SSU48",
+        "SSU49"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：記錄處理依據、關聯版本、結果及對外說明；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu50",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU51",
+      "title": "關於我們",
+      "name": "關於我們",
+      "specification": "重構平台宗旨、建置背景、服務範圍及維運資訊",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "重構平台宗旨、建置背景、服務範圍及維運資訊",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04",
+        "SSU97"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：重構平台宗旨、建置背景、服務範圍及維運資訊；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu51",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU52",
+      "title": "資料來源",
+      "name": "資料來源",
+      "specification": "清楚說明文化、族語及影音來源",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "清楚說明文化、族語及影音來源",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU51",
+        "SSU08"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：清楚說明文化、族語及影音來源；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu52",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU53",
+      "title": "貢獻者與致謝",
+      "name": "貢獻者與致謝",
+      "specification": "顯示已核實且取得適當公開許可的提供者",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "顯示已核實且取得適當公開許可的提供者",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU52"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "提供者身分與公開許可均核實，不捏造。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu53",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU54",
+      "title": "授權與使用說明",
+      "name": "授權與使用說明",
+      "specification": "統一平台內容授權、引用方式及限制",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "統一平台內容授權、引用方式及限制",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU52",
+        "SSU97"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：統一平台內容授權、引用方式及限制；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu54",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU55",
+      "title": "服務條款",
+      "name": "服務條款",
+      "specification": "文件式排版、章節連結、版本管理",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "文件式排版、章節連結、版本管理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU97"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "完整原條款不縮減，文件版型及版本可讀。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu55",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU56",
+      "title": "隱私政策",
+      "name": "隱私政策",
+      "specification": "保留完整核准內容，改善閱讀及查找效率",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "保留完整核准內容，改善閱讀及查找效率",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU97"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "保留全部核准原文、版次及生效時間；不得擅改法律承諾。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu56",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU57",
+      "title": "Cookie 與隱私設定",
+      "name": "Cookie 與隱私設定",
+      "specification": "整合實際使用的追蹤及偏好管理機制",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "整合實際使用的追蹤及偏好管理機制",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU56",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "真實追蹤與偏好設定對應實際機制，驗證接受、拒絕及變更。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu57",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU58",
+      "title": "社群使用規範",
+      "name": "社群使用規範",
+      "specification": "與社群治理工程共用權威政策內容",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "與社群治理工程共用權威政策內容",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU97"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：與社群治理工程共用權威政策內容；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu58",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU59",
+      "title": "政策歷史版本",
+      "name": "政策歷史版本",
+      "specification": "保存歷史版本、生效日期、修訂摘要與差異",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "保存歷史版本、生效日期、修訂摘要與差異",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU97"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "歷史原文、生效日期、修訂摘要、差異與回溯均可查。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu59",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU60",
+      "title": "政策通知及確認",
+      "name": "政策通知及確認",
+      "specification": "依政策變更性質及核准要求處理通知、同意紀錄",
+      "category": "關於我們與政策頁面",
+      "batch": "B06",
+      "requirements": [
+        "依政策變更性質及核准要求處理通知、同意紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU59",
+        "SSU107"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依核准變更性質通知及確認；同意/確認證據與版本關聯，不創造未核准要求。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu60",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU61",
+      "title": "公開系統狀態首頁",
+      "name": "公開系統狀態首頁",
+      "specification": "顯示整體狀態及各服務可用性",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "顯示整體狀態及各服務可用性",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU62",
+        "SSU110",
+        "SSU116"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "公開真實監控狀態，缺證據顯示未知；不洩漏內部拓撲或敏感診斷。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu61",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU62",
+      "title": "服務分類",
+      "name": "服務分類",
+      "specification": "Web、API、會員、地圖、影音、族語、社群、通知等",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "Web、API、會員、地圖、影音、族語、社群、通知等",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU05",
+        "SSU110"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：Web、API、會員、地圖、影音、族語、社群、通知等；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu62",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU63",
+      "title": "歷史可用性",
+      "name": "歷史可用性",
+      "specification": "提供 24 小時、7 天、30 天及 90 天檢視",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "提供 24 小時、7 天、30 天及 90 天檢視",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU61",
+        "SSU116"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "24小時/7/30/90天可切換；觀測期、統計口徑、監控缺失、維護納入方式清楚，未測不當正常。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu63",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU64",
+      "title": "事故管理",
+      "name": "事故管理",
+      "specification": "事故建立、影響範圍、嚴重程度與目前狀態",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "事故建立、影響範圍、嚴重程度與目前狀態",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU62",
+        "SSU98"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "事故建立、影響、嚴重程度及狀態具真實事件證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu64",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU65",
+      "title": "事故詳細頁",
+      "name": "事故詳細頁",
+      "specification": "顯示公開事件時間軸、處理進度及恢復時間",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "顯示公開事件時間軸、處理進度及恢復時間",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU64"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：顯示公開事件時間軸、處理進度及恢復時間；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu65",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU66",
+      "title": "維護排程",
+      "name": "維護排程",
+      "specification": "預告、影響服務、開始與結束時間、異動紀錄",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "預告、影響服務、開始與結束時間、異動紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU98"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "維護排程及時區、影響、開始結束與修訂可追溯，不假定恢復時間。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu66",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU67",
+      "title": "維護橫幅整合",
+      "name": "維護橫幅整合",
+      "specification": "沿用全站公告及排程機制，避免多重橫幅",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "沿用全站公告及排程機制，避免多重橫幅",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU66",
+        "SSU04"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "共用公告排程，優先級明確，避免多條互相遮擋。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu67",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU68",
+      "title": "服務狀態訂閱",
+      "name": "服務狀態訂閱",
+      "specification": "透過既有通知渠道提供自願訂閱及退訂",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "透過既有通知渠道提供自願訂閱及退訂",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU61",
+        "SSU107"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：透過既有通知渠道提供自願訂閱及退訂；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu68",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU69",
+      "title": "版本更新紀錄",
+      "name": "版本更新紀錄",
+      "specification": "提供面向使用者的實際功能變更及問題修正",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "提供面向使用者的實際功能變更及問題修正",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04",
+        "SSU97"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：提供面向使用者的實際功能變更及問題修正；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu69",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU70",
+      "title": "獨立故障顯示能力",
+      "name": "獨立故障顯示能力",
+      "specification": "主站或 API 異常時仍可提供最低限度的公開狀態資訊",
+      "category": "系統狀態與營運透明度",
+      "batch": "B07",
+      "requirements": [
+        "主站或 API 異常時仍可提供最低限度的公開狀態資訊",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU61",
+        "SSU110"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "演練主站或API失效，仍有公開最低資訊；評估既有Cloudflare，不另增未授權付費服務。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu70",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU71",
+      "title": "401 身分驗證",
+      "name": "401 身分驗證",
+      "specification": "提供重新登入及登入後返回原頁",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "提供重新登入及登入後返回原頁",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04",
+        "SSU07"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：提供重新登入及登入後返回原頁；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu71",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU72",
+      "title": "403 權限不足",
+      "name": "403 權限不足",
+      "specification": "說明可公開的原因及適用的權限申請方式",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "說明可公開的原因及適用的權限申請方式",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：說明可公開的原因及適用的權限申請方式；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu72",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU73",
+      "title": "404 找不到頁面",
+      "name": "404 找不到頁面",
+      "specification": "提供返回上層、全站搜尋及首頁入口",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "提供返回上層、全站搜尋及首頁入口",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU03",
+        "SSU04"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：提供返回上層、全站搜尋及首頁入口；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu73",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU74",
+      "title": "410 已移除內容",
+      "name": "410 已移除內容",
+      "specification": "依公開政策說明內容已移除及替代入口",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "依公開政策說明內容已移除及替代入口",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU03",
+        "SSU04"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：依公開政策說明內容已移除及替代入口；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu74",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU75",
+      "title": "429 請求過多",
+      "name": "429 請求過多",
+      "specification": "依伺服器限制提供重試時間及必要說明",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "依伺服器限制提供重試時間及必要說明",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04",
+        "SSU103"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依實際限制與Retry-After等既有契約呈現重試，不猜測時間。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu75",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU76",
+      "title": "500 系統錯誤",
+      "name": "500 系統錯誤",
+      "specification": "通用錯誤介面、追蹤編號、重試及問題回報",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "通用錯誤介面、追蹤編號、重試及問題回報",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04",
+        "SSU110"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "真實追蹤編號、白話提示、重試及案件入口，無例外堆疊/密鑰洩漏。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu76",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU77",
+      "title": "502／503／504",
+      "name": "502／503／504",
+      "specification": "區分服務異常、暫不可用及逾時",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "區分服務異常、暫不可用及逾時",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU76"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "502/503/504對應正確HTTP狀態與可恢復路徑；維護與故障區分。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu77",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU78",
+      "title": "離線模式",
+      "name": "離線模式",
+      "specification": "保留安全且已載入的內容，提供連線恢復提示",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "保留安全且已載入的內容，提供連線恢復提示",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU04"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "離線及恢復測試，僅保留安全已載入內容；不假稱未成功操作已完成。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu78",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU79",
+      "title": "局部服務降級",
+      "name": "局部服務降級",
+      "specification": "單一模組異常不拖垮全站，提供替代操作",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "單一模組異常不拖垮全站，提供替代操作",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU76",
+        "SSU78"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "局部失敗不使整站不可用，提供替代入口或重試。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu79",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU80",
+      "title": "異常回報整合",
+      "name": "異常回報整合",
+      "specification": "將錯誤編號及安全診斷資訊關聯至案件中心",
+      "category": "異常頁面全面重構",
+      "batch": "B08",
+      "requirements": [
+        "將錯誤編號及安全診斷資訊關聯至案件中心",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU22",
+        "SSU76",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "關聯追蹤編號及經脫敏診斷，不含Token/Cookie/密碼/私人訊息原文。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu80",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU81",
+      "title": "統一視覺語言",
+      "name": "統一視覺語言",
+      "specification": "全面套用核准 PDS Tokens",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "全面套用核准 PDS Tokens",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU04"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：全面套用核准 PDS Tokens；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu81",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU82",
+      "title": "閱讀版型優化",
+      "name": "閱讀版型優化",
+      "specification": "文件行寬、標題層級、段落節奏及目錄",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "文件行寬、標題層級、段落節奏及目錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU81",
+        "SSU16"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：文件行寬、標題層級、段落節奏及目錄；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu82",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU83",
+      "title": "響應式重構",
+      "name": "響應式重構",
+      "specification": "桌面、平板、手機操作布局重新配置",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "桌面、平板、手機操作布局重新配置",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU81"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "320/360/390/768/1024/1440px及適用實機，安全區、長字、觸控、焦點與返回。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu83",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU84",
+      "title": "深淺色及對比",
+      "name": "深淺色及對比",
+      "specification": "完成文字、表單、圖表及異常狀態適配",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "完成文字、表單、圖表及異常狀態適配",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU81"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：完成文字、表單、圖表及異常狀態適配；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu84",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU85",
+      "title": "操作微動效",
+      "name": "操作微動效",
+      "specification": "Hover、Press、Focus、Selected 等狀態回饋",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "Hover、Press、Focus、Selected 等狀態回饋",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU81"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：Hover、Press、Focus、Selected 等狀態回饋；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu85",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU86",
+      "title": "展開與轉場",
+      "name": "展開與轉場",
+      "specification": "FAQ、抽屜、底部面板及內容切換",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "FAQ、抽屜、底部面板及內容切換",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU85"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：FAQ、抽屜、底部面板及內容切換；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu86",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU87",
+      "title": "載入與進度",
+      "name": "載入與進度",
+      "specification": "共用骨架屏、附件進度、局部載入",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "共用骨架屏、附件進度、局部載入",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU81"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：共用骨架屏、附件進度、局部載入；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu87",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU88",
+      "title": "成功與失敗回饋",
+      "name": "成功與失敗回饋",
+      "specification": "成功提示、持續性錯誤說明、重試與復原",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "成功提示、持續性錯誤說明、重試與復原",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU85"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：成功提示、持續性錯誤說明、重試與復原；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu88",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU89",
+      "title": "降低動效",
+      "name": "降低動效",
+      "specification": "Web 及 App 尊重系統與全站動畫設定",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "Web 及 App 尊重系統與全站動畫設定",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU85",
+        "SSU86"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有動效可中斷、不阻塞；Web reduced motion、App對應設定及可關閉觸覺。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu89",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU90",
+      "title": "去除 AI 感文案",
+      "name": "去除 AI 感文案",
+      "specification": "清除套話、重複說明、模糊按鈕及假資料",
+      "category": "視覺、動效、介面及文案",
+      "batch": "B09",
+      "requirements": [
+        "清除套話、重複說明、模糊按鈕及假資料",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU81"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依NAD去除套話、重複、假資料、模糊按鈕與過多裝飾，繁體中文及族語準確。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu90",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU91",
+      "title": "支援管理儀表板",
+      "name": "支援管理儀表板",
+      "specification": "顯示真實待處理案件、逾期及服務指標",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "顯示真實待處理案件、逾期及服務指標",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU92",
+        "SSU100",
+        "SSU110"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "全部真實統計依口徑與分母；無假KPI，指標圖表對應PLAN十一節。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu91",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU92",
+      "title": "統一案件工作台",
+      "name": "統一案件工作台",
+      "specification": "採主從式或三欄式布局處理案件",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "採主從式或三欄式布局處理案件",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU101",
+        "SSU102",
+        "SSU93",
+        "SSU94"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "三欄工作台的清單、詳細、公開回覆/內部備註、案件屬性可實際操作；手機適配。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu92",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU93",
+      "title": "案件分流與指派",
+      "name": "案件分流與指派",
+      "specification": "支援分類、優先級、指派及人工調整",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "支援分類、優先級、指派及人工調整",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU101",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：支援分類、優先級、指派及人工調整；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu93",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU94",
+      "title": "內部備註及協作",
+      "name": "內部備註及協作",
+      "specification": "區分使用者可見回覆與內部處理紀錄",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "區分使用者可見回覆與內部處理紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "公開回覆和內部備註的資料、API、通知、匯出、快取與權限均隔離。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu94",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU95",
+      "title": "回覆範本",
+      "name": "回覆範本",
+      "specification": "支援分類、變數、預覽與人工編輯",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "支援分類、變數、預覽與人工編輯",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU94"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：支援分類、變數、預覽與人工編輯；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu95",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU96",
+      "title": "知識庫與 FAQ 管理",
+      "name": "知識庫與 FAQ 管理",
+      "specification": "CRUD、排序、關聯、預覽、審核及發布",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "CRUD、排序、關聯、預覽、審核及發布",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "知識庫、FAQ CRUD、排序、關聯、預覽、審核、發布及快取失效完整回歸。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu96",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU97",
+      "title": "政策與平台資訊管理",
+      "name": "政策與平台資訊管理",
+      "specification": "版本化、差異比對、排程、生效及發布審核",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "版本化、差異比對、排程、生效及發布審核",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "政策與平台資料版本、差異、排程、生效及審核、發布回滾，原文不縮減。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu97",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU98",
+      "title": "事故與維護管理",
+      "name": "事故與維護管理",
+      "specification": "建立事故、更新狀態、發布公告及恢復紀錄",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "建立事故、更新狀態、發布公告及恢復紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102",
+        "SSU110"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：建立事故、更新狀態、發布公告及恢復紀錄；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu98",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU99",
+      "title": "批次操作及匯入匯出",
+      "name": "批次操作及匯入匯出",
+      "specification": "權限控制、預檢、背景工作、結果下載",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "權限控制、預檢、背景工作、結果下載",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU102",
+        "SSU105",
+        "SSU115"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "批次授權、預檢、背景工作、結果與失敗明細；資料不外洩。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu99",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU100",
+      "title": "服務設定與統計",
+      "name": "服務設定與統計",
+      "specification": "類型、處理期限、通知設定、報表及稽核",
+      "category": "CMS 服務支援管理",
+      "batch": "B10",
+      "requirements": [
+        "類型、處理期限、通知設定、報表及稽核",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102",
+        "SSU110"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "逐項驗證原規格：類型、處理期限、通知設定、報表及稽核；依完整PLAN對應章節檢查實際功能、正常及異常情境、適用角色、深淺色/響應式/無障礙、資料與共用契約；保留重現步驟、實測或自動化測試及提交證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu100",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU101",
+      "title": "案件狀態機",
+      "name": "案件狀態機",
+      "specification": "統一案件合法狀態及轉換規則",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "統一案件合法狀態及轉換規則",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU05"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "11狀態和合法轉換、併發、補件、重開與撤回；真實狀態事件、無任意跳轉。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu101",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU102",
+      "title": "API 與權限矩陣",
+      "name": "API 與權限矩陣",
+      "specification": "所有查詢、回覆、修改及管理操作皆由後端驗權",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "所有查詢、回覆、修改及管理操作皆由後端驗權",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU07"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有端點逐次伺服器驗權；角色、跨帳號/訪客/敏感案件、附件、內部備註負向測試。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu102",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU103",
+      "title": "訪客防濫用",
+      "name": "訪客防濫用",
+      "specification": "速率限制、垃圾內容防護及風險驗證",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "速率限制、垃圾內容防護及風險驗證",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "速率限制、垃圾及風險驗證，防猜號、濫發、正常訪客仍可用。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu103",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU104",
+      "title": "附件安全",
+      "name": "附件安全",
+      "specification": "私有儲存、格式驗證、隔離掃描及限時下載",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "私有儲存、格式驗證、隔離掃描及限時下載",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU102",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "私有物件、格式與MIME、大小、隔離掃描、限時下載；跨帳號及過期URL拒絕。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu104",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU105",
+      "title": "隱私及資料遮罩",
+      "name": "隱私及資料遮罩",
+      "specification": "敏感資訊最小化、診斷資料脫敏及存取記錄",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "敏感資訊最小化、診斷資料脫敏及存取記錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "最小化、脫敏、匯出遮罩、稽核；私人資料不進公開快取/搜尋或未授權AI。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu105",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU106",
+      "title": "資料生命週期",
+      "name": "資料生命週期",
+      "specification": "依核准政策管理保存、封存、刪除及法律保全",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "依核准政策管理保存、封存、刪除及法律保全",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "依核准保存、封存、刪除及保全規則；不擅訂期限或刪除證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu106",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU107",
+      "title": "通知服務整合",
+      "name": "通知服務整合",
+      "specification": "共用通知中心、Web 推播及 App 通知事件",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "共用通知中心、Web 推播及 App 通知事件",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "既有事件、通知中心/Web/App通道，避免重複未讀及敏感預覽；FCM依App工程分列。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu107",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU108",
+      "title": "SMTP 整合",
+      "name": "SMTP 整合",
+      "specification": "沿用多供應商輪替、免費額度管理及寄送紀錄",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "沿用多供應商輪替、免費額度管理及寄送紀錄",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU107"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "多供應商SMTP Worker輪替、額度、寄送/重試證據；失敗不消失案件，不重複通知。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu108",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU109",
+      "title": "幕後 AI 輔助",
+      "name": "幕後 AI 輔助",
+      "specification": "分類建議、相似問題、摘要與回覆草稿，人工審核",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "分類建議、相似問題、摘要與回覆草稿，人工審核",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU94",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "只幕後分類、相似問題、摘要、草稿及人工核定；限允許資料；AI停用人工仍可完整處理。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu109",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU110",
+      "title": "系統可觀測性",
+      "name": "系統可觀測性",
+      "specification": "指標、結構化日誌、追蹤編號、異常監控及稽核",
+      "category": "系統功能、安全與資料治理",
+      "batch": "B11",
+      "requirements": [
+        "指標、結構化日誌、追蹤編號、異常監控及稽核",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "真實指標、結構化脫敏日誌、追蹤及稽核；內部與公開分離。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu110",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU111",
+      "title": "前端效能",
+      "name": "前端效能",
+      "specification": "路由分割、依賴縮減、JS/CSS 體積治理",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "路由分割、依賴縮減、JS/CSS 體積治理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "以實際基線比較JS/CSS、路由分割及依賴；保留必要功能，無非必要WebGL。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu111",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU112",
+      "title": "後端效能",
+      "name": "後端效能",
+      "specification": "API 查詢、資料庫索引、分頁與 N+1 修復",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "API 查詢、資料庫索引、分頁與 N+1 修復",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "P95目標依核准負載與基線、索引/分頁/N+1證據；測試20筆預設建議。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu112",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU113",
+      "title": "知識庫快取",
+      "name": "知識庫快取",
+      "specification": "公開內容快取、版本化及發布後失效",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "公開內容快取、版本化及發布後失效",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU96",
+        "SSU105"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "公開知識庫版本快取及發布失效測試；私人案件不得共用CDN公開快取。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu113",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU114",
+      "title": "即時連線治理",
+      "name": "即時連線治理",
+      "specification": "共用現有即時服務、斷線重連及訂閱釋放",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "共用現有即時服務、斷線重連及訂閱釋放",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "共享即時連線、重連、取消過期請求、隱藏分頁停非必要輪詢與釋放訂閱。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu114",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU115",
+      "title": "背景工作佇列",
+      "name": "背景工作佇列",
+      "specification": "通知寄送、報表、批量操作及附件掃描",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "通知寄送、報表、批量操作及附件掃描",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU06",
+        "SSU102"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "背景通知、報表、批次、掃描；重試上限、指數退避、失敗佇列及冪等。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu115",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU116",
+      "title": "系統狀態效能",
+      "name": "系統狀態效能",
+      "specification": "聚合監控資料，不因每次瀏覽直接探測所有主機",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "聚合監控資料，不因每次瀏覽直接探測所有主機",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU62",
+        "SSU110"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "預聚合真實監控，查詢不觸發逐主機探測，缺監控資料不冒充正常。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu116",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU117",
+      "title": "媒體與附件最佳化",
+      "name": "媒體與附件最佳化",
+      "specification": "沿用物件儲存，縮圖延遲載入及生命週期管理",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "沿用物件儲存，縮圖延遲載入及生命週期管理",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU104"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "既有物件儲存、縮圖延遲載入及資料生命週期，附件始終授權。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu117",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU118",
+      "title": "共用元件遷移",
+      "name": "共用元件遷移",
+      "specification": "整合重複搜尋、表單、對話框及狀態元件",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "整合重複搜尋、表單、對話框及狀態元件",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU81"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "列全22候選的canonical、原引用、variant、遷移和回歸證據；不刪必要功能。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu118",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU119",
+      "title": "重複功能與 API 清理",
+      "name": "重複功能與 API 清理",
+      "specification": "統一案件來源、政策資料及通知事件",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "統一案件來源、政策資料及通知事件",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU118",
+        "SSU06",
+        "SSU107"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "舊API、案件來源、政策與通知事件相容遷移，所有消費者已切換。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu119",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU120",
+      "title": "廢棄程式與依賴清理",
+      "name": "廢棄程式與依賴清理",
+      "specification": "核對引用、測試及相容性後安全移除",
+      "category": "效能及冗餘整合",
+      "batch": "B12",
+      "requirements": [
+        "核對引用、測試及相容性後安全移除",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU119",
+        "SSU121",
+        "SSU124",
+        "SSU125"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "引用掃描、相容與回歸證據齊全才安全清理，保留回滾，不移除核准功能。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu120",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU121",
+      "title": "既有功能回歸",
+      "name": "既有功能回歸",
+      "specification": "核對原有工程規格與實際路由",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "核對原有工程規格與實際路由",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU02",
+        "SSU03",
+        "SSU04",
+        "SSU05",
+        "SSU06",
+        "SSU07",
+        "SSU08",
+        "SSU09",
+        "SSU10",
+        "SSU11",
+        "SSU12",
+        "SSU13",
+        "SSU14",
+        "SSU15",
+        "SSU16",
+        "SSU17",
+        "SSU18",
+        "SSU19",
+        "SSU20",
+        "SSU21",
+        "SSU22",
+        "SSU23",
+        "SSU24",
+        "SSU25",
+        "SSU26",
+        "SSU27",
+        "SSU28",
+        "SSU29",
+        "SSU30",
+        "SSU31",
+        "SSU32",
+        "SSU33",
+        "SSU34",
+        "SSU35",
+        "SSU36",
+        "SSU37",
+        "SSU38",
+        "SSU39",
+        "SSU40",
+        "SSU41",
+        "SSU42",
+        "SSU43",
+        "SSU44",
+        "SSU45",
+        "SSU46",
+        "SSU47",
+        "SSU48",
+        "SSU49",
+        "SSU50",
+        "SSU51",
+        "SSU52",
+        "SSU53",
+        "SSU54",
+        "SSU55",
+        "SSU56",
+        "SSU57",
+        "SSU58",
+        "SSU59",
+        "SSU60",
+        "SSU61",
+        "SSU62",
+        "SSU63",
+        "SSU64",
+        "SSU65",
+        "SSU66",
+        "SSU67",
+        "SSU68",
+        "SSU69",
+        "SSU70",
+        "SSU71",
+        "SSU72",
+        "SSU73",
+        "SSU74",
+        "SSU75",
+        "SSU76",
+        "SSU77",
+        "SSU78",
+        "SSU79",
+        "SSU80",
+        "SSU81",
+        "SSU82",
+        "SSU83",
+        "SSU84",
+        "SSU85",
+        "SSU86",
+        "SSU87",
+        "SSU88",
+        "SSU89",
+        "SSU90",
+        "SSU91",
+        "SSU92",
+        "SSU93",
+        "SSU94",
+        "SSU95",
+        "SSU96",
+        "SSU97",
+        "SSU98",
+        "SSU99",
+        "SSU100",
+        "SSU101",
+        "SSU102",
+        "SSU103",
+        "SSU104",
+        "SSU105",
+        "SSU106",
+        "SSU107",
+        "SSU108",
+        "SSU109",
+        "SSU110",
+        "SSU111",
+        "SSU112",
+        "SSU113",
+        "SSU114",
+        "SSU115",
+        "SSU116",
+        "SSU117",
+        "SSU118",
+        "SSU119"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "完整舊工號與規格、路由及資料回歸，歷史證據與本輪分列。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu121",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU122",
+      "title": "視覺與響應式驗收",
+      "name": "視覺與響應式驗收",
+      "specification": "全頁面截圖、深淺色及長內容測試",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "全頁面截圖、深淺色及長內容測試",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121",
+        "SSU83",
+        "SSU84",
+        "SSU89",
+        "SSU90"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "所有頁面桌面/平板/手機、深淺色、超長內容及真實圖文視覺證據。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu122",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU123",
+      "title": "無障礙驗收",
+      "name": "無障礙驗收",
+      "specification": "鍵盤、焦點、報讀、對比及動效",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "鍵盤、焦點、報讀、對比及動效",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121",
+        "SSU83",
+        "SSU84",
+        "SSU89"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "WCAG 2.2 AA或更嚴格既有標準，鍵盤、焦點、報讀、對比、縮放及動效。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu123",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU124",
+      "title": "功能與狀態驗收",
+      "name": "功能與狀態驗收",
+      "specification": "完整成功、失敗、中斷、補件、重試流程",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "完整成功、失敗、中斷、補件、重試流程",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121",
+        "SSU101"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "成功/錯誤/空/離線/逾時/中斷/補件/重試/權限及所有主要流程E2E。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu124",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU125",
+      "title": "安全及權限驗收",
+      "name": "安全及權限驗收",
+      "specification": "跨帳號、跨角色、附件、訪客及敏感案件",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "跨帳號、跨角色、附件、訪客及敏感案件",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121",
+        "SSU102",
+        "SSU103",
+        "SSU104",
+        "SSU105",
+        "SSU106"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "跨角色、跨帳號、附件、訪客、敏感案件及15項安全要求負向測試。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu125",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU126",
+      "title": "效能與負載驗收",
+      "name": "效能與負載驗收",
+      "specification": "實測前後差異、併發、搜尋及監控聚合",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "實測前後差異、併發、搜尋及監控聚合",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121",
+        "SSU111",
+        "SSU112",
+        "SSU113",
+        "SSU114",
+        "SSU115",
+        "SSU116",
+        "SSU117"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "記錄資料量、併發、主機、快取、合成與真實指標；p75 CWV、P95與前後差異。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu126",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU127",
+      "title": "CMS 全量驗收",
+      "name": "CMS 全量驗收",
+      "specification": "CRUD、版本、發布、批次及稽核流程",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "CRUD、版本、發布、批次及稽核流程",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121",
+        "SSU92",
+        "SSU96",
+        "SSU97",
+        "SSU98",
+        "SSU99",
+        "SSU100"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "CMS全部管理頁、CRUD、預覽、審核、版本、發布、批次與稽核。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu127",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU128",
+      "title": "Android 驗收",
+      "name": "Android 驗收",
+      "specification": "真實建置、模擬器及適用的裝置測試",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "真實建置、模擬器及適用的裝置測試",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121",
+        "SSU10",
+        "SSU122",
+        "SSU123",
+        "SSU124"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "Android實際建置與模擬器/適用裝置驗收；iOS設計/API保留，建置實機NOT_VERIFIED獨立列示。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu128",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU129",
+      "title": "資料遷移與回滾",
+      "name": "資料遷移與回滾",
+      "specification": "備份、資料核對、遷移演練及回滾驗證",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "備份、資料核對、遷移演練及回滾驗證",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU121"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "核對資料備份、可恢復性、遷移及回滾演練；正式變更先取得授權和鎖。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu129",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "SSU130",
+      "title": "正式部署及複驗",
+      "name": "正式部署及複驗",
+      "specification": "正式版本、全部核心流程及營運健康檢查",
+      "category": "測試、驗收及正式發布",
+      "batch": "B13",
+      "requirements": [
+        "正式版本、全部核心流程及營運健康檢查",
+        "完整 PLAN.md、ACCEPTANCE.md、STATUS.md、兩份原附件及舊核准工程必讀；不得縮減、重複施工或以索引取代完整規格"
+      ],
+      "dependencies": [
+        "SSU01",
+        "SSU02",
+        "SSU03",
+        "SSU04",
+        "SSU05",
+        "SSU06",
+        "SSU07",
+        "SSU08",
+        "SSU09",
+        "SSU10",
+        "SSU11",
+        "SSU12",
+        "SSU13",
+        "SSU14",
+        "SSU15",
+        "SSU16",
+        "SSU17",
+        "SSU18",
+        "SSU19",
+        "SSU20",
+        "SSU21",
+        "SSU22",
+        "SSU23",
+        "SSU24",
+        "SSU25",
+        "SSU26",
+        "SSU27",
+        "SSU28",
+        "SSU29",
+        "SSU30",
+        "SSU31",
+        "SSU32",
+        "SSU33",
+        "SSU34",
+        "SSU35",
+        "SSU36",
+        "SSU37",
+        "SSU38",
+        "SSU39",
+        "SSU40",
+        "SSU41",
+        "SSU42",
+        "SSU43",
+        "SSU44",
+        "SSU45",
+        "SSU46",
+        "SSU47",
+        "SSU48",
+        "SSU49",
+        "SSU50",
+        "SSU51",
+        "SSU52",
+        "SSU53",
+        "SSU54",
+        "SSU55",
+        "SSU56",
+        "SSU57",
+        "SSU58",
+        "SSU59",
+        "SSU60",
+        "SSU61",
+        "SSU62",
+        "SSU63",
+        "SSU64",
+        "SSU65",
+        "SSU66",
+        "SSU67",
+        "SSU68",
+        "SSU69",
+        "SSU70",
+        "SSU71",
+        "SSU72",
+        "SSU73",
+        "SSU74",
+        "SSU75",
+        "SSU76",
+        "SSU77",
+        "SSU78",
+        "SSU79",
+        "SSU80",
+        "SSU81",
+        "SSU82",
+        "SSU83",
+        "SSU84",
+        "SSU85",
+        "SSU86",
+        "SSU87",
+        "SSU88",
+        "SSU89",
+        "SSU90",
+        "SSU91",
+        "SSU92",
+        "SSU93",
+        "SSU94",
+        "SSU95",
+        "SSU96",
+        "SSU97",
+        "SSU98",
+        "SSU99",
+        "SSU100",
+        "SSU101",
+        "SSU102",
+        "SSU103",
+        "SSU104",
+        "SSU105",
+        "SSU106",
+        "SSU107",
+        "SSU108",
+        "SSU109",
+        "SSU110",
+        "SSU111",
+        "SSU112",
+        "SSU113",
+        "SSU114",
+        "SSU115",
+        "SSU116",
+        "SSU117",
+        "SSU118",
+        "SSU119",
+        "SSU120",
+        "SSU121",
+        "SSU122",
+        "SSU123",
+        "SSU124",
+        "SSU125",
+        "SSU126",
+        "SSU127",
+        "SSU128",
+        "SSU129"
+      ],
+      "dependency_note": "原13批為工程管理分類；逐項依賴是匯出補充建議，須按實際契約調整並保存原因。基礎狀態機、RBAC、資料模型、共用元件、資安、備份、效能、無障礙從前期開始，不機械等待B11/B12/B13。SSU118先盤點後遷移，SSU120刪除前回歸，刪除後須重新驗收；SSU129備份相容設計及演練前置。",
+      "preconditions": [
+        "核對既有施工授權或取得明確授權",
+        "查驗最新 registry、原規格、現行實作及隔離/發布鎖；正式寫入另需授權",
+        "不覆蓋其他工程、不將測試資料進正式站"
+      ],
+      "acceptance": "只有取得施工與正式部署授權、全部適用驗收、備份、相容、回滾和部署鎖，才能正式發布；核對正式版本、完整核心路由、角色、功能、資料、API、監控及效能，重大退化依授權回滾。",
+      "acceptance_ref": "ACCEPTANCE.md#ssu130",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    }
+  ]
+}

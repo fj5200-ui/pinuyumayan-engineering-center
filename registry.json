@@ -830,6 +830,76 @@
         "Android真實驗收、iOS暫緩實機分列",
         "實測、全量正式複驗及回滾證據分開記錄"
       ]
+    },
+    {
+      "id": "SSU-V1.0",
+      "name": "服務與支援全面升級重構工程",
+      "version": "V1.0",
+      "priority": 14,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "SSU01–SSU130",
+      "tasks_total": 130,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 38,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "SS01–SS30、SV01–SV14、SM01–SM15、SA01–SA18、SEC01–SEC15、SP01–SP20、FIA95（原規劃關聯，完整歷史原文與證據待 SSU01 核對）",
+        "PDS V5 及後續版本",
+        "RIF",
+        "NAD01–NAD28，特別 NAD20、NAD21、NAD22、NAD24",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "SOC-VNext",
+        "NPM-V1.0",
+        "CII-V2",
+        "SSO、AI Gateway、CMS、SMTP、監控、物件儲存、原生App、VPS遷移、Cloudflare"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/SSU-V1.0/PLAN.md",
+      "tasks": "projects/SSU-V1.0/tasks.json",
+      "acceptance": "projects/SSU-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/SSU-V1.0/STATUS.md",
+      "references": [
+        "projects/SSU-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/SSU-V1.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/SSU-V1.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; SSU applicability separately verified",
+      "next_phase": "B01 SSU01 全量現況盤點，基礎資料模型、狀態機、RBAC及共用元件前置，依實際契約",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；保留設計及API，獨立記錄，不計已驗收"
+        }
+      ],
+      "requirements": [
+        "原16節、130項、13批、38條原驗收與全部散列規格、兩份原附件不可縮減",
+        "正式產品、禁止MVP、展示或部分通過即完工",
+        "原始文件優先；九站適用性獨立核定，去AI感遵循NAD",
+        "自助服務、六類提交/四方言、11狀態、文化及權利人工審核、訪客安全查詢；案件與私訊分開權限及稽核",
+        "政策原文、歷史與核准承諾不縮減；真實監控、六狀態、缺測未知、公開診斷隔離、維護與故障獨立顯示",
+        "22整併候選先遷移回歸後清理；共用SSO、RBAC、內容關聯、通知、SMTP、物件儲存、監控，不重複施工",
+        "僅幕後AI且人工流程不依賴AI，不新增未核准付費服務",
+        "Android真實驗收、iOS暫緩分列；效能目標先核定基線",
+        "實查VPS遷移與正式部署互斥鎖、授權、備份、回滾、全量正式複驗"
+      ]
     }
   ]
 }
