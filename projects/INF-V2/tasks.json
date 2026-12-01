@@ -218,7 +218,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-0400.md"
+        "evidence/ueo/2026-12-02-0400.md",
+        "evidence/ueo/2026-12-02-0500.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -229,6 +230,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Live host identity and basic inventory observed; full cost and service reconciliation pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Re-sampled accessible hosts; W1 SSH host identity trust failed, current inventory unavailable; cost reconciliation pending."
         }
       ],
       "release": null,
@@ -329,7 +335,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-0400.md"
+        "evidence/ueo/2026-12-02-0400.md",
+        "evidence/ueo/2026-12-02-0500.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -340,6 +347,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Live point-in-time memory, disk and load sampled; I/O, network and trends pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Sampled CPU, RAM, disk, load and I/O; Z1 high I/O pressure during patch; W1 unavailable; sustained and network baseline pending."
         }
       ],
       "release": null,
@@ -492,7 +504,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-0400.md"
+        "evidence/ueo/2026-12-02-0400.md",
+        "evidence/ueo/2026-12-02-0500.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -503,6 +516,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Existing independent restore evidence found; selected W1/Z1 database manifests rechecked; full scope reconciliation pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Both backup evidence directories readable; two encrypted supplementary archives passed SHA-256; independent restore markers retained, complete asset/credential reconciliation pending."
         }
       ],
       "release": null,
@@ -550,7 +568,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-0400.md"
+        "evidence/ueo/2026-12-02-0400.md",
+        "evidence/ueo/2026-12-02-0500.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -561,11 +580,20 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Authorized target updates in progress; reboot, residual security review, service and access checks pending; L1 excluded."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "S3 and Android initial jobs exit 0, no current security-package upgrades reported; phased updates and stale service binaries reviewed. Z1 installation ongoing, W1 original job inaccessible; CVE, safe restart and service access remain pending."
         }
       ],
       "release": null,
       "rollback": null,
-      "blockers": [],
+      "blockers": [
+        "W1 SSH server identity validation; verify through trusted console and restore connector trust before checking original patch job.",
+        "Z1 package operation still running with high I/O pressure; safe reboot and service verification pending.",
+        "Staged service restarts, fresh vulnerability assessment, authenticated storage/backup and emulator checks outstanding."
+      ],
       "next_task": null
     },
     {
