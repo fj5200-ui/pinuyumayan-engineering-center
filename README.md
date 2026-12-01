@@ -276,3 +276,13 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/SEO-V1.0/requirements.json`、`projects/SEO-V1.0/specifications.json`、`projects/SEO-V1.0/dependencies.json`、`projects/SEO-V1.0/USER-INSTRUCTIONS.md`、`projects/SEO-V1.0/references.json`、`projects/SEO-V1.0/artifact-map.json`：原使用者指示、完整技術資料、跨工程契約、歷史引用與檔案契約；本對話無新附件。
 
 先 SEO113 保存舊站 SEO 資料，協同 SEO01/04/08 核對核心、公開權限及基線，依原七批與真實相依施工；相對優先26為登錄建議。統一 Metadata、Sitemap、Canonical、轉址、JSON-LD、多語／四方言、分享、RSS、搜尋與 AI 曝光、CMS 與監控；不另建共用功能、不保證收錄與排名、不恢復未授權 Facebook 抓取、AI 僅幕後。登錄不等同施工、正式部署或新排程授權。
+
+## OBS V1.0｜（27）全站可觀測性與營運維護全面升級工程
+
+- `projects/OBS-V1.0/PLAN.md`：完整原19節、OBS01–OBS160、14類／14階段、6方向、12跨工程責任、12技術選型、4摘要及12服務健康矩陣、7資源門檻、4事故分級、6事故步驟、10操作權限、4 RPO/RTO、7公開服務、11 SLO、30日錯誤預算、11採集保存、12整併對象、16 CMS導航及10原結案；所有散列技術規格及圖形互動示意文字化。
+- `projects/OBS-V1.0/tasks.json`：160項原工號、14階段、原規格、初始依賴、逐項驗收及進度／證據欄位。
+- `projects/OBS-V1.0/ACCEPTANCE.md`、`projects/OBS-V1.0/acceptance.json`：10原結案、12原驗收工號、11 SLO、16散列閘門及160逐項驗收映射。
+- `projects/OBS-V1.0/STATUS.md`、`projects/OBS-V1.0/execution-state.json`：真實0/160實作與正式複驗、限制及接續。
+- `projects/OBS-V1.0/specifications.json`、`projects/OBS-V1.0/requirements.json`、`projects/OBS-V1.0/dependencies.json`、`projects/OBS-V1.0/USER-INSTRUCTIONS.md`、`projects/OBS-V1.0/references.json`、`projects/OBS-V1.0/artifact-map.json`：完整規格、原使用者指示、跨工程契約、引用待核對與檔案契約；無本對話新附件。
+
+先 OBS01–08，核對既有服務／監控／VPS配置、正式基線及安全備份，與LSI/INF/NSR/BAPI/DBM/SDG/CICD協同，OBS132/133/127等安全去敏、採集器保護、資源背壓及效能自首批；原14階段及真實相依保留。第27項是登錄序號，P0基礎/P1擴充及逐項初始依賴屬建議。統一OpenTelemetry、Metrics/Logs/Traces、RUM/合成測試、CMS原生營運中心、告警事故、有限Runbook、備份實還原、獨立公開狀態、SLO及資源成本治理。避免重複建置，付費探測受控、去敏、監控故障不阻塞主站、不得任意Shell。所有建議門檻與技術選型須依實際基線和故障域核定；跨工程差異保留並核准，不擅自覆寫。整併需盤點、等效遷移、回滾及正式複驗才退役；Android真實驗收，iOS缺環境獨立NOT_VERIFIED。登錄不新增施工、正式部署、重置、切DNS、退役或排程授權。
