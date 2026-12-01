@@ -1,0 +1,72 @@
+# 原始6門檻+14指標；未測量、未核定的目標不代表已達成。
+project_id: AQM-V1.0
+status: NOT_VERIFIED
+required_tests_pass_percent: 100
+required_requirements_coverage_percent: 100
+required_routes_coverage_percent: 100
+required_cross_module_workflows_pass_percent: 100
+unresolved_p0_p1: 0
+unapproved_required_failures_or_skips: 0
+require_full_regression: true
+require_deployment_authorization: true
+require_deployment_lock: true
+require_verified_backup_and_rollback: true
+require_production_reverification: true
+metrics:
+  - id: AQM-M07
+    name: "核心商業邏輯程式行覆蓋率"
+    target: "≥ 90%"
+    status: NOT_VERIFIED
+  - id: AQM-M08
+    name: "全站自有可測程式行覆蓋率"
+    target: "≥ 80%"
+    status: NOT_VERIFIED
+  - id: AQM-M09
+    name: "不穩定測試比例"
+    target: "≤ 1%，必要發布案例須無未解決不穩定問題"
+    status: NOT_VERIFIED
+  - id: AQM-M10
+    name: "必要視覺回歸差異"
+    target: "0 項未核准差異"
+    status: NOT_VERIFIED
+  - id: AQM-M11
+    name: "資料遷移完整性"
+    target: "100% 可對帳，無未解釋的差異"
+    status: NOT_VERIFIED
+  - id: AQM-M12
+    name: "無障礙"
+    target: "WCAG 2.2 AA"
+    status: NOT_VERIFIED
+  - id: AQM-M13
+    name: "已確認且適用的重大資安漏洞"
+    target: "0 項未解決發布阻塞缺失"
+    status: NOT_VERIFIED
+  - id: AQM-M14
+    name: "LCP"
+    target: "≤ 2.5 秒"
+    status: NOT_VERIFIED
+  - id: AQM-M15
+    name: "INP"
+    target: "≤ 200 ms"
+    status: NOT_VERIFIED
+  - id: AQM-M16
+    name: "CLS"
+    target: "≤ 0.1"
+    status: NOT_VERIFIED
+  - id: AQM-M17
+    name: "API P95 延遲"
+    target: "一般內部讀取 API 初始目標 ≤ 300 ms，依端點分類調整"
+    status: NOT_VERIFIED
+  - id: AQM-M18
+    name: "效能退化"
+    target: "超過核准基線預算即阻擋發布"
+    status: NOT_VERIFIED
+  - id: AQM-M19
+    name: "備份可還原性"
+    target: "所有必要備份類型均有成功還原證據"
+    status: NOT_VERIFIED
+  - id: AQM-M20
+    name: "正式環境複驗"
+    target: "100% 必要案例通過"
+    status: NOT_VERIFIED
+notes: "以下數值為新一輪建議門檻，並非現有網站的測量結果。實際負載容量、程式覆蓋率及資源預算須在重建初期取得基線後正式納管。Core Web Vitals 以具足夠樣本的真實使用者第75百分位數為目標，合成測試數據須分開標示。WCAG 2.2 AA 必須包含適用的人工驗收，不得僅憑 axe-core 掃描結果宣稱完全符合。程式覆蓋率亦不能取代需求覆蓋率；即使程式碼覆蓋率很高，重要使用者流程存在失敗，仍不得通過品質閘門。"

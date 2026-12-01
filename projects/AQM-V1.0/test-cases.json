@@ -1,0 +1,22 @@
+{
+  "project_id": "AQM-V1.0",
+  "status": "NOT_VERIFIED",
+  "note": "初始空清冊，未執行實際盤點／測試，禁止據此判定覆蓋率或驗收通過。後續按原規格與真實證據填寫。",
+  "schema_fields": [
+    "id",
+    "engineering_id",
+    "requirement_id",
+    "route",
+    "test_type",
+    "environment",
+    "role",
+    "preconditions",
+    "steps",
+    "expected_result",
+    "actual_result",
+    "status",
+    "evidence",
+    "commit_sha"
+  ],
+  "cases": []
+}

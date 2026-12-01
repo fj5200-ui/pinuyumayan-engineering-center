@@ -1,0 +1,305 @@
+{
+  "project_id": "AQM-V1.0",
+  "status": "NOT_VERIFIED",
+  "note": "初始空清冊，未執行實際盤點／測試，禁止據此判定覆蓋率或驗收通過。後續按原規格與真實證據填寫。",
+  "module_matrix": [
+    {
+      "name": "全站設計系統",
+      "scope": "Design Tokens、共用元件、狀態組合、深淺色、字體、色彩、動效",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "全站共用框架",
+      "scope": "導航、頁尾、路由、全域搜尋、登入狀態、錯誤邊界",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "首頁",
+      "scope": "CMS 版型控制、每日族語、文化策展、部落地圖、影音、社群及活動橫幅",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "文化探索",
+      "scope": "分類、文章、人物、部落文化、封面、內容關聯、詳細頁",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "部落地圖",
+      "scope": "地圖載入、點位、聚合、鏡頭移動、搜尋、篩選、詳細頁",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "影音典藏",
+      "scope": "分類、作品、收錄清單、封面、播放器、燈箱、播放失敗及收藏",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "族語學習",
+      "scope": "四方言、語料搜尋、逐句練習、音檔、連播預載、TTS、學習進度",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "活動消息",
+      "scope": "共用日曆、時間、地點、活動狀態、排程發布及詳細頁",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "最新消息",
+      "scope": "分類、精選、文章、搜尋、排程、封面及內容關聯",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "會員認證",
+      "scope": "SSO、OIDC、OTP、TOTP、工作階段、公開檔案、隱私及權限",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "社群系統",
+      "scope": "貼文、留言、互動、追蹤、限時動態、檢舉及封鎖",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "通知與私人訊息",
+      "scope": "即時更新、未讀狀態、推播、歷史訊息、離線及權限隔離",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "內容與資訊整合",
+      "scope": "跨 CMS 內容關聯、個人化推薦、搜尋及收藏同步",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "服務與支援",
+      "scope": "聯絡、意見回饋、系統狀態、關於我們、使用說明、異常頁",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "CMS",
+      "scope": "所有管理頁、資料操作、媒體庫、預覽、排程、權限及批次操作",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "外部服務",
+      "scope": "SMTP、AI Gateway、TTS、族語 API、物件儲存及 Cloudflare",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "基礎設施",
+      "scope": "VPS、Docker、健康檢查、備份、監控、故障復原",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "原生 App",
+      "scope": "Android 所有介面、原生操作、同步、推播、離線及更新",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "舊系統功能繼承",
+      "scope": "新舊功能對照、原始需求保留、資料與連結相容",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "新一代系統架構",
+      "scope": "服務責任、模組相依、共用架構及故障隔離",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "資料庫",
+      "scope": "Schema、PostgreSQL、PostGIS、資料遷移、索引及完整性",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "後端與 API",
+      "scope": "契約、權限、效能、版本相容及跨服務一致性",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "資安與資料治理",
+      "scope": "安全規格、存取權限、敏感資料、稽核及資料生命週期",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "自動化測試與品質管理",
+      "scope": "測試系統本身、報告正確性、品質閘門及自動化總控",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "state_matrix": [
+    {
+      "name": "元件狀態",
+      "scope": "Default、Hover、Press、Focus、Disabled、Loading、Selected、Read-only",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "畫面狀態",
+      "scope": "正常、載入、空資料、錯誤、部分失敗",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "資料邊界",
+      "scope": "0 筆、1 筆、大量資料、超長文字、缺少欄位",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "網路狀態",
+      "scope": "正常、低速、離線、逾時、恢復連線",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "帳號狀態",
+      "scope": "訪客、會員、各級管理員、停權、登入逾時",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "權限狀態",
+      "scope": "有權限、無權限、權限變更、直接開啟受限網址",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "表單狀態",
+      "scope": "未填、格式錯誤、重複送出、失敗保留、未儲存",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "任務狀態",
+      "scope": "排隊、執行、等待重試、取消中、失敗、完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "顯示設定",
+      "scope": "深色、淺色、多語、降低動效、文字縮放",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "響應式尺寸",
+      "scope": "320、360、390、768、1024、1440 CSS px 及實際裝置",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "original_acceptance": [
+    {
+      "id": "AQM-AC01",
+      "requirement": "AQM01–AQM80 全部納入工程管理與追蹤",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC02",
+      "requirement": "全部既有工程需求及驗收條件完成測試關聯",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC03",
+      "requirement": "全站前台、CMS、API、資料庫及必要 App 範圍完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC04",
+      "requirement": "正常、錯誤、離線、無權限及邊界狀態完成測試",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC05",
+      "requirement": "視覺回歸與 NAD 去除 AI 感規範完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC06",
+      "requirement": "響應式、深淺色、多語及無障礙完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC07",
+      "requirement": "效能與資安品質閘門通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC08",
+      "requirement": "必要測試沒有未解決失敗或跳過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC09",
+      "requirement": "重複元件與工具完成安全遷移及退役",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC10",
+      "requirement": "測試資料未流入正式產品",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC11",
+      "requirement": "備份及回滾能力取得有效證據",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC12",
+      "requirement": "GitHub 工程紀錄及測試證據完整",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC13",
+      "requirement": "正式環境發布版本與預期一致",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC14",
+      "requirement": "正式環境全量必要複驗通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC15",
+      "requirement": "未驗證或暫緩項目已獨立記錄，不虛報完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ]
+}

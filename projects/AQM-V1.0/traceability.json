@@ -1,0 +1,239 @@
+{
+  "project_id": "AQM-V1.0",
+  "status": "NOT_VERIFIED",
+  "note": "初始空清冊，未執行實際盤點／測試，禁止據此判定覆蓋率或驗收通過。後續按原規格與真實證據填寫。",
+  "related_projects": [
+    {
+      "original_number": 1,
+      "id": "DSU-V1.0",
+      "name": "全站設計系統及共用元件全面升級",
+      "plan": "projects/DSU-V1.0/PLAN.md",
+      "acceptance": "projects/DSU-V1.0/ACCEPTANCE.md",
+      "verification_scope": "Design Tokens、共用元件、狀態組合、深淺色、字體、色彩、動效",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 2,
+      "id": "SCF-V1.0",
+      "name": "全站共用框架全面升級",
+      "plan": "projects/SCF-V1.0/PLAN.md",
+      "acceptance": "projects/SCF-V1.0/ACCEPTANCE.md",
+      "verification_scope": "導航、頁尾、路由、全域搜尋、登入狀態、錯誤邊界",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 3,
+      "id": "HP-V8.0",
+      "name": "首頁全面升級重構工程",
+      "plan": "projects/HP-V8.0/PLAN.md",
+      "acceptance": "projects/HP-V8.0/ACCEPTANCE.md",
+      "verification_scope": "CMS 版型控制、每日族語、文化策展、部落地圖、影音、社群及活動橫幅",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 4,
+      "id": "CE-R-V1.0",
+      "name": "文化探索全量升級重構工程",
+      "plan": "projects/CE-R-V1.0/PLAN.md",
+      "acceptance": "projects/CE-R-V1.0/ACCEPTANCE.md",
+      "verification_scope": "分類、文章、人物、部落文化、封面、內容關聯、詳細頁",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 5,
+      "id": "TMAP-V1.0",
+      "name": "部落地圖新一輪全面升級",
+      "plan": "projects/TMAP-V1.0/PLAN.md",
+      "acceptance": "projects/TMAP-V1.0/ACCEPTANCE.md",
+      "verification_scope": "地圖載入、點位、聚合、鏡頭移動、搜尋、篩選、詳細頁",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 6,
+      "id": "AV-V6.0",
+      "name": "影音典藏全面升級重構工程",
+      "plan": "projects/AV-V6.0/PLAN.md",
+      "acceptance": "projects/AV-V6.0/ACCEPTANCE.md",
+      "verification_scope": "分類、作品、收錄清單、封面、播放器、燈箱、播放失敗及收藏",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 7,
+      "id": "LL-V8.0",
+      "name": "族語學習全面升級工程",
+      "plan": "projects/LL-V8.0/PLAN.md",
+      "acceptance": "projects/LL-V8.0/ACCEPTANCE.md",
+      "verification_scope": "四方言、語料搜尋、逐句練習、音檔、連播預載、TTS、學習進度",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 8,
+      "id": "EV-V7.0",
+      "name": "活動消息全面升級重構工程",
+      "plan": "projects/EV-V7.0/PLAN.md",
+      "acceptance": "projects/EV-V7.0/ACCEPTANCE.md",
+      "verification_scope": "共用日曆、時間、地點、活動狀態、排程發布及詳細頁",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 9,
+      "id": "NEWS-V1.0",
+      "name": "最新消息全面升級重構工程",
+      "plan": "projects/NEWS-V1.0/PLAN.md",
+      "acceptance": "projects/NEWS-V1.0/ACCEPTANCE.md",
+      "verification_scope": "分類、精選、文章、搜尋、排程、封面及內容關聯",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 10,
+      "id": "IAM-VNext",
+      "name": "會員與身分認證全面升級工程",
+      "plan": "projects/IAM-VNext/PLAN.md",
+      "acceptance": "projects/IAM-VNext/ACCEPTANCE.md",
+      "verification_scope": "SSO、OIDC、OTP、TOTP、工作階段、公開檔案、隱私及權限",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 11,
+      "id": "SOC-VNext",
+      "name": "社群系統全面升級重構工程",
+      "plan": "projects/SOC-VNext/PLAN.md",
+      "acceptance": "projects/SOC-VNext/ACCEPTANCE.md",
+      "verification_scope": "貼文、留言、互動、追蹤、限時動態、檢舉及封鎖",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 12,
+      "id": "NPM-V1.0",
+      "name": "通知與私人訊息全面升級工程",
+      "plan": "projects/NPM-V1.0/PLAN.md",
+      "acceptance": "projects/NPM-V1.0/ACCEPTANCE.md",
+      "verification_scope": "即時更新、未讀狀態、推播、歷史訊息、離線及權限隔離",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 13,
+      "id": "CII-V2",
+      "name": "內容與資訊整合全面升級工程",
+      "plan": "projects/CII-V2/PLAN.md",
+      "acceptance": "projects/CII-V2/ACCEPTANCE.md",
+      "verification_scope": "跨 CMS 內容關聯、個人化推薦、搜尋及收藏同步",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 14,
+      "id": "SSU-V1.0",
+      "name": "服務與支援全面升級重構工程",
+      "plan": "projects/SSU-V1.0/PLAN.md",
+      "acceptance": "projects/SSU-V1.0/ACCEPTANCE.md",
+      "verification_scope": "聯絡、意見回饋、系統狀態、關於我們、使用說明、異常頁",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 15,
+      "id": "ADM-V9",
+      "name": "全後台 CMS 新一輪全面升級重構工程",
+      "plan": "projects/ADM-V9/PLAN.md",
+      "acceptance": "projects/ADM-V9/ACCEPTANCE.md",
+      "verification_scope": "所有管理頁、資料操作、媒體庫、預覽、排程、權限及批次操作",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 16,
+      "id": "ESI-V1",
+      "name": "外部服務整合全面升級工程",
+      "plan": "projects/ESI-V1/PLAN.md",
+      "acceptance": "projects/ESI-V1/ACCEPTANCE.md",
+      "verification_scope": "SMTP、AI Gateway、TTS、族語 API、物件儲存及 Cloudflare",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 17,
+      "id": "INF-V2",
+      "name": "基礎設施全面升級重構工程",
+      "plan": "projects/INF-V2/PLAN.md",
+      "acceptance": "projects/INF-V2/ACCEPTANCE.md",
+      "verification_scope": "VPS、Docker、健康檢查、備份、監控、故障復原",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 18,
+      "id": "APP-V1.0",
+      "name": "原生 App 全面升級重構工程",
+      "plan": "projects/APP-V1.0/PLAN.md",
+      "acceptance": "projects/APP-V1.0/ACCEPTANCE.md",
+      "verification_scope": "Android 所有介面、原生操作、同步、推播、離線及更新",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 19,
+      "id": "LSI-V1.0",
+      "name": "舊系統盤點與功能繼承全面升級工程",
+      "plan": "projects/LSI-V1.0/PLAN.md",
+      "acceptance": "projects/LSI-V1.0/ACCEPTANCE.md",
+      "verification_scope": "新舊功能對照、原始需求保留、資料與連結相容",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 20,
+      "id": "NSR-V1.0",
+      "name": "新一代系統架構重建工程",
+      "plan": "projects/NSR-V1.0/PLAN.md",
+      "acceptance": "projects/NSR-V1.0/ACCEPTANCE.md",
+      "verification_scope": "服務責任、模組相依、共用架構及故障隔離",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 21,
+      "id": "DBM-V1.0",
+      "name": "資料庫重構與資料遷移",
+      "plan": "projects/DBM-V1.0/PLAN.md",
+      "acceptance": "projects/DBM-V1.0/ACCEPTANCE.md",
+      "verification_scope": "Schema、PostgreSQL、PostGIS、資料遷移、索引及完整性",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 22,
+      "id": "BAPI-V1.0",
+      "name": "後端服務與 API 架構全面升級方案",
+      "plan": "projects/BAPI-V1.0/PLAN.md",
+      "acceptance": "projects/BAPI-V1.0/ACCEPTANCE.md",
+      "verification_scope": "契約、權限、效能、版本相容及跨服務一致性",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    },
+    {
+      "original_number": 23,
+      "id": "SDG-V1.1",
+      "name": "全站資安與資料治理全面升級工程",
+      "plan": "projects/SDG-V1.1/PLAN.md",
+      "acceptance": "projects/SDG-V1.1/ACCEPTANCE.md",
+      "verification_scope": "安全規格、存取權限、敏感資料、稽核及資料生命週期",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "原工程保留功能實作責任；AQM負責統一測試、證據、品質閘門及協調"
+    }
+  ],
+  "requirements": [],
+  "case_mappings": []
+}

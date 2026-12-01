@@ -1,0 +1,427 @@
+{
+  "project_id": "AQM-V1.0",
+  "total": 15,
+  "verified": 0,
+  "status": "NOT_VERIFIED",
+  "original": [
+    {
+      "id": "AQM-AC01",
+      "requirement": "AQM01–AQM80 全部納入工程管理與追蹤",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC02",
+      "requirement": "全部既有工程需求及驗收條件完成測試關聯",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC03",
+      "requirement": "全站前台、CMS、API、資料庫及必要 App 範圍完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC04",
+      "requirement": "正常、錯誤、離線、無權限及邊界狀態完成測試",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC05",
+      "requirement": "視覺回歸與 NAD 去除 AI 感規範完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC06",
+      "requirement": "響應式、深淺色、多語及無障礙完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC07",
+      "requirement": "效能與資安品質閘門通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC08",
+      "requirement": "必要測試沒有未解決失敗或跳過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC09",
+      "requirement": "重複元件與工具完成安全遷移及退役",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC10",
+      "requirement": "測試資料未流入正式產品",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC11",
+      "requirement": "備份及回滾能力取得有效證據",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC12",
+      "requirement": "GitHub 工程紀錄及測試證據完整",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC13",
+      "requirement": "正式環境發布版本與預期一致",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC14",
+      "requirement": "正式環境全量必要複驗通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC15",
+      "requirement": "未驗證或暫緩項目已獨立記錄，不虛報完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "active": [
+    {
+      "id": "AQM-AC01",
+      "requirement": "AQM01–AQM80 全部納入工程管理與追蹤",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC02",
+      "requirement": "全部既有工程需求及驗收條件完成測試關聯",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC03",
+      "requirement": "全站前台、CMS、API、資料庫及必要 App 範圍完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC04",
+      "requirement": "正常、錯誤、離線、無權限及邊界狀態完成測試",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC05",
+      "requirement": "視覺回歸與 NAD 去除 AI 感規範完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC06",
+      "requirement": "響應式、深淺色、多語及無障礙完成驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC07",
+      "requirement": "效能與資安品質閘門通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC08",
+      "requirement": "必要測試沒有未解決失敗或跳過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC09",
+      "requirement": "重複元件與工具完成安全遷移及退役",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC10",
+      "requirement": "測試資料未流入正式產品",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC11",
+      "requirement": "備份及回滾能力取得有效證據",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC12",
+      "requirement": "GitHub 工程紀錄及測試證據完整",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC13",
+      "requirement": "正式環境發布版本與預期一致",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC14",
+      "requirement": "正式環境全量必要複驗通過",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-AC15",
+      "requirement": "未驗證或暫緩項目已獨立記錄，不虛報完成",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "additional_gates": [
+    {
+      "id": "AQM-GATE01",
+      "requirement": "全站路由、工程需求及原驗收雙向追蹤；不得把索引或空清冊視為完整覆蓋。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE02",
+      "requirement": "所有適用畫面及控制項真實資料、權限、API、路由與完整狀態；設計依 PDS/RIF/NAD 及附件原文；九站1028項逐項評估適用性，不強制特效。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE03",
+      "requirement": "Web、CMS、API、資料庫及外部服務環境隔離、資料去識別、Mock/Sandbox 與受控真實測試，不將測試資料流入正式站。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE04",
+      "requirement": "完整前後端、跨瀏覽器、跨模組、資料遷移、併發、視覺、安全、故障、效能、無障礙與 App 驗收；所有原模組驗收另保留。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE05",
+      "requirement": "不得刪除測試、降低標準、擴大忽略、直接更新未核准截圖基準或停用必要功能作弊；增量測試不能代替正式全量回歸，Flaky 不以重試後成功掩蓋。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE06",
+      "requirement": "量化目標依完整原6項閘門及14項指標；基線、測量條件、分母、適用範圍及證據須可核對，RUM p75 與合成分列，無障礙人工測試不可省略。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE07",
+      "requirement": "資源限額、測試工作期限與互斥、S3 證據完整性、清理與回復；不可對正式資料庫壓測，不可過度消耗正式站。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE08",
+      "requirement": "重複工具及元件必須先掃描引用、功能遷移、相容與回歸測試，安全退役；同名不同用途不得合併。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE09",
+      "requirement": "外部服務分層測試、免費優先、幕後AI、無未授權付費或大量真實寄信；保留 SMTP 未配置分支、四方言、原播放器契約及取消字幕決策。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE10",
+      "requirement": "Android 實際建置、安裝、裝置與必要真機驗收；iOS 實機及建置暫緩、NOT_VERIFIED 分列，不計已驗收，保留規格。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE11",
+      "requirement": "取得正式發布授權及部署鎖；實際可還原備份、版本／資料庫相容與資料回滾、品質閘門、正式環境全量必要複驗，未達不得結案。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "AQM-GATE12",
+      "requirement": "SDG41–48及其專屬驗收已取消，不得藉 AQM 測試重新建立被取消功能；現有一般資料安全及業務授權仍應驗證。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AQM-M01",
+      "name": "必要測試通過率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M02",
+      "name": "必要需求驗收覆蓋率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M03",
+      "name": "必要路由驗收覆蓋率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M04",
+      "name": "必要跨模組流程驗收率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M05",
+      "name": "未解決 P0／P1 缺失",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M06",
+      "name": "未核准的必要測試失敗或跳過",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M07",
+      "name": "核心商業邏輯程式行覆蓋率",
+      "target": "≥ 90%",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M08",
+      "name": "全站自有可測程式行覆蓋率",
+      "target": "≥ 80%",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M09",
+      "name": "不穩定測試比例",
+      "target": "≤ 1%，必要發布案例須無未解決不穩定問題",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M10",
+      "name": "必要視覺回歸差異",
+      "target": "0 項未核准差異",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M11",
+      "name": "資料遷移完整性",
+      "target": "100% 可對帳，無未解釋的差異",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M12",
+      "name": "無障礙",
+      "target": "WCAG 2.2 AA",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M13",
+      "name": "已確認且適用的重大資安漏洞",
+      "target": "0 項未解決發布阻塞缺失",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M14",
+      "name": "LCP",
+      "target": "≤ 2.5 秒",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M15",
+      "name": "INP",
+      "target": "≤ 200 ms",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M16",
+      "name": "CLS",
+      "target": "≤ 0.1",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M17",
+      "name": "API P95 延遲",
+      "target": "一般內部讀取 API 初始目標 ≤ 300 ms，依端點分類調整",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M18",
+      "name": "效能退化",
+      "target": "超過核准基線預算即阻擋發布",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M19",
+      "name": "備份可還原性",
+      "target": "所有必要備份類型均有成功還原證據",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    },
+    {
+      "id": "AQM-M20",
+      "name": "正式環境複驗",
+      "target": "100% 必要案例通過",
+      "status": "NOT_VERIFIED",
+      "measured": null,
+      "evidence": []
+    }
+  ],
+  "note": "原15項及各節散列驗收均必要；量化指標是建議目標而非實測。"
+}

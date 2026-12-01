@@ -1,0 +1,44 @@
+{
+  "project_id": "AQM-V1.0",
+  "source_attachments": [
+    {
+      "filename": "bob.today_元件指令大全 (1).md",
+      "bytes": 224830,
+      "sha256": "f56e90ecbfcacaeababc92cc3f4a441bd72c2e0f6475c9ee4ea7646f2b93ca11",
+      "git_blob_sha": "33f2b6002785ee9a87b4d245aebb0a6bfc6a591e",
+      "catalog_items": 1028,
+      "path": "projects/AQM-V1.0/references/bob.today_元件指令大全 (1).md",
+      "verified": "MATCH_LOCAL_UPLOAD"
+    },
+    {
+      "filename": "去除AI感指令(1).md",
+      "bytes": 20305,
+      "sha256": "cdeeaa3bc36991917011a1ff4c25e9464f3f85664d5f40e3609e469df0679580",
+      "git_blob_sha": "159153650d345faed56c499bfd37953f7a1e9122",
+      "nad_range": "NAD01–NAD28",
+      "path": "projects/AQM-V1.0/references/去除AI感指令(1).md",
+      "verified": "MATCH_LOCAL_UPLOAD"
+    }
+  ],
+  "shared_catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+  "catalog_index_usage": "SHARED_LOCATOR_ONLY",
+  "catalog_classified": 0,
+  "technical_references": [
+    {
+      "topic": "Playwright",
+      "url": "https://playwright.dev/docs/best-practices",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    },
+    {
+      "topic": "WCAG 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    },
+    {
+      "topic": "Core Web Vitals",
+      "url": "https://web.dev/articles/vitals",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    }
+  ],
+  "note": "兩份原附件與既有 SDG-V1.1 原始 Git blob 按本次上傳檔的位元組長度、SHA256及Git blob SHA核對一致；重用同blob，不截短、不改寫。索引僅定位，施工仍逐項核對。技術官方入口是匯出補充參考，非當前實測。"
+}

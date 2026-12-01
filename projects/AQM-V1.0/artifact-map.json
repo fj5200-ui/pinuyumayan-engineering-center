@@ -1,0 +1,66 @@
+{
+  "project_id": "AQM-V1.0",
+  "note": "原建議路徑全部保留，映射到現有工程中心目錄。原圖形與互動示意文字化。",
+  "mapping": [
+    {
+      "purpose": "工程主規格",
+      "original_proposed_path": "AQM/SPEC.md",
+      "actual_path": "projects/AQM-V1.0/PLAN.md"
+    },
+    {
+      "purpose": "工程任務",
+      "original_proposed_path": "AQM/tasks.json",
+      "actual_path": "projects/AQM-V1.0/tasks.json"
+    },
+    {
+      "purpose": "測試案例",
+      "original_proposed_path": "AQM/test-cases.json",
+      "actual_path": "projects/AQM-V1.0/test-cases.json"
+    },
+    {
+      "purpose": "需求追蹤矩陣",
+      "original_proposed_path": "AQM/traceability.json",
+      "actual_path": "projects/AQM-V1.0/traceability.json"
+    },
+    {
+      "purpose": "驗收矩陣",
+      "original_proposed_path": "AQM/acceptance-matrix.json",
+      "actual_path": "projects/AQM-V1.0/acceptance-matrix.json"
+    },
+    {
+      "purpose": "品質閘門",
+      "original_proposed_path": "AQM/quality-gates.yaml",
+      "actual_path": "projects/AQM-V1.0/quality-gates.yaml"
+    },
+    {
+      "purpose": "相依工程",
+      "original_proposed_path": "AQM/dependencies.json",
+      "actual_path": "projects/AQM-V1.0/dependencies.json"
+    },
+    {
+      "purpose": "缺失紀錄",
+      "original_proposed_path": "AQM/defects/",
+      "actual_path": "projects/AQM-V1.0/defects/"
+    },
+    {
+      "purpose": "測試證據索引",
+      "original_proposed_path": "AQM/evidence/",
+      "actual_path": "projects/AQM-V1.0/evidence/"
+    },
+    {
+      "purpose": "執行進度",
+      "original_proposed_path": "AQM/progress.json",
+      "actual_path": "projects/AQM-V1.0/execution-state.json"
+    },
+    {
+      "purpose": "發布紀錄",
+      "original_proposed_path": "AQM/releases/",
+      "actual_path": "projects/AQM-V1.0/releases/"
+    },
+    {
+      "purpose": "回滾紀錄",
+      "original_proposed_path": "AQM/rollbacks/",
+      "actual_path": "projects/AQM-V1.0/rollbacks/"
+    }
+  ]
+}

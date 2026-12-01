@@ -244,3 +244,14 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/SDG-V1.1/references/`、`projects/SDG-V1.1/references.json`：兩份原始附件及雜湊，九站共用索引。
 
 第23項是登錄序號，資安與資料治理P0必要前置需與LSI/NSR/DBM/BAPI/INF/IAM從基線起協同，不是等前22項全部完工才執行。逐號依賴、P0/P1分配及驗收ID為匯出時初始索引建議；依真實契約和原批次調整並留證據。SDG41–48 CANCELLED，不得施工、排程、重新編號、驗收或計入分母；原V1.0僅歷史。安全測試、供應鏈檢查、掃描基線、效能及備份自第一批開始；不重複現有備份或OIDC輪替，不自行重置、切DNS、修改正式環境。
+
+
+## AQM V1.0｜（24）自動化測試與品質管理全面升級
+
+- `projects/AQM-V1.0/PLAN.md`：完整16節、AQM01–AQM80、10類7階段、全部散列規格與圖形互動示意文字化。
+- `projects/AQM-V1.0/tasks.json`：80個逐號任務，初始相依、驗收與證據欄位。
+- `projects/AQM-V1.0/ACCEPTANCE.md`、`acceptance.json`、`acceptance-matrix.json`、`quality-gates.yaml`：15原驗收、全量矩陣及6+14品質門檻。
+- `projects/AQM-V1.0/STATUS.md`、`execution-state.json`、`specifications.json`、`dependencies.json`、`test-cases.json`、`traceability.json`、`artifact-map.json`：真實初始狀態、接續及機器索引。
+- `projects/AQM-V1.0/references/`、`references.json`：兩份完整原附件、雜湊及共用九站索引定位。
+
+先AQM01–08，與新基建同步前置CI/CD、缺失治理及必要基線；第24項為登錄序號非施工順位。單一總控、共用測試框架、全量正式驗收；Android實測，iOS暫緩獨立列示。登錄不新增施工、發布或排程授權。
