@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "control_id": "UEO-V1.0",
   "title": "統一自動化工程總控",
-  "status": "PREPARED_AWAITING_AUTHORIZATION",
+  "status": "G00_PREFLIGHT_IN_PROGRESS",
   "created_on": "2026-12-01",
   "source_snapshot": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
   "source_of_truth": "registry.json",
@@ -550,9 +550,9 @@
   ],
   "scheduling": {
     "policy": "ONE_HOURLY_ORCHESTRATOR_AFTER_EXPLICIT_AUTHORIZATION",
-    "schedule_created": false,
-    "execute_authorized": false,
-    "production_deploy_authorized": false,
+    "schedule_created": true,
+    "execute_authorized": true,
+    "production_deploy_authorized": true,
     "reset_authorized": false,
     "dns_cutover_authorized": false,
     "group_order": "Proposed milestone coordination; not whole-project hard dependencies or replacement of original batches.",
@@ -563,11 +563,11 @@
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete"
   },
   "gates": {
-    "preflight": "BLOCKED_UNTIL_EVIDENCE_AND_AUTHORIZATION",
+    "preflight": "IN_PROGRESS; mandatory target VPS patch validation and G00 evidence not complete. No new infrastructure/business dispatch before pass.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
-      "backup": "Existing pre-reset backup automation enabled; do not duplicate or disrupt",
-      "oidc": "Existing authorized key-retirement schedule enabled; keep separate scope",
+      "backup": "Pre-reset backup automation paused; do not restart.",
+      "oidc": "Existing separate task inactive at check; do not restart or alter.",
       "old_migration": "Paused; do not resume"
     },
     "locks": {
@@ -578,10 +578,10 @@
         "production-release",
         "dns-cutover"
       ],
-      "state": "UNVERIFIED",
+      "state": "UNVERIFIED_FOR_PRODUCTION; OS patch jobs use local exclusive patch locks",
       "rule": "Use live atomic lease/fencing and verified owner, expiry, heartbeat; never equate public JSON with a live lock; stale lease requires proof and reconciliation; release only own lease."
     },
-    "approval": "Explicit user scope approval required; existing backup/retirement authorization does not authorize reset, implementation, new deployment or DNS.",
+    "approval": "2026-12-02: user authorized target VPS updates and implementation through formal release and full acceptance subject to original gates; user personally completed W1/Z1 reset. No new reset, unverified DNS cutover, retirement, or expansion of scope authorized.",
     "l1_upgrade_mode": {
       "required": true,
       "priority": "P0",
@@ -622,6 +622,19 @@
         "STT": "Whisper original tokens and CT2 conversion verified",
         "inference": "NOT_VERIFIED"
       }
+    },
+    "target_vps_patch": {
+      "status": "IN_PROGRESS",
+      "scope": [
+        "W1",
+        "Z1",
+        "S3 VPS",
+        "Android/backup VPS"
+      ],
+      "excluded": [
+        "L1 transitional production"
+      ],
+      "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup."
     }
   },
   "cancelled": [
@@ -772,7 +785,7 @@
       }
     ],
     "transition": {
-      "L1": "Separate temporary existing production host, not counted among target four. Keep management and required dependencies functional; apply authorized L1 upgrade mode at start; never retire/reset before new Z1 verified and separately authorized cutover/retirement.",
+      "L1": "Separate temporary existing production host, not counted among target four. Keep management and required dependencies functional; apply authorized L1 upgrade mode at start; never retire/reset before new Z1 verified and separately authorized cutover/retirement. Latest explicit instruction: no OS/package/kernel/security updates or cleanup, no reboot/reset; read-only health monitoring and independently gated upgrade-mode/handoff only.",
       "reset": "Only W1/Z1 after complete database, corpus, audio and strictly necessary restore configuration/access credentials have verified independent restoration; no bulk old development artifacts, node_modules, QA trees, old images or build cache; secrets private.",
       "cutover": "Verify production gates, backup, final data consistency, writer fencing, authorized DNS switching and rollback. No uncoordinated dual writers."
     },
@@ -804,5 +817,12 @@
       "Modal": "On-demand GPU; actual cost and prior explicit authorization required; scale to zero",
       "new_vps_authorized": false
     }
+  },
+  "runtime_checkpoint": {
+    "date": "2026-12-02",
+    "phase": "G00",
+    "status": "IN_PROGRESS",
+    "evidence": "evidence/ueo/2026-12-02-0400.md",
+    "note": "Authorization and live preliminary checks recorded; no production acceptance claimed."
   }
 }
