@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00: initial inventory and target OS patch jobs underway; pending complete security/boot/service/backup and required gate evidence. L1 excluded from OS updates.",
+      "next_phase": "G00: initial OS update jobs finished on S3 and Android; W1 identity validation blocked, Z1 patch ongoing; service restart, security and complete recovery/acceptance checks pending. L1 OS updates excluded.",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
