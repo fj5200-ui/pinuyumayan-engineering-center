@@ -269,7 +269,7 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 
 ## SEO V1.0｜（26）SEO 與網站對外資訊曝光全面升級工程
 
-- `projects/SEO-V1.0/PLAN.md`：完整原19節、SEO01–SEO120、12類／7批、7方向、11組Schema、8渠道、13效能指標、8編號整併及10類歸屬、21索引政策、10服務、9資料表、7發布步驟、17跨工程責任、原19驗收、架構／分享／CMS／核對表及進度示意文字化，全部散列規格保留。
+- `projects/SEO-V1.0/PLAN.md`：完整原19節、SEO01–SEO120、12類／7批、8方向、11組Schema、8渠道、13效能指標、8編號整併及10類歸屬、21索引政策、10服務、9資料表、7發布步驟、17跨工程責任、原19驗收、架構／分享／CMS／核對表及進度示意文字化，全部散列規格保留。
 - `projects/SEO-V1.0/tasks.json`：120項逐項原規格、初始相依、原七批、逐項驗收與證據欄位。
 - `projects/SEO-V1.0/ACCEPTANCE.md`、`projects/SEO-V1.0/acceptance.json`：原19驗收、13指標、120逐項映射及全部散列閘門。
 - `projects/SEO-V1.0/STATUS.md`、`projects/SEO-V1.0/execution-state.json`：真實進度0%、限制及接續。

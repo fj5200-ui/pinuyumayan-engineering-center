@@ -22,7 +22,7 @@
 | 搜尋效能優化 | 伺服器渲染、快取與爬蟲管理 |
 | AI 搜尋曝光 | 可引用、具來源且可讀取的公開內容 |
 
-原介面示意為雙欄七項圖示卡片，圖示語意：search、globe、share-2、languages、chart-no-axes-combined、settings、zap、network；不強制另建元件。
+原介面示意為雙欄八項圖示卡片，圖示語意：search、globe、share-2、languages、chart-no-axes-combined、settings、zap、network；不強制另建元件。
 
 ### 整體工程規模
 | 工程分類 | 工程編號 | 項目數 |
