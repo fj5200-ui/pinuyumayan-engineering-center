@@ -829,9 +829,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "BLOCKED_SSH_AND_FUNCTIONAL_VERIFICATION",
+    "status": "BLOCKED_BOOT_REPAIR_AND_FUNCTIONAL_VERIFICATION",
     "evidence": "evidence/ueo/2026-12-02-0700.md",
-    "note": "W1/Z1 original job unknown due to trust failure; Android dedicated emulator recovery initiated; no new full pass.",
+    "note": "W1/Z1 SSH restored; original update jobs both exit 100 due to stale GRUB target; BIOS/GPT boot repair preflight and local recovery copies verified, no disk layout writes or reboot; Android recovery exit 5, boot not verified.",
     "local_dependency_audit": {
       "projects": 6,
       "tasks": 584,
@@ -843,9 +843,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T07:05:00+08:00",
+      "updated_at": "2026-12-02T07:08:00+08:00",
       "confidence": "LOW",
-      "reason": "W1/Z1 trusted SSH identity verification; Android emulator boot and ADB functional verification pending after recovery started; S3 authenticated object read unavailable; stale service binaries and CVE review; G00 full source, backup, lock and L1 mode reconciliation",
+      "reason": "W1/Z1 bootloader repair and independent rescue/rollback readiness; Android emulator boot and ADB functional verification failed after recovery; S3 authenticated object read unavailable; stale service binaries and CVE review; G00 full source, backup, lock and L1 mode reconciliation",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -927,15 +927,16 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-0700.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-0708.md",
     "latest_run": "2026-12-02T07:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "W1/Z1 trusted SSH identity verification",
-      "Android emulator boot and ADB functional verification pending after recovery started",
+      "W1/Z1 bootloader repair and independent rescue/rollback readiness",
+      "Android emulator boot and ADB functional verification failed after recovery",
       "S3 authenticated object read unavailable",
       "stale service binaries and CVE review",
       "G00 full source, backup, lock and L1 mode reconciliation"
-    ]
+    ],
+    "supplemental_check": "2026-12-02T07:08:00+08:00"
   }
 }
