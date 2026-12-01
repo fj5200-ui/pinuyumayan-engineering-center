@@ -1,0 +1,917 @@
+{
+  "project_id": "SDG-V1.1",
+  "note": "第23項是登錄序號，資安與資料治理P0必要前置需與LSI/NSR/DBM/BAPI/INF/IAM從基線起協同，不是等前22項全部完工才執行。逐號依賴、P0/P1分配及驗收ID為匯出時初始索引建議；依真實契約和原批次調整並留證據。SDG41–48 CANCELLED，不得施工、排程、重新編號、驗收或計入分母；原V1.0僅歷史。安全測試、供應鏈檢查、掃描基線、效能及備份自第一批開始；不重複現有備份或OIDC輪替，不自行重置、切DNS、修改正式環境。",
+  "related_projects": [
+    {
+      "original_number": 1,
+      "id": "DSU-V1.0",
+      "plan": "projects/DSU-V1.0/PLAN.md",
+      "name": "全站設計系統",
+      "responsibility": "安全元件語意與驗收規格",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 2,
+      "id": "SCF-V1.0",
+      "plan": "projects/SCF-V1.0/PLAN.md",
+      "name": "全站共用框架",
+      "responsibility": "安全中介層及全域狀態",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 10,
+      "id": "IAM-VNext",
+      "plan": "projects/IAM-VNext/PLAN.md",
+      "name": "會員與身分認證",
+      "responsibility": "身分安全政策及授權驗收",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 11,
+      "id": "SOC-VNext",
+      "plan": "projects/SOC-VNext/PLAN.md",
+      "name": "社群系統",
+      "responsibility": "社群濫用防護、資料隱私",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 12,
+      "id": "NPM-V1.0",
+      "plan": "projects/NPM-V1.0/PLAN.md",
+      "name": "通知與私人訊息",
+      "responsibility": "傳輸、接收權限及敏感內容",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 13,
+      "id": "CII-V2",
+      "plan": "projects/CII-V2/PLAN.md",
+      "name": "內容與資訊整合",
+      "responsibility": "資料血緣、搜尋與推薦權限",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 15,
+      "id": "ADM-V9",
+      "plan": "projects/ADM-V9/PLAN.md",
+      "name": "全後台 CMS",
+      "responsibility": "資安與資料治理管理介面",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 16,
+      "id": "ESI-V1",
+      "plan": "projects/ESI-V1/PLAN.md",
+      "name": "外部服務",
+      "responsibility": "第三方服務風險與金鑰",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 17,
+      "id": "INF-V2",
+      "plan": "projects/INF-V2/PLAN.md",
+      "name": "基礎設施",
+      "responsibility": "主機、容器與網路安全基線",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 18,
+      "id": "APP-V1.0",
+      "plan": "projects/APP-V1.0/PLAN.md",
+      "name": "原生 App",
+      "responsibility": "行動端安全與隱私驗收",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 19,
+      "id": "LSI-V1.0",
+      "plan": "projects/LSI-V1.0/PLAN.md",
+      "name": "舊系統盤點",
+      "responsibility": "既有安全功能繼承",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 20,
+      "id": "NSR-V1.0",
+      "plan": "projects/NSR-V1.0/PLAN.md",
+      "name": "新系統架構",
+      "responsibility": "安全邊界及共用安全服務",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 21,
+      "id": "DBM-V1.0",
+      "plan": "projects/DBM-V1.0/PLAN.md",
+      "name": "資料庫重構",
+      "responsibility": "資料分級、加密及生命週期",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    },
+    {
+      "original_number": 22,
+      "id": "BAPI-V1.0",
+      "plan": "projects/BAPI-V1.0/PLAN.md",
+      "name": "後端與 API",
+      "responsibility": "API 安全政策及測試矩陣",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION"
+    }
+  ],
+  "other_business_projects": [
+    "HP-V8.0",
+    "CE-R-V1.0",
+    "TMAP-V1.0",
+    "AV-V6.0",
+    "LL-V8.0",
+    "EV-V7.0",
+    "NEWS-V1.0",
+    "SSU-V1.0"
+  ],
+  "batches": [
+    {
+      "id": "B01",
+      "name": "安全盤點與架構",
+      "tasks": [
+        "SDG01",
+        "SDG02",
+        "SDG03",
+        "SDG04",
+        "SDG05",
+        "SDG06",
+        "SDG07",
+        "SDG08"
+      ],
+      "description": "建立資產清冊、威脅模型及安全基線。"
+    },
+    {
+      "id": "B02",
+      "name": "基建與身分安全",
+      "tasks": [
+        "SDG09",
+        "SDG10",
+        "SDG11",
+        "SDG12",
+        "SDG13",
+        "SDG14",
+        "SDG15",
+        "SDG16",
+        "SDG25",
+        "SDG26",
+        "SDG27",
+        "SDG28",
+        "SDG29",
+        "SDG30",
+        "SDG31",
+        "SDG32"
+      ],
+      "description": "配合新 VPS 建置，先完成信任邊界與認證。"
+    },
+    {
+      "id": "B03",
+      "name": "應用與 API 安全",
+      "tasks": [
+        "SDG17",
+        "SDG18",
+        "SDG19",
+        "SDG20",
+        "SDG21",
+        "SDG22",
+        "SDG23",
+        "SDG24"
+      ],
+      "description": "整合新後端架構及全部業務模組。"
+    },
+    {
+      "id": "B04",
+      "name": "資料及隱私治理",
+      "tasks": [
+        "SDG33",
+        "SDG34",
+        "SDG35",
+        "SDG36",
+        "SDG37",
+        "SDG38",
+        "SDG39",
+        "SDG40",
+        "SDG49",
+        "SDG50",
+        "SDG51",
+        "SDG52",
+        "SDG53",
+        "SDG54",
+        "SDG55",
+        "SDG56"
+      ],
+      "description": "配合資料庫重構與資料遷移完成治理。"
+    },
+    {
+      "id": "B05",
+      "name": "監控及安全開發",
+      "tasks": [
+        "SDG57",
+        "SDG58",
+        "SDG59",
+        "SDG60",
+        "SDG61",
+        "SDG62",
+        "SDG63",
+        "SDG64",
+        "SDG65",
+        "SDG66",
+        "SDG67",
+        "SDG68",
+        "SDG69",
+        "SDG70",
+        "SDG71",
+        "SDG72"
+      ],
+      "description": "建立事件中心、掃描、告警與部署防護。"
+    },
+    {
+      "id": "B06",
+      "name": "操作介面重構",
+      "tasks": [
+        "SDG73",
+        "SDG74",
+        "SDG75",
+        "SDG76",
+        "SDG77",
+        "SDG78",
+        "SDG79",
+        "SDG80"
+      ],
+      "description": "完成 CMS、會員安全中心及跨裝置介面。"
+    },
+    {
+      "id": "B07",
+      "name": "效能與元件整合",
+      "tasks": [
+        "SDG81",
+        "SDG82",
+        "SDG83",
+        "SDG84",
+        "SDG85",
+        "SDG86",
+        "SDG87",
+        "SDG88"
+      ],
+      "description": "消除重複實作並進行安全效能測試。"
+    },
+    {
+      "id": "B08",
+      "name": "正式驗收與發布",
+      "tasks": [
+        "SDG89",
+        "SDG90",
+        "SDG91",
+        "SDG92",
+        "SDG93",
+        "SDG94",
+        "SDG95",
+        "SDG96"
+      ],
+      "description": "全量測試、資料還原演練、部署與正式複驗。"
+    }
+  ],
+  "task_dependencies": [
+    {
+      "id": "SDG01",
+      "depends_on": []
+    },
+    {
+      "id": "SDG02",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG03",
+      "depends_on": [
+        "SDG01",
+        "SDG02"
+      ]
+    },
+    {
+      "id": "SDG04",
+      "depends_on": [
+        "SDG03"
+      ]
+    },
+    {
+      "id": "SDG05",
+      "depends_on": [
+        "SDG03"
+      ]
+    },
+    {
+      "id": "SDG06",
+      "depends_on": [
+        "SDG01",
+        "SDG03"
+      ]
+    },
+    {
+      "id": "SDG07",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG08",
+      "depends_on": [
+        "SDG01",
+        "SDG03"
+      ]
+    },
+    {
+      "id": "SDG09",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG10",
+      "depends_on": [
+        "SDG09"
+      ]
+    },
+    {
+      "id": "SDG11",
+      "depends_on": [
+        "SDG09"
+      ]
+    },
+    {
+      "id": "SDG12",
+      "depends_on": [
+        "SDG09"
+      ]
+    },
+    {
+      "id": "SDG13",
+      "depends_on": [
+        "SDG09",
+        "SDG10",
+        "SDG11"
+      ]
+    },
+    {
+      "id": "SDG14",
+      "depends_on": [
+        "SDG09"
+      ]
+    },
+    {
+      "id": "SDG15",
+      "depends_on": [
+        "SDG09",
+        "SDG14"
+      ]
+    },
+    {
+      "id": "SDG16",
+      "depends_on": [
+        "SDG11"
+      ]
+    },
+    {
+      "id": "SDG17",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG18",
+      "depends_on": [
+        "SDG11",
+        "SDG17"
+      ]
+    },
+    {
+      "id": "SDG19",
+      "depends_on": [
+        "SDG17"
+      ]
+    },
+    {
+      "id": "SDG20",
+      "depends_on": [
+        "SDG17"
+      ]
+    },
+    {
+      "id": "SDG21",
+      "depends_on": [
+        "SDG17"
+      ]
+    },
+    {
+      "id": "SDG22",
+      "depends_on": [
+        "SDG17"
+      ]
+    },
+    {
+      "id": "SDG23",
+      "depends_on": [
+        "SDG17"
+      ]
+    },
+    {
+      "id": "SDG24",
+      "depends_on": [
+        "SDG09",
+        "SDG17"
+      ]
+    },
+    {
+      "id": "SDG25",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG26",
+      "depends_on": [
+        "SDG25"
+      ]
+    },
+    {
+      "id": "SDG27",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG28",
+      "depends_on": [
+        "SDG27"
+      ]
+    },
+    {
+      "id": "SDG29",
+      "depends_on": [
+        "SDG27"
+      ]
+    },
+    {
+      "id": "SDG30",
+      "depends_on": [
+        "SDG27"
+      ]
+    },
+    {
+      "id": "SDG31",
+      "depends_on": [
+        "SDG16"
+      ]
+    },
+    {
+      "id": "SDG32",
+      "depends_on": [
+        "SDG27",
+        "SDG28"
+      ]
+    },
+    {
+      "id": "SDG33",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG34",
+      "depends_on": [
+        "SDG33"
+      ]
+    },
+    {
+      "id": "SDG35",
+      "depends_on": [
+        "SDG33"
+      ]
+    },
+    {
+      "id": "SDG36",
+      "depends_on": [
+        "SDG33",
+        "SDG35"
+      ]
+    },
+    {
+      "id": "SDG37",
+      "depends_on": [
+        "SDG33"
+      ]
+    },
+    {
+      "id": "SDG38",
+      "depends_on": [
+        "SDG33"
+      ]
+    },
+    {
+      "id": "SDG39",
+      "depends_on": [
+        "SDG34",
+        "SDG38"
+      ]
+    },
+    {
+      "id": "SDG40",
+      "depends_on": [
+        "SDG33",
+        "SDG37"
+      ]
+    },
+    {
+      "id": "SDG49",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG50",
+      "depends_on": [
+        "SDG34",
+        "SDG49",
+        "SDG31"
+      ]
+    },
+    {
+      "id": "SDG51",
+      "depends_on": [
+        "SDG34",
+        "SDG31"
+      ]
+    },
+    {
+      "id": "SDG52",
+      "depends_on": [
+        "SDG34"
+      ]
+    },
+    {
+      "id": "SDG53",
+      "depends_on": [
+        "SDG33",
+        "SDG34"
+      ]
+    },
+    {
+      "id": "SDG54",
+      "depends_on": [
+        "SDG53",
+        "SDG36"
+      ]
+    },
+    {
+      "id": "SDG55",
+      "depends_on": [
+        "SDG49",
+        "SDG51"
+      ]
+    },
+    {
+      "id": "SDG56",
+      "depends_on": [
+        "SDG55"
+      ]
+    },
+    {
+      "id": "SDG57",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG58",
+      "depends_on": [
+        "SDG57"
+      ]
+    },
+    {
+      "id": "SDG59",
+      "depends_on": [
+        "SDG57",
+        "SDG58"
+      ]
+    },
+    {
+      "id": "SDG60",
+      "depends_on": [
+        "SDG57"
+      ]
+    },
+    {
+      "id": "SDG61",
+      "depends_on": [
+        "SDG60"
+      ]
+    },
+    {
+      "id": "SDG62",
+      "depends_on": [
+        "SDG58",
+        "SDG61"
+      ]
+    },
+    {
+      "id": "SDG63",
+      "depends_on": [
+        "SDG61"
+      ]
+    },
+    {
+      "id": "SDG64",
+      "depends_on": [
+        "SDG61",
+        "SDG62",
+        "SDG63"
+      ]
+    },
+    {
+      "id": "SDG65",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG66",
+      "depends_on": [
+        "SDG65"
+      ]
+    },
+    {
+      "id": "SDG67",
+      "depends_on": [
+        "SDG29"
+      ]
+    },
+    {
+      "id": "SDG68",
+      "depends_on": [
+        "SDG65"
+      ]
+    },
+    {
+      "id": "SDG69",
+      "depends_on": [
+        "SDG66",
+        "SDG67"
+      ]
+    },
+    {
+      "id": "SDG70",
+      "depends_on": [
+        "SDG65",
+        "SDG68"
+      ]
+    },
+    {
+      "id": "SDG71",
+      "depends_on": [
+        "SDG01"
+      ]
+    },
+    {
+      "id": "SDG72",
+      "depends_on": [
+        "SDG69",
+        "SDG70"
+      ]
+    },
+    {
+      "id": "SDG73",
+      "depends_on": [
+        "SDG57",
+        "SDG60"
+      ]
+    },
+    {
+      "id": "SDG74",
+      "depends_on": [
+        "SDG61"
+      ]
+    },
+    {
+      "id": "SDG75",
+      "depends_on": [
+        "SDG11"
+      ]
+    },
+    {
+      "id": "SDG76",
+      "depends_on": [
+        "SDG05"
+      ]
+    },
+    {
+      "id": "SDG77",
+      "depends_on": [
+        "SDG57"
+      ]
+    },
+    {
+      "id": "SDG78",
+      "depends_on": [
+        "SDG13",
+        "SDG58"
+      ]
+    },
+    {
+      "id": "SDG79",
+      "depends_on": [
+        "SDG12",
+        "SDG38",
+        "SDG39"
+      ]
+    },
+    {
+      "id": "SDG80",
+      "depends_on": [
+        "SDG73",
+        "SDG74",
+        "SDG75",
+        "SDG76",
+        "SDG77",
+        "SDG78",
+        "SDG79"
+      ]
+    },
+    {
+      "id": "SDG81",
+      "depends_on": [
+        "SDG09",
+        "SDG12"
+      ]
+    },
+    {
+      "id": "SDG82",
+      "depends_on": [
+        "SDG11",
+        "SDG18"
+      ]
+    },
+    {
+      "id": "SDG83",
+      "depends_on": [
+        "SDG57",
+        "SDG58",
+        "SDG60"
+      ]
+    },
+    {
+      "id": "SDG84",
+      "depends_on": [
+        "SDG39",
+        "SDG53",
+        "SDG54"
+      ]
+    },
+    {
+      "id": "SDG85",
+      "depends_on": [
+        "SDG11",
+        "SDG82"
+      ]
+    },
+    {
+      "id": "SDG86",
+      "depends_on": [
+        "SDG65",
+        "SDG66",
+        "SDG67"
+      ]
+    },
+    {
+      "id": "SDG87",
+      "depends_on": [
+        "SDG57",
+        "SDG58",
+        "SDG53"
+      ]
+    },
+    {
+      "id": "SDG88",
+      "depends_on": [
+        "SDG73",
+        "SDG74",
+        "SDG77"
+      ]
+    },
+    {
+      "id": "SDG89",
+      "depends_on": [
+        "SDG09",
+        "SDG10",
+        "SDG11",
+        "SDG12",
+        "SDG13",
+        "SDG18",
+        "SDG82"
+      ]
+    },
+    {
+      "id": "SDG90",
+      "depends_on": [
+        "SDG17",
+        "SDG18",
+        "SDG19",
+        "SDG20",
+        "SDG21",
+        "SDG22",
+        "SDG23",
+        "SDG24",
+        "SDG65",
+        "SDG66",
+        "SDG67",
+        "SDG68",
+        "SDG89"
+      ]
+    },
+    {
+      "id": "SDG91",
+      "depends_on": [
+        "SDG09",
+        "SDG11",
+        "SDG12",
+        "SDG24"
+      ]
+    },
+    {
+      "id": "SDG92",
+      "depends_on": [
+        "SDG34",
+        "SDG35",
+        "SDG36",
+        "SDG37",
+        "SDG38",
+        "SDG39",
+        "SDG49",
+        "SDG50",
+        "SDG51",
+        "SDG52",
+        "SDG53",
+        "SDG54",
+        "SDG84"
+      ]
+    },
+    {
+      "id": "SDG93",
+      "depends_on": [
+        "SDG55",
+        "SDG56"
+      ]
+    },
+    {
+      "id": "SDG94",
+      "depends_on": [
+        "SDG85",
+        "SDG86",
+        "SDG87",
+        "SDG88",
+        "SDG60"
+      ]
+    },
+    {
+      "id": "SDG95",
+      "depends_on": [
+        "SDG89",
+        "SDG90",
+        "SDG91",
+        "SDG92",
+        "SDG93",
+        "SDG94"
+      ]
+    },
+    {
+      "id": "SDG96",
+      "depends_on": [
+        "SDG95"
+      ]
+    }
+  ],
+  "cancelled_tasks": [
+    "SDG41",
+    "SDG42",
+    "SDG43",
+    "SDG44",
+    "SDG45",
+    "SDG46",
+    "SDG47",
+    "SDG48"
+  ],
+  "execution_gates": [
+    "SDG01–08：完整資產清冊、資料流及風險對照，每個已知公開服務明確用途。",
+    "所有受保護 API 由伺服器執行物件／欄位權限；不得僅前台隱藏。",
+    "未設SMTP停信箱驗證、依賴驗證信箱的復原與權限流程須調整，不冒充驗證。",
+    "敏感操作不得樂觀更新；後端確認、影響預覽、再驗證、防重複提交、實際結果及稽核。",
+    "事件誤報、重複、等待、緩解、複驗失敗、風險例外均可追溯；例外不當修補完成。",
+    "未知、過期、失敗資料不能顯示安全通過；掃描須授權隔離，不在正式站任意做破壞測試。",
+    "既有內容授權與限制保留；不新增已取消的文化專屬治理。一般限制資料不得從搜尋、推薦、快取、API、媒體等越權洩漏。",
+    "保留期限屬初始建議，核對容量及適用法；刪除涵蓋索引、衍生資料、可控快取及物件；不可變備份還原後重套刪除。",
+    "所有九個效能指標實際量測，另外記錄 API p95、額外延遲、掃描資源占用及事件寫入成本；RPO/RTO需還原演練。",
+    "引用遷移、相容性、測試與回滾先行，禁止將不同責任的分層防護當重複功能。",
+    "全站設計與NAD、完整狀態、無障礙、效能、Android實測與iOS未驗證獨立記錄。",
+    "W1/Z1備份獨立驗收、鎖與明確授權；L1維持正式營運，禁止自行重置或DNS切換；正式環境全量複驗才可判定完成。"
+  ]
+}

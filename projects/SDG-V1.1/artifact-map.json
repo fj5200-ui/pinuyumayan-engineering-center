@@ -1,0 +1,29 @@
+{
+  "project_id": "SDG-V1.1",
+  "original_proposed_directory": "23-security-data-governance/",
+  "actual_directory": "projects/SDG-V1.1",
+  "artifact_mapping": {
+    "README.md": "README.md（本工程入口）",
+    "master-plan.md": "PLAN.md（有效完整18節）",
+    "engineering-items.yaml": "tasks.json（96個原工號記錄、88有效、8取消）",
+    "dependencies.yaml": "dependencies.json",
+    "security-architecture.md": "PLAN.md 第二節與 specifications.json；實際拓撲待SDG01–04",
+    "threat-model.md": "SDG03 待產出；不假造現況",
+    "asset-inventory.yaml": "SDG01/33 待產出；不假造清冊",
+    "access-control-matrix.yaml": "SDG11/75/89 待產出；不假造權限",
+    "data-classification.yaml": "specifications.json data_levels／SDG34",
+    "cultural-data-policy.md": "CANCELLED_NO_FILE",
+    "privacy-policy-spec.md": "PLAN.md 第五節E及第十、十一節；SDG37–40 待實作",
+    "retention-policy.yaml": "specifications.json retention_initial／SDG53",
+    "incident-response.md": "PLAN.md 第五節H與第九節；SDG63 待產出手冊",
+    "backup-recovery.md": "PLAN.md 第五節G、第十一至十三節；SDG55–56、93 待實際證據",
+    "ui-component-mapping.md": "PLAN.md 第六至八節／specifications.json",
+    "component-consolidation.md": "PLAN.md 第十四節／specifications.json",
+    "performance-budget.yaml": "PLAN.md 第十三節／specifications.json",
+    "migration-plan.md": "PLAN.md 第十二、十五、十六節與 dependencies.json；SDG95 待核定實際遷移",
+    "acceptance-criteria.yaml": "ACCEPTANCE.md、acceptance.json",
+    "execution-status.yaml": "STATUS.md、execution-state.json",
+    "evidence/": "執行後依總控寫入脫敏證據；尚無實證",
+    "rollback/": "執行後依總控寫入真實回滾計畫及演練；尚未施工"
+  }
+}

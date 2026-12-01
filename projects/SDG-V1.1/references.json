@@ -1,0 +1,66 @@
+{
+  "project_id": "SDG-V1.1",
+  "source_attachments": [
+    {
+      "filename": "bob.today_元件指令大全 (1).md",
+      "bytes": 224830,
+      "sha256": "f56e90ecbfcacaeababc92cc3f4a441bd72c2e0f6475c9ee4ea7646f2b93ca11",
+      "git_blob_sha": "33f2b6002785ee9a87b4d245aebb0a6bfc6a591e",
+      "catalog_items": 1028,
+      "path": "projects/SDG-V1.1/references/bob.today_元件指令大全 (1).md",
+      "verified": "MATCH_LOCAL_UPLOAD"
+    },
+    {
+      "filename": "去除AI感指令(1).md",
+      "bytes": 20305,
+      "sha256": "cdeeaa3bc36991917011a1ff4c25e9464f3f85664d5f40e3609e469df0679580",
+      "git_blob_sha": "159153650d345faed56c499bfd37953f7a1e9122",
+      "task_range": "NAD01–NAD28",
+      "path": "projects/SDG-V1.1/references/去除AI感指令(1).md",
+      "verified": "MATCH_LOCAL_UPLOAD"
+    }
+  ],
+  "shared_catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+  "catalog_index_usage": "SHARED_LOCATOR_ONLY",
+  "catalog_classified": 0,
+  "technical_references": [
+    {
+      "topic": "NIST CSF 2.0",
+      "url": "https://www.nist.gov/cyberframework",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    },
+    {
+      "topic": "OWASP ASVS 5.0.0",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    },
+    {
+      "topic": "OWASP API Security Top 10",
+      "url": "https://owasp.org/API-Security/",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    },
+    {
+      "topic": "OWASP MASVS",
+      "url": "https://mas.owasp.org/MASVS/",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    },
+    {
+      "topic": "WCAG 2.2 AA",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    },
+    {
+      "topic": "個人資料保護法",
+      "url": "https://law.moj.gov.tw/",
+      "status": "PENDING_VERSION_AND_APPLICABILITY_VERIFICATION"
+    }
+  ],
+  "historical_only": [
+    {
+      "topic": "原住民族傳統智慧創作保護條例",
+      "url": "https://law.moj.gov.tw/",
+      "status": "CANCELLED_AS_NEW_SDG_SPECIAL_GOVERNANCE_SCOPE; EXISTING_LEGAL_OBLIGATIONS_UNAFFECTED"
+    }
+  ],
+  "note": "原始附件已於本輪以本機位元組長度、SHA256、Git blob SHA及BAPI引用原始blob核對相同；沿用原文，不是截取摘要。九站索引只定位，施工逐項判定；技術官方入口待實作時核定版本及法規生效狀態。"
+}

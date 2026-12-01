@@ -1,0 +1,536 @@
+{
+  "project_id": "SDG-V1.1",
+  "original_total": 25,
+  "total": 24,
+  "cancelled_total": 1,
+  "verified": 0,
+  "status": "NOT_VERIFIED",
+  "original": [
+    {
+      "id": "SDG-AC01",
+      "category": "身分與應用安全",
+      "requirement": "全部受保護路由完成身分及資源層級授權測試",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC02",
+      "category": "身分與應用安全",
+      "requirement": "不存在已知重大可利用漏洞或未修復的嚴重安全缺失",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC03",
+      "category": "身分與應用安全",
+      "requirement": "管理員 MFA、權限撤銷及工作階段安全通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC04",
+      "category": "身分與應用安全",
+      "requirement": "檔案上傳、Webhook、外部請求及即時通訊防護通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC05",
+      "category": "身分與應用安全",
+      "requirement": "正式環境不存在外洩金鑰及非必要測試入口",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC06",
+      "category": "資料與文化治理",
+      "requirement": "正式資料資產完成盤點及分級",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC07",
+      "category": "資料與文化治理",
+      "requirement": "個資權利請求、匯出、保存與刪除流程通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC08",
+      "category": "資料與文化治理",
+      "requirement": "文化來源、公開限制及必要授權完成核對",
+      "status": "CANCELLED",
+      "evidence": [],
+      "executable": false,
+      "reason": "V1.1 取消專屬治理驗收；既有內容授權與一般資料保護仍保留。"
+    },
+    {
+      "id": "SDG-AC09",
+      "category": "資料與文化治理",
+      "requirement": "限制內容未出現在未授權搜尋、推薦、快取及公開 API",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC10",
+      "category": "資料與文化治理",
+      "requirement": "第三方服務資料傳輸符合核准用途",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC11",
+      "category": "視覺與操作",
+      "requirement": "全部管理頁面沿用 PDS 與 NAD 規範",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC12",
+      "category": "視覺與操作",
+      "requirement": "深淺色、響應式、多語及 WCAG 2.2 AA 驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC13",
+      "category": "視覺與操作",
+      "requirement": "載入、失敗、離線、無權限及危險操作狀態完整",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC14",
+      "category": "視覺與操作",
+      "requirement": "安全數據真實可追溯，不顯示虛構指標",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC15",
+      "category": "視覺與操作",
+      "requirement": "作用相同的重複元件完成遷移及清理",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC16",
+      "category": "基礎設施與效能",
+      "requirement": "主機、容器、資料庫、S3 安全基線通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC17",
+      "category": "基礎設施與效能",
+      "requirement": "安全掃描及日誌未造成重大效能退化",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC18",
+      "category": "基礎設施與效能",
+      "requirement": "備份可用且完成隔離環境還原演練",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC19",
+      "category": "基礎設施與效能",
+      "requirement": "告警、事件應變及稽核證據完整",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC20",
+      "category": "基礎設施與效能",
+      "requirement": "Android 完成實際安全測試，iOS 未驗證項目獨立列示",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC21",
+      "category": "正式部署與複驗",
+      "requirement": "所有工程相依項目及發布鎖已確認",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC22",
+      "category": "正式部署與複驗",
+      "requirement": "全量安全回歸及資料完整性測試通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC23",
+      "category": "正式部署與複驗",
+      "requirement": "正式發布產物及部署版本正確",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC24",
+      "category": "正式部署與複驗",
+      "requirement": "正式環境安全設定、核心功能及監控複驗通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC25",
+      "category": "正式部署與複驗",
+      "requirement": "回滾計畫、復原證據及剩餘風險紀錄完整",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    }
+  ],
+  "active": [
+    {
+      "id": "SDG-AC01",
+      "category": "身分與應用安全",
+      "requirement": "全部受保護路由完成身分及資源層級授權測試",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC02",
+      "category": "身分與應用安全",
+      "requirement": "不存在已知重大可利用漏洞或未修復的嚴重安全缺失",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC03",
+      "category": "身分與應用安全",
+      "requirement": "管理員 MFA、權限撤銷及工作階段安全通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC04",
+      "category": "身分與應用安全",
+      "requirement": "檔案上傳、Webhook、外部請求及即時通訊防護通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC05",
+      "category": "身分與應用安全",
+      "requirement": "正式環境不存在外洩金鑰及非必要測試入口",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC06",
+      "category": "資料與隱私治理",
+      "requirement": "正式資料資產完成盤點及分級",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC07",
+      "category": "資料與隱私治理",
+      "requirement": "個資權利請求、匯出、保存與刪除流程通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC09",
+      "category": "資料與隱私治理",
+      "requirement": "限制內容未出現在未授權搜尋、推薦、快取及公開 API",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC10",
+      "category": "資料與隱私治理",
+      "requirement": "第三方服務資料傳輸符合核准用途",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC11",
+      "category": "視覺與操作",
+      "requirement": "全部管理頁面沿用 PDS 與 NAD 規範",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC12",
+      "category": "視覺與操作",
+      "requirement": "深淺色、響應式、多語及 WCAG 2.2 AA 驗收",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC13",
+      "category": "視覺與操作",
+      "requirement": "載入、失敗、離線、無權限及危險操作狀態完整",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC14",
+      "category": "視覺與操作",
+      "requirement": "安全數據真實可追溯，不顯示虛構指標",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC15",
+      "category": "視覺與操作",
+      "requirement": "作用相同的重複元件完成遷移及清理",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC16",
+      "category": "基礎設施與效能",
+      "requirement": "主機、容器、資料庫、S3 安全基線通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC17",
+      "category": "基礎設施與效能",
+      "requirement": "安全掃描及日誌未造成重大效能退化",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC18",
+      "category": "基礎設施與效能",
+      "requirement": "備份可用且完成隔離環境還原演練",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC19",
+      "category": "基礎設施與效能",
+      "requirement": "告警、事件應變及稽核證據完整",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC20",
+      "category": "基礎設施與效能",
+      "requirement": "Android 完成實際安全測試，iOS 未驗證項目獨立列示",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC21",
+      "category": "正式部署與複驗",
+      "requirement": "所有工程相依項目及發布鎖已確認",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC22",
+      "category": "正式部署與複驗",
+      "requirement": "全量安全回歸及資料完整性測試通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC23",
+      "category": "正式部署與複驗",
+      "requirement": "正式發布產物及部署版本正確",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC24",
+      "category": "正式部署與複驗",
+      "requirement": "正式環境安全設定、核心功能及監控複驗通過",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    },
+    {
+      "id": "SDG-AC25",
+      "category": "正式部署與複驗",
+      "requirement": "回滾計畫、復原證據及剩餘風險紀錄完整",
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "executable": true
+    }
+  ],
+  "additional_gates": [
+    {
+      "id": "SDG-GATE01",
+      "requirement": "SDG01–08：完整資產清冊、資料流及風險對照，每個已知公開服務明確用途。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE02",
+      "requirement": "所有受保護 API 由伺服器執行物件／欄位權限；不得僅前台隱藏。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE03",
+      "requirement": "未設SMTP停信箱驗證、依賴驗證信箱的復原與權限流程須調整，不冒充驗證。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE04",
+      "requirement": "敏感操作不得樂觀更新；後端確認、影響預覽、再驗證、防重複提交、實際結果及稽核。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE05",
+      "requirement": "事件誤報、重複、等待、緩解、複驗失敗、風險例外均可追溯；例外不當修補完成。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE06",
+      "requirement": "未知、過期、失敗資料不能顯示安全通過；掃描須授權隔離，不在正式站任意做破壞測試。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE07",
+      "requirement": "既有內容授權與限制保留；不新增已取消的文化專屬治理。一般限制資料不得從搜尋、推薦、快取、API、媒體等越權洩漏。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE08",
+      "requirement": "保留期限屬初始建議，核對容量及適用法；刪除涵蓋索引、衍生資料、可控快取及物件；不可變備份還原後重套刪除。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE09",
+      "requirement": "所有九個效能指標實際量測，另外記錄 API p95、額外延遲、掃描資源占用及事件寫入成本；RPO/RTO需還原演練。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE10",
+      "requirement": "引用遷移、相容性、測試與回滾先行，禁止將不同責任的分層防護當重複功能。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE11",
+      "requirement": "全站設計與NAD、完整狀態、無障礙、效能、Android實測與iOS未驗證獨立記錄。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "SDG-GATE12",
+      "requirement": "W1/Z1備份獨立驗收、鎖與明確授權；L1維持正式營運，禁止自行重置或DNS切換；正式環境全量複驗才可判定完成。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "metrics": [
+    {
+      "name": "未修復重大可利用漏洞",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "必要 API 授權檢查覆蓋",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "管理員 MFA 啟用",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "敏感資料資產分級",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "核心資料 RPO 初始目標",
+      "target": "≤ 15 分鐘",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "核心服務 RTO 初始目標",
+      "target": "≤ 2 小時",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Web INP p75 目標",
+      "target": "≤ 200 ms",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Web LCP p75 目標",
+      "target": "≤ 2.5 秒",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Web CLS p75 目標",
+      "target": "≤ 0.1",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "note": "原第8條取消、原第9條保留一般安全；禁止取消驗收進入有效分母。"
+}

@@ -1,0 +1,45 @@
+{
+  "project_id": "SDG-V1.1",
+  "status": "PENDING",
+  "planning_status": "PLANNED_REVISED",
+  "original_total": 96,
+  "total": 88,
+  "tasks_total": 88,
+  "cancelled_total": 8,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_original_total": 25,
+  "acceptance_total": 24,
+  "acceptance_cancelled": 1,
+  "acceptance_verified": 0,
+  "metrics_total": 9,
+  "metrics_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "reset_authorized": false,
+  "retirement_authorized": false,
+  "schedule_created": false,
+  "locks_verified": false,
+  "locks": {
+    "deployment": null,
+    "scope": null,
+    "migration": null
+  },
+  "next_phase": "B01 SDG01–08；同步安全基線、威脅模型、供應鏈檢查、效能與備份前置",
+  "blockers": [
+    "尚未實際掃描正式站、原始碼、主機、容器與資料資產；缺現況清冊、效能及漏洞基線",
+    "既有架構、VPS 角色與各工程安全責任、政策、權限矩陣需實際核對",
+    "W1/Z1 重置前備份及獨立還原、部署互斥鎖、現行 OIDC 輪替與遷移狀態待核對",
+    "尚未取得本工程新增施工及正式部署授權",
+    "法規生效及標準版本、各數值及保存期限尚待施工核定",
+    "iOS 既定缺實測環境分列；Android 亦尚未施工"
+  ],
+  "evidence": [],
+  "platforms": {
+    "web": "NOT_VERIFIED",
+    "cms": "NOT_VERIFIED",
+    "android": "NOT_VERIFIED",
+    "ios": "NOT_VERIFIED"
+  },
+  "note": "第23項是登錄序號，資安與資料治理P0必要前置需與LSI/NSR/DBM/BAPI/INF/IAM從基線起協同，不是等前22項全部完工才執行。逐號依賴、P0/P1分配及驗收ID為匯出時初始索引建議；依真實契約和原批次調整並留證據。SDG41–48 CANCELLED，不得施工、排程、重新編號、驗收或計入分母；原V1.0僅歷史。安全測試、供應鏈檢查、掃描基線、效能及備份自第一批開始；不重複現有備份或OIDC輪替，不自行重置、切DNS、修改正式環境。"
+}

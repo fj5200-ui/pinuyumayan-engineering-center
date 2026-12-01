@@ -231,3 +231,16 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 - `projects/BAPI-V1.0/references.json`、`projects/BAPI-V1.0/references/`：兩份原附件完整 blob 核對一致；共用九站索引定位。
 
 第22項為登錄序號，P0 基礎後端前置，非第22順位；BAPI01–02依第19 LSI，BAPI03–12依第20 NSR與第21 DBM 實際架構/資料契約，非等整體工程全部正式完成才可開工。與INF及既有備份協同；安全、監控、效能基線及測試從首批開始。逐號 depends_on、P0/P1 為匯出建議，不得取代真實依賴。BAPI92 可先盤點及完成低風險安全清理、遷移準備，實際舊API/服務退役必須相容遷移、引用查驗、正式複驗、獨立核准及回滾能力；BAPI95 後先執行 BAPI96 的 PRODUCTION_REVERIFIED 子里程碑，僅證據不標 PASS，BAPI92 退役後 BAPI96 最終全量複驗與驗收，避免循環。 不重複施工，不新增正式部署、主機重置、退役或排程授權。
+
+
+## SDG V1.1｜（23）全站資安與資料治理全面升級工程
+
+- `projects/SDG-V1.1/PLAN.md`：有效完整18節、11類88有效工號、8批、24有效原驗收、完整散列規格與視覺流程文字化。
+- `projects/SDG-V1.1/history/PLAN-V1.0.md`：原V1.0全18節、96工號、12類、25原驗收及原專屬文化欄位完整歷史；非執行入口。
+- `projects/SDG-V1.1/REVISION.md`、`projects/SDG-V1.1/USER-INSTRUCTIONS.md`：使用者修訂及原始指示，SDG41–SDG48取消，不重編、不施工、不驗收；不刪除既有內容授權。
+- `projects/SDG-V1.1/tasks.json`、`projects/SDG-V1.1/cancelled-tasks.json`：96原工號記錄，僅88有效可執行，8取消隔離，原編號不變。
+- `projects/SDG-V1.1/ACCEPTANCE.md`、`projects/SDG-V1.1/acceptance.json`：原25條保留，24有效／1取消及逐項驗收、散列閘門與9指標。
+- `projects/SDG-V1.1/STATUS.md`、`projects/SDG-V1.1/execution-state.json`：真實0/88、0/24，阻塞及接續；`projects/SDG-V1.1/dependencies.json`、`projects/SDG-V1.1/specifications.json`、`projects/SDG-V1.1/artifact-map.json` 完整規格、相依與目錄映射。
+- `projects/SDG-V1.1/references/`、`projects/SDG-V1.1/references.json`：兩份原始附件及雜湊，九站共用索引。
+
+第23項是登錄序號，資安與資料治理P0必要前置需與LSI/NSR/DBM/BAPI/INF/IAM從基線起協同，不是等前22項全部完工才執行。逐號依賴、P0/P1分配及驗收ID為匯出時初始索引建議；依真實契約和原批次調整並留證據。SDG41–48 CANCELLED，不得施工、排程、重新編號、驗收或計入分母；原V1.0僅歷史。安全測試、供應鏈檢查、掃描基線、效能及備份自第一批開始；不重複現有備份或OIDC輪替，不自行重置、切DNS、修改正式環境。
