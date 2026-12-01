@@ -45,3 +45,13 @@ HP 先從 HP01–02 開始，依 DSU、SCF 與各業務模組契約整合，不�
 - projects/CE-R-V1.0/references/、projects/CE-R-V1.0/references.json：兩份完整原附件、雜湊與九站共用索引定位。
 
 先 CE-R01–06，依八批及實際相依性施工；相對優先 4 為登錄建議。文化探索負責文化內容與策展，跨模組功能接入全站服務，不重複施工。登錄不等同授權施工或正式發布。
+
+## TMAP V1.0｜部落地圖新一輪全面升級
+
+- `projects/TMAP-V1.0/PLAN.md`：完整十節、TMAP01–TMAP60、八階段／十批、全部技術規格及圖形示意文字化、10 類地圖分類、10 項詳細頁資訊、10 類 CMS 入口、8 項資料品質檢查、7 類動效時長、12 項效能目標、25 類整併候選、12 項去 AI 感及 10 項文案對照、56 條原驗收。
+- `projects/TMAP-V1.0/tasks.json`：60 項機器可讀任務、批次、相依、狀態與證據欄位。
+- `projects/TMAP-V1.0/ACCEPTANCE.md`：56 條原清單及全部散列驗收閘門。
+- `projects/TMAP-V1.0/STATUS.md`：真實進度、既有部落地圖原工程編號待核對、限制及交接。
+- `projects/TMAP-V1.0/references/`、`projects/TMAP-V1.0/references.json`：兩份完整原附件、雜湊及九站共用索引定位。
+
+先 TMAP01，依原十批及真實相依施工；相對優先 5 為登錄建議。地圖與地理業務由 TMAP 負責，與 DSU、SCF、HP、CE-R、CMS、內容關聯、Cloudflare、會員及原生 App 協調，禁止重複施工；登錄不等同授權施工或正式發布。

@@ -1,0 +1,2112 @@
+{
+  "project_id": "TMAP-V1.0",
+  "total": 60,
+  "phase_count": 8,
+  "batch_count": 10,
+  "priority": 5,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "初始相依為匯出新增建議閘門。先 TMAP01；依原十批及實際相依、授權與鎖協同；效能、無障礙、地理資料品質、公開限制與整併盤點自基線開始。TMAP59 全量整合驗收，TMAP60 正式部署及複驗。不得只讀 tasks.json。舊工程編號、原文及證據待 TMAP01 核對。",
+  "batches": [
+    {
+      "batch": "B01",
+      "name": "現況盤點與基線建立",
+      "range": "TMAP01",
+      "scope": "現況盤點與基線建立",
+      "task_ids": [
+        "TMAP01"
+      ]
+    },
+    {
+      "batch": "B02",
+      "name": "地圖核心架構",
+      "range": "TMAP11–TMAP16",
+      "scope": "地圖核心架構",
+      "task_ids": [
+        "TMAP11",
+        "TMAP12",
+        "TMAP13",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ]
+    },
+    {
+      "batch": "B03",
+      "name": "CMS 及資料管理",
+      "range": "TMAP41–TMAP48",
+      "scope": "CMS 及資料管理",
+      "task_ids": [
+        "TMAP41",
+        "TMAP42",
+        "TMAP43",
+        "TMAP44",
+        "TMAP45",
+        "TMAP46",
+        "TMAP47",
+        "TMAP48"
+      ]
+    },
+    {
+      "batch": "B04",
+      "name": "前台視覺重構",
+      "range": "TMAP02–TMAP10",
+      "scope": "前台視覺重構",
+      "task_ids": [
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP05",
+        "TMAP06",
+        "TMAP07",
+        "TMAP08",
+        "TMAP09",
+        "TMAP10"
+      ]
+    },
+    {
+      "batch": "B05",
+      "name": "地圖及操作功能",
+      "range": "TMAP17–TMAP20、TMAP31–TMAP40",
+      "scope": "地圖及操作功能",
+      "task_ids": [
+        "TMAP17",
+        "TMAP18",
+        "TMAP19",
+        "TMAP20",
+        "TMAP31",
+        "TMAP32",
+        "TMAP33",
+        "TMAP34",
+        "TMAP35",
+        "TMAP36",
+        "TMAP37",
+        "TMAP38",
+        "TMAP39",
+        "TMAP40"
+      ]
+    },
+    {
+      "batch": "B06",
+      "name": "動態效果",
+      "range": "TMAP21–TMAP30",
+      "scope": "動態效果",
+      "task_ids": [
+        "TMAP21",
+        "TMAP22",
+        "TMAP23",
+        "TMAP24",
+        "TMAP25",
+        "TMAP26",
+        "TMAP27",
+        "TMAP28",
+        "TMAP29",
+        "TMAP30"
+      ]
+    },
+    {
+      "batch": "B07",
+      "name": "效能最佳化",
+      "range": "TMAP49–TMAP54",
+      "scope": "效能最佳化",
+      "task_ids": [
+        "TMAP49",
+        "TMAP50",
+        "TMAP51",
+        "TMAP52",
+        "TMAP53",
+        "TMAP54"
+      ]
+    },
+    {
+      "batch": "B08",
+      "name": "重複元件與功能清理",
+      "range": "TMAP55–TMAP56",
+      "scope": "重複元件與功能清理",
+      "task_ids": [
+        "TMAP55",
+        "TMAP56"
+      ]
+    },
+    {
+      "batch": "B09",
+      "name": "跨模組及原生 App 規格整合",
+      "range": "TMAP57–TMAP58",
+      "scope": "跨模組及原生 App 規格整合",
+      "task_ids": [
+        "TMAP57",
+        "TMAP58"
+      ]
+    },
+    {
+      "batch": "B10",
+      "name": "全量驗收與正式發布",
+      "range": "TMAP59–TMAP60",
+      "scope": "全量驗收與正式發布",
+      "task_ids": [
+        "TMAP59",
+        "TMAP60"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TMAP01",
+      "title": "全量介面盤點",
+      "requirements": "盤點所有路由、頁面、元件、API、地圖實例、CMS 設定及既有驗收紀錄",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP02",
+      "title": "主頁布局重構",
+      "requirements": "採地圖優先布局，取消無效的大型介紹區塊",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP03",
+      "title": "桌面探索工作區",
+      "requirements": "地圖與可調整寬度的清單側欄雙向連動",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP04",
+      "title": "手機介面重構",
+      "requirements": "地圖優先、底部面板、安全區域及單手操作",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP05",
+      "title": "平板布局",
+      "requirements": "依可用寬度調整側欄、工具列與面板",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP06",
+      "title": "地圖視覺設計",
+      "requirements": "統一道路、水域、地形、標記與地圖文字層級",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP07",
+      "title": "分類標記設計",
+      "requirements": "統一圖示、尺寸、描邊、分類色及選取狀態",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP08",
+      "title": "部落與地點卡片",
+      "requirements": "採緊湊型圖文清單及適當的卡片變體",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP09",
+      "title": "部落詳細頁",
+      "requirements": "封面、中文與族語名稱、部落介紹及關聯內容重新編排",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP10",
+      "title": "景點詳細頁",
+      "requirements": "地點資料、交通資訊、開放狀態、圖片及文化背景重新編排",
+      "phase": 1,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與頁面重構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP41"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP11",
+      "title": "共用地圖引擎",
+      "requirements": "統一首頁、部落地圖、詳細頁及 CMS 的地圖渲染基礎",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP12",
+      "title": "多尺度地圖",
+      "requirements": "依縮放層級切換部落、聚合標記與個別地點",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP13",
+      "title": "動態標記聚合",
+      "requirements": "解決大量地點重疊問題，點擊聚合後展開對應範圍",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP14",
+      "title": "地圖圖層管理",
+      "requirements": "整合分類圖層、底圖樣式、圖例及圖層顯示狀態",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP15",
+      "title": "部落地理範圍",
+      "requirements": "支援經核實、獲准公開的部落範圍資料",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP16",
+      "title": "多重地理資料",
+      "requirements": "支援點、線、面等不同地理資料類型",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP17",
+      "title": "附近地點探索",
+      "requirements": "取得使用者定位授權後，提供附近公開地點及距離排序",
+      "phase": 2,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP18",
+      "title": "交通與導航整合",
+      "requirements": "共用外部導航入口、地址及座標複製功能",
+      "phase": 2,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP19",
+      "title": "地圖狀態保存",
+      "requirements": "保存部落、搜尋、篩選、縮放及選取地點等公開狀態",
+      "phase": 2,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP20",
+      "title": "地形與底圖擴充",
+      "requirements": "評估既有圖資授權及資源後，支援適當的地形、地勢或衛星圖層",
+      "phase": 2,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "地圖引擎與地理資訊功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP21",
+      "title": "動效管理整合",
+      "requirements": "接入全站動畫管理機制，統一時長與緩動曲線",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP22",
+      "title": "地圖鏡頭動效",
+      "requirements": "平滑移動、縮放、定位及多目標取景",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP23",
+      "title": "標記選取動效",
+      "requirements": "選取描邊、尺寸微調及視覺層級提升",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP24",
+      "title": "聚合展開動效",
+      "requirements": "聚合與個別標記平滑切換，避免瞬間閃爍",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP25",
+      "title": "側邊欄轉場",
+      "requirements": "展開、收合與尺寸變動時維持地圖中心合理",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP26",
+      "title": "手機底部面板動效",
+      "requirements": "拖曳吸附、多段展開、手勢衝突處理",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP27",
+      "title": "共用元素轉場",
+      "requirements": "地點縮圖進入詳細頁時採適當共用元素轉場",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP28",
+      "title": "篩選結果轉場",
+      "requirements": "清單重排、局部更新及狀態切換",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP29",
+      "title": "即時操作回饋",
+      "requirements": "收藏、分享、複製、定位及選取操作回饋",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP30",
+      "title": "降低動效與資源治理",
+      "requirements": "支援降低動效、取消動畫及背景分頁停止非必要渲染",
+      "phase": 3,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果及操作手感",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP37"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP31",
+      "title": "部落快速選擇",
+      "requirements": "納入全部符合公開條件的部落，不寫死固定名單",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP32",
+      "title": "多語搜尋",
+      "requirements": "中文、族語、別名、歷史名稱、地址及關鍵字搜尋",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP33",
+      "title": "搜尋建議",
+      "requirements": "自動完成、關鍵字匹配、合理的相近名稱建議",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP34",
+      "title": "複合篩選",
+      "requirements": "部落、分類、地點屬性及可核實的開放狀態",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP35",
+      "title": "排序功能",
+      "requirements": "相關性、名稱、距離及內容更新日期等適用排序",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP36",
+      "title": "地圖範圍搜尋",
+      "requirements": "支援搜尋目前地圖範圍，明確區分全部及可視範圍結果",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP37",
+      "title": "地圖與清單連動",
+      "requirements": "選取清單定位地點，選取標記同步清單",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP38",
+      "title": "收藏與分享",
+      "requirements": "使用全站會員收藏及公開內容分享機制",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP39",
+      "title": "使用者定位流程",
+      "requirements": "處理授權、拒絕、逾時、定位失敗及手動選擇",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP40",
+      "title": "完整異常狀態",
+      "requirements": "骨架屏、空結果、錯誤、離線、無權限及返回位置復原",
+      "phase": 4,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "搜尋、操作介面及探索流程",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP13",
+        "TMAP14",
+        "TMAP42"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP41",
+      "title": "CMS 資訊架構重構",
+      "requirements": "統一部落、地點、分類、圖層及地理資料管理入口",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP42",
+      "title": "部落資料管理",
+      "requirements": "支援基本資料、多語名稱、別名、文化資訊、發布狀態",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP43",
+      "title": "地理資料編輯器",
+      "requirements": "地圖點選、座標輸入、標記拖曳、地理範圍編輯與驗證",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP44",
+      "title": "圖片及素材管理",
+      "requirements": "共用媒體庫、即時縮圖、封面、裁切焦點、遮罩及授權",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP45",
+      "title": "分類及圖層管理",
+      "requirements": "分類排序、圖示、色票、顯示條件、深淺色預覽",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP46",
+      "title": "跨模組內容關聯",
+      "requirements": "整合部落、方言、人物、文化、影音、活動與新聞",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP47",
+      "title": "批次操作及匯入匯出",
+      "requirements": "CSV、GeoJSON 等適用格式，提供預覽、驗證、錯誤報告",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP48",
+      "title": "資料治理與稽核",
+      "requirements": "草稿、預覽、審核、發布、版本紀錄、權限及復原",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 後台與內容關聯升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP49",
+      "title": "地理資料庫優化",
+      "requirements": "核對 PostgreSQL／PostGIS 結構、空間索引及查詢計畫",
+      "phase": 6,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與系統架構優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP50",
+      "title": "API 查詢最佳化",
+      "requirements": "視野範圍查詢、分頁、合併請求、防抖及取消過期請求",
+      "phase": 6,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與系統架構優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP51",
+      "title": "地圖渲染效能",
+      "requirements": "減少大量 DOM 標記、重複地圖實例及不必要渲染",
+      "phase": 6,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與系統架構優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP52",
+      "title": "靜態資源及快取",
+      "requirements": "地圖圖資、圖示、縮圖、圖片及公開 API 快取治理",
+      "phase": 6,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與系統架構優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP53",
+      "title": "低效能裝置適配",
+      "requirements": "降低非必要渲染、地形複雜度及動畫負載，保留功能",
+      "phase": 6,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與系統架構優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP54",
+      "title": "系統監控",
+      "requirements": "API 延遲、地圖載入失敗、快取命中、錯誤率及外部服務用量",
+      "phase": 6,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與系統架構優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP11"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP55",
+      "title": "重複元件治理",
+      "requirements": "盤點元件責任、引用位置、功能差異，完成共用元件遷移",
+      "phase": 7,
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "重複元件與功能整合",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP05",
+        "TMAP06",
+        "TMAP07",
+        "TMAP08",
+        "TMAP09",
+        "TMAP10",
+        "TMAP11",
+        "TMAP12",
+        "TMAP13",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16",
+        "TMAP17",
+        "TMAP18",
+        "TMAP19",
+        "TMAP20",
+        "TMAP21",
+        "TMAP22",
+        "TMAP23",
+        "TMAP24",
+        "TMAP25",
+        "TMAP26",
+        "TMAP27",
+        "TMAP28",
+        "TMAP29",
+        "TMAP30",
+        "TMAP31",
+        "TMAP32",
+        "TMAP33",
+        "TMAP34",
+        "TMAP35",
+        "TMAP36",
+        "TMAP37",
+        "TMAP38",
+        "TMAP39",
+        "TMAP40",
+        "TMAP41",
+        "TMAP42",
+        "TMAP43",
+        "TMAP44",
+        "TMAP45",
+        "TMAP46",
+        "TMAP47",
+        "TMAP48",
+        "TMAP49",
+        "TMAP50",
+        "TMAP51",
+        "TMAP52",
+        "TMAP53",
+        "TMAP54"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP56",
+      "title": "重複功能及失效程式清理",
+      "requirements": "整合功能入口、查詢邏輯、樣式、事件監聽及失效依賴",
+      "phase": 7,
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "重複元件與功能整合",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP55"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP57",
+      "title": "跨模組整合",
+      "requirements": "首頁、文化探索、全站搜尋、活動、收藏及會員系統回歸",
+      "phase": 8,
+      "batch": 9,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "跨平台整合、驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP58",
+      "title": "原生 App 整合規格",
+      "requirements": "Android、iOS 地圖介面、手勢、深層連結及共用 API 規範",
+      "phase": 8,
+      "batch": 9,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "跨平台整合、驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP59",
+      "title": "全量品質驗收",
+      "requirements": "功能、視覺、效能、無障礙、安全性、資料及 CMS 驗收",
+      "phase": 8,
+      "batch": 10,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "跨平台整合、驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP01",
+        "TMAP02",
+        "TMAP03",
+        "TMAP04",
+        "TMAP05",
+        "TMAP06",
+        "TMAP07",
+        "TMAP08",
+        "TMAP09",
+        "TMAP10",
+        "TMAP11",
+        "TMAP12",
+        "TMAP13",
+        "TMAP14",
+        "TMAP15",
+        "TMAP16",
+        "TMAP17",
+        "TMAP18",
+        "TMAP19",
+        "TMAP20",
+        "TMAP21",
+        "TMAP22",
+        "TMAP23",
+        "TMAP24",
+        "TMAP25",
+        "TMAP26",
+        "TMAP27",
+        "TMAP28",
+        "TMAP29",
+        "TMAP30",
+        "TMAP31",
+        "TMAP32",
+        "TMAP33",
+        "TMAP34",
+        "TMAP35",
+        "TMAP36",
+        "TMAP37",
+        "TMAP38",
+        "TMAP39",
+        "TMAP40",
+        "TMAP41",
+        "TMAP42",
+        "TMAP43",
+        "TMAP44",
+        "TMAP45",
+        "TMAP46",
+        "TMAP47",
+        "TMAP48",
+        "TMAP49",
+        "TMAP50",
+        "TMAP51",
+        "TMAP52",
+        "TMAP53",
+        "TMAP54",
+        "TMAP55",
+        "TMAP56",
+        "TMAP57",
+        "TMAP58"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "TMAP60",
+      "title": "正式發布與複驗",
+      "requirements": "備份、部署鎖、資料遷移、正式部署、回滾及正式環境驗證",
+      "phase": 8,
+      "batch": 10,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "跨平台整合、驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "既有部落地圖原工程編號及後續補充：TMAP01 核對原文，不另行杜撰或重編"
+      ],
+      "dependencies": [
+        "TMAP59"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    }
+  ]
+}
