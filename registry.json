@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "project": "卑南族文化綜合平台",
+  "repository": "fj5200-ui/pinuyumayan-engineering-center",
+  "branch": "main",
+  "visibility": "public",
+  "orchestrator": "ORCHESTRATOR.md",
+  "execution_policy": {
+    "mode": "single_orchestrator",
+    "registration_only": true,
+    "schedule_created": false,
+    "execution_authorization": "VERIFY_EXISTING_OR_OBTAIN_EXPLICIT_AUTHORIZATION",
+    "production_deploy_requires_authorization": true,
+    "deployment_lock_required": true,
+    "existing_migration_lock": "VERIFY_LIVE_STATE",
+    "no_duplicate_work": true
+  },
+  "projects": [
+    {
+      "id": "DSU-V1.0",
+      "name": "全站設計系統及共用元件全面升級",
+      "version": "1.0",
+      "priority": 1,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "DSU01–DSU96",
+      "tasks_total": 96,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 44,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "PDS V5 及後續版本",
+        "RIF",
+        "UI01–UI119",
+        "FIX01–FIX20"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/DSU-V1.0/PLAN.md",
+      "tasks": "projects/DSU-V1.0/tasks.json",
+      "acceptance": "projects/DSU-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/DSU-V1.0/STATUS.md",
+      "references": [
+        "projects/DSU-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/DSU-V1.0/references/去除AI感指令.md"
+      ],
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "next_phase": "DSU01–DSU08",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；設計規範同步"
+        }
+      ],
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔與完整規格優先於索引",
+        "實測、正式複驗與回滾證據必須分開記錄"
+      ]
+    }
+  ]
+}
