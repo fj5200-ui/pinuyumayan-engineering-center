@@ -25,3 +25,13 @@
 - `projects/SCF-V1.0/references/`、`projects/SCF-V1.0/references.json`：兩份完整原文及雜湊核對；九站共用定位索引見 DSU 原索引，不繼承其驗收狀態。
 
 SCF 以 RIF01–RIF20、PDS、NAD 為基礎，與 DSU 協同，框架運行與服務介接由 SCF 負責；設計與外觀由 DSU 負責。先從 SCF01–08 盤點，登錄不等同授權施工。
+
+## HP V8.0｜首頁全面升級重構工程
+
+- `projects/HP-V8.0/PLAN.md`：完整十二節、HP01–HP80、15 項首頁資訊架構、10 階段、7 批、20 類整併對象、15 種操作狀態及全部補充規格。
+- `projects/HP-V8.0/tasks.json`：80 項機器可讀任務及初始相依／進度。
+- `projects/HP-V8.0/ACCEPTANCE.md`：原對話 34 條全量驗收及各節附加驗收閘門。
+- `projects/HP-V8.0/STATUS.md`：實際狀態及舊 H01–18 待核對、補充指示及交接。
+- `projects/HP-V8.0/references/`、`projects/HP-V8.0/references.json`：原始兩份附件、雜湊核對及共用九站索引定位。
+
+HP 先從 HP01–02 開始，依 DSU、SCF 與各業務模組契約整合，不重複施工。相對優先 3 是建議；登錄非正式站實作／部署授權。

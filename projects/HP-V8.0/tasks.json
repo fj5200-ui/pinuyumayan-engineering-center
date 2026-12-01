@@ -1,0 +1,3220 @@
+{
+  "project_id": "HP-V8.0",
+  "total": 80,
+  "phase_count": 10,
+  "batch_count": 7,
+  "priority": 3,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "相依為匯出新增初始保守閘門；依實際架構及隔離調整，保留理由。動效、無障礙、效能基線與相關設計同步施工；CMS 預覽/版本需與首頁整合並行。所有散列規格與附件適用規定必須閱讀；不可只讀 tasks.json。原 H01–H18 完整原文及逐項對照待 HP01–02 查核，不虛構。",
+  "batches": [
+    {
+      "name": "盤點及基線",
+      "range": "HP01–HP02",
+      "scope": "確認現行首頁與舊工程實際狀態"
+    },
+    {
+      "name": "共用框架與 CMS 基礎",
+      "range": "HP03–HP08、HP49–HP56",
+      "scope": "先確立資料契約、設計規範與管理能力"
+    },
+    {
+      "name": "首頁各區塊重構",
+      "range": "HP09–HP48",
+      "scope": "逐區塊完成視覺、操作與系統功能"
+    },
+    {
+      "name": "動效與完整狀態",
+      "range": "HP57–HP64",
+      "scope": "同步處理互動、異常及無障礙"
+    },
+    {
+      "name": "效能與元件整併",
+      "range": "HP65–HP72",
+      "scope": "遷移引用、優化資源及清理舊實作"
+    },
+    {
+      "name": "全量測試與驗收",
+      "range": "HP73–HP78",
+      "scope": "所有必要驗收通過後才允許發布"
+    },
+    {
+      "name": "正式發布及複驗",
+      "range": "HP79–HP80",
+      "scope": "取得部署鎖、備份、發布並完成正式站測試"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "HP01",
+      "title": "現況盤點",
+      "requirements": "掃描首頁所有元件、API、樣式、腳本、CMS 配置及舊工程紀錄",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP02",
+      "title": "基線建立",
+      "requirements": "記錄改版前畫面、區塊高度、請求數、資源大小及效能",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP03",
+      "title": "資訊架構重構",
+      "requirements": "調整區塊順序、內容優先級及使用動線",
+      "phase": 1,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP04",
+      "title": "網格系統",
+      "requirements": "套用全站容器、欄寬、間距及對齊規則",
+      "phase": 1,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP05",
+      "title": "視覺風格",
+      "requirements": "導入文化策展與雜誌式編排，避免套版化",
+      "phase": 1,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP06",
+      "title": "品牌及色彩",
+      "requirements": "接入全站品牌色、深淺色及語意色 token",
+      "phase": 1,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP07",
+      "title": "字體排版",
+      "requirements": "優化中文、族語、英文、標題、摘要及長字換行",
+      "phase": 1,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP08",
+      "title": "框架整合",
+      "requirements": "接入全站共用導航、搜尋、通知、會員入口、頁尾及浮層管理",
+      "phase": 1,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁基礎與資訊架構",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP09",
+      "title": "Hero 重構",
+      "requirements": "滿版真實文化影像，精簡標題、副標與主要操作",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP10",
+      "title": "主視覺尺寸",
+      "requirements": "避免占滿整個首屏，依裝置及公告高度調整",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP11",
+      "title": "Hero 圖片控制",
+      "requirements": "CMS 管理桌面及手機圖片、裁切焦點、鋪滿模式",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP12",
+      "title": "遮罩控制",
+      "requirements": "CMS 管理遮罩色彩、透明度、模糊及文字對比",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP13",
+      "title": "活動橫幅",
+      "requirements": "統一排程、優先級、生效及下架時間",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP14",
+      "title": "今日卑南整合",
+      "requirements": "集中今日日期、近期活動及重要資訊，排除重複呈現",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP15",
+      "title": "共用日曆",
+      "requirements": "年份完整顯示，月份位於日期左上，與活動模組共用",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP16",
+      "title": "首屏載入",
+      "requirements": "首屏圖片優先載入，避免動畫延遲標題及主要入口",
+      "phase": 2,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "主視覺與今日卑南",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP17",
+      "title": "文化策展重構",
+      "requirements": "主要專題大圖搭配次要內容清單，取代等大卡片輪播",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP18",
+      "title": "文化滿版背景",
+      "requirements": "延續滿版背景及預設 80% 玻璃遮罩，後台可調整",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP19",
+      "title": "圖文配置修正",
+      "requirements": "修復文字遮擋、懸浮圖片、裁切異常及空白區",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP20",
+      "title": "文化內容關聯",
+      "requirements": "串接部落、人物、祭儀、文章及相關典藏",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP21",
+      "title": "部落地圖重構",
+      "requirements": "整合地圖預覽、部落選擇及資料摘要",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP22",
+      "title": "全部公開部落",
+      "requirements": "動態讀取 CMS 已發布部落，不將名單寫死",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP23",
+      "title": "地圖雙向聯動",
+      "requirements": "選擇部落時更新標記及資訊；點擊標記同步選擇器",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP24",
+      "title": "地圖入口整合",
+      "requirements": "部落介紹及完整地圖入口納入同一區塊，移除外置重複按鈕",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索與部落地圖",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP25",
+      "title": "影音精選版型",
+      "requirements": "統一封面比例、作品類型、標題及必要資訊",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP26",
+      "title": "橫向滑動",
+      "requirements": "桌面支援方向控制、手機自然滑動及 Scroll Snap",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP27",
+      "title": "分批載入",
+      "requirements": "每批載入 4 張影音卡片，避免一次讀取大量資料",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP28",
+      "title": "播放互動",
+      "requirements": "點封面播放，點標題進詳細頁，兩種行為清楚區分",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP29",
+      "title": "共用播放器",
+      "requirements": "接入全站播放狀態、燈箱、播放控制及單一音訊來源管理",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP30",
+      "title": "播放器尺寸",
+      "requirements": "縮減首頁播放器，播放及授權資訊桌面採單列左右配置",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP31",
+      "title": "每日族語",
+      "requirements": "串接既定新語料 API，使用真實已核實詞句及音檔",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP32",
+      "title": "四方言切換",
+      "requirements": "南王、知本、建和、西群，記住有效偏好並處理快速切換競態",
+      "phase": 4,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "影音典藏與每日族語",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP33",
+      "title": "活動版型",
+      "requirements": "日期優先，顯示活動名稱、部落、地點及狀態",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP34",
+      "title": "活動排序",
+      "requirements": "優先顯示即將舉行及正在進行的活動，已結束內容依規則處理",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP35",
+      "title": "活動日曆整合",
+      "requirements": "沿用共用日期元件與活動行事曆，不另建第二套",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP36",
+      "title": "最新消息重構",
+      "requirements": "一則主要精選搭配緊湊新聞清單，避免全部使用大卡片",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP37",
+      "title": "活動與消息去重",
+      "requirements": "相同內容依正式內容類型及關聯處理，避免重複展示",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP38",
+      "title": "社群版型",
+      "requirements": "保留 FB 與 X 雙布局，依內容數量自適應多欄排列",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP39",
+      "title": "社群來源治理",
+      "requirements": "顯示實際可取得且已授權的內容，外部服務失敗不影響首頁",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP40",
+      "title": "社群互動入口",
+      "requirements": "串接正式社群模組，避免首頁另建貼文、留言及通知系統",
+      "phase": 5,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "活動、消息及社群",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP41",
+      "title": "App 推廣分離",
+      "requirements": "獨立於社群區塊，採精簡圖文橫幅",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP42",
+      "title": "App 下載管理",
+      "requirements": "CMS 管理 App 圖片、版本、連結及實際發布狀態",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP43",
+      "title": "友站 Logo 列",
+      "requirements": "統一 Logo 視覺高度、比例、排列及外部連結",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP44",
+      "title": "友站輪播",
+      "requirements": "支援暫停、手動滑動、降低動效及背景停止播放",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP45",
+      "title": "個人化推薦",
+      "requirements": "串接全站內容偏好機制，依部落、方言及內容主題調整",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP46",
+      "title": "推薦多樣性",
+      "requirements": "保留其他部落內容曝光，避免單一偏好壟斷",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP47",
+      "title": "訪客及會員差異",
+      "requirements": "公開首頁不要求登入，會員適度呈現收藏及最近使用資訊",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP48",
+      "title": "搜尋與快捷入口",
+      "requirements": "沿用全站搜尋及會員工具，不新增作用相同的浮動控制項",
+      "phase": 6,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "App、友站及個人化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP49",
+      "title": "首頁區塊管理",
+      "requirements": "統一管理區塊啟用、順序、版型及顯示條件",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP50",
+      "title": "視覺配置",
+      "requirements": "管理背景、封面、圖片比例、裁切焦點、遮罩及核准色彩",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP51",
+      "title": "策展管理",
+      "requirements": "支援人工選取、自動選取、置頂及排除特定內容",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP52",
+      "title": "內容關聯",
+      "requirements": "直接引用各 CMS 模組的正式內容，不複製建立資料",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP53",
+      "title": "排程管理",
+      "requirements": "支援 Hero、公告、活動橫幅、精選內容的上下架排程",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP54",
+      "title": "即時預覽",
+      "requirements": "桌面、平板、手機、深淺色及多語預覽",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP55",
+      "title": "版本管理",
+      "requirements": "草稿、發布、歷史版本、變更紀錄、衝突處理及回復",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP56",
+      "title": "舊配置遷移",
+      "requirements": "遷移現有首頁 CMS 配置，保留資料、權限及既有設定",
+      "phase": 7,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "首頁 CMS 管理中心",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP57",
+      "title": "全站動效接入",
+      "requirements": "統一動畫 token、緩動曲線、時長及取消機制",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP58",
+      "title": "導覽與轉場",
+      "requirements": "共用元素轉場、選單、抽屜、播放器及浮層",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP59",
+      "title": "操作回饋",
+      "requirements": "收藏、播放、切換、選取、按鈕及焦點狀態",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP60",
+      "title": "骨架屏",
+      "requirements": "依各區塊實際比例建立骨架，避免載入後布局跳動",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP61",
+      "title": "異常狀態",
+      "requirements": "無資料、資料缺漏、外部來源失敗、逾時及局部重試",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP62",
+      "title": "離線與恢復",
+      "requirements": "保留可用公開快取，恢復連線後合理更新",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP63",
+      "title": "響應式",
+      "requirements": "不同尺寸獨立調整資訊密度、觸控範圍及安全區域",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP64",
+      "title": "無障礙",
+      "requirements": "鍵盤、焦點、報讀、對比、縮放、語意及降低動效",
+      "phase": 8,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果、操作及異常狀態",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP65",
+      "title": "JavaScript 優化",
+      "requirements": "移除未使用腳本、重複依賴及不必要的全頁渲染",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP66",
+      "title": "CSS 優化",
+      "requirements": "移除失效樣式、重複規則、首頁專用舊設計及硬編碼色彩",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP67",
+      "title": "圖片優化",
+      "requirements": "響應式圖片、適當壓縮、現代圖片格式、CDN 及物件儲存",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP68",
+      "title": "API 優化",
+      "requirements": "合併重複請求、消除 N+1 查詢、限制回傳欄位",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP69",
+      "title": "快取優化",
+      "requirements": "公開內容快取、SWR、發布後失效通知及快取隔離",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP70",
+      "title": "媒體與第三方服務",
+      "requirements": "地圖延遲初始化、影音點擊載入、背景停止非必要工作",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP71",
+      "title": "重複元件整合",
+      "requirements": "建立標準元件與引用遷移清單，移除同作用的舊元件",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP72",
+      "title": "失效功能清理",
+      "requirements": "清理測試資料、舊功能入口、重複排程及無效 API",
+      "phase": 9,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能優化與元件治理",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP73",
+      "title": "單元及整合測試",
+      "requirements": "驗證元件、資料、API、CMS 及共用服務",
+      "phase": 10,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02",
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP09",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP17",
+        "HP18",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP22",
+        "HP23",
+        "HP24",
+        "HP25",
+        "HP26",
+        "HP27",
+        "HP28",
+        "HP29",
+        "HP30",
+        "HP31",
+        "HP32",
+        "HP33",
+        "HP34",
+        "HP35",
+        "HP36",
+        "HP37",
+        "HP38",
+        "HP39",
+        "HP40",
+        "HP41",
+        "HP42",
+        "HP43",
+        "HP44",
+        "HP45",
+        "HP46",
+        "HP47",
+        "HP48",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP54",
+        "HP55",
+        "HP56",
+        "HP57",
+        "HP58",
+        "HP59",
+        "HP60",
+        "HP61",
+        "HP62",
+        "HP63",
+        "HP64",
+        "HP65",
+        "HP66",
+        "HP67",
+        "HP68",
+        "HP69",
+        "HP70",
+        "HP71",
+        "HP72"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP74",
+      "title": "端對端測試",
+      "requirements": "完整驗證訪客、會員及管理員操作流程",
+      "phase": 10,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02",
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP09",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP17",
+        "HP18",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP22",
+        "HP23",
+        "HP24",
+        "HP25",
+        "HP26",
+        "HP27",
+        "HP28",
+        "HP29",
+        "HP30",
+        "HP31",
+        "HP32",
+        "HP33",
+        "HP34",
+        "HP35",
+        "HP36",
+        "HP37",
+        "HP38",
+        "HP39",
+        "HP40",
+        "HP41",
+        "HP42",
+        "HP43",
+        "HP44",
+        "HP45",
+        "HP46",
+        "HP47",
+        "HP48",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP54",
+        "HP55",
+        "HP56",
+        "HP57",
+        "HP58",
+        "HP59",
+        "HP60",
+        "HP61",
+        "HP62",
+        "HP63",
+        "HP64",
+        "HP65",
+        "HP66",
+        "HP67",
+        "HP68",
+        "HP69",
+        "HP70",
+        "HP71",
+        "HP72"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP75",
+      "title": "視覺回歸",
+      "requirements": "桌面、平板、手機、深淺色及不同內容數量",
+      "phase": 10,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02",
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP09",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP17",
+        "HP18",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP22",
+        "HP23",
+        "HP24",
+        "HP25",
+        "HP26",
+        "HP27",
+        "HP28",
+        "HP29",
+        "HP30",
+        "HP31",
+        "HP32",
+        "HP33",
+        "HP34",
+        "HP35",
+        "HP36",
+        "HP37",
+        "HP38",
+        "HP39",
+        "HP40",
+        "HP41",
+        "HP42",
+        "HP43",
+        "HP44",
+        "HP45",
+        "HP46",
+        "HP47",
+        "HP48",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP54",
+        "HP55",
+        "HP56",
+        "HP57",
+        "HP58",
+        "HP59",
+        "HP60",
+        "HP61",
+        "HP62",
+        "HP63",
+        "HP64",
+        "HP65",
+        "HP66",
+        "HP67",
+        "HP68",
+        "HP69",
+        "HP70",
+        "HP71",
+        "HP72"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP76",
+      "title": "多語及無障礙",
+      "requirements": "中文、族語及其他已支援語言，完成必要人工檢查",
+      "phase": 10,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02",
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP09",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP17",
+        "HP18",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP22",
+        "HP23",
+        "HP24",
+        "HP25",
+        "HP26",
+        "HP27",
+        "HP28",
+        "HP29",
+        "HP30",
+        "HP31",
+        "HP32",
+        "HP33",
+        "HP34",
+        "HP35",
+        "HP36",
+        "HP37",
+        "HP38",
+        "HP39",
+        "HP40",
+        "HP41",
+        "HP42",
+        "HP43",
+        "HP44",
+        "HP45",
+        "HP46",
+        "HP47",
+        "HP48",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP54",
+        "HP55",
+        "HP56",
+        "HP57",
+        "HP58",
+        "HP59",
+        "HP60",
+        "HP61",
+        "HP62",
+        "HP63",
+        "HP64",
+        "HP65",
+        "HP66",
+        "HP67",
+        "HP68",
+        "HP69",
+        "HP70",
+        "HP71",
+        "HP72"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP77",
+      "title": "效能及穩定性",
+      "requirements": "比較前後數據、API 負載、快取及長時間操作穩定性",
+      "phase": 10,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02",
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP09",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP17",
+        "HP18",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP22",
+        "HP23",
+        "HP24",
+        "HP25",
+        "HP26",
+        "HP27",
+        "HP28",
+        "HP29",
+        "HP30",
+        "HP31",
+        "HP32",
+        "HP33",
+        "HP34",
+        "HP35",
+        "HP36",
+        "HP37",
+        "HP38",
+        "HP39",
+        "HP40",
+        "HP41",
+        "HP42",
+        "HP43",
+        "HP44",
+        "HP45",
+        "HP46",
+        "HP47",
+        "HP48",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP54",
+        "HP55",
+        "HP56",
+        "HP57",
+        "HP58",
+        "HP59",
+        "HP60",
+        "HP61",
+        "HP62",
+        "HP63",
+        "HP64",
+        "HP65",
+        "HP66",
+        "HP67",
+        "HP68",
+        "HP69",
+        "HP70",
+        "HP71",
+        "HP72"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP78",
+      "title": "安全與資料驗收",
+      "requirements": "權限、內容發布條件、隱私、素材授權及舊資料遷移",
+      "phase": 10,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP01",
+        "HP02",
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP09",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP17",
+        "HP18",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP22",
+        "HP23",
+        "HP24",
+        "HP25",
+        "HP26",
+        "HP27",
+        "HP28",
+        "HP29",
+        "HP30",
+        "HP31",
+        "HP32",
+        "HP33",
+        "HP34",
+        "HP35",
+        "HP36",
+        "HP37",
+        "HP38",
+        "HP39",
+        "HP40",
+        "HP41",
+        "HP42",
+        "HP43",
+        "HP44",
+        "HP45",
+        "HP46",
+        "HP47",
+        "HP48",
+        "HP49",
+        "HP50",
+        "HP51",
+        "HP52",
+        "HP53",
+        "HP54",
+        "HP55",
+        "HP56",
+        "HP57",
+        "HP58",
+        "HP59",
+        "HP60",
+        "HP61",
+        "HP62",
+        "HP63",
+        "HP64",
+        "HP65",
+        "HP66",
+        "HP67",
+        "HP68",
+        "HP69",
+        "HP70",
+        "HP71",
+        "HP72"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP79",
+      "title": "正式部署",
+      "requirements": "備份、部署鎖、資料庫相容性、版本發布及回滾準備",
+      "phase": 10,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP73",
+        "HP74",
+        "HP75",
+        "HP76",
+        "HP77",
+        "HP78"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "HP80",
+      "title": "正式環境複驗",
+      "requirements": "驗證正式站實際版本、所有首頁功能、監控及發布證據",
+      "phase": 10,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "H01–H18 (exact mapping pending HP01)"
+      ],
+      "dependencies": [
+        "HP79"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    }
+  ]
+}

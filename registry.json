@@ -116,6 +116,53 @@
         "跨工程共用契約、單一責任、禁止重複施工",
         "實測、正式複驗與回滾證據必須分開記錄"
       ]
+    },
+    {
+      "id": "HP-V8.0",
+      "name": "首頁全面升級重構工程",
+      "version": "8.0",
+      "priority": 3,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "HP01–HP80",
+      "tasks_total": 80,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 34,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "H01–H18",
+        "PDS V5 及後續版本",
+        "RIF",
+        "NAD01–NAD28",
+        "DSU-V1.0",
+        "SCF-V1.0"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/HP-V8.0/PLAN.md",
+      "tasks": "projects/HP-V8.0/tasks.json",
+      "acceptance": "projects/HP-V8.0/ACCEPTANCE.md",
+      "status_file": "projects/HP-V8.0/STATUS.md",
+      "references": [
+        "projects/HP-V8.0/references/bob.today_元件指令大全 (1).md",
+        "projects/HP-V8.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/HP-V8.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; HP applicability separately verified",
+      "next_phase": "HP01–HP02",
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔與完整規格優先於索引",
+        "跨工程共用契約、單一責任、禁止重複施工",
+        "VPS 遷移與正式發布互斥鎖須實時核對",
+        "實測、正式複驗與回滾證據必須分開記錄"
+      ]
     }
   ]
 }
