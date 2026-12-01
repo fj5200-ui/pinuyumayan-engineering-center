@@ -55,3 +55,13 @@ HP 先從 HP01–02 開始，依 DSU、SCF 與各業務模組契約整合，不�
 - `projects/TMAP-V1.0/references/`、`projects/TMAP-V1.0/references.json`：兩份完整原附件、雜湊及九站共用索引定位。
 
 先 TMAP01，依原十批及真實相依施工；相對優先 5 為登錄建議。地圖與地理業務由 TMAP 負責，與 DSU、SCF、HP、CE-R、CMS、內容關聯、Cloudflare、會員及原生 App 協調，禁止重複施工；登錄不等同授權施工或正式發布。
+
+## AV V6.0｜（06）影音典藏全面升級重構工程
+
+- `projects/AV-V6.0/PLAN.md`：完整十一節、06-AV-01～06-AV-72、八階段／八批、桌面與手機版面、互動與播放器架構示意文字化、所有散列技術規格、21 類整併候選、10 種播放狀態、44 條原驗收。
+- `projects/AV-V6.0/tasks.json`：72 項機器可讀任務、批次、初始相依及進度／證據欄位。
+- `projects/AV-V6.0/ACCEPTANCE.md`：44 條原清單及各節附加驗收閘門。
+- `projects/AV-V6.0/STATUS.md`：實際進度、AV01–AV30 待查驗、補充指示、限制及交接。
+- `projects/AV-V6.0/references/`、`projects/AV-V6.0/references.json`：兩份完整原附件、雜湊及共用九站索引定位。
+
+先 06-AV-01～08，優先原工程及基線核對；相對優先 6 為建議，依原八批、實際依賴及授權施工。影音專屬 CMS、封面播放／文字詳細頁、單一播放核心、來源及授權、分類、內容關聯、推薦隱私、字幕已取消等原要求不可縮減。登錄不等同施工或正式發布授權。

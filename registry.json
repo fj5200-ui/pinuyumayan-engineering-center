@@ -276,6 +276,72 @@
         "VPS 遷移與正式發布互斥鎖須實時核對",
         "實測、正式複驗與回滾證據必須分開記錄"
       ]
+    },
+    {
+      "id": "AV-V6.0",
+      "name": "影音典藏全面升級重構工程",
+      "version": "6.0",
+      "priority": 6,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "06-AV-01–06-AV-72",
+      "tasks_total": 72,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 44,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "AV01–AV30 及歷次補充（原文待 06-AV-01 核對）",
+        "PDS V5 及後續版本",
+        "RIF",
+        "NAD01–NAD10、NAD14、NAD25–NAD28",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/AV-V6.0/PLAN.md",
+      "tasks": "projects/AV-V6.0/tasks.json",
+      "acceptance": "projects/AV-V6.0/ACCEPTANCE.md",
+      "status_file": "projects/AV-V6.0/STATUS.md",
+      "references": [
+        "projects/AV-V6.0/references/bob.today_元件指令大全 (1).md",
+        "projects/AV-V6.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/AV-V6.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; AV applicability separately verified",
+      "next_phase": "06-AV-01–06-AV-08",
+      "platform_exceptions": [
+        {
+          "platform": "Android",
+          "scope": "原生建置及裝置驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "納入後續原生 App 工程，本工程同步 API 與設計規範"
+        },
+        {
+          "platform": "iOS",
+          "scope": "原生建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩；同步設計規範"
+        }
+      ],
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔與完整規格優先於索引",
+        "跨工程共用契約、唯一播放器核心、禁止重複施工",
+        "封面播放、文字詳細頁；全部公開部落、來源與文化授權限制、推薦隱私",
+        "已取消新增字幕工程，不得恢復；必要無障礙缺失如實記錄",
+        "VPS 遷移與正式發布互斥鎖須實時核對",
+        "實測、正式複驗與回滾證據必須分開記錄"
+      ]
     }
   ]
 }

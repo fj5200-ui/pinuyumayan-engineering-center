@@ -1,0 +1,2348 @@
+{
+  "project_id": "AV-V6.0",
+  "total": 72,
+  "phase_count": 8,
+  "batch_count": 8,
+  "priority": 6,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "完整 PLAN、ACCEPTANCE、STATUS、references 與 supplementary 規格必讀，不可只讀任務索引。初始相依及第二批編號映射為匯出建議而非原核准施工順序；可依實際架構調整並記錄。效能、無障礙、資料品質與整併盤點自基線開始。原 AV01–AV30 逐項原文與證據待 06-AV-01 核實；不可縮減、不重編、不虛報。",
+  "batches": [
+    {
+      "batch": "B01",
+      "name": "現況盤點",
+      "range": "06-AV-01, 06-AV-02, 06-AV-03, 06-AV-04, 06-AV-05, 06-AV-06, 06-AV-07, 06-AV-08",
+      "scope": "確認既有規格、程式及資料基線",
+      "task_ids": [
+        "06-AV-01",
+        "06-AV-02",
+        "06-AV-03",
+        "06-AV-04",
+        "06-AV-05",
+        "06-AV-06",
+        "06-AV-07",
+        "06-AV-08"
+      ]
+    },
+    {
+      "batch": "B02",
+      "name": "共用基礎及資料治理",
+      "range": "06-AV-30, 06-AV-36, 06-AV-61, 06-AV-64",
+      "scope": "優先處理播放核心、分類、資料服務與相依元件；編號為匯出時建議映射，依實際契約調整",
+      "task_ids": [
+        "06-AV-30",
+        "06-AV-36",
+        "06-AV-61",
+        "06-AV-64"
+      ]
+    },
+    {
+      "batch": "B03",
+      "name": "前台視覺重構",
+      "range": "06-AV-09, 06-AV-10, 06-AV-11, 06-AV-12, 06-AV-13, 06-AV-14, 06-AV-15, 06-AV-16, 06-AV-17, 06-AV-18",
+      "scope": "所有影音相關頁面",
+      "task_ids": [
+        "06-AV-09",
+        "06-AV-10",
+        "06-AV-11",
+        "06-AV-12",
+        "06-AV-13",
+        "06-AV-14",
+        "06-AV-15",
+        "06-AV-16",
+        "06-AV-17",
+        "06-AV-18"
+      ]
+    },
+    {
+      "batch": "B04",
+      "name": "互動及系統功能",
+      "range": "06-AV-19, 06-AV-20, 06-AV-21, 06-AV-22, 06-AV-23, 06-AV-24, 06-AV-25, 06-AV-26, 06-AV-27, 06-AV-28, 06-AV-29, 06-AV-31, 06-AV-32, 06-AV-33, 06-AV-34, 06-AV-35, 06-AV-37, 06-AV-38, 06-AV-39, 06-AV-40",
+      "scope": "動效、播放、搜尋、收藏及關聯（前置已列工項不重複）",
+      "task_ids": [
+        "06-AV-19",
+        "06-AV-20",
+        "06-AV-21",
+        "06-AV-22",
+        "06-AV-23",
+        "06-AV-24",
+        "06-AV-25",
+        "06-AV-26",
+        "06-AV-27",
+        "06-AV-28",
+        "06-AV-29",
+        "06-AV-31",
+        "06-AV-32",
+        "06-AV-33",
+        "06-AV-34",
+        "06-AV-35",
+        "06-AV-37",
+        "06-AV-38",
+        "06-AV-39",
+        "06-AV-40"
+      ]
+    },
+    {
+      "batch": "B05",
+      "name": "CMS 全面重構",
+      "range": "06-AV-41, 06-AV-42, 06-AV-43, 06-AV-44, 06-AV-45, 06-AV-46, 06-AV-47, 06-AV-48, 06-AV-49, 06-AV-50",
+      "scope": "管理與發布流程",
+      "task_ids": [
+        "06-AV-41",
+        "06-AV-42",
+        "06-AV-43",
+        "06-AV-44",
+        "06-AV-45",
+        "06-AV-46",
+        "06-AV-47",
+        "06-AV-48",
+        "06-AV-49",
+        "06-AV-50"
+      ]
+    },
+    {
+      "batch": "B06",
+      "name": "效能與重複項目治理",
+      "range": "06-AV-51, 06-AV-52, 06-AV-53, 06-AV-54, 06-AV-55, 06-AV-56, 06-AV-57, 06-AV-58, 06-AV-59, 06-AV-60, 06-AV-62, 06-AV-63, 06-AV-65, 06-AV-66",
+      "scope": "技術優化、遷移及安全清理（前置整合仍須在本批全量回歸）",
+      "task_ids": [
+        "06-AV-51",
+        "06-AV-52",
+        "06-AV-53",
+        "06-AV-54",
+        "06-AV-55",
+        "06-AV-56",
+        "06-AV-57",
+        "06-AV-58",
+        "06-AV-59",
+        "06-AV-60",
+        "06-AV-62",
+        "06-AV-63",
+        "06-AV-65",
+        "06-AV-66"
+      ]
+    },
+    {
+      "batch": "B07",
+      "name": "全量驗收",
+      "range": "06-AV-67, 06-AV-68, 06-AV-69, 06-AV-70",
+      "scope": "視覺、功能、資料及效能",
+      "task_ids": [
+        "06-AV-67",
+        "06-AV-68",
+        "06-AV-69",
+        "06-AV-70"
+      ]
+    },
+    {
+      "batch": "B08",
+      "name": "正式發布與複驗",
+      "range": "06-AV-71, 06-AV-72",
+      "scope": "備份、部署鎖、發布、複驗及回滾紀錄",
+      "task_ids": [
+        "06-AV-71",
+        "06-AV-72"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "06-AV-01",
+      "title": "既有工程盤點",
+      "requirements": "核對原 AV01–AV30、歷次補充指示、已發布版本及實際完成狀態",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-02",
+      "title": "路由完整盤點",
+      "requirements": "所有影音前台、CMS、深層連結及異常頁面建立清冊",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-03",
+      "title": "元件盤點",
+      "requirements": "掃描卡片、播放器、燈箱、篩選器、按鈕、收錄清單及重複樣式",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-04",
+      "title": "資料完整性盤點",
+      "requirements": "核對單件作品、系列、分卷、影音來源、縮圖、部落、授權與發布狀態",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-05",
+      "title": "設計系統接入",
+      "requirements": "全量採用新版 PDS、共用框架、動畫管理及語意 token",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-03"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-06",
+      "title": "資訊架構重構",
+      "requirements": "區分典藏主頁、分類瀏覽、系列典藏、單件作品及播放功能",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-02",
+        "06-AV-04"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-07",
+      "title": "文化內容與文案盤點",
+      "requirements": "移除無意義標題、重複說明、假資料及不符合文化脈絡的素材",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-04"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-08",
+      "title": "效能及畫面基線",
+      "requirements": "建立改版前桌面、手機、深淺色、訪客、會員及 CMS 效能證據",
+      "phase": 1,
+      "section": "現況盤點與資訊架構",
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-02"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-09",
+      "title": "典藏主頁重構",
+      "requirements": "首屏提供搜尋與分類，降低無效大圖及介紹區塊高度",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-06",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-10",
+      "title": "多版型主題策展",
+      "requirements": "提供主次圖文、編輯式分欄、橫向作品列及精選系列等 CMS 可配置版型",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-06",
+        "06-AV-04"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-11",
+      "title": "分類頁重構",
+      "requirements": "統一分類入口、作品數量、篩選及清單，不重複展示相同分類",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-06",
+        "06-AV-36"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-12",
+      "title": "影音作品卡片",
+      "requirements": "影片、音訊、系列典藏依不同資料性質提供共用卡片 variant",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-06",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-13",
+      "title": "系列典藏頁",
+      "requirements": "支援系列封面、系列介紹、分卷、收錄順序、作品數量與收合清單",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-05",
+        "06-AV-06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-14",
+      "title": "作品詳細頁",
+      "requirements": "重新安排播放區、名稱、作品介紹、典藏資訊、授權及相關內容",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-05",
+        "06-AV-06",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-15",
+      "title": "播放介面視覺",
+      "requirements": "統一影音控制列、迷你播放器、燈箱及全螢幕切換介面",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-16",
+      "title": "封面及圖片治理",
+      "requirements": "固定容器比例、焦點裁切、原始比例保留、替代文字及縮圖備援",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-05"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-17",
+      "title": "響應式版面",
+      "requirements": "手機雙欄與單欄適配、平板版、桌面網格、觸控區及安全區",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-09"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-18",
+      "title": "深淺色與多語排版",
+      "requirements": "中文、族語、英文名稱及長標題正常顯示，移除低對比與裝飾性標籤",
+      "phase": 2,
+      "section": "視覺設計全面升級",
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-07"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-19",
+      "title": "共用動畫管理",
+      "requirements": "統一時長、緩動、位移、動畫中斷及降低動效設定",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-20",
+      "title": "封面燈箱轉場",
+      "requirements": "由封面進入播放燈箱，支援 Shared Element Transition 或淡入備援",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-19",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-21",
+      "title": "播放按鈕動效",
+      "requirements": "播放與暫停圖示形變、按下回饋及實際播放狀態同步",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-19",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-22",
+      "title": "卡片互動",
+      "requirements": "輕量圖片縮放、按壓回饋、鍵盤焦點及目前播放狀態",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-12",
+        "06-AV-19"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-23",
+      "title": "分類與篩選動效",
+      "requirements": "分頁指示線、篩選標籤切換及必要的版面重排動畫",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-19",
+        "06-AV-11"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-24",
+      "title": "收錄清單動效",
+      "requirements": "展開、收合、目前播放項目定位、切換作品及清單捲動",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-13",
+        "06-AV-19",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-25",
+      "title": "行動裝置手勢",
+      "requirements": "橫向捲動、底部面板、返回手勢及播放器展開收合",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-17",
+        "06-AV-19",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-26",
+      "title": "收藏與分享回饋",
+      "requirements": "收藏書籤切換、複製成功、失敗回滾及重新操作",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-19",
+        "06-AV-39"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-27",
+      "title": "骨架屏與圖片載入",
+      "requirements": "依實際卡片、詳細頁、清單及播放器尺寸顯示骨架",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-12",
+        "06-AV-14",
+        "06-AV-19"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-28",
+      "title": "動效降級治理",
+      "requirements": "停止離屏動畫、移除無用途循環效果、低效能裝置及降低動效模式適配",
+      "phase": 3,
+      "section": "動態效果與操作介面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-19"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-29",
+      "title": "封面與文字雙操作",
+      "requirements": "點擊封面開啟燈箱播放；點擊標題或摘要進入作品詳細頁",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-12",
+        "06-AV-14",
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-30",
+      "title": "統一媒體播放核心",
+      "requirements": "整合影片、音訊、YouTube 及現有已核准媒體來源的播放介面與狀態管理",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-03",
+        "06-AV-04",
+        "06-AV-05"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-31",
+      "title": "播放佇列系統",
+      "requirements": "上一部、下一部、循序播放、清單切換及已允許的循環播放",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30",
+        "06-AV-13"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-32",
+      "title": "迷你播放器",
+      "requirements": "在來源及瀏覽器支援下延續播放，提供展開、暫停、關閉及回到作品",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-33",
+      "title": "播放進度保存",
+      "requirements": "記錄播放進度、繼續播放、會員同步、清除紀錄及隱私控制",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-34",
+      "title": "多語搜尋引擎",
+      "requirements": "中文、族語名稱、異名、關鍵字、提供者及部落名稱搜尋",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-36",
+        "06-AV-64"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-35",
+      "title": "統一複合篩選",
+      "requirements": "部落、分類、方言、媒體類型、年代及可用性等有效資料欄位",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-34",
+        "06-AV-36"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-36",
+      "title": "分類治理與自動化",
+      "requirements": "分類映射、批量建議、人工覆核、重複分類合併及未分類管理",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-04"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-37",
+      "title": "內容排序及瀏覽",
+      "requirements": "最新收錄、作品年代、相關程度及已核實的熱門程度排序",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-34",
+        "06-AV-35"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-38",
+      "title": "個人化推薦",
+      "requirements": "接入全站偏好演算法、相關作品、部落偏好及多樣性控制",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-34",
+        "06-AV-40"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-39",
+      "title": "收藏、分享與回饋",
+      "requirements": "整合全站收藏中心、分享深層連結及內容問題回報",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-05",
+        "06-AV-64"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-40",
+      "title": "跨模組內容關聯",
+      "requirements": "連結文化探索、部落地圖、族語學習、人物、祭儀、活動及相關文章",
+      "phase": 4,
+      "section": "影音系統功能全面升級",
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-64"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-41",
+      "title": "CMS 管理首頁",
+      "requirements": "影音總數、已發布、待審核、缺少資料、來源異常及處理佇列",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-42",
+      "title": "作品管理",
+      "requirements": "統一搜尋、篩選、排序、批次操作、即時縮圖與詳細編輯",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-43",
+      "title": "系列及收錄管理",
+      "requirements": "系列新增、分卷、跨系列關聯、拖曳排序及批量加入",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-42",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-44",
+      "title": "分類管理中心",
+      "requirements": "分類階層、別名映射、合併分類、分類建議及未分類作品",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-36",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-45",
+      "title": "策展管理",
+      "requirements": "首頁及分類頁策展配置、排序、排程、背景、封面、遮罩及即時預覽",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-10",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-46",
+      "title": "媒體及來源管理",
+      "requirements": "YouTube ID、原始來源、物件儲存、縮圖及外部連結健康檢查",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-47",
+      "title": "授權與文化限制",
+      "requirements": "提供者、著作權、公開範圍、播放限制、授權期限及下架流程",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-48",
+      "title": "匯入匯出及批次管理",
+      "requirements": "沿用現有工具，增加預檢、重複識別、錯誤報告、進度、取消及復原能力",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-42",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-49",
+      "title": "內容關聯編輯器",
+      "requirements": "透過全站共用關聯模型選取部落、人物、祭儀、方言及相關內容",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-40",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-50",
+      "title": "CMS 權限與發布流程",
+      "requirements": "沿用 SSO、權限矩陣、敏感操作驗證、草稿、預覽、審核、發布及稽核紀錄",
+      "phase": 5,
+      "section": "影音典藏 CMS 全面重構",
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-05"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-51",
+      "title": "首屏效能",
+      "requirements": "重要封面優先載入、縮減首屏 JS/CSS、移除阻塞渲染資源",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-08",
+        "06-AV-09"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-52",
+      "title": "圖片處理及快取",
+      "requirements": "響應式圖片、WebP／AVIF 適配、縮圖快取及避免重複請求",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-08",
+        "06-AV-16"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-53",
+      "title": "外部播放器延遲載入",
+      "requirements": "使用封面 Facade，點擊播放後才載入外部播放器",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30",
+        "06-AV-51"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-54",
+      "title": "媒體傳輸優化",
+      "requirements": "自有且已授權媒體使用既有物件儲存、Range Request 或適用的串流方式",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30",
+        "06-AV-46",
+        "06-AV-47"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-55",
+      "title": "連續播放預載",
+      "requirements": "在來源支援、網路、流量預算及使用者設定允許下預備下一部作品",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30",
+        "06-AV-31",
+        "06-AV-54"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-56",
+      "title": "API 與資料庫優化",
+      "requirements": "分頁、索引、關聯批量查詢、搜尋效能及避免 N+1 查詢",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-08",
+        "06-AV-34",
+        "06-AV-64"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-57",
+      "title": "快取及失效管理",
+      "requirements": "沿用全站快取、ETag、重新驗證策略及發布／下架失效機制",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-47",
+        "06-AV-56"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-58",
+      "title": "競態及失敗恢復",
+      "requirements": "搜尋防抖、取消過期請求、指數退避、重試上限及播放競態處理",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30",
+        "06-AV-34"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-59",
+      "title": "資源生命週期",
+      "requirements": "播放器卸載、事件監聽器清理、離屏暫停動畫及記憶體治理",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30",
+        "06-AV-61"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-60",
+      "title": "監控、安全與隱私",
+      "requirements": "播放錯誤、來源健康、API 監控、存取控制、上傳驗證及資料最小化",
+      "phase": 6,
+      "section": "系統效能與技術品質升級",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-47",
+        "06-AV-50"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-61",
+      "title": "播放器整合",
+      "requirements": "影音典藏、首頁、族語學習共用播放核心與媒體來源轉接層",
+      "phase": 7,
+      "section": "重複元件及功能整合清理",
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-30"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-62",
+      "title": "內容元件整合",
+      "requirements": "統一影音卡片、系列卡片、封面、作品清單及骨架屏",
+      "phase": 7,
+      "section": "重複元件及功能整合清理",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-12",
+        "06-AV-13",
+        "06-AV-27"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-63",
+      "title": "操作控制整合",
+      "requirements": "統一篩選器、分類列、搜尋、排序、分享、收藏及更多選單",
+      "phase": 7,
+      "section": "重複元件及功能整合清理",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-34",
+        "06-AV-35",
+        "06-AV-39"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-64",
+      "title": "資料服務整合",
+      "requirements": "統一媒體資料、分類字典、部落資料、收藏、內容關聯及搜尋索引",
+      "phase": 7,
+      "section": "重複元件及功能整合清理",
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-04",
+        "06-AV-36"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-65",
+      "title": "舊程式及測試資料清理",
+      "requirements": "刪除已無引用的元件、路由、樣式、測試資料及過時資源",
+      "phase": 7,
+      "section": "重複元件及功能整合清理",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-61",
+        "06-AV-62",
+        "06-AV-63",
+        "06-AV-64",
+        "06-AV-66"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-66",
+      "title": "相容性及遷移",
+      "requirements": "保留原有資料 ID、網址、外部分享、會員收藏、播放紀錄及可回滾遷移",
+      "phase": 7,
+      "section": "重複元件及功能整合清理",
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-04",
+        "06-AV-61",
+        "06-AV-62",
+        "06-AV-63",
+        "06-AV-64"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-67",
+      "title": "視覺與無障礙驗收",
+      "requirements": "全路由、深淺色、多語、鍵盤、螢幕報讀及響應式驗收",
+      "phase": 8,
+      "section": "全量驗收、部署及正式環境複驗",
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-01",
+        "06-AV-02",
+        "06-AV-03",
+        "06-AV-04",
+        "06-AV-05",
+        "06-AV-06",
+        "06-AV-07",
+        "06-AV-08",
+        "06-AV-09",
+        "06-AV-10",
+        "06-AV-11",
+        "06-AV-12",
+        "06-AV-13",
+        "06-AV-14",
+        "06-AV-15",
+        "06-AV-16",
+        "06-AV-17",
+        "06-AV-18",
+        "06-AV-19",
+        "06-AV-20",
+        "06-AV-21",
+        "06-AV-22",
+        "06-AV-23",
+        "06-AV-24",
+        "06-AV-25",
+        "06-AV-26",
+        "06-AV-27",
+        "06-AV-28",
+        "06-AV-51",
+        "06-AV-52",
+        "06-AV-53",
+        "06-AV-54",
+        "06-AV-55",
+        "06-AV-56",
+        "06-AV-57",
+        "06-AV-58",
+        "06-AV-59",
+        "06-AV-60",
+        "06-AV-61",
+        "06-AV-62",
+        "06-AV-63",
+        "06-AV-64",
+        "06-AV-65",
+        "06-AV-66"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-68",
+      "title": "功能端對端驗收",
+      "requirements": "搜尋、分類、燈箱、播放器、收錄清單、收藏、分享及內容關聯",
+      "phase": 8,
+      "section": "全量驗收、部署及正式環境複驗",
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-29",
+        "06-AV-30",
+        "06-AV-31",
+        "06-AV-32",
+        "06-AV-33",
+        "06-AV-34",
+        "06-AV-35",
+        "06-AV-36",
+        "06-AV-37",
+        "06-AV-38",
+        "06-AV-39",
+        "06-AV-40",
+        "06-AV-51",
+        "06-AV-52",
+        "06-AV-53",
+        "06-AV-54",
+        "06-AV-55",
+        "06-AV-56",
+        "06-AV-57",
+        "06-AV-58",
+        "06-AV-59",
+        "06-AV-60",
+        "06-AV-61",
+        "06-AV-62",
+        "06-AV-63",
+        "06-AV-64",
+        "06-AV-65",
+        "06-AV-66"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-69",
+      "title": "CMS 與資料驗收",
+      "requirements": "管理流程、權限、匯入匯出、分類合併、預覽、發布及資料完整性",
+      "phase": 8,
+      "section": "全量驗收、部署及正式環境複驗",
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-41",
+        "06-AV-42",
+        "06-AV-43",
+        "06-AV-44",
+        "06-AV-45",
+        "06-AV-46",
+        "06-AV-47",
+        "06-AV-48",
+        "06-AV-49",
+        "06-AV-50",
+        "06-AV-66"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-70",
+      "title": "效能與穩定性驗收",
+      "requirements": "冷快取、暖快取、慢速網路、大資料量、長時間播放及資源洩漏",
+      "phase": 8,
+      "section": "全量驗收、部署及正式環境複驗",
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-51",
+        "06-AV-52",
+        "06-AV-53",
+        "06-AV-54",
+        "06-AV-55",
+        "06-AV-56",
+        "06-AV-57",
+        "06-AV-58",
+        "06-AV-59",
+        "06-AV-60",
+        "06-AV-61",
+        "06-AV-62",
+        "06-AV-63",
+        "06-AV-64",
+        "06-AV-65",
+        "06-AV-66"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-71",
+      "title": "正式部署準備",
+      "requirements": "版本確認、備份、資料庫遷移、部署鎖、回滾測試及變更清冊",
+      "phase": 8,
+      "section": "全量驗收、部署及正式環境複驗",
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-67",
+        "06-AV-68",
+        "06-AV-69",
+        "06-AV-70"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "06-AV-72",
+      "title": "正式發布及複驗",
+      "requirements": "核對正式環境版本、實際播放、核心 API、CMS、監控及回滾能力",
+      "phase": 8,
+      "section": "全量驗收、部署及正式環境複驗",
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "AV01–AV30 及歷次補充指示（06-AV-01 核對原文、映射與驗收）"
+      ],
+      "dependencies": [
+        "06-AV-71"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    }
+  ]
+}
