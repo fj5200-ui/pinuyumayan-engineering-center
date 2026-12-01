@@ -639,9 +639,9 @@
         "W1": "BLOCKED_HOST_IDENTITY",
         "Z1": "BLOCKED_HOST_IDENTITY_ORIGINAL_JOB_UNKNOWN",
         "S3": "INITIAL_INSTALL_EXIT_0_AUTHENTICATED_READ_PENDING",
-        "Android": "INITIAL_INSTALL_EXIT_0_ADB_OFFLINE",
+        "Android": "INITIAL_INSTALL_EXIT_0_EMULATOR_RECOVERY_IN_PROGRESS",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-0600.md"
+        "evidence": "evidence/ueo/2026-12-02-0700.md"
       }
     }
   },
@@ -830,8 +830,8 @@
     "date": "2026-12-02",
     "phase": "G00",
     "status": "BLOCKED_SSH_AND_FUNCTIONAL_VERIFICATION",
-    "evidence": "evidence/ueo/2026-12-02-0500.md",
-    "note": "Initial patch exit 0 on S3 and Android; W1 identity blocked, Z1 installation ongoing. G00 six-project local dependency audit 584 tasks; no production acceptance claimed.",
+    "evidence": "evidence/ueo/2026-12-02-0700.md",
+    "note": "W1/Z1 original job unknown due to trust failure; Android dedicated emulator recovery initiated; no new full pass.",
     "local_dependency_audit": {
       "projects": 6,
       "tasks": 584,
@@ -843,9 +843,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T05:00:00+08:00",
+      "updated_at": "2026-12-02T07:05:00+08:00",
       "confidence": "LOW",
-      "reason": "W1 access, Z1 I/O and active installation, remaining mandatory gates and unverified weighted critical path.",
+      "reason": "W1/Z1 trusted SSH identity verification; Android emulator boot and ADB functional verification pending after recovery started; S3 authenticated object read unavailable; stale service binaries and CVE review; G00 full source, backup, lock and L1 mode reconciliation",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -927,12 +927,12 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-0600.md",
-    "latest_run": "2026-12-02T06:00:00+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-02-0700.md",
+    "latest_run": "2026-12-02T07:00:00+08:00",
     "stage": "G00",
     "blockers": [
       "W1/Z1 trusted SSH identity verification",
-      "Android ADB offline/absent",
+      "Android emulator boot and ADB functional verification pending after recovery started",
       "S3 authenticated object read unavailable",
       "stale service binaries and CVE review",
       "G00 full source, backup, lock and L1 mode reconciliation"
