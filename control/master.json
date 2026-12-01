@@ -634,7 +634,15 @@
       "excluded": [
         "L1 transitional production"
       ],
-      "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup."
+      "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup.",
+      "checkpoint": {
+        "W1": "BLOCKED_HOST_IDENTITY",
+        "Z1": "INSTALLING_IO_PRESSURE",
+        "S3": "INITIAL_INSTALL_EXIT_0_POSTCHECK_PENDING",
+        "Android": "INITIAL_INSTALL_EXIT_0_POSTCHECK_PENDING",
+        "L1": "EXCLUDED_READONLY",
+        "evidence": "evidence/ueo/2026-12-02-0500.md"
+      }
     }
   },
   "cancelled": [
@@ -822,7 +830,102 @@
     "date": "2026-12-02",
     "phase": "G00",
     "status": "IN_PROGRESS",
-    "evidence": "evidence/ueo/2026-12-02-0400.md",
-    "note": "Authorization and live preliminary checks recorded; no production acceptance claimed."
+    "evidence": "evidence/ueo/2026-12-02-0500.md",
+    "note": "Initial patch exit 0 on S3 and Android; W1 identity blocked, Z1 installation ongoing. G00 six-project local dependency audit 584 tasks; no production acceptance claimed.",
+    "local_dependency_audit": {
+      "projects": 6,
+      "tasks": 584,
+      "duplicates": 0,
+      "local_cycles": 0,
+      "missing_local_ids": 0,
+      "cross_project_and_semantic_validation": "PENDING"
+    },
+    "forecast": {
+      "timezone": "Asia/Taipei",
+      "status": "PENDING_ESTIMATE",
+      "updated_at": "2026-12-02T05:00:00+08:00",
+      "confidence": "LOW",
+      "reason": "W1 access, Z1 I/O and active installation, remaining mandatory gates and unverified weighted critical path.",
+      "stages": {
+        "G00": {
+          "status": "IN_PROGRESS",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        },
+        "G01": {
+          "status": "PENDING",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        },
+        "G02": {
+          "status": "PENDING",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        },
+        "G03": {
+          "status": "PENDING",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        },
+        "G04": {
+          "status": "PENDING",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        },
+        "G05": {
+          "status": "PENDING",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        },
+        "G06": {
+          "status": "PENDING",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        },
+        "G07": {
+          "status": "PENDING",
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE",
+          "change_from_previous": "NO_NUMERIC_BASELINE"
+        }
+      },
+      "milestones": {
+        "all_implementation_complete": {
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE"
+        },
+        "Z1_production_release": {
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE"
+        },
+        "public_site_reopening_and_L1_upgrade_mode_exit": {
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE"
+        },
+        "all_applicable_production_verification_and_final_closure": {
+          "total": "PENDING_ESTIMATE",
+          "remaining": "PENDING_ESTIMATE",
+          "completion": "PENDING_ESTIMATE"
+        }
+      }
+    }
   }
 }
