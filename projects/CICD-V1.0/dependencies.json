@@ -1,0 +1,696 @@
+{
+  "project_id": "CICD-V1.0",
+  "note": "第25項為登錄序號，並非固定第25順位。P0 CI/CD與工程總控前置是匯出時建議；先 CICD17、25 等清冊、完整規格讀取及跨工程契約核對，依六批與實際依賴施工。權限、隔離、備份、部署鎖、正式驗收和回滾必須從首次真實發布前具備，不能等第六批才有安全控制。具體逐號依賴與逐項測試證據為匯出補充索引，不縮減原規格。CICD78 可先盤點，實際退役前須新機制正式複驗、引用與回滾核對及必要核准；CICD80 先產生退役前正式複驗子里程碑，不記 PASS，退役後再全量複驗。iOS 缺環境 NOT_VERIFIED，不冒稱全量通過；條件式部署策略依實際能力判定並記錄。",
+  "related_projects": [
+    {
+      "original_number": 1,
+      "id": "DSU-V1.0",
+      "plan": "projects/DSU-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "共用 UI、Token、動畫管理"
+    },
+    {
+      "original_number": 2,
+      "id": "SCF-V1.0",
+      "plan": "projects/SCF-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "共用框架、即時服務及元件"
+    },
+    {
+      "original_number": 10,
+      "id": "IAM-VNext",
+      "plan": "projects/IAM-VNext/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "既有會員認證、權限矩陣、敏感授權"
+    },
+    {
+      "original_number": 15,
+      "id": "ADM-V9",
+      "plan": "projects/ADM-V9/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "CMS 統一管理入口"
+    },
+    {
+      "original_number": 16,
+      "id": "ESI-V1",
+      "plan": "projects/ESI-V1/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "外部服務、Cloudflare、金鑰整合"
+    },
+    {
+      "original_number": 17,
+      "id": "INF-V2",
+      "plan": "projects/INF-V2/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "W1/Z1 角色、VPS、備份與監控"
+    },
+    {
+      "original_number": 18,
+      "id": "APP-V1.0",
+      "plan": "projects/APP-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "Android/iOS 建置、相容及驗收"
+    },
+    {
+      "original_number": 19,
+      "id": "LSI-V1.0",
+      "plan": "projects/LSI-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "舊 Workflow、Cron、服務與功能繼承盤點"
+    },
+    {
+      "original_number": 20,
+      "id": "NSR-V1.0",
+      "plan": "projects/NSR-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "新架構、部署及服務契約"
+    },
+    {
+      "original_number": 21,
+      "id": "DBM-V1.0",
+      "plan": "projects/DBM-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "Migration、相容性及資料復原"
+    },
+    {
+      "original_number": 22,
+      "id": "BAPI-V1.0",
+      "plan": "projects/BAPI-V1.0/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "API、健康、版本相容性"
+    },
+    {
+      "original_number": 23,
+      "id": "SDG-V1.1",
+      "plan": "projects/SDG-V1.1/PLAN.md",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "資安、Secrets、供應鏈及稽核（不復活已取消工號）"
+    },
+    {
+      "original_number": 24,
+      "id": "AQM-V1.0",
+      "plan": "projects/AQM-V1.0/PLAN.md",
+      "name": "自動化測試與品質管理",
+      "status": "REGISTERED_CONTRACT_PENDING_VERIFICATION",
+      "responsibility": "品質閘門、測試執行及證據；CICD36 必須查驗"
+    }
+  ],
+  "other_business_projects": [
+    "HP-V8.0",
+    "CE-R-V1.0",
+    "TMAP-V1.0",
+    "AV-V6.0",
+    "LL-V8.0",
+    "EV-V7.0",
+    "NEWS-V1.0",
+    "SOC-VNext",
+    "NPM-V1.0",
+    "CII-V2",
+    "SSU-V1.0"
+  ],
+  "milestones": [
+    {
+      "id": "PRE_RETIREMENT_PRODUCTION_REVERIFIED",
+      "owner_task": "CICD80",
+      "start_after": [
+        "CICD73",
+        "CICD74",
+        "CICD75",
+        "CICD76",
+        "CICD77",
+        "CICD79"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "CICD78 實際退役前完成新機制正式環境複驗；不是 CICD80 PASS。CICD78 退役後更新證據並重新全量複驗。"
+    }
+  ],
+  "task_dependencies": [
+    {
+      "id": "CICD01",
+      "depends_on": []
+    },
+    {
+      "id": "CICD02",
+      "depends_on": [
+        "CICD01"
+      ]
+    },
+    {
+      "id": "CICD03",
+      "depends_on": [
+        "CICD01",
+        "CICD26"
+      ]
+    },
+    {
+      "id": "CICD04",
+      "depends_on": [
+        "CICD01",
+        "CICD25"
+      ]
+    },
+    {
+      "id": "CICD05",
+      "depends_on": [
+        "CICD01",
+        "CICD24"
+      ]
+    },
+    {
+      "id": "CICD06",
+      "depends_on": [
+        "CICD01",
+        "CICD39"
+      ]
+    },
+    {
+      "id": "CICD07",
+      "depends_on": [
+        "CICD01",
+        "CICD42"
+      ]
+    },
+    {
+      "id": "CICD08",
+      "depends_on": [
+        "CICD01"
+      ]
+    },
+    {
+      "id": "CICD09",
+      "depends_on": [
+        "CICD01",
+        "CICD28"
+      ]
+    },
+    {
+      "id": "CICD10",
+      "depends_on": [
+        "CICD03",
+        "CICD09"
+      ]
+    },
+    {
+      "id": "CICD11",
+      "depends_on": [
+        "CICD06",
+        "CICD09"
+      ]
+    },
+    {
+      "id": "CICD12",
+      "depends_on": [
+        "CICD03",
+        "CICD09"
+      ]
+    },
+    {
+      "id": "CICD13",
+      "depends_on": [
+        "CICD09",
+        "CICD28"
+      ]
+    },
+    {
+      "id": "CICD14",
+      "depends_on": [
+        "CICD01"
+      ]
+    },
+    {
+      "id": "CICD15",
+      "depends_on": [
+        "CICD09"
+      ]
+    },
+    {
+      "id": "CICD16",
+      "depends_on": [
+        "CICD08",
+        "CICD09"
+      ]
+    },
+    {
+      "id": "CICD17",
+      "depends_on": []
+    },
+    {
+      "id": "CICD18",
+      "depends_on": [
+        "CICD17"
+      ]
+    },
+    {
+      "id": "CICD19",
+      "depends_on": [
+        "CICD17",
+        "CICD18"
+      ]
+    },
+    {
+      "id": "CICD20",
+      "depends_on": [
+        "CICD17"
+      ]
+    },
+    {
+      "id": "CICD21",
+      "depends_on": [
+        "CICD18",
+        "CICD20"
+      ]
+    },
+    {
+      "id": "CICD22",
+      "depends_on": [
+        "CICD21"
+      ]
+    },
+    {
+      "id": "CICD23",
+      "depends_on": [
+        "CICD20",
+        "CICD22"
+      ]
+    },
+    {
+      "id": "CICD24",
+      "depends_on": [
+        "CICD23"
+      ]
+    },
+    {
+      "id": "CICD25",
+      "depends_on": []
+    },
+    {
+      "id": "CICD26",
+      "depends_on": [
+        "CICD25"
+      ]
+    },
+    {
+      "id": "CICD27",
+      "depends_on": [
+        "CICD26"
+      ]
+    },
+    {
+      "id": "CICD28",
+      "depends_on": [
+        "CICD26",
+        "CICD27"
+      ]
+    },
+    {
+      "id": "CICD29",
+      "depends_on": [
+        "CICD19",
+        "CICD28"
+      ]
+    },
+    {
+      "id": "CICD30",
+      "depends_on": [
+        "CICD28",
+        "CICD29"
+      ]
+    },
+    {
+      "id": "CICD31",
+      "depends_on": [
+        "CICD30"
+      ]
+    },
+    {
+      "id": "CICD32",
+      "depends_on": [
+        "CICD25",
+        "CICD30",
+        "CICD31"
+      ]
+    },
+    {
+      "id": "CICD33",
+      "depends_on": [
+        "CICD17",
+        "CICD22",
+        "CICD57",
+        "CICD58",
+        "CICD63"
+      ]
+    },
+    {
+      "id": "CICD34",
+      "depends_on": [
+        "CICD33"
+      ]
+    },
+    {
+      "id": "CICD35",
+      "depends_on": [
+        "CICD33"
+      ]
+    },
+    {
+      "id": "CICD36",
+      "depends_on": [
+        "CICD33"
+      ]
+    },
+    {
+      "id": "CICD37",
+      "depends_on": [
+        "CICD33",
+        "CICD60"
+      ]
+    },
+    {
+      "id": "CICD38",
+      "depends_on": [
+        "CICD33",
+        "CICD34",
+        "CICD63"
+      ]
+    },
+    {
+      "id": "CICD39",
+      "depends_on": [
+        "CICD37"
+      ]
+    },
+    {
+      "id": "CICD40",
+      "depends_on": [
+        "CICD39",
+        "CICD62"
+      ]
+    },
+    {
+      "id": "CICD41",
+      "depends_on": [
+        "CICD29",
+        "CICD40",
+        "CICD57",
+        "CICD59",
+        "CICD63"
+      ]
+    },
+    {
+      "id": "CICD42",
+      "depends_on": [
+        "CICD41"
+      ]
+    },
+    {
+      "id": "CICD43",
+      "depends_on": [
+        "CICD42"
+      ]
+    },
+    {
+      "id": "CICD44",
+      "depends_on": [
+        "CICD29",
+        "CICD41"
+      ]
+    },
+    {
+      "id": "CICD45",
+      "depends_on": [
+        "CICD43",
+        "CICD44"
+      ]
+    },
+    {
+      "id": "CICD46",
+      "depends_on": [
+        "CICD43",
+        "CICD44"
+      ]
+    },
+    {
+      "id": "CICD47",
+      "depends_on": [
+        "CICD43",
+        "CICD44"
+      ]
+    },
+    {
+      "id": "CICD48",
+      "depends_on": [
+        "CICD36",
+        "CICD40",
+        "CICD43",
+        "CICD44",
+        "CICD64"
+      ]
+    },
+    {
+      "id": "CICD49",
+      "depends_on": [
+        "CICD42",
+        "CICD44"
+      ]
+    },
+    {
+      "id": "CICD50",
+      "depends_on": [
+        "CICD49"
+      ]
+    },
+    {
+      "id": "CICD51",
+      "depends_on": [
+        "CICD17",
+        "CICD57"
+      ]
+    },
+    {
+      "id": "CICD52",
+      "depends_on": [
+        "CICD41",
+        "CICD51",
+        "CICD64"
+      ]
+    },
+    {
+      "id": "CICD53",
+      "depends_on": [
+        "CICD33",
+        "CICD39",
+        "CICD62"
+      ]
+    },
+    {
+      "id": "CICD54",
+      "depends_on": [
+        "CICD53",
+        "CICD69"
+      ]
+    },
+    {
+      "id": "CICD55",
+      "depends_on": [
+        "CICD39",
+        "CICD57",
+        "CICD62"
+      ]
+    },
+    {
+      "id": "CICD56",
+      "depends_on": [
+        "CICD48",
+        "CICD49",
+        "CICD50",
+        "CICD53",
+        "CICD54",
+        "CICD55"
+      ]
+    },
+    {
+      "id": "CICD57",
+      "depends_on": [
+        "CICD17"
+      ]
+    },
+    {
+      "id": "CICD58",
+      "depends_on": [
+        "CICD57"
+      ]
+    },
+    {
+      "id": "CICD59",
+      "depends_on": [
+        "CICD58"
+      ]
+    },
+    {
+      "id": "CICD60",
+      "depends_on": [
+        "CICD57"
+      ]
+    },
+    {
+      "id": "CICD61",
+      "depends_on": [
+        "CICD33"
+      ]
+    },
+    {
+      "id": "CICD62",
+      "depends_on": [
+        "CICD57",
+        "CICD60"
+      ]
+    },
+    {
+      "id": "CICD63",
+      "depends_on": [
+        "CICD57",
+        "CICD58"
+      ]
+    },
+    {
+      "id": "CICD64",
+      "depends_on": [
+        "CICD57",
+        "CICD58"
+      ]
+    },
+    {
+      "id": "CICD65",
+      "depends_on": [
+        "CICD33"
+      ]
+    },
+    {
+      "id": "CICD66",
+      "depends_on": [
+        "CICD37",
+        "CICD65"
+      ]
+    },
+    {
+      "id": "CICD67",
+      "depends_on": [
+        "CICD34",
+        "CICD65"
+      ]
+    },
+    {
+      "id": "CICD68",
+      "depends_on": [
+        "CICD57"
+      ]
+    },
+    {
+      "id": "CICD69",
+      "depends_on": [
+        "CICD63",
+        "CICD68"
+      ]
+    },
+    {
+      "id": "CICD70",
+      "depends_on": [
+        "CICD39"
+      ]
+    },
+    {
+      "id": "CICD71",
+      "depends_on": [
+        "CICD70"
+      ]
+    },
+    {
+      "id": "CICD72",
+      "depends_on": [
+        "CICD68",
+        "CICD70"
+      ]
+    },
+    {
+      "id": "CICD73",
+      "depends_on": [
+        "CICD41",
+        "CICD43",
+        "CICD44"
+      ]
+    },
+    {
+      "id": "CICD74",
+      "depends_on": [
+        "CICD73"
+      ]
+    },
+    {
+      "id": "CICD75",
+      "depends_on": [
+        "CICD43",
+        "CICD44",
+        "CICD50",
+        "CICD73"
+      ]
+    },
+    {
+      "id": "CICD76",
+      "depends_on": [
+        "CICD29",
+        "CICD41"
+      ]
+    },
+    {
+      "id": "CICD77",
+      "depends_on": [
+        "CICD50",
+        "CICD51",
+        "CICD75"
+      ]
+    },
+    {
+      "id": "CICD78",
+      "depends_on": [
+        "CICD74",
+        "CICD75",
+        "CICD77"
+      ]
+    },
+    {
+      "id": "CICD79",
+      "depends_on": [
+        "CICD39",
+        "CICD73",
+        "CICD74"
+      ]
+    },
+    {
+      "id": "CICD80",
+      "depends_on": [
+        "CICD73",
+        "CICD74",
+        "CICD75",
+        "CICD76",
+        "CICD77",
+        "CICD78",
+        "CICD79"
+      ]
+    }
+  ],
+  "conditional_scope": [
+    {
+      "task": "CICD55",
+      "requirement": "CICD56 依 iOS 契約，不等待缺環境的實機 PASS；最終狀態須分列"
+    },
+    {
+      "task": "CICD78",
+      "requirement": "CICD78 實際退役前完成新機制正式環境複驗；不是 CICD80 PASS。CICD78 退役後更新證據並重新全量複驗。"
+    },
+    {
+      "task": "CICD45–47",
+      "requirement": "依服務與資源適用性實測，非強制所有服務採相同策略"
+    }
+  ]
+}

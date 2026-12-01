@@ -1,0 +1,51 @@
+{
+  "project_id": "CICD-V1.0",
+  "new_attachments": [],
+  "shared_reference_projects": [
+    "DSU-V1.0",
+    "SCF-V1.0",
+    "ADM-V9"
+  ],
+  "shared_catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+  "note": "本對話無新附件。共用來源只定位，實際適用性與版本須核對。原對話引用標記在此作歷史定位，非已解析的公開 URL；技術聲明須執行前核對當時官方文件及帳戶權限。",
+  "original_citation_markers": [
+    {
+      "topic": "GitHub Actions concurrency",
+      "markers": [
+        "turn504001search3",
+        "turn504001search11"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entry": "https://docs.github.com/actions"
+    },
+    {
+      "topic": "Actions workflow dependency locking, security and runner isolation",
+      "markers": [
+        "turn257748search0",
+        "turn257748search9",
+        "turn504001search2"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entry": "https://docs.github.com/actions"
+    },
+    {
+      "topic": "Private repository plan, environment protection and artifact attestation",
+      "markers": [
+        "turn504001search0",
+        "turn504001search1"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entry": "https://docs.github.com/actions"
+    },
+    {
+      "topic": "BuildKit external cache",
+      "markers": [
+        "turn257748search4",
+        "turn257748search8",
+        "turn257748search11"
+      ],
+      "verification": "PENDING_VERIFICATION",
+      "verification_entry": "https://docs.docker.com/build/"
+    }
+  ]
+}

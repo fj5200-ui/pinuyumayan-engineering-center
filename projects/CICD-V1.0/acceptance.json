@@ -1,0 +1,921 @@
+{
+  "project_id": "CICD-V1.0",
+  "original_total": 10,
+  "verified": 0,
+  "status": "NOT_VERIFIED",
+  "original": [
+    {
+      "id": "CICD-AC01",
+      "requirement": "完整保留所有原始工程規格、工程編號及補充指示。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC02",
+      "requirement": "所有工程統一納入自動化工程總控。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC03",
+      "requirement": "禁止多個排程同時修改相同資源。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC04",
+      "requirement": "禁止無限重試、重複施工或只產生進度報告而未實作。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC05",
+      "requirement": "禁止以 MVP、展示版、骨架或部分通過作為完成結果。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC06",
+      "requirement": "所有必要測試、備份、部署及正式環境複驗均須完成。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC07",
+      "requirement": "正式環境存在異常時，不得提前結案。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC08",
+      "requirement": "每次發布均具備可追溯的版本資訊及可驗證的復原方案。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC09",
+      "requirement": "iOS 暫保留規格，待具備實際驗收環境後完成，不得虛報通過。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC10",
+      "requirement": "未經授權不得新增付費服務、重置主機或切換正式 DNS。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "重複施工事件",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "未授權正式部署",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "正式部署鎖衝突",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "必要自動化測試通過率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "正式版本來源可追溯率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "工程驗收證據完整率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "敏感金鑰明文洩漏",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "重複建置耗時",
+      "target": "較基準降低 30–50%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "穩定相依套件快取命中率",
+      "target": "≥ 80%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "即時工程狀態更新延遲",
+      "target": "≤ 2 秒",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "建置管理首頁 LCP",
+      "target": "≤ 2.5 秒",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "管理介面 INP",
+      "target": "≤ 200 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "可逆 Web/API 版本回滾",
+      "target": "目標 5 分鐘內",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "VPS 磁碟使用率",
+      "target": "80% 預警、90% 阻止非必要重型工作",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    }
+  ],
+  "mandatory_gates": [
+    "原十三節、80 工號、10 類、6 批、12 重構方向、20 CMS 頁、12 Pipeline 階段、6 主機／Runner 分配、15 整併候選、14 指標、10 最終原驗收、架構／介面／進度示意與原目錄樹均保留。",
+    "單一總控、權威狀態、持久化佇列、原子操作鎖、工作區隔離、有限重試、checkpoint 及證據結案；不得以 Git 檔案充當分散式鎖。",
+    "共用全站設計系統、CMS、會員認證與權限矩陣；即時真實狀態、骨架屏、深淺色、響應式、無障礙、降低動效；不另建監控、品質或資安資料來源。",
+    "Git 分支保護、短分支、Worktree、工號 Commit、PR、必要檢查、Tag、Release；完整版本可追溯。",
+    "Build Once, Promote Many；同一不可變 Digest 或校驗產物，正式 VPS 不重新編譯；BuildKit 外部快取及差異建置。",
+    "最小權限、Secrets、OIDC／受限短效憑證、第三方依賴固定、SBOM、來源簽章、Runner 隔離、稽核；實際 GitHub 方案與官方文件待核對，不新增付費前提。",
+    "統一部署控制器、隔離、備份與可還原驗證、發布鎖、全量閘門、正式網域複驗及安全回滾；Rolling、Blue-Green、Canary 依適用條件，資料庫 Expand-Contract，App 版本相容。",
+    "Android 指定獨立模擬器 VPS 真實建置及驗收；iOS 規格保留缺環境時 NOT_VERIFIED，獨立補驗，不虛報。",
+    "不擅啟新部署排程、不切 DNS、不修改 L1 正式服務；W1/Z1 待重置前獨立備份／還原與授權，角色由 INF/NSR 決定；S3 及 Android/備份服務維持，不干擾既有備份或 OIDC 輪替。",
+    "免費優先，不預設新增 VPS、Kubernetes 或 Jenkins；先基線，按資源條件調度，階段結束清理安全可釋空間；不刪除有引用、回滾、備份價值的元件。",
+    "正式/驗證環境區分，測試不得冒充正式驗收；不得以 MVP、展示、骨架或部分通過結案；建議門檻待實測基準，資料庫與 App 獨立 RPO/RTO。",
+    "公開 GitHub 禁秘密、個人資料庫備份、完整敏感日誌及大量二進位；僅存脫敏證據及授權存取引用；登錄不等同施工、重置、退役、部署或排程授權。"
+  ],
+  "task_mapping": [
+    {
+      "id": "CICD01",
+      "criteria": [
+        "實際資料來源、待辦及異常清單與正式版本一致",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD02",
+      "criteria": [
+        "真實量測及統計口徑、空狀態、時間範圍核對",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD03",
+      "criteria": [
+        "用實際 Run 驗證所有階段、依賴及阻塞",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD04",
+      "criteria": [
+        "逐項與原始規格、紀錄及證據核對",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD05",
+      "criteria": [
+        "以實際 Release、Commit 及回滾時間戳驗證",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD06",
+      "criteria": [
+        "大日誌分段、搜尋及錯誤定位，敏感資訊遮罩",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD07",
+      "criteria": [
+        "實際三環境版本與配置差異，無秘密外洩",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD08",
+      "criteria": [
+        "手機、桌面、雙主題、鍵盤、讀屏及狀態語意驗證",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD09",
+      "criteria": [
+        "以實際事件驗證更新延遲、斷線重連及一致性",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD10",
+      "criteria": [
+        "五種狀態轉換與後端狀態一致",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD11",
+      "criteria": [
+        "串流斷線續接、順序及暫停捲動測試",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD12",
+      "criteria": [
+        "對照實際工作量與階段；未知總量不捏造百分比",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD13",
+      "criteria": [
+        "即時順位及併發更新與權威佇列一致",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD14",
+      "criteria": [
+        "慢網路、空值、載入失敗及骨架屏轉換驗證",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD15",
+      "criteria": [
+        "注入各異常，核對真實錯誤與復原指引",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD16",
+      "criteria": [
+        "共用元件、降低動效及效能回歸",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD17",
+      "criteria": [
+        "實際 Repository、服務、工號、權限與版本清冊",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD18",
+      "criteria": [
+        "分支保護及未授權合併拒絕測試",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD19",
+      "criteria": [
+        "兩工程並行隔離及清理回歸",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD20",
+      "criteria": [
+        "實際 Commit 關聯原工號與變更",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD21",
+      "criteria": [
+        "實際 PR 模板與證據連結完整",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD22",
+      "criteria": [
+        "故意失敗檢查及未授權直接推送須被拒絕",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD23",
+      "criteria": [
+        "Tag、Release、Commit 與產物一致",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD24",
+      "criteria": [
+        "抽查正式版本來源及配置、Digest 證據",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD25",
+      "criteria": [
+        "載入完整 PLAN、tasks、驗收、補充及修訂；不只讀索引",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD26",
+      "criteria": [
+        "相依與循環檢測、阻塞及解鎖測試",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD27",
+      "criteria": [
+        "優先級、插隊授權及不可跳過相依測試",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD28",
+      "criteria": [
+        "程序重啟、併發、排程中斷下不遺失任務",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD29",
+      "criteria": [
+        "原子互斥、失效鎖查核與重複施工阻止",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD30",
+      "criteria": [
+        "中斷重啟後從已驗證 checkpoint 續作",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD31",
+      "criteria": [
+        "重試上限、退避、人工阻塞與根因驗證",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD32",
+      "criteria": [
+        "未驗收與無證據不得結案，核對正式複驗",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD33",
+      "criteria": [
+        "多服務共用 Workflow，先相容驗證再退役舊腳本",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD34",
+      "criteria": [
+        "共用依賴與特殊變更不漏建",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD35",
+      "criteria": [
+        "故意違規的檢查必須阻止合併",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD36",
+      "criteria": [
+        "第24項契約及測試結果、品質閘門實測",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD37",
+      "criteria": [
+        "映像內容、依賴固定、重現及安全驗證",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD38",
+      "criteria": [
+        "獨立工作平行、互斥資源不競爭",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD39",
+      "criteria": [
+        "可查取、核對校驗值及存取權限",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD40",
+      "criteria": [
+        "實測 Digest 或二進位校驗值跨環境一致",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD41",
+      "criteria": [
+        "驗證控制器與拒絕繞過、操作稽核",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD42",
+      "criteria": [
+        "環境隔離及跨環境越權拒絕",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD43",
+      "criteria": [
+        "注入不足與備份不可還原等情況，阻止發布",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD44",
+      "criteria": [
+        "並發部署互斥、鎖持有者與釋放證據",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD45",
+      "criteria": [
+        "相容服務滾動期間健康及流量驗證",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD46",
+      "criteria": [
+        "條件核對、兩版本與切換回退演練",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD47",
+      "criteria": [
+        "核對流量能力、分段指標及中止閘門",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD48",
+      "criteria": [
+        "任一必要閘門失敗均阻止正式發布",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD49",
+      "criteria": [
+        "遷移版本、互斥、演練、前後相容證據",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD50",
+      "criteria": [
+        "實際還原測試及未核准破壞性變更拒絕",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD51",
+      "criteria": [
+        "配置版本、差異、演練、權限及回復",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD52",
+      "criteria": [
+        "授權檢查與配置異動可追溯；不得擅切 DNS",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD53",
+      "criteria": [
+        "實際 APK/AAB 產物、版本與簽署校驗",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD54",
+      "criteria": [
+        "指定 VPS 真實安裝及功能測試證據",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD55",
+      "criteria": [
+        "保存完整契約；缺環境標 NOT_VERIFIED，不冒稱實測",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD56",
+      "criteria": [
+        "版本矩陣、跨服務更新及相容性回歸",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD57",
+      "criteria": [
+        "驗證最小權限及拒絕越權",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD58",
+      "criteria": [
+        "秘密掃描、環境隔離與遮罩負向測試",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD59",
+      "criteria": [
+        "到期、撤銷、受眾及權限測試",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD60",
+      "criteria": [
+        "檢查所有第三方依賴固定及更新治理",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD61",
+      "criteria": [
+        "每個正式產物有可驗證 SBOM",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD62",
+      "criteria": [
+        "驗證簽章、來源及偽造或不符產物拒絕",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD63",
+      "criteria": [
+        "不可信 PR 或任務無法取得正式網路與憑證",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD64",
+      "criteria": [
+        "實際敏感操作稽核完整、脫敏及防越權",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD65",
+      "criteria": [
+        "快取鍵、失效、隔離與命中率證據",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD66",
+      "criteria": [
+        "外部快取可復用，與正式產物分離",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD67",
+      "criteria": [
+        "差異建置與全量回歸對比無漏建",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD68",
+      "criteria": [
+        "實際負載、磁碟門檻及降載測試",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD69",
+      "criteria": [
+        "負載測試不影響正式站既定服務",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD70",
+      "criteria": [
+        "依引用、回滾與保留策略驗證不誤刪",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD71",
+      "criteria": [
+        "清理前後空間與引用證據、備份和回滾保護",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD72",
+      "criteria": [
+        "實際計量與帳單核對，無未授權付費",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD73",
+      "criteria": [
+        "實際部署後各依賴健康與失敗告警",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD74",
+      "criteria": [
+        "公開正式網域的端到端證據，不以驗證站替代",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD75",
+      "criteria": [
+        "故障演練、相容性及安全回退證據",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD76",
+      "criteria": [
+        "緊急停止下不再寫入，證據及可續作狀態保全",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD77",
+      "criteria": [
+        "獨立還原驗證及實測 RPO/RTO",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD78",
+      "criteria": [
+        "盤點引用與新機制正式複驗、回滾保留、退役核准",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD79",
+      "criteria": [
+        "各項證據、校驗值、版本及權限核對",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD80",
+      "criteria": [
+        "80 項全量核對、最終正式複驗及已核准例外分列",
+        "完整原執行規格、適用原散列規格與正式驗收閘門；附實際證據，不得虛報 PASS。"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "milestones": [
+    {
+      "id": "PRE_RETIREMENT_PRODUCTION_REVERIFIED",
+      "owner_task": "CICD80",
+      "start_after": [
+        "CICD73",
+        "CICD74",
+        "CICD75",
+        "CICD76",
+        "CICD77",
+        "CICD79"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "CICD78 實際退役前完成新機制正式環境複驗；不是 CICD80 PASS。CICD78 退役後更新證據並重新全量複驗。"
+    }
+  ]
+}

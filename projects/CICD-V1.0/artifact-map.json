@@ -1,0 +1,27 @@
+{
+  "project_id": "CICD-V1.0",
+  "original_proposed_root": "engineering/25-cicd-deployment/",
+  "canonical_root": "projects/CICD-V1.0/",
+  "original_to_actual": {
+    "specification.md": "PLAN.md",
+    "requirements.yaml": "requirements.json",
+    "tasks.yaml": "tasks.json",
+    "dependencies.yaml": "dependencies.json",
+    "acceptance.yaml": "ACCEPTANCE.md + acceptance.json",
+    "progress.json": "STATUS.md + execution-state.json"
+  },
+  "future_runtime_paths": [
+    "orchestrator/queue/",
+    "orchestrator/checkpoints/",
+    "orchestrator/policies/",
+    "orchestrator/execution-records/",
+    "releases/manifests/",
+    "releases/deployment-records/",
+    "releases/rollback-records/",
+    "infrastructure/",
+    "evidence/",
+    "runbooks/",
+    ".github/workflows/"
+  ],
+  "note": "原目錄提案完整保留；不提前建立可執行 Workflow 或偽造執行鎖、空證據冒充完成。"
+}

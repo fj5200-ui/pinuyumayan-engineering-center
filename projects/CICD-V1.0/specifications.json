@@ -1,0 +1,700 @@
+{
+  "project_id": "CICD-V1.0",
+  "original_sections": 13,
+  "directions": [
+    [
+      "視覺設計",
+      "統一工程管理控制台"
+    ],
+    [
+      "動態效果",
+      "即時工程狀態、建置及部署進度"
+    ],
+    [
+      "操作介面",
+      "視覺化部署流程、版本管理"
+    ],
+    [
+      "系統功能",
+      "全自動化 CI/CD 與發布管制"
+    ],
+    [
+      "工程管理",
+      "相依性、優先級、執行佇列"
+    ],
+    [
+      "版本管理",
+      "Git、版本標籤、發布紀錄"
+    ],
+    [
+      "品質管理",
+      "自動測試及強制品質閘門"
+    ],
+    [
+      "正式部署",
+      "分階段發布、健康檢查"
+    ],
+    [
+      "異常處理",
+      "自動停止、回滾與復原"
+    ],
+    [
+      "效能優化",
+      "建置快取、差異建置、資源調度"
+    ],
+    [
+      "安全管理",
+      "最小權限、金鑰管理、供應鏈安全"
+    ],
+    [
+      "元件整合",
+      "移除重複部署工具、腳本及控制介面"
+    ]
+  ],
+  "architecture": [
+    [
+      "GitHub 統一工程管理中心",
+      "工程規格・工程編號・相依性・執行進度"
+    ],
+    [
+      "自動化工程總控",
+      "任務調度・工作隔離・優先順序・執行鎖"
+    ],
+    [
+      "業務與基礎設施",
+      "網站前台、後台 CMS、後端 API、資料庫、Android／iOS、基礎設施"
+    ],
+    [
+      "統一 CI/CD Pipeline",
+      "程式檢查 → 測試 → 資安掃描 → 建置 → 產物驗證"
+    ],
+    [
+      "隔離驗證環境",
+      "自動化驗收・資料遷移演練・發布前檢查"
+    ],
+    [
+      "正式環境部署",
+      "發布鎖・版本切換・健康檢查・正式環境複驗"
+    ],
+    [
+      "驗收成功",
+      "結案・版本封存"
+    ],
+    [
+      "驗收失敗",
+      "停止發布・回滾・修復"
+    ]
+  ],
+  "architecture_layout": "自上而下箭頭、第三層雙欄六模組、最後成功／失敗雙欄",
+  "ui_demo": {
+    "title": "工程與部署管理中心",
+    "badge": "介面示意",
+    "environment": "正式環境 / Production",
+    "overview": [
+      [
+        "工程管理",
+        "25 項",
+        "本輪工程分類"
+      ],
+      [
+        "部署環境",
+        "Production",
+        "正式版本管理"
+      ]
+    ],
+    "stages": [
+      [
+        "程式碼與相依套件檢查",
+        "待執行"
+      ],
+      [
+        "自動化測試",
+        "待執行"
+      ],
+      [
+        "安全性掃描",
+        "待執行"
+      ],
+      [
+        "產物建置與簽章",
+        "待執行"
+      ],
+      [
+        "正式部署",
+        "待執行"
+      ],
+      [
+        "正式環境驗收",
+        "待執行"
+      ]
+    ],
+    "entries": [
+      "執行佇列",
+      "版本管理",
+      "部署紀錄",
+      "建置產物",
+      "異常紀錄",
+      "回滾管理"
+    ],
+    "layout": "雙欄摘要、分隔線、六階段垂直狀態列、三欄六管理入口；使用 workflow、git-branch、flask-conical、shield-check、package、rocket、clipboard-check、list-ordered、git-commit-horizontal、history、activity、rotate-ccw 等語意圖示；示意非實測。"
+  },
+  "categories": [
+    "視覺設計與管理介面重構",
+    "動態效果與即時狀態管理",
+    "Git 與原始碼管理",
+    "統一自動化工程總控",
+    "CI 持續整合與自動建置",
+    "CD 持續部署與發布管理",
+    "資料庫、基礎設施及 App 部署",
+    "CI/CD 安全與供應鏈治理",
+    "建置效能與 VPS 資源治理",
+    "正式驗收、回滾及舊系統清理"
+  ],
+  "technical_supplements": [
+    "視覺上沿用全站設計系統，不另外建立工程管理專屬按鈕、表格、色票或彈出視窗框架。",
+    "禁止使用無法反映真實工程狀態的進度條、全頁閃爍、長時間循環動畫，以及為裝飾而加入的背景動效。",
+    "每次施工必須能追溯至原始工程編號，不允許自動化代理自行更改規劃範圍、刪除驗收條件或將未完成工程標示為完成。",
+    "GitHub Actions 本身提供並行控制，但預設行為可能取消先前等待中的工作。因此，跨 Repository 的工程順序與不可遺失的施工佇列，仍須由統一工程總控持久化管理。",
+    "採用 Build Once, Promote Many 原則。程式完成一次正式建置後，後續環境部署均使用相同的映像 Digest 或經驗證的二進位產物，不在正式 VPS 重新編譯程式。",
+    "不同服務不強制套用相同部署策略。資料庫、無狀態 API、前端網站及 App 應依各自的生命週期選擇發布方式。",
+    "資料庫變更採用向後相容的 Expand-Contract 遷移策略。涉及不可逆資料修改時，不允許僅透過切換舊 Docker 映像就宣告回滾成功。",
+    "第三方 Actions 優先使用可用的 Workflow Dependency Lockfile，否則固定完整 Commit SHA；具備正式環境權限的 Runner 與一般 CI Runner 必須分離。",
+    "GitHub 私有 Repository 的部分原生審核保護與 Artifact Attestations 功能存在方案限制。本工程不得以購買高階 GitHub 方案為必要前提，可透過獨立發布閘門、受限部署代理及自主管理的產物簽章機制補足。",
+    "Docker BuildKit 可使用外部建置快取，將快取與正式發布映像分開保存，減少重複建置及 VPS 本機儲存壓力。",
+    "每次工程階段結束後，必須檢查磁碟使用量，並在確認無引用、無回滾需求及無備份風險的前提下釋出空間。"
+  ],
+  "cms_pages": [
+    [
+      "工程總覽",
+      "全部工程及整體完成狀態"
+    ],
+    [
+      "工程規格",
+      "原始規劃、補充指示與驗收條件"
+    ],
+    [
+      "工程相依圖",
+      "相依關係及阻塞原因"
+    ],
+    [
+      "執行佇列",
+      "施工順序、優先級、暫停及續作"
+    ],
+    [
+      "自動化總控",
+      "排程、執行紀錄及工作鎖"
+    ],
+    [
+      "Git 管理",
+      "Repository、分支、PR、Commit"
+    ],
+    [
+      "CI/CD 管理",
+      "Pipeline 與 Workflow 執行紀錄"
+    ],
+    [
+      "Runner 管理",
+      "執行節點、資源與健康狀態"
+    ],
+    [
+      "建置管理",
+      "建置紀錄、失敗原因及重試"
+    ],
+    [
+      "建置產物",
+      "Docker 映像、APK、AAB、SBOM"
+    ],
+    [
+      "環境管理",
+      "環境配置版本與部署差異"
+    ],
+    [
+      "發布管理",
+      "正式版本、發布授權及歷史紀錄"
+    ],
+    [
+      "資料遷移管理",
+      "Migration 狀態、備份及驗證"
+    ],
+    [
+      "回滾管理",
+      "可回滾版本與相容性檢查"
+    ],
+    [
+      "異常管理",
+      "失敗、阻塞、資源不足及告警"
+    ],
+    [
+      "效能分析",
+      "建置耗時、快取命中及部署耗時"
+    ],
+    [
+      "資源管理",
+      "CPU、RAM、磁碟及工作量"
+    ],
+    [
+      "稽核紀錄",
+      "敏感操作及部署操作紀錄"
+    ],
+    [
+      "驗收中心",
+      "自動測試證據及正式環境驗收"
+    ],
+    [
+      "系統設定",
+      "部署策略、保留政策及閘門設定"
+    ]
+  ],
+  "pipeline": [
+    {
+      "order": 1,
+      "stage": "讀取工程規格",
+      "detail": "確認相依性、授權及驗收條件"
+    },
+    {
+      "order": 2,
+      "stage": "建立隔離工作目錄",
+      "detail": "取得工程鎖及對應 Git 分支"
+    },
+    {
+      "order": 3,
+      "stage": "工程實作",
+      "detail": "依規格開發並保存變更紀錄"
+    },
+    {
+      "order": 4,
+      "stage": "靜態檢查與測試",
+      "detail": "單元、整合、E2E、資安及效能測試"
+    },
+    {
+      "order": 5,
+      "stage": "建置與產物簽章",
+      "detail": "產物校驗、SBOM、版本與 Digest"
+    },
+    {
+      "order": 6,
+      "stage": "發布前隔離驗證",
+      "detail": "真實功能、資料遷移及相容性演練"
+    },
+    {
+      "order": 7,
+      "stage": "正式環境備份",
+      "detail": "確認復原點及回滾可行性"
+    },
+    {
+      "order": 8,
+      "stage": "取得正式發布鎖",
+      "detail": "核對資源、風險及發布授權"
+    },
+    {
+      "order": 9,
+      "stage": "正式部署",
+      "detail": "依服務類型執行版本切換"
+    },
+    {
+      "order": 10,
+      "stage": "正式環境複驗",
+      "detail": "公開網域、功能、效能及健康狀態"
+    },
+    {
+      "order": 11,
+      "stage": "觀察與異常處理",
+      "detail": "未通過則停止、修復或安全回滾"
+    },
+    {
+      "order": 12,
+      "stage": "工程結案",
+      "detail": "證據入庫、釋放鎖、資源清理及更新進度"
+    }
+  ],
+  "original_directory_tree": "pinuyumayan-engineering-center/\n├── engineering/\n│   └── 25-cicd-deployment/\n│       ├── specification.md\n│       ├── requirements.yaml\n│       ├── tasks.yaml\n│       ├── dependencies.yaml\n│       ├── acceptance.yaml\n│       └── progress.json\n├── orchestrator/\n│   ├── queue/\n│   ├── checkpoints/\n│   ├── policies/\n│   └── execution-records/\n├── releases/\n│   ├── manifests/\n│   ├── deployment-records/\n│   └── rollback-records/\n├── infrastructure/\n├── evidence/\n├── runbooks/\n└── .github/\n    └── workflows/",
+  "host_allocation": [
+    [
+      "W1 VPS",
+      "重建後依新基礎設施規劃配置"
+    ],
+    [
+      "Z1 VPS",
+      "重建後依新基礎設施規劃配置"
+    ],
+    [
+      "L1 VPS",
+      "現行正式站維持營運，避免承擔重型建置"
+    ],
+    [
+      "S3 物件儲存 VPS",
+      "備份、測試證據、日誌封存及大型產物"
+    ],
+    [
+      "Android 模擬器 VPS",
+      "Android 建置驗證、模擬器測試及已安排的備份任務"
+    ],
+    [
+      "GitHub Actions Runner",
+      "優先承擔一般 CI 檢查與可外部執行的建置"
+    ]
+  ],
+  "merge_candidates": [
+    [
+      "各模組獨立部署腳本",
+      "統一部署控制器"
+    ],
+    [
+      "多套重複 GitHub Workflow",
+      "共用可重用 Workflow"
+    ],
+    [
+      "多個獨立自動化施工排程",
+      "單一自動化工程總控"
+    ],
+    [
+      "重複工程進度資料",
+      "統一工程狀態來源"
+    ],
+    [
+      "多套進度條與載入元件",
+      "共用設計系統元件"
+    ],
+    [
+      "多套伺服器監控介面",
+      "共用監控服務"
+    ],
+    [
+      "多套日誌收集服務",
+      "統一日誌基礎設施"
+    ],
+    [
+      "各自保存的部署憑證",
+      "統一 Secrets 管理"
+    ],
+    [
+      "重複備份腳本",
+      "共用備份與復原服務"
+    ],
+    [
+      "多套測試執行器",
+      "統一品質管理服務"
+    ],
+    [
+      "重複部署鎖",
+      "統一部署鎖服務"
+    ],
+    [
+      "過期測試容器與映像",
+      "依引用關係及保留政策清理"
+    ],
+    [
+      "長期存在的臨時工程分支",
+      "結案後封存或清理"
+    ],
+    [
+      "舊版部署代理",
+      "新機制正式驗收後退役"
+    ],
+    [
+      "未使用的前端依賴及元件",
+      "依引用分析安全移除"
+    ]
+  ],
+  "metrics": [
+    {
+      "metric": "重複施工事件",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "未授權正式部署",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "正式部署鎖衝突",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "必要自動化測試通過率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "正式版本來源可追溯率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "工程驗收證據完整率",
+      "target": "100%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "敏感金鑰明文洩漏",
+      "target": "0",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "重複建置耗時",
+      "target": "較基準降低 30–50%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "穩定相依套件快取命中率",
+      "target": "≥ 80%",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "即時工程狀態更新延遲",
+      "target": "≤ 2 秒",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "建置管理首頁 LCP",
+      "target": "≤ 2.5 秒",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "管理介面 INP",
+      "target": "≤ 200 ms",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "可逆 Web/API 版本回滾",
+      "target": "目標 5 分鐘內",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "metric": "VPS 磁碟使用率",
+      "target": "80% 預警、90% 阻止非必要重型工作",
+      "status": "NOT_VERIFIED",
+      "actual": null,
+      "evidence": []
+    }
+  ],
+  "batches": [
+    {
+      "id": "B01",
+      "name": "Git 基礎與工程總控",
+      "tasks": [
+        "CICD17",
+        "CICD18",
+        "CICD19",
+        "CICD20",
+        "CICD21",
+        "CICD22",
+        "CICD23",
+        "CICD24",
+        "CICD25",
+        "CICD26",
+        "CICD27",
+        "CICD28",
+        "CICD29",
+        "CICD30",
+        "CICD31",
+        "CICD32"
+      ]
+    },
+    {
+      "id": "B02",
+      "name": "安全管理與執行隔離",
+      "tasks": [
+        "CICD57",
+        "CICD58",
+        "CICD59",
+        "CICD60",
+        "CICD61",
+        "CICD62",
+        "CICD63",
+        "CICD64"
+      ]
+    },
+    {
+      "id": "B03",
+      "name": "CI 自動建置及效能治理",
+      "tasks": [
+        "CICD33",
+        "CICD34",
+        "CICD35",
+        "CICD36",
+        "CICD37",
+        "CICD38",
+        "CICD39",
+        "CICD40",
+        "CICD65",
+        "CICD66",
+        "CICD67",
+        "CICD68",
+        "CICD69",
+        "CICD70",
+        "CICD71",
+        "CICD72"
+      ]
+    },
+    {
+      "id": "B04",
+      "name": "CD、基礎設施與 App 部署",
+      "tasks": [
+        "CICD41",
+        "CICD42",
+        "CICD43",
+        "CICD44",
+        "CICD45",
+        "CICD46",
+        "CICD47",
+        "CICD48",
+        "CICD49",
+        "CICD50",
+        "CICD51",
+        "CICD52",
+        "CICD53",
+        "CICD54",
+        "CICD55",
+        "CICD56"
+      ]
+    },
+    {
+      "id": "B05",
+      "name": "視覺控制台及動態效果",
+      "tasks": [
+        "CICD01",
+        "CICD02",
+        "CICD03",
+        "CICD04",
+        "CICD05",
+        "CICD06",
+        "CICD07",
+        "CICD08",
+        "CICD09",
+        "CICD10",
+        "CICD11",
+        "CICD12",
+        "CICD13",
+        "CICD14",
+        "CICD15",
+        "CICD16"
+      ]
+    },
+    {
+      "id": "B06",
+      "name": "正式驗收、回滾及清理",
+      "tasks": [
+        "CICD73",
+        "CICD74",
+        "CICD75",
+        "CICD76",
+        "CICD77",
+        "CICD78",
+        "CICD79",
+        "CICD80"
+      ]
+    }
+  ],
+  "original_acceptance": [
+    {
+      "id": "CICD-AC01",
+      "requirement": "完整保留所有原始工程規格、工程編號及補充指示。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC02",
+      "requirement": "所有工程統一納入自動化工程總控。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC03",
+      "requirement": "禁止多個排程同時修改相同資源。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC04",
+      "requirement": "禁止無限重試、重複施工或只產生進度報告而未實作。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC05",
+      "requirement": "禁止以 MVP、展示版、骨架或部分通過作為完成結果。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC06",
+      "requirement": "所有必要測試、備份、部署及正式環境複驗均須完成。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC07",
+      "requirement": "正式環境存在異常時，不得提前結案。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC08",
+      "requirement": "每次發布均具備可追溯的版本資訊及可驗證的復原方案。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC09",
+      "requirement": "iOS 暫保留規格，待具備實際驗收環境後完成，不得虛報通過。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "CICD-AC10",
+      "requirement": "未經授權不得新增付費服務、重置主機或切換正式 DNS。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "initial_progress": {
+    "planning": "PLANNED",
+    "implementation": "0/80",
+    "original_github_import": "NOT_STARTED_AT_ORIGINAL_RESPONSE",
+    "figure": "六批比例條非完成度"
+  },
+  "requirements": [
+    "原十三節、80 工號、10 類、6 批、12 重構方向、20 CMS 頁、12 Pipeline 階段、6 主機／Runner 分配、15 整併候選、14 指標、10 最終原驗收、架構／介面／進度示意與原目錄樹均保留。",
+    "單一總控、權威狀態、持久化佇列、原子操作鎖、工作區隔離、有限重試、checkpoint 及證據結案；不得以 Git 檔案充當分散式鎖。",
+    "共用全站設計系統、CMS、會員認證與權限矩陣；即時真實狀態、骨架屏、深淺色、響應式、無障礙、降低動效；不另建監控、品質或資安資料來源。",
+    "Git 分支保護、短分支、Worktree、工號 Commit、PR、必要檢查、Tag、Release；完整版本可追溯。",
+    "Build Once, Promote Many；同一不可變 Digest 或校驗產物，正式 VPS 不重新編譯；BuildKit 外部快取及差異建置。",
+    "最小權限、Secrets、OIDC／受限短效憑證、第三方依賴固定、SBOM、來源簽章、Runner 隔離、稽核；實際 GitHub 方案與官方文件待核對，不新增付費前提。",
+    "統一部署控制器、隔離、備份與可還原驗證、發布鎖、全量閘門、正式網域複驗及安全回滾；Rolling、Blue-Green、Canary 依適用條件，資料庫 Expand-Contract，App 版本相容。",
+    "Android 指定獨立模擬器 VPS 真實建置及驗收；iOS 規格保留缺環境時 NOT_VERIFIED，獨立補驗，不虛報。",
+    "不擅啟新部署排程、不切 DNS、不修改 L1 正式服務；W1/Z1 待重置前獨立備份／還原與授權，角色由 INF/NSR 決定；S3 及 Android/備份服務維持，不干擾既有備份或 OIDC 輪替。",
+    "免費優先，不預設新增 VPS、Kubernetes 或 Jenkins；先基線，按資源條件調度，階段結束清理安全可釋空間；不刪除有引用、回滾、備份價值的元件。",
+    "正式/驗證環境區分，測試不得冒充正式驗收；不得以 MVP、展示、骨架或部分通過結案；建議門檻待實測基準，資料庫與 App 獨立 RPO/RTO。",
+    "公開 GitHub 禁秘密、個人資料庫備份、完整敏感日誌及大量二進位；僅存脫敏證據及授權存取引用；登錄不等同施工、重置、退役、部署或排程授權。"
+  ],
+  "technical_decisions": "GitHub Actions 主要 CI、統一部署控制器、不可變產物、條件式發布、初始驗收門檻均為原提案；實際 Repository、Runner、主機與 GitHub 方案待核對"
+}

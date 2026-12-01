@@ -1,0 +1,56 @@
+{
+  "project_id": "CICD-V1.0",
+  "status": "PENDING",
+  "planning_status": "PLANNED",
+  "registration_only": true,
+  "total": 80,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_total": 10,
+  "acceptance_verified": 0,
+  "metrics_total": 14,
+  "metrics_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "reset_authorized": false,
+  "retirement_authorized": false,
+  "schedule_created": false,
+  "locks_verified": false,
+  "locks": {
+    "deployment": null,
+    "scope": null,
+    "migration": null
+  },
+  "next_phase": "B01 CICD17–32；先 CICD17、25，安全與發布保護、備份、品質契約、效能基線同步前置",
+  "blockers": [
+    "未實際盤點網站及 App 原始碼 Repository、Runner、主機資源、GitHub 方案權限或 CI/CD 基線。工程中心 main 目前未受分支保護（本次讀取結果），不可當成新 CI/CD 已實施。",
+    "第24項自動化測試及品質工程的實際登錄與測試契約待核對。",
+    "W1/Z1 重置前備份、獨立還原及部署鎖現況待實際確認；現行 L1/S3/Android/備份服務維持，不干擾既有工作。",
+    "尚無實作與正式發布授權；缺 iOS 實際建置及驗收環境；資源條件式部署策略、建置效能、原網頁技術來源與方案限制待查驗。"
+  ],
+  "evidence": [],
+  "milestones": [
+    {
+      "id": "PRE_RETIREMENT_PRODUCTION_REVERIFIED",
+      "owner_task": "CICD80",
+      "start_after": [
+        "CICD73",
+        "CICD74",
+        "CICD75",
+        "CICD76",
+        "CICD77",
+        "CICD79"
+      ],
+      "status": "NOT_VERIFIED",
+      "evidence": [],
+      "requirement": "CICD78 實際退役前完成新機制正式環境複驗；不是 CICD80 PASS。CICD78 退役後更新證據並重新全量複驗。"
+    }
+  ],
+  "platforms": {
+    "web": "NOT_VERIFIED",
+    "cms": "NOT_VERIFIED",
+    "android": "NOT_VERIFIED",
+    "ios": "NOT_VERIFIED"
+  },
+  "note": "第25項為登錄序號，並非固定第25順位。P0 CI/CD與工程總控前置是匯出時建議；先 CICD17、25 等清冊、完整規格讀取及跨工程契約核對，依六批與實際依賴施工。權限、隔離、備份、部署鎖、正式驗收和回滾必須從首次真實發布前具備，不能等第六批才有安全控制。具體逐號依賴與逐項測試證據為匯出補充索引，不縮減原規格。CICD78 可先盤點，實際退役前須新機制正式複驗、引用與回滾核對及必要核准；CICD80 先產生退役前正式複驗子里程碑，不記 PASS，退役後再全量複驗。iOS 缺環境 NOT_VERIFIED，不冒稱全量通過；條件式部署策略依實際能力判定並記錄。"
+}
