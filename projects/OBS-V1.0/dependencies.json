@@ -1,0 +1,1542 @@
+{
+  "project_id": "OBS-V1.0",
+  "note": "第27項是登錄序號，不是固定施工順位。P0觀測基礎、安全、基線、事故及備份能力宜從新基建前置協同；逐號依賴、驗收證據欄位及P0/P1為匯出初始索引建議，須依真實契約校準。原14階段保留；OBS132/133/127等安全及資源保護自Phase01開始，整併盤點與效能治理從首批開始。OBS137–148可先盤點、準備遷移，實際舊監控退役須確認依賴、替代、回滾、核准及正式複驗；如需先部署替代機制，OBS159及OBS160的退役前複驗作子里程碑不記PASS，退役後再全量複驗，避免循環。登錄不等同施工、正式部署、重置、切DNS、退役或新排程授權。",
+  "cross_project": [
+    {
+      "name": "01 全站設計系統",
+      "scope": "維運介面沿用統一設計元件",
+      "project_id": "DSU-V1.0"
+    },
+    {
+      "name": "15 全後台 CMS",
+      "scope": "整合營運維護管理中心",
+      "project_id": "ADM-V9"
+    },
+    {
+      "name": "16 外部服務整合",
+      "scope": "監控服務可用性、額度與成本",
+      "project_id": "ESI-V1"
+    },
+    {
+      "name": "17 基礎設施",
+      "scope": "資源採集、容量及主機健康監測",
+      "project_id": "INF-V2"
+    },
+    {
+      "name": "18 原生 App",
+      "scope": "崩潰、效能與 API 錯誤監測",
+      "project_id": "APP-V1.0"
+    },
+    {
+      "name": "20 新一代系統架構",
+      "scope": "全服務統一遙測規範",
+      "project_id": "NSR-V1.0"
+    },
+    {
+      "name": "21 資料庫重構",
+      "scope": "資料庫效能與備份可靠性監測",
+      "project_id": "DBM-V1.0"
+    },
+    {
+      "name": "22 後端服務與 API",
+      "scope": "請求追蹤與服務健康監測",
+      "project_id": "BAPI-V1.0"
+    },
+    {
+      "name": "23 資安與資料治理",
+      "scope": "安全事件串接及遙測資料去敏",
+      "project_id": "SDG-V1.1"
+    },
+    {
+      "name": "24 自動化測試與品質",
+      "scope": "正式環境合成測試與持續驗證",
+      "project_id": "AQM-V1.0"
+    },
+    {
+      "name": "25 CI/CD",
+      "scope": "發布版本、部署事件及回滾監測",
+      "project_id": "CICD-V1.0"
+    },
+    {
+      "name": "26 SEO 與對外曝光",
+      "scope": "真實使用者效能及公開服務狀態",
+      "project_id": "SEO-V1.0"
+    }
+  ],
+  "additional_prerequisites": [
+    {
+      "project_id": "LSI-V1.0",
+      "reason": "既有監控與資產、功能繼承盤點及退役閘門"
+    },
+    {
+      "project_id": "SCF-V1.0",
+      "reason": "共用框架、事件/通知/狀態及UI元件契約"
+    },
+    {
+      "project_id": "IAM-VNext",
+      "reason": "統一SSO、RBAC、敏感操作權限與審計"
+    },
+    {
+      "project_id": "NPM-V1.0",
+      "reason": "共用通知通道，避免重複告警投遞基礎"
+    },
+    {
+      "project_id": "SSU-V1.0",
+      "reason": "公開狀態及支援/公告協調"
+    }
+  ],
+  "phase_order": [
+    {
+      "id": "P01",
+      "name": "可觀測性基礎架構",
+      "original_phase": "Phase 01",
+      "original_range": "OBS01–OBS08",
+      "tasks": [
+        "OBS01",
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05",
+        "OBS06",
+        "OBS07",
+        "OBS08"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P02",
+      "name": "VPS 及容器監控",
+      "original_phase": "Phase 02",
+      "original_range": "OBS45–OBS54",
+      "tasks": [
+        "OBS45",
+        "OBS46",
+        "OBS47",
+        "OBS48",
+        "OBS49",
+        "OBS50",
+        "OBS51",
+        "OBS52",
+        "OBS53",
+        "OBS54"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P03",
+      "name": "監控資安與權限",
+      "original_phase": "Phase 03",
+      "original_range": "OBS129–OBS136",
+      "tasks": [
+        "OBS129",
+        "OBS130",
+        "OBS131",
+        "OBS132",
+        "OBS133",
+        "OBS134",
+        "OBS135",
+        "OBS136"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P04",
+      "name": "全站服務遙測接入",
+      "original_phase": "Phase 04",
+      "original_range": "OBS27–OBS44",
+      "tasks": [
+        "OBS27",
+        "OBS28",
+        "OBS29",
+        "OBS30",
+        "OBS31",
+        "OBS32",
+        "OBS33",
+        "OBS34",
+        "OBS35",
+        "OBS36",
+        "OBS37",
+        "OBS38",
+        "OBS39",
+        "OBS40",
+        "OBS41",
+        "OBS42",
+        "OBS43",
+        "OBS44"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P05",
+      "name": "外部服務監控",
+      "original_phase": "Phase 05",
+      "original_range": "OBS55–OBS62",
+      "tasks": [
+        "OBS55",
+        "OBS56",
+        "OBS57",
+        "OBS58",
+        "OBS59",
+        "OBS60",
+        "OBS61",
+        "OBS62"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P06",
+      "name": "告警及事故管理",
+      "original_phase": "Phase 06",
+      "original_range": "OBS63–OBS74",
+      "tasks": [
+        "OBS63",
+        "OBS64",
+        "OBS65",
+        "OBS66",
+        "OBS67",
+        "OBS68",
+        "OBS69",
+        "OBS70",
+        "OBS71",
+        "OBS72",
+        "OBS73",
+        "OBS74"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P07",
+      "name": "備份與災難復原",
+      "original_phase": "Phase 07",
+      "original_range": "OBS89–OBS98",
+      "tasks": [
+        "OBS89",
+        "OBS90",
+        "OBS91",
+        "OBS92",
+        "OBS93",
+        "OBS94",
+        "OBS95",
+        "OBS96",
+        "OBS97",
+        "OBS98"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "P08",
+      "name": "自動化維運",
+      "original_phase": "Phase 08",
+      "original_range": "OBS75–OBS88",
+      "tasks": [
+        "OBS75",
+        "OBS76",
+        "OBS77",
+        "OBS78",
+        "OBS79",
+        "OBS80",
+        "OBS81",
+        "OBS82",
+        "OBS83",
+        "OBS84",
+        "OBS85",
+        "OBS86",
+        "OBS87",
+        "OBS88"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P09",
+      "name": "CMS 介面與互動重構",
+      "original_phase": "Phase 09",
+      "original_range": "OBS09–OBS26",
+      "tasks": [
+        "OBS09",
+        "OBS10",
+        "OBS11",
+        "OBS12",
+        "OBS13",
+        "OBS14",
+        "OBS15",
+        "OBS16",
+        "OBS17",
+        "OBS18",
+        "OBS19",
+        "OBS20",
+        "OBS21",
+        "OBS22",
+        "OBS23",
+        "OBS24",
+        "OBS25",
+        "OBS26"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P10",
+      "name": "公開系統狀態頁",
+      "original_phase": "Phase 10",
+      "original_range": "OBS99–OBS106",
+      "tasks": [
+        "OBS99",
+        "OBS100",
+        "OBS101",
+        "OBS102",
+        "OBS103",
+        "OBS104",
+        "OBS105",
+        "OBS106"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P11",
+      "name": "SLO 與營運分析",
+      "original_phase": "Phase 11",
+      "original_range": "OBS107–OBS116",
+      "tasks": [
+        "OBS107",
+        "OBS108",
+        "OBS109",
+        "OBS110",
+        "OBS111",
+        "OBS112",
+        "OBS113",
+        "OBS114",
+        "OBS115",
+        "OBS116"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P12",
+      "name": "可觀測性效能治理",
+      "original_phase": "Phase 12",
+      "original_range": "OBS117–OBS128",
+      "tasks": [
+        "OBS117",
+        "OBS118",
+        "OBS119",
+        "OBS120",
+        "OBS121",
+        "OBS122",
+        "OBS123",
+        "OBS124",
+        "OBS125",
+        "OBS126",
+        "OBS127",
+        "OBS128"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P13",
+      "name": "重複功能整併及舊系統退役",
+      "original_phase": "Phase 13",
+      "original_range": "OBS137–OBS148",
+      "tasks": [
+        "OBS137",
+        "OBS138",
+        "OBS139",
+        "OBS140",
+        "OBS141",
+        "OBS142",
+        "OBS143",
+        "OBS144",
+        "OBS145",
+        "OBS146",
+        "OBS147",
+        "OBS148"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "P14",
+      "name": "全量驗收及正式發布",
+      "original_phase": "Phase 14",
+      "original_range": "OBS149–OBS160",
+      "tasks": [
+        "OBS149",
+        "OBS150",
+        "OBS151",
+        "OBS152",
+        "OBS153",
+        "OBS154",
+        "OBS155",
+        "OBS156",
+        "OBS157",
+        "OBS158",
+        "OBS159",
+        "OBS160"
+      ],
+      "priority": "P0"
+    }
+  ],
+  "task_dependencies": [
+    {
+      "id": "OBS01",
+      "depends_on": []
+    },
+    {
+      "id": "OBS02",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS03",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS04",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS05",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS06",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS07",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS08",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS09",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS10",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS11",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS12",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS13",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS14",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS15",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS16",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS17",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS18",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS19",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS20",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS21",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS22",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS23",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS24",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS25",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS26",
+      "depends_on": [
+        "OBS01",
+        "OBS03",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS27",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS28",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS29",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS30",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS31",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS32",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS33",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS34",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS35",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS36",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS37",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS38",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS39",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS40",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS41",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS42",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS43",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS44",
+      "depends_on": [
+        "OBS02",
+        "OBS03",
+        "OBS04",
+        "OBS05"
+      ]
+    },
+    {
+      "id": "OBS45",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS46",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS47",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS48",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS49",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS50",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS51",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS52",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS53",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS54",
+      "depends_on": [
+        "OBS01",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS55",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS56",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS57",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS58",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS59",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS60",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS61",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS62",
+      "depends_on": [
+        "OBS02",
+        "OBS03"
+      ]
+    },
+    {
+      "id": "OBS63",
+      "depends_on": [
+        "OBS03",
+        "OBS04"
+      ]
+    },
+    {
+      "id": "OBS64",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS65",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS66",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS67",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS68",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS69",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS70",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS71",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS72",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS73",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS74",
+      "depends_on": [
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS75",
+      "depends_on": [
+        "OBS01",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS76",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS77",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS78",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS79",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS80",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS81",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS82",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS83",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS84",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS85",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS86",
+      "depends_on": [
+        "OBS01",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS87",
+      "depends_on": [
+        "OBS01",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS88",
+      "depends_on": [
+        "OBS75",
+        "OBS86",
+        "OBS87",
+        "OBS134"
+      ]
+    },
+    {
+      "id": "OBS89",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS90",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS91",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS92",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS93",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS94",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS95",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS96",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS97",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS98",
+      "depends_on": [
+        "OBS01",
+        "OBS63"
+      ]
+    },
+    {
+      "id": "OBS99",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS100",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS101",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS102",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS103",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS104",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS105",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS106",
+      "depends_on": [
+        "OBS07",
+        "OBS63",
+        "OBS130"
+      ]
+    },
+    {
+      "id": "OBS107",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS108",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS109",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS110",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS111",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS112",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS113",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS114",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS115",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS116",
+      "depends_on": [
+        "OBS03",
+        "OBS06",
+        "OBS07"
+      ]
+    },
+    {
+      "id": "OBS117",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS118",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS119",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS120",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS121",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS122",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS123",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS124",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS125",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS126",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS127",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS128",
+      "depends_on": [
+        "OBS02"
+      ]
+    },
+    {
+      "id": "OBS129",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS130",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS131",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS132",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS133",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS134",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS135",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS136",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS137",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS138",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS139",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS140",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS141",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS142",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS143",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS144",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS145",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS146",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS147",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS148",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS149",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS150",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS151",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS152",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS153",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS154",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS155",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS156",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS157",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS158",
+      "depends_on": [
+        "OBS01"
+      ]
+    },
+    {
+      "id": "OBS159",
+      "depends_on": [
+        "OBS149",
+        "OBS150",
+        "OBS151",
+        "OBS152",
+        "OBS153",
+        "OBS154",
+        "OBS155",
+        "OBS156",
+        "OBS157",
+        "OBS158"
+      ]
+    },
+    {
+      "id": "OBS160",
+      "depends_on": [
+        "OBS159"
+      ]
+    }
+  ],
+  "gates": [
+    "現行備份與重置閘門、實時部署鎖查驗",
+    "安全去敏與資源保護自Phase01",
+    "整併先盤點；實際退役待替代機制正式複驗與核准",
+    "OBS159正式部署前核對所有適用閘門；OBS160退役前複驗可分子里程碑但不記PASS，退役後全量複驗"
+  ]
+}
