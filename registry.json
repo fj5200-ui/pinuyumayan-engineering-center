@@ -900,6 +900,70 @@
         "Android真實驗收、iOS暫緩分列；效能目標先核定基線",
         "實查VPS遷移與正式部署互斥鎖、授權、備份、回滾、全量正式複驗"
       ]
+    },
+    {
+      "id": "ADM-V9",
+      "name": "全後台 CMS 新一輪全面升級重構工程",
+      "version": "9",
+      "priority": 15,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "ADM9-001–ADM9-120",
+      "tasks_total": 120,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 26,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "ADM V8、ADM V7.1、ADM01–ADM64及後續全部規格（原文及證據待ADM9-001核對）",
+        "PDS V5及後續版本",
+        "RIF",
+        "SSO",
+        "NAD01–NAD28、NAD21",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "SOC-VNext",
+        "NPM-V1.0",
+        "CII-V2",
+        "服務與支援、原生App、VPS遷移與全站整合工程"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/ADM-V9/PLAN.md",
+      "tasks": "projects/ADM-V9/tasks.json",
+      "acceptance": "projects/ADM-V9/ACCEPTANCE.md",
+      "status_file": "projects/ADM-V9/STATUS.md",
+      "references": [
+        "projects/ADM-V9/references/bob.today_元件指令大全 (1).md",
+        "projects/ADM-V9/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/ADM-V9/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; ADM applicability separately verified",
+      "next_phase": "B01 ADM9-001 全後台盤點；同步核對113、016/116、105–112、117、119前期工作",
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔及完整規格優先於索引",
+        "19分類、120原工號、26原驗收、28整併候選與全部散列規格保留",
+        "既有單一SSO、TOTP敏感操作1小時、高風險額外確認、私訊最小權限、伺服器端授權",
+        "真實文化內容與授權、CMS與前台連動、媒體即時縮圖、四方言、內容關聯",
+        "SMTP輪替、幕後AI免費優先、付費預設關閉、不恢復字幕、不新增未授權付費服務",
+        "跨工程共用契約、單一責任、禁止重複施工",
+        "實查VPS遷移/備份及正式部署互斥鎖",
+        "實測、正式複驗與回滾證據分開記錄"
+      ]
     }
   ]
 }

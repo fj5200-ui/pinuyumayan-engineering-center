@@ -1,0 +1,4158 @@
+{
+  "project_id": "ADM-V9",
+  "total": 120,
+  "phase_count": 7,
+  "batch_count": 7,
+  "category_count": 15,
+  "priority": 15,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "保留原120工號、15類、7階段。優先15為依本輪分類順序之建議（服務支援另案，實際登錄與優先需核對）；逐項驗收、批次及初始依賴為匯出補充，非取代原規格。ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "原始碼與正式站盤點",
+      "task_range": "ADM9-001",
+      "tasks": [
+        "ADM9-001"
+      ],
+      "status": "PENDING",
+      "note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。"
+    },
+    {
+      "id": "B02",
+      "name": "共用框架及設計系統",
+      "task_range": "ADM9-002–ADM9-024",
+      "tasks": [
+        "ADM9-002",
+        "ADM9-003",
+        "ADM9-004",
+        "ADM9-005",
+        "ADM9-006",
+        "ADM9-007",
+        "ADM9-008",
+        "ADM9-009",
+        "ADM9-010",
+        "ADM9-011",
+        "ADM9-012",
+        "ADM9-013",
+        "ADM9-014",
+        "ADM9-015",
+        "ADM9-016",
+        "ADM9-017",
+        "ADM9-018",
+        "ADM9-019",
+        "ADM9-020",
+        "ADM9-021",
+        "ADM9-022",
+        "ADM9-023",
+        "ADM9-024"
+      ],
+      "status": "PENDING",
+      "note": "依原第十一節與實際相依；前期安全/基線等工作不重複計數"
+    },
+    {
+      "id": "B03",
+      "name": "核心內容管理與資料治理",
+      "task_range": "ADM9-025–ADM9-072",
+      "tasks": [
+        "ADM9-025",
+        "ADM9-026",
+        "ADM9-027",
+        "ADM9-028",
+        "ADM9-029",
+        "ADM9-030",
+        "ADM9-031",
+        "ADM9-032",
+        "ADM9-033",
+        "ADM9-034",
+        "ADM9-035",
+        "ADM9-036",
+        "ADM9-037",
+        "ADM9-038",
+        "ADM9-039",
+        "ADM9-040",
+        "ADM9-041",
+        "ADM9-042",
+        "ADM9-043",
+        "ADM9-044",
+        "ADM9-045",
+        "ADM9-046",
+        "ADM9-047",
+        "ADM9-048",
+        "ADM9-049",
+        "ADM9-050",
+        "ADM9-051",
+        "ADM9-052",
+        "ADM9-053",
+        "ADM9-054",
+        "ADM9-055",
+        "ADM9-056",
+        "ADM9-057",
+        "ADM9-058",
+        "ADM9-059",
+        "ADM9-060",
+        "ADM9-061",
+        "ADM9-062",
+        "ADM9-063",
+        "ADM9-064",
+        "ADM9-065",
+        "ADM9-066",
+        "ADM9-067",
+        "ADM9-068",
+        "ADM9-069",
+        "ADM9-070",
+        "ADM9-071",
+        "ADM9-072"
+      ],
+      "status": "PENDING",
+      "note": "依原第十一節與實際相依；前期安全/基線等工作不重複計數"
+    },
+    {
+      "id": "B04",
+      "name": "會員與營運管理",
+      "task_range": "ADM9-073–ADM9-088",
+      "tasks": [
+        "ADM9-073",
+        "ADM9-074",
+        "ADM9-075",
+        "ADM9-076",
+        "ADM9-077",
+        "ADM9-078",
+        "ADM9-079",
+        "ADM9-080",
+        "ADM9-081",
+        "ADM9-082",
+        "ADM9-083",
+        "ADM9-084",
+        "ADM9-085",
+        "ADM9-086",
+        "ADM9-087",
+        "ADM9-088"
+      ],
+      "status": "PENDING",
+      "note": "依原第十一節與實際相依；前期安全/基線等工作不重複計數"
+    },
+    {
+      "id": "B05",
+      "name": "服務、安全及維運",
+      "task_range": "ADM9-089–ADM9-112",
+      "tasks": [
+        "ADM9-089",
+        "ADM9-090",
+        "ADM9-091",
+        "ADM9-092",
+        "ADM9-093",
+        "ADM9-094",
+        "ADM9-095",
+        "ADM9-096",
+        "ADM9-097",
+        "ADM9-098",
+        "ADM9-099",
+        "ADM9-100",
+        "ADM9-101",
+        "ADM9-102",
+        "ADM9-103",
+        "ADM9-104",
+        "ADM9-105",
+        "ADM9-106",
+        "ADM9-107",
+        "ADM9-108",
+        "ADM9-109",
+        "ADM9-110",
+        "ADM9-111",
+        "ADM9-112"
+      ],
+      "status": "PENDING",
+      "note": "依原第十一節與實際相依；前期安全/基線等工作不重複計數"
+    },
+    {
+      "id": "B06",
+      "name": "效能及冗餘程式清理",
+      "task_range": "ADM9-113–ADM9-117",
+      "tasks": [
+        "ADM9-113",
+        "ADM9-114",
+        "ADM9-115",
+        "ADM9-116",
+        "ADM9-117"
+      ],
+      "status": "PENDING",
+      "note": "依原第十一節與實際相依；前期安全/基線等工作不重複計數"
+    },
+    {
+      "id": "B07",
+      "name": "全量驗收與正式部署",
+      "task_range": "ADM9-118–ADM9-120",
+      "tasks": [
+        "ADM9-118",
+        "ADM9-119",
+        "ADM9-120"
+      ],
+      "status": "PENDING",
+      "note": "依原第十一節與實際相依；前期安全/基線等工作不重複計數"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "ADM9-001",
+      "title": "全後台盤點",
+      "specification": "掃描所有路由、頁面、API、資料表、元件、權限及既有工程",
+      "name": "全後台盤點",
+      "category": "後台架構與全域導航",
+      "batch": "B01",
+      "requirements": [
+        "掃描所有路由、頁面、API、資料表、元件、權限及既有工程",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "完整清冊覆蓋所有現有路由、頁面、API、資料表、元件、權限及歷史原編號，實查基線、衝突、證據及遺漏；19類為規劃分類非現況證據。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-001",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-002",
+      "title": "資訊架構重構",
+      "specification": "重新建立分類及管理層級，消除重複入口",
+      "name": "資訊架構重構",
+      "category": "後台架構與全域導航",
+      "batch": "B02",
+      "requirements": [
+        "重新建立分類及管理層級，消除重複入口",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 資訊架構重構 的全部規格：重新建立分類及管理層級，消除重複入口；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-002",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-003",
+      "title": "側邊導航重構",
+      "specification": "分組、收合、搜尋、當前頁標示、權限過濾",
+      "name": "側邊導航重構",
+      "category": "後台架構與全域導航",
+      "batch": "B02",
+      "requirements": [
+        "分組、收合、搜尋、當前頁標示、權限過濾",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 側邊導航重構 的全部規格：分組、收合、搜尋、當前頁標示、權限過濾；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-003",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-004",
+      "title": "頂部工具列",
+      "specification": "整合搜尋、通知、環境狀態、會員選單、返回前台",
+      "name": "頂部工具列",
+      "category": "後台架構與全域導航",
+      "batch": "B02",
+      "requirements": [
+        "整合搜尋、通知、環境狀態、會員選單、返回前台",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 頂部工具列 的全部規格：整合搜尋、通知、環境狀態、會員選單、返回前台；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-004",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-005",
+      "title": "全域指令面板",
+      "specification": "Ctrl／⌘ + K 搜尋管理功能、內容及設定",
+      "name": "全域指令面板",
+      "category": "後台架構與全域導航",
+      "batch": "B02",
+      "requirements": [
+        "Ctrl／⌘ + K 搜尋管理功能、內容及設定",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 全域指令面板 的全部規格：Ctrl／⌘ + K 搜尋管理功能、內容及設定；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-005",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-006",
+      "title": "麵包屑與返回",
+      "specification": "保留來源頁、搜尋條件、分頁及捲動位置",
+      "name": "麵包屑與返回",
+      "category": "後台架構與全域導航",
+      "batch": "B02",
+      "requirements": [
+        "保留來源頁、搜尋條件、分頁及捲動位置",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 麵包屑與返回 的全部規格：保留來源頁、搜尋條件、分頁及捲動位置；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-006",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-007",
+      "title": "個人化工作空間",
+      "specification": "常用功能、最近使用、表格密度與欄位偏好",
+      "name": "個人化工作空間",
+      "category": "後台架構與全域導航",
+      "batch": "B02",
+      "requirements": [
+        "常用功能、最近使用、表格密度與欄位偏好",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 個人化工作空間 的全部規格：常用功能、最近使用、表格密度與欄位偏好；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-007",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-008",
+      "title": "響應式後台框架",
+      "specification": "桌面、平板、手機導覽與工具列獨立適配",
+      "name": "響應式後台框架",
+      "category": "後台架構與全域導航",
+      "batch": "B02",
+      "requirements": [
+        "桌面、平板、手機導覽與工具列獨立適配",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 響應式後台框架 的全部規格：桌面、平板、手機導覽與工具列獨立適配；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-008",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-009",
+      "title": "Design Tokens 整合",
+      "specification": "全面沿用新版 PDS，移除後台散落的硬編碼樣式",
+      "name": "Design Tokens 整合",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "全面沿用新版 PDS，移除後台散落的硬編碼樣式",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 Design Tokens 整合 的全部規格：全面沿用新版 PDS，移除後台散落的硬編碼樣式；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-009",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-010",
+      "title": "字體排版系統",
+      "specification": "統一標題、內文、表格、數字、族語及技術資訊排版",
+      "name": "字體排版系統",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "統一標題、內文、表格、數字、族語及技術資訊排版",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 字體排版系統 的全部規格：統一標題、內文、表格、數字、族語及技術資訊排版；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-010",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-011",
+      "title": "深淺色模式",
+      "specification": "所有表格、表單、圖表、浮層及編輯器完整支援",
+      "name": "深淺色模式",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "所有表格、表單、圖表、浮層及編輯器完整支援",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 深淺色模式 的全部規格：所有表格、表單、圖表、浮層及編輯器完整支援；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-011",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-012",
+      "title": "共用按鈕系統",
+      "specification": "統一主要、次要、行內、圖示及危險按鈕",
+      "name": "共用按鈕系統",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "統一主要、次要、行內、圖示及危險按鈕",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 共用按鈕系統 的全部規格：統一主要、次要、行內、圖示及危險按鈕；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-012",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-013",
+      "title": "共用表單系統",
+      "specification": "輸入框、選擇器、日期、核取方塊、開關、驗證",
+      "name": "共用表單系統",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "輸入框、選擇器、日期、核取方塊、開關、驗證",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 共用表單系統 的全部規格：輸入框、選擇器、日期、核取方塊、開關、驗證；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-013",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-014",
+      "title": "色彩選擇器",
+      "specification": "本站 UI 調色盤、色票、HEX／RGB 輸入及即時預覽",
+      "name": "色彩選擇器",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "本站 UI 調色盤、色票、HEX／RGB 輸入及即時預覽",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "核驗調色盤、色票、HEX/RGB、即時預覽、鍵盤及對比；沿用PDS tokens。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-014",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-015",
+      "title": "共用浮層系統",
+      "specification": "Dialog、Drawer、Popover、Dropdown、Tooltip、Bottom Sheet",
+      "name": "共用浮層系統",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "Dialog、Drawer、Popover、Dropdown、Tooltip、Bottom Sheet",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 共用浮層系統 的全部規格：Dialog、Drawer、Popover、Dropdown、Tooltip、Bottom Sheet；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-015",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-016",
+      "title": "元件生命週期治理",
+      "specification": "建立正式共用元件清冊、引用關係、廢棄與替換規則",
+      "name": "元件生命週期治理",
+      "category": "設計系統與共用元件",
+      "batch": "B02",
+      "requirements": [
+        "建立正式共用元件清冊、引用關係、廢棄與替換規則",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 元件生命週期治理 的全部規格：建立正式共用元件清冊、引用關係、廢棄與替換規則；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-016",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-017",
+      "title": "動效管理整合",
+      "specification": "沿用全站動畫管理機制、統一時長及緩動曲線",
+      "name": "動效管理整合",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "沿用全站動畫管理機制、統一時長及緩動曲線",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 動效管理整合 的全部規格：沿用全站動畫管理機制、統一時長及緩動曲線；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-017",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-018",
+      "title": "按鈕互動回饋",
+      "specification": "Hover、Press、Focus、Disabled、Loading、Success",
+      "name": "按鈕互動回饋",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "Hover、Press、Focus、Disabled、Loading、Success",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 按鈕互動回饋 的全部規格：Hover、Press、Focus、Disabled、Loading、Success；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-018",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-019",
+      "title": "導覽轉場",
+      "specification": "側欄、Tabs、選單與抽屜自然切換",
+      "name": "導覽轉場",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "側欄、Tabs、選單與抽屜自然切換",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 導覽轉場 的全部規格：側欄、Tabs、選單與抽屜自然切換；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-019",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-020",
+      "title": "資料更新動效",
+      "specification": "篩選、排序、列表重排及局部更新",
+      "name": "資料更新動效",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "篩選、排序、列表重排及局部更新",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 資料更新動效 的全部規格：篩選、排序、列表重排及局部更新；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-020",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-021",
+      "title": "骨架屏系統",
+      "specification": "按照實際頁面版型配置骨架屏，避免載入跳動",
+      "name": "骨架屏系統",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "按照實際頁面版型配置骨架屏，避免載入跳動",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 骨架屏系統 的全部規格：按照實際頁面版型配置骨架屏，避免載入跳動；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-021",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-022",
+      "title": "操作結果回饋",
+      "specification": "儲存、刪除、上傳、批次操作、復原及錯誤通知",
+      "name": "操作結果回饋",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "儲存、刪除、上傳、批次操作、復原及錯誤通知",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 操作結果回饋 的全部規格：儲存、刪除、上傳、批次操作、復原及錯誤通知；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-022",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-023",
+      "title": "拖曳互動",
+      "specification": "首頁排序、媒體排序、內容策展及分類順序",
+      "name": "拖曳互動",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "首頁排序、媒體排序、內容策展及分類順序",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 拖曳互動 的全部規格：首頁排序、媒體排序、內容策展及分類順序；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-023",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-024",
+      "title": "降低動效與狀態完整性",
+      "specification": "Reduced Motion、離線、逾時、權限不足、部分失敗",
+      "name": "降低動效與狀態完整性",
+      "category": "動態效果與互動狀態",
+      "batch": "B02",
+      "requirements": [
+        "Reduced Motion、離線、逾時、權限不足、部分失敗",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 降低動效與狀態完整性 的全部規格：Reduced Motion、離線、逾時、權限不足、部分失敗；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-024",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-025",
+      "title": "營運工作台",
+      "specification": "依管理角色顯示實際有關的營運資訊",
+      "name": "營運工作台",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "依管理角色顯示實際有關的營運資訊",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 營運工作台 的全部規格：依管理角色顯示實際有關的營運資訊；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-025",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-026",
+      "title": "統一待辦中心",
+      "specification": "待審核、待補資料、異常、檢舉、待處理回饋",
+      "name": "統一待辦中心",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "待審核、待補資料、異常、檢舉、待處理回饋",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 統一待辦中心 的全部規格：待審核、待補資料、異常、檢舉、待處理回饋；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-026",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-027",
+      "title": "發布行事曆",
+      "specification": "整合所有內容排程、活動及網站橫幅",
+      "name": "發布行事曆",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "整合所有內容排程、活動及網站橫幅",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 發布行事曆 的全部規格：整合所有內容排程、活動及網站橫幅；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-027",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-028",
+      "title": "共用資料表格",
+      "specification": "搜尋、排序、欄位選擇、分頁、多選、批次操作",
+      "name": "共用資料表格",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "搜尋、排序、欄位選擇、分頁、多選、批次操作",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "第5節全部11項、空/多筆、跨頁全選、權限/競態、資料保留與返回位置測試。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-028",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-029",
+      "title": "共用內容編輯器",
+      "specification": "結構化內容、圖文、媒體插入及多語編輯",
+      "name": "共用內容編輯器",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "結構化內容、圖文、媒體插入及多語編輯",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 共用內容編輯器 的全部規格：結構化內容、圖文、媒體插入及多語編輯；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-029",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-030",
+      "title": "草稿與版本管理",
+      "specification": "自動儲存、修改紀錄、版本比較、版本還原",
+      "name": "草稿與版本管理",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "自動儲存、修改紀錄、版本比較、版本還原",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 草稿與版本管理 的全部規格：自動儲存、修改紀錄、版本比較、版本還原；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-030",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-031",
+      "title": "審核發布流程",
+      "specification": "草稿、送審、退回、排程、發布、取消發布、封存",
+      "name": "審核發布流程",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "草稿、送審、退回、排程、發布、取消發布、封存",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "依第4節流程，含退回、立即/排程、取消發布、封存、直接發布授權；前台公開狀態及稽核一致。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-031",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-032",
+      "title": "預覽及編輯衝突",
+      "specification": "前台深淺色與響應式預覽、版本衝突偵測",
+      "name": "預覽及編輯衝突",
+      "category": "工作台與內容編輯流程",
+      "batch": "B03",
+      "requirements": [
+        "前台深淺色與響應式預覽、版本衝突偵測",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 預覽及編輯衝突 的全部規格：前台深淺色與響應式預覽、版本衝突偵測；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-032",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-033",
+      "title": "首頁管理重構",
+      "specification": "區塊排序、啟停、版型、策展內容與即時預覽",
+      "name": "首頁管理重構",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "區塊排序、啟停、版型、策展內容與即時預覽",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 首頁管理重構 的全部規格：區塊排序、啟停、版型、策展內容與即時預覽；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-033",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-034",
+      "title": "前台視覺配置",
+      "specification": "封面、背景圖片、滿版、焦點裁切、遮罩透明度",
+      "name": "前台視覺配置",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "封面、背景圖片、滿版、焦點裁切、遮罩透明度",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 前台視覺配置 的全部規格：封面、背景圖片、滿版、焦點裁切、遮罩透明度；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-034",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-035",
+      "title": "導航與頁尾管理",
+      "specification": "選單階層、連結、多語、顯示權限及友站 Logo",
+      "name": "導航與頁尾管理",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "選單階層、連結、多語、顯示權限及友站 Logo",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 導航與頁尾管理 的全部規格：選單階層、連結、多語、顯示權限及友站 Logo；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-035",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-036",
+      "title": "活動橫幅管理",
+      "specification": "開始結束時間、顯示位置、優先順序及到期停用",
+      "name": "活動橫幅管理",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "開始結束時間、顯示位置、優先順序及到期停用",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 活動橫幅管理 的全部規格：開始結束時間、顯示位置、優先順序及到期停用；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-036",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-037",
+      "title": "全站分類與標籤",
+      "specification": "統一分類管理，消除跨模組重複標籤",
+      "name": "全站分類與標籤",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "統一分類管理，消除跨模組重複標籤",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 全站分類與標籤 的全部規格：統一分類管理，消除跨模組重複標籤；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-037",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-038",
+      "title": "跨模組內容關聯",
+      "specification": "部落、人物、文化、方言、影音、活動及文章雙向查詢",
+      "name": "跨模組內容關聯",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "部落、人物、文化、方言、影音、活動及文章雙向查詢",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "雙向查詢、多對多、六類示意節點與其他內容、引用影響；維持CII單一關聯核心及公開限制。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-038",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-039",
+      "title": "搜尋管理",
+      "specification": "搜尋索引、別名、同義詞、搜尋權重及重建任務",
+      "name": "搜尋管理",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "搜尋索引、別名、同義詞、搜尋權重及重建任務",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 搜尋管理 的全部規格：搜尋索引、別名、同義詞、搜尋權重及重建任務；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-039",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-040",
+      "title": "個人化推薦管理",
+      "specification": "偏好權重、內容多樣性、推薦理由及隱私控制",
+      "name": "個人化推薦管理",
+      "category": "網站配置與內容整合",
+      "batch": "B03",
+      "requirements": [
+        "偏好權重、內容多樣性、推薦理由及隱私控制",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 個人化推薦管理 的全部規格：偏好權重、內容多樣性、推薦理由及隱私控制；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-040",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-041",
+      "title": "文化探索管理",
+      "specification": "文化主題、策展分類、精選內容、圖文版型",
+      "name": "文化探索管理",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "文化主題、策展分類、精選內容、圖文版型",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 文化探索管理 的全部規格：文化主題、策展分類、精選內容、圖文版型；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-041",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-042",
+      "title": "人物故事管理",
+      "specification": "人物資料、故事、生平、來源及部落關聯",
+      "name": "人物故事管理",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "人物資料、故事、生平、來源及部落關聯",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 人物故事管理 的全部規格：人物資料、故事、生平、來源及部落關聯；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-042",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-043",
+      "title": "歷史與祭儀管理",
+      "specification": "歷史資料、祭典、文化知識及使用限制",
+      "name": "歷史與祭儀管理",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "歷史資料、祭典、文化知識及使用限制",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 歷史與祭儀管理 的全部規格：歷史資料、祭典、文化知識及使用限制；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-043",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-044",
+      "title": "內容來源與授權",
+      "specification": "出處、作者、授權範圍、審核及公開限制",
+      "name": "內容來源與授權",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "出處、作者、授權範圍、審核及公開限制",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 內容來源與授權 的全部規格：出處、作者、授權範圍、審核及公開限制；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-044",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-045",
+      "title": "部落資料管理",
+      "specification": "中文、族語名稱、別名、介紹、封面、方言及狀態",
+      "name": "部落資料管理",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "中文、族語名稱、別名、介紹、封面、方言及狀態",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 部落資料管理 的全部規格：中文、族語名稱、別名、介紹、封面、方言及狀態；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-045",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-046",
+      "title": "地圖點位編輯器",
+      "specification": "地圖與清單聯動、座標輸入、標記與地理校驗",
+      "name": "地圖點位編輯器",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "地圖與清單聯動、座標輸入、標記與地理校驗",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 地圖點位編輯器 的全部規格：地圖與清單聯動、座標輸入、標記與地理校驗；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-046",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-047",
+      "title": "景點與生活資訊",
+      "specification": "食衣住行育樂、景點、分類、交通及資料來源",
+      "name": "景點與生活資訊",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "食衣住行育樂、景點、分類、交通及資料來源",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 景點與生活資訊 的全部規格：食衣住行育樂、景點、分類、交通及資料來源；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-047",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-048",
+      "title": "地理資料治理",
+      "specification": "重複點位、無效座標、GeoJSON 匯入匯出、PostGIS 查詢優化",
+      "name": "地理資料治理",
+      "category": "文化探索與部落地圖管理",
+      "batch": "B03",
+      "requirements": [
+        "重複點位、無效座標、GeoJSON 匯入匯出、PostGIS 查詢優化",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 地理資料治理 的全部規格：重複點位、無效座標、GeoJSON 匯入匯出、PostGIS 查詢優化；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-048",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-049",
+      "title": "影音典藏管理",
+      "specification": "作品、專輯、收錄清單、播放來源及策展配置",
+      "name": "影音典藏管理",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "作品、專輯、收錄清單、播放來源及策展配置",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 影音典藏管理 的全部規格：作品、專輯、收錄清單、播放來源及策展配置；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-049",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-050",
+      "title": "影音分類治理",
+      "specification": "分類合併、重複資料偵測、別名與部落關聯",
+      "name": "影音分類治理",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "分類合併、重複資料偵測、別名與部落關聯",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 影音分類治理 的全部規格：分類合併、重複資料偵測、別名與部落關聯；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-050",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-051",
+      "title": "共用媒體庫",
+      "specification": "圖片、音訊、影片、文件集中管理",
+      "name": "共用媒體庫",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "圖片、音訊、影片、文件集中管理",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 共用媒體庫 的全部規格：圖片、音訊、影片、文件集中管理；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-051",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-052",
+      "title": "即時縮圖",
+      "specification": "新上傳素材即時預覽、縮圖處理及完成狀態",
+      "name": "即時縮圖",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "新上傳素材即時預覽、縮圖處理及完成狀態",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "上傳後即時縮圖或真實處理狀態，失敗、重試、權限與原始物件一致，不載入列表大圖。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-052",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-053",
+      "title": "圖片編輯介面",
+      "specification": "比例裁切、焦點設定、替代文字、圖說及封面",
+      "name": "圖片編輯介面",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "比例裁切、焦點設定、替代文字、圖說及封面",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 圖片編輯介面 的全部規格：比例裁切、焦點設定、替代文字、圖說及封面；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-053",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-054",
+      "title": "大型檔案上傳",
+      "specification": "分片、可續傳、進度、取消、失敗重試",
+      "name": "大型檔案上傳",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "分片、可續傳、進度、取消、失敗重試",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 大型檔案上傳 的全部規格：分片、可續傳、進度、取消、失敗重試；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-054",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-055",
+      "title": "素材引用與授權",
+      "specification": "引用位置、授權資訊、重複檔案及刪除影響分析",
+      "name": "素材引用與授權",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "引用位置、授權資訊、重複檔案及刪除影響分析",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 素材引用與授權 的全部規格：引用位置、授權資訊、重複檔案及刪除影響分析；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-055",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-056",
+      "title": "物件儲存治理",
+      "specification": "儲存空間、孤立檔案、轉檔任務、軟刪除及還原",
+      "name": "物件儲存治理",
+      "category": "影音典藏與媒體資產",
+      "batch": "B03",
+      "requirements": [
+        "儲存空間、孤立檔案、轉檔任務、軟刪除及還原",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 物件儲存治理 的全部規格：儲存空間、孤立檔案、轉檔任務、軟刪除及還原；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-056",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-057",
+      "title": "四方言管理",
+      "specification": "南王、知本、建和、西群方言及內容分類",
+      "name": "四方言管理",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "南王、知本、建和、西群方言及內容分類",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 四方言管理 的全部規格：南王、知本、建和、西群方言及內容分類；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-057",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-058",
+      "title": "詞彙與例句管理",
+      "specification": "中文、族語、羅馬字、詞性、例句及關聯",
+      "name": "詞彙與例句管理",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "中文、族語、羅馬字、詞性、例句及關聯",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 詞彙與例句管理 的全部規格：中文、族語、羅馬字、詞性、例句及關聯；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-058",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-059",
+      "title": "課程管理",
+      "specification": "課程、單元、學習順序、逐句音訊及練習資料",
+      "name": "課程管理",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "課程、單元、學習順序、逐句音訊及練習資料",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 課程管理 的全部規格：課程、單元、學習順序、逐句音訊及練習資料；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-059",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-060",
+      "title": "語料 API 管理",
+      "specification": "Kakarayan 同步、版本、增量更新及異常紀錄",
+      "name": "語料 API 管理",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "Kakarayan 同步、版本、增量更新及異常紀錄",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "Kakarayan同步與版本、增量、錯誤及既有語料遷移規格，不假造資料；真實資料核對。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-060",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-061",
+      "title": "音檔管理",
+      "specification": "原始錄音、合成音訊、來源、方言及音檔狀態",
+      "name": "音檔管理",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "原始錄音、合成音訊、來源、方言及音檔狀態",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 音檔管理 的全部規格：原始錄音、合成音訊、來源、方言及音檔狀態；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-061",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-062",
+      "title": "缺漏資料治理",
+      "specification": "缺失音檔、重複詞條、錯誤關聯及無效檔案",
+      "name": "缺漏資料治理",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "缺失音檔、重複詞條、錯誤關聯及無效檔案",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 缺漏資料治理 的全部規格：缺失音檔、重複詞條、錯誤關聯及無效檔案；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-062",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-063",
+      "title": "TTS 任務管理",
+      "specification": "四方言合成任務、佇列、重試、費用及合成來源標示",
+      "name": "TTS 任務管理",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "四方言合成任務、佇列、重試、費用及合成來源標示",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 TTS 任務管理 的全部規格：四方言合成任務、佇列、重試、費用及合成來源標示；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-063",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-064",
+      "title": "語料品質與效能",
+      "specification": "大量資料分頁、批次校驗、索引、匯入匯出",
+      "name": "語料品質與效能",
+      "category": "族語學習與語料管理",
+      "batch": "B03",
+      "requirements": [
+        "大量資料分頁、批次校驗、索引、匯入匯出",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 語料品質與效能 的全部規格：大量資料分頁、批次校驗、索引、匯入匯出；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-064",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-065",
+      "title": "活動內容管理",
+      "specification": "日期、時間、地點、主辦方、報名資訊、封面",
+      "name": "活動內容管理",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "日期、時間、地點、主辦方、報名資訊、封面",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 活動內容管理 的全部規格：日期、時間、地點、主辦方、報名資訊、封面；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-065",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-066",
+      "title": "活動狀態管理",
+      "specification": "即將開始、進行中、已結束、取消及延期",
+      "name": "活動狀態管理",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "即將開始、進行中、已結束、取消及延期",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 活動狀態管理 的全部規格：即將開始、進行中、已結束、取消及延期；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-066",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-067",
+      "title": "週期活動管理",
+      "specification": "重複舉辦活動、例外日期與更新規則",
+      "name": "週期活動管理",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "重複舉辦活動、例外日期與更新規則",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 週期活動管理 的全部規格：重複舉辦活動、例外日期與更新規則；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-067",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-068",
+      "title": "共用日曆",
+      "specification": "活動、發布排程及網站橫幅統一日曆元件",
+      "name": "共用日曆",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "活動、發布排程及網站橫幅統一日曆元件",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 共用日曆 的全部規格：活動、發布排程及網站橫幅統一日曆元件；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-068",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-069",
+      "title": "最新消息管理",
+      "specification": "文章、分類、封面、作者、發布及修改紀錄",
+      "name": "最新消息管理",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "文章、分類、封面、作者、發布及修改紀錄",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 最新消息管理 的全部規格：文章、分類、封面、作者、發布及修改紀錄；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-069",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-070",
+      "title": "精選內容管理",
+      "specification": "精選版型、顯示期限、排序及前台預覽",
+      "name": "精選內容管理",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "精選版型、顯示期限、排序及前台預覽",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 精選內容管理 的全部規格：精選版型、顯示期限、排序及前台預覽；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-070",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-071",
+      "title": "內容到期治理",
+      "specification": "過期活動、失效連結、排程內容及取消發布",
+      "name": "內容到期治理",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "過期活動、失效連結、排程內容及取消發布",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 內容到期治理 的全部規格：過期活動、失效連結、排程內容及取消發布；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-071",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-072",
+      "title": "搜尋與分享資訊",
+      "specification": "SEO、OG 圖片、多語、相關活動與文章",
+      "name": "搜尋與分享資訊",
+      "category": "活動消息與最新消息管理",
+      "batch": "B03",
+      "requirements": [
+        "SEO、OG 圖片、多語、相關活動與文章",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 搜尋與分享資訊 的全部規格：SEO、OG 圖片、多語、相關活動與文章；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-072",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-073",
+      "title": "會員資料管理",
+      "specification": "搜尋、狀態、公開檔案、頭像與必要管理資訊",
+      "name": "會員資料管理",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "搜尋、狀態、公開檔案、頭像與必要管理資訊",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 會員資料管理 的全部規格：搜尋、狀態、公開檔案、頭像與必要管理資訊；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-073",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-074",
+      "title": "SSO 整合",
+      "specification": "沿用網站單一登入，不另建後台帳號認證系統",
+      "name": "SSO 整合",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "沿用網站單一登入，不另建後台帳號認證系統",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "以既有SSO登入CMS及返回原頁、工作階段及角色/API授權回歸；禁止另建登入。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-074",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-075",
+      "title": "身分認證管理",
+      "specification": "信箱驗證、第三方登入、2FA、認證異常",
+      "name": "身分認證管理",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "信箱驗證、第三方登入、2FA、認證異常",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 身分認證管理 的全部規格：信箱驗證、第三方登入、2FA、認證異常；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-075",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-076",
+      "title": "會員生命週期",
+      "specification": "啟用、停權、解除停權、刪除申請及資料保留",
+      "name": "會員生命週期",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "啟用、停權、解除停權、刪除申請及資料保留",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 會員生命週期 的全部規格：啟用、停權、解除停權、刪除申請及資料保留；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-076",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-077",
+      "title": "登入裝置管理",
+      "specification": "工作階段、登入紀錄、撤銷登入及安全事件",
+      "name": "登入裝置管理",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "工作階段、登入紀錄、撤銷登入及安全事件",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 登入裝置管理 的全部規格：工作階段、登入紀錄、撤銷登入及安全事件；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-077",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-078",
+      "title": "社群內容管理",
+      "specification": "貼文、留言、媒體及違規內容",
+      "name": "社群內容管理",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "貼文、留言、媒體及違規內容",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 社群內容管理 的全部規格：貼文、留言、媒體及違規內容；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-078",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-079",
+      "title": "限時動態管理",
+      "specification": "有效期限、公開狀態、檢舉及清理",
+      "name": "限時動態管理",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "有效期限、公開狀態、檢舉及清理",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 限時動態管理 的全部規格：有效期限、公開狀態、檢舉及清理；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-079",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-080",
+      "title": "統一檢舉中心",
+      "specification": "檢舉案件、處理紀錄、處分、申訴及權限控管",
+      "name": "統一檢舉中心",
+      "category": "會員、認證與社群管理",
+      "batch": "B04",
+      "requirements": [
+        "檢舉案件、處理紀錄、處分、申訴及權限控管",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 統一檢舉中心 的全部規格：檢舉案件、處理紀錄、處分、申訴及權限控管；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-080",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-081",
+      "title": "通知管理中心",
+      "specification": "系統、會員、社群、活動與營運通知",
+      "name": "通知管理中心",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "系統、會員、社群、活動與營運通知",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 通知管理中心 的全部規格：系統、會員、社群、活動與營運通知；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-081",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-082",
+      "title": "通知模板",
+      "specification": "站內、郵件、推播模板及多語版本",
+      "name": "通知模板",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "站內、郵件、推播模板及多語版本",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 通知模板 的全部規格：站內、郵件、推播模板及多語版本；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-082",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-083",
+      "title": "通知發送管理",
+      "specification": "發送佇列、成功失敗、重試、去重及發送對象",
+      "name": "通知發送管理",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "發送佇列、成功失敗、重試、去重及發送對象",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 通知發送管理 的全部規格：發送佇列、成功失敗、重試、去重及發送對象；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-083",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-084",
+      "title": "私人訊息治理",
+      "specification": "服務健康、檢舉處理、必要且受權限控制的調閱",
+      "name": "私人訊息治理",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "服務健康、檢舉處理、必要且受權限控制的調閱",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "普通管理員不得任意閱私訊；合法且必要的案件調閱最小權限、稽核及私密資訊遮蔽；不得降級既有安全。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-084",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-085",
+      "title": "聯絡與意見回饋",
+      "specification": "案件分類、分派、優先順序、處理歷程及回覆",
+      "name": "聯絡與意見回饋",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "案件分類、分派、優先順序、處理歷程及回覆",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 聯絡與意見回饋 的全部規格：案件分類、分派、優先順序、處理歷程及回覆；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-085",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-086",
+      "title": "常見問題管理",
+      "specification": "分類、排序、關聯說明、內容版本",
+      "name": "常見問題管理",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "分類、排序、關聯說明、內容版本",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 常見問題管理 的全部規格：分類、排序、關聯說明、內容版本；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-086",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-087",
+      "title": "法律與政策管理",
+      "specification": "隱私權、使用條款、文化資料使用與版本紀錄",
+      "name": "法律與政策管理",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "隱私權、使用條款、文化資料使用與版本紀錄",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 法律與政策管理 的全部規格：隱私權、使用條款、文化資料使用與版本紀錄；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-087",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-088",
+      "title": "系統公告管理",
+      "specification": "維護公告、異常事件、服務狀態及更新說明",
+      "name": "系統公告管理",
+      "category": "通知、訊息與服務支援",
+      "batch": "B04",
+      "requirements": [
+        "維護公告、異常事件、服務狀態及更新說明",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 系統公告管理 的全部規格：維護公告、異常事件、服務狀態及更新說明；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-088",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-089",
+      "title": "服務與金鑰中心",
+      "specification": "依郵件、認證、AI、儲存、地圖、分析等分類",
+      "name": "服務與金鑰中心",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "依郵件、認證、AI、儲存、地圖、分析等分類",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 服務與金鑰中心 的全部規格：依郵件、認證、AI、儲存、地圖、分析等分類；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-089",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-090",
+      "title": "SMTP 供應商管理",
+      "specification": "多供應商輪替、免費額度、發送紀錄、健康檢查",
+      "name": "SMTP 供應商管理",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "多供應商輪替、免費額度、發送紀錄、健康檢查",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "真實多供應商額度、寄送紀錄、健康與輪替；未配置與故障區分，不假造已驗證或寄送成功。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-090",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-091",
+      "title": "OTP 服務管理",
+      "specification": "驗證管道、供應商狀態、限制、防濫用及費用",
+      "name": "OTP 服務管理",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "驗證管道、供應商狀態、限制、防濫用及費用",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 OTP 服務管理 的全部規格：驗證管道、供應商狀態、限制、防濫用及費用；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-091",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-092",
+      "title": "AI Gateway 管理",
+      "specification": "供應商、模型、OpenAI 相容 API、免費優先策略",
+      "name": "AI Gateway 管理",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "供應商、模型、OpenAI 相容 API、免費優先策略",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "只既有核准OpenAI相容服務；免費優先、付費預設關閉、幕後使用、額度與費用真實。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-092",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-093",
+      "title": "外部 API 管理",
+      "specification": "服務端點、金鑰狀態、逾時、限額、測試及備援",
+      "name": "外部 API 管理",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "服務端點、金鑰狀態、逾時、限額、測試及備援",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 外部 API 管理 的全部規格：服務端點、金鑰狀態、逾時、限額、測試及備援；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-093",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-094",
+      "title": "金鑰生命週期",
+      "specification": "安全遮蔽、版本、輪替、撤銷、到期告警",
+      "name": "金鑰生命週期",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "安全遮蔽、版本、輪替、撤銷、到期告警",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "遮蔽、版本、輪替/撤銷、告警和敏感操作重新確認；公開倉不存金鑰。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-094",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-095",
+      "title": "功能開關管理",
+      "specification": "功能啟停、相依檢查、設定版本與回滾",
+      "name": "功能開關管理",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "功能啟停、相依檢查、設定版本與回滾",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 功能開關管理 的全部規格：功能啟停、相依檢查、設定版本與回滾；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-095",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-096",
+      "title": "系統設定重構",
+      "specification": "語言、時區、基本設定、服務配置與維護模式",
+      "name": "系統設定重構",
+      "category": "外部服務、金鑰與系統設定",
+      "batch": "B05",
+      "requirements": [
+        "語言、時區、基本設定、服務配置與維護模式",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 系統設定重構 的全部規格：語言、時區、基本設定、服務配置與維護模式；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-096",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-097",
+      "title": "VPS 資源監控",
+      "specification": "CPU、RAM、磁碟、I/O、網路及容量告警",
+      "name": "VPS 資源監控",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "CPU、RAM、磁碟、I/O、網路及容量告警",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 VPS 資源監控 的全部規格：CPU、RAM、磁碟、I/O、網路及容量告警；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-097",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-098",
+      "title": "容器與服務監控",
+      "specification": "容器狀態、健康檢查、版本及服務相依",
+      "name": "容器與服務監控",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "容器狀態、健康檢查、版本及服務相依",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 容器與服務監控 的全部規格：容器狀態、健康檢查、版本及服務相依；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-098",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-099",
+      "title": "資料庫與快取監控",
+      "specification": "連線、慢查詢、儲存量、快取命中率",
+      "name": "資料庫與快取監控",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "連線、慢查詢、儲存量、快取命中率",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 資料庫與快取監控 的全部規格：連線、慢查詢、儲存量、快取命中率；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-099",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-100",
+      "title": "統一背景任務中心",
+      "specification": "匯入、匯出、語料同步、轉檔、索引、備份等任務",
+      "name": "統一背景任務中心",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "匯入、匯出、語料同步、轉檔、索引、備份等任務",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 統一背景任務中心 的全部規格：匯入、匯出、語料同步、轉檔、索引、備份等任務；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-100",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-101",
+      "title": "批次操作引擎",
+      "specification": "預檢、批次處理、進度、成功失敗明細及重試",
+      "name": "批次操作引擎",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "預檢、批次處理、進度、成功失敗明細及重試",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 批次操作引擎 的全部規格：預檢、批次處理、進度、成功失敗明細及重試；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-101",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-102",
+      "title": "匯入匯出中心",
+      "specification": "格式範本、欄位映射、重複檢查、錯誤報告",
+      "name": "匯入匯出中心",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "格式範本、欄位映射、重複檢查、錯誤報告",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 匯入匯出中心 的全部規格：格式範本、欄位映射、重複檢查、錯誤報告；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-102",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-103",
+      "title": "備份與還原管理",
+      "specification": "備份清單、完整性檢查、保留策略、還原演練",
+      "name": "備份與還原管理",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "備份清單、完整性檢查、保留策略、還原演練",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "可核實備份清單、完整性、保留及隔離還原演練；破壞性還原另依授權。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-103",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-104",
+      "title": "系統事件中心",
+      "specification": "異常、告警、事故紀錄、維護時間與處理歷程",
+      "name": "系統事件中心",
+      "category": "系統維運、資料管理與背景任務",
+      "batch": "B05",
+      "requirements": [
+        "異常、告警、事故紀錄、維護時間與處理歷程",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 系統事件中心 的全部規格：異常、告警、事故紀錄、維護時間與處理歷程；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-104",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-105",
+      "title": "權限矩陣重構",
+      "specification": "角色、資源、操作及必要的資料範圍權限",
+      "name": "權限矩陣重構",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "角色、資源、操作及必要的資料範圍權限",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "角色、資源、操作及範圍的正反向權限測試，伺服器端強制。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-105",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-106",
+      "title": "敏感操作驗證",
+      "specification": "TOTP、重新認證、敏感操作授權期限",
+      "name": "敏感操作驗證",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "TOTP、重新認證、敏感操作授權期限",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "核驗既有TOTP敏感操作有效期1小時，高風險另確認；不得將1小時作為全面免驗或延長登入期限。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-106",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-107",
+      "title": "全域稽核紀錄",
+      "specification": "操作人、時間、對象、變更前後及結果，敏感資訊遮蔽",
+      "name": "全域稽核紀錄",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "操作人、時間、對象、變更前後及結果，敏感資訊遮蔽",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 全域稽核紀錄 的全部規格：操作人、時間、對象、變更前後及結果，敏感資訊遮蔽；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-107",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-108",
+      "title": "資料刪除與復原",
+      "specification": "軟刪除、垃圾桶、引用檢查、永久刪除確認",
+      "name": "資料刪除與復原",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "軟刪除、垃圾桶、引用檢查、永久刪除確認",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 資料刪除與復原 的全部規格：軟刪除、垃圾桶、引用檢查、永久刪除確認；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-108",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-109",
+      "title": "隱私資料治理",
+      "specification": "最小化調閱、遮蔽、匯出限制、保存期限",
+      "name": "隱私資料治理",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "最小化調閱、遮蔽、匯出限制、保存期限",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 隱私資料治理 的全部規格：最小化調閱、遮蔽、匯出限制、保存期限；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-109",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-110",
+      "title": "資料完整性檢查",
+      "specification": "孤立關聯、重複資料、無效設定、缺漏欄位",
+      "name": "資料完整性檢查",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "孤立關聯、重複資料、無效設定、缺漏欄位",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 資料完整性檢查 的全部規格：孤立關聯、重複資料、無效設定、缺漏欄位；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-110",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-111",
+      "title": "後台安全強化",
+      "specification": "API 授權、CSRF、XSS、上傳防護、速率限制",
+      "name": "後台安全強化",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "API 授權、CSRF、XSS、上傳防護、速率限制",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 後台安全強化 的全部規格：API 授權、CSRF、XSS、上傳防護、速率限制；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-111",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-112",
+      "title": "安全稽核與告警",
+      "specification": "異常登入、權限提升、金鑰操作及大量資料匯出",
+      "name": "安全稽核與告警",
+      "category": "安全、權限與資料治理",
+      "batch": "B05",
+      "requirements": [
+        "異常登入、權限提升、金鑰操作及大量資料匯出",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "逐項核實 安全稽核與告警 的全部規格：異常登入、權限提升、金鑰操作及大量資料匯出；以適用路由、角色、真實資料、API、完整狀態、權限、功能及回歸證據驗證，另核對 PLAN 同項散列規格與正式複驗。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-112",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-113",
+      "title": "效能基線盤點",
+      "specification": "路由載入、API、SQL、JS/CSS、記憶體及 VPS 負載",
+      "name": "效能基線盤點",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B06",
+      "requirements": [
+        "路由載入、API、SQL、JS/CSS、記憶體及 VPS 負載",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "固定資料量、環境、快取、測試條件，記錄路由/API/SQL/JS/CSS/記憶體/VPS基線，RUM與合成分開。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-113",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-114",
+      "title": "前端效能優化",
+      "specification": "路由分包、延遲載入、減少重渲染及重複請求",
+      "name": "前端效能優化",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B06",
+      "requirements": [
+        "路由分包、延遲載入、減少重渲染及重複請求",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "前後比較與第十節效能目標，分包、非必要資源延遲、減重渲染/請求不犧牲功能。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-114",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-115",
+      "title": "API 與資料庫優化",
+      "specification": "分頁、索引、查詢計畫、快取、N+1 問題",
+      "name": "API 與資料庫優化",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B06",
+      "requirements": [
+        "分頁、索引、查詢計畫、快取、N+1 問題",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "第十節p95與SQL/索引/快取權限隔離/N+1比較；大型查詢另列預算及理由。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-115",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-116",
+      "title": "冗餘元件與功能清理",
+      "specification": "引用遷移、相容層、失效程式、無用途資源清理",
+      "name": "冗餘元件與功能清理",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B06",
+      "requirements": [
+        "引用遷移、相容層、失效程式、無用途資源清理",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "28類候選全部核查，正式共用元件/引用遷移/相容/回歸後才刪除；保留不同業務語意。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-116",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-117",
+      "title": "無障礙與多語驗收",
+      "specification": "WCAG 2.2 AA、鍵盤、焦點、報讀、族語及繁體中文",
+      "name": "無障礙與多語驗收",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B06",
+      "requirements": [
+        "WCAG 2.2 AA、鍵盤、焦點、報讀、族語及繁體中文",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "WCAG 2.2 AA、NAD09完整人工與自動檢查、多語及代表性寬度、降低動效。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-117",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-118",
+      "title": "全後台回歸測試",
+      "specification": "所有路由、角色、功能、API、狀態與前台連動",
+      "name": "全後台回歸測試",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B07",
+      "requirements": [
+        "所有路由、角色、功能、API、狀態與前台連動",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "完整26條原驗收及所有散列閘門，逐路由/角色/功能/API/狀態/前台連動及單元、整合、E2E、視覺測試。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-118",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-119",
+      "title": "資料遷移與正式部署",
+      "specification": "備份、相容性遷移、部署鎖、版本確認及回滾",
+      "name": "資料遷移與正式部署",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B07",
+      "requirements": [
+        "備份、相容性遷移、部署鎖、版本確認及回滾",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001",
+        "ADM9-118"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "另核對執行及正式發布授權、即時部署鎖、備份可還原、資料庫相容性、版本及回滾；不得覆蓋其他工程。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-119",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "ADM9-120",
+      "title": "正式環境最終複驗",
+      "specification": "正式站功能、內容發布、登入、效能、安全與監控",
+      "name": "正式環境最終複驗",
+      "category": "效能、整合、驗收與正式部署",
+      "batch": "B07",
+      "requirements": [
+        "正式站功能、內容發布、登入、效能、安全與監控",
+        "完整 PLAN.md（含所有表格及散列規格）、ACCEPTANCE.md、STATUS.md、references 原文與既有核准工程必讀；不得縮減、不重複施工"
+      ],
+      "dependencies": [
+        "ADM9-001",
+        "ADM9-119"
+      ],
+      "dependency_note": "ADM9-113 基線、ADM9-016/116 引用及整併盤點、ADM9-105–112 安全和資料完整性、ADM9-117 無障礙、ADM9-119 備份與遷移設計均從第一階段同步核對；原工號保留，不因跨階段重複計數。依真實跨工程契約及資料相依協調，禁止機械等待或重複施工。",
+      "preconditions": [
+        "核對既有授權或取得明確授權",
+        "核對最新 registry、工作隔離、VPS遷移及部署互斥鎖；正式寫入另需授權",
+        "禁止假資料、秘密、私人資料、重複施工與覆蓋其他工程"
+      ],
+      "acceptance": "驗證正式版本及所有適用路由、內容發布、登入、效能、安全、監控、資料、回滾及前台連動，重大退化依授權回滾；不接受部分通過。",
+      "acceptance_ref": "ACCEPTANCE.md#adm9-120",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    }
+  ]
+}
