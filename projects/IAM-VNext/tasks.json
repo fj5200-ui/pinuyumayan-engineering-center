@@ -1,0 +1,3384 @@
+{
+  "project_id": "IAM-VNext",
+  "total": 90,
+  "phase_count": 10,
+  "batch_count": 7,
+  "category_count": 10,
+  "priority": 10,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "原十類／十階段、七個施工步驟；B01–B07、逐項初始依賴與驗收映射是匯出建議。依 IAM01–06 實際核對調整，不機械等待批次；安全、效能、無障礙、資料備份、相容及整併盤點提前。IAM40 資料模型、IAM71 索引、IAM75 背景工作等底層相依可提早隔離施工；IAM82 須在遷移及回歸證據後退役。完整 PLAN、原附件、散列規格必讀。登錄非施工授權。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "工程盤點與鎖定",
+      "task_range": "IAM01–IAM06",
+      "tasks": [
+        "IAM01",
+        "IAM02",
+        "IAM03",
+        "IAM04",
+        "IAM05",
+        "IAM06"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "認證核心及安全治理",
+      "task_range": "IAM25–IAM38、IAM49–IAM60",
+      "tasks": [
+        "IAM25",
+        "IAM26",
+        "IAM27",
+        "IAM28",
+        "IAM29",
+        "IAM30",
+        "IAM31",
+        "IAM32",
+        "IAM33",
+        "IAM34",
+        "IAM35",
+        "IAM36",
+        "IAM37",
+        "IAM38",
+        "IAM49",
+        "IAM50",
+        "IAM51",
+        "IAM52",
+        "IAM53",
+        "IAM54",
+        "IAM55",
+        "IAM56",
+        "IAM57",
+        "IAM58",
+        "IAM59",
+        "IAM60"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "共用元件及設計重構",
+      "task_range": "IAM07–IAM24、IAM77–IAM80",
+      "tasks": [
+        "IAM07",
+        "IAM08",
+        "IAM09",
+        "IAM10",
+        "IAM11",
+        "IAM12",
+        "IAM13",
+        "IAM14",
+        "IAM15",
+        "IAM16",
+        "IAM17",
+        "IAM18",
+        "IAM19",
+        "IAM20",
+        "IAM21",
+        "IAM22",
+        "IAM23",
+        "IAM24",
+        "IAM77",
+        "IAM78",
+        "IAM79",
+        "IAM80"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "會員功能及內容整合",
+      "task_range": "IAM39–IAM48",
+      "tasks": [
+        "IAM39",
+        "IAM40",
+        "IAM41",
+        "IAM42",
+        "IAM43",
+        "IAM44",
+        "IAM45",
+        "IAM46",
+        "IAM47",
+        "IAM48"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "CMS 與後端效能治理",
+      "task_range": "IAM61–IAM76、IAM81–IAM82",
+      "tasks": [
+        "IAM61",
+        "IAM62",
+        "IAM63",
+        "IAM64",
+        "IAM65",
+        "IAM66",
+        "IAM67",
+        "IAM68",
+        "IAM69",
+        "IAM70",
+        "IAM71",
+        "IAM72",
+        "IAM73",
+        "IAM74",
+        "IAM75",
+        "IAM76",
+        "IAM81",
+        "IAM82"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "原生 App 與全量回歸",
+      "task_range": "IAM83–IAM88",
+      "tasks": [
+        "IAM83",
+        "IAM84",
+        "IAM85",
+        "IAM86",
+        "IAM87",
+        "IAM88"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "正式發布與複驗",
+      "task_range": "IAM89–IAM90",
+      "tasks": [
+        "IAM89",
+        "IAM90"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "IAM01",
+      "title": "全路由盤點",
+      "name": "全路由盤點",
+      "specification": "盤點 Web、CMS、App 所有會員及認證相關頁面、入口、深層連結",
+      "category": "基礎架構與現況盤點",
+      "batch": "B01",
+      "requirements": [
+        "盤點 Web、CMS、App 所有會員及認證相關頁面、入口、深層連結",
+        "完整 PLAN.md 第一、二、三、五、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "九站全部適用性待盤點",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「盤點 Web、CMS、App 所有會員及認證相關頁面、入口、深層連結」；依 PLAN.md 第一、二、三、五、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam01",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM02",
+      "title": "認證架構盤點",
+      "name": "認證架構盤點",
+      "specification": "核對既有 SSO、OIDC、Session、Token、OAuth Client 及認證 API",
+      "category": "基礎架構與現況盤點",
+      "batch": "B01",
+      "requirements": [
+        "核對既有 SSO、OIDC、Session、Token、OAuth Client 及認證 API",
+        "完整 PLAN.md 第一、二、三、五、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "九站全部適用性待盤點",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM01"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「核對既有 SSO、OIDC、Session、Token、OAuth Client 及認證 API」；依 PLAN.md 第一、二、三、五、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam02",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM03",
+      "title": "會員資料盤點",
+      "name": "會員資料盤點",
+      "specification": "核對會員主鍵、公開資料、私人資料、第三方身分與歷史關聯",
+      "category": "基礎架構與現況盤點",
+      "batch": "B01",
+      "requirements": [
+        "核對會員主鍵、公開資料、私人資料、第三方身分與歷史關聯",
+        "完整 PLAN.md 第一、二、三、五、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "九站全部適用性待盤點",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM01"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「核對會員主鍵、公開資料、私人資料、第三方身分與歷史關聯」；依 PLAN.md 第一、二、三、五、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam03",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM04",
+      "title": "共用元件盤點",
+      "name": "共用元件盤點",
+      "specification": "建立表單、頭像、登入選單、驗證對話框、設定元件及其引用清單",
+      "category": "基礎架構與現況盤點",
+      "batch": "B01",
+      "requirements": [
+        "建立表單、頭像、登入選單、驗證對話框、設定元件及其引用清單",
+        "完整 PLAN.md 第一、二、三、五、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "九站全部適用性待盤點",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM01"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「建立表單、頭像、登入選單、驗證對話框、設定元件及其引用清單」；依 PLAN.md 第一、二、三、五、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam04",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM05",
+      "title": "權限與安全基線",
+      "name": "權限與安全基線",
+      "specification": "建立角色權限矩陣、認證威脅模型、登入成功率、API 效能及畫面基線",
+      "category": "基礎架構與現況盤點",
+      "batch": "B01",
+      "requirements": [
+        "建立角色權限矩陣、認證威脅模型、登入成功率、API 效能及畫面基線",
+        "完整 PLAN.md 第一、二、三、五、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "九站全部適用性待盤點",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM02",
+        "IAM03"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「建立角色權限矩陣、認證威脅模型、登入成功率、API 效能及畫面基線」；依 PLAN.md 第一、二、三、五、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam05",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM06",
+      "title": "工程相依治理",
+      "name": "工程相依治理",
+      "specification": "保留既有工程編號，核對施工鎖、主機遷移、SSO 金鑰輪替及跨模組相依性",
+      "category": "基礎架構與現況盤點",
+      "batch": "B01",
+      "requirements": [
+        "保留既有工程編號，核對施工鎖、主機遷移、SSO 金鑰輪替及跨模組相依性",
+        "完整 PLAN.md 第一、二、三、五、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "九站全部適用性待盤點",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM01",
+        "IAM02",
+        "IAM03",
+        "IAM04",
+        "IAM05"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「保留既有工程編號，核對施工鎖、主機遷移、SSO 金鑰輪替及跨模組相依性」；依 PLAN.md 第一、二、三、五、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam06",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM07",
+      "title": "認證共用版型",
+      "name": "認證共用版型",
+      "specification": "建立統一 Auth Layout，整合登入、註冊、忘記密碼、重設密碼及驗證頁面",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "建立統一 Auth Layout，整合登入、註冊、忘記密碼、重設密碼及驗證頁面",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM04",
+        "IAM77"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「建立統一 Auth Layout，整合登入、註冊、忘記密碼、重設密碼及驗證頁面」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam07",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM08",
+      "title": "登入頁重構",
+      "name": "登入頁重構",
+      "specification": "桌面雙欄、手機單欄；主要表單、密碼顯示、其他登入方式及返回入口",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "桌面雙欄、手機單欄；主要表單、密碼顯示、其他登入方式及返回入口",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM07",
+        "IAM18",
+        "IAM19",
+        "IAM26"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「桌面雙欄、手機單欄；主要表單、密碼顯示、其他登入方式及返回入口」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam08",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM09",
+      "title": "註冊頁重構",
+      "name": "註冊頁重構",
+      "specification": "最少必要欄位，選填資料延後補充；短表單不強制拆成多步驟",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "最少必要欄位，選填資料延後補充；短表單不強制拆成多步驟",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM07",
+        "IAM19",
+        "IAM27"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「最少必要欄位，選填資料延後補充；短表單不強制拆成多步驟」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam09",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM10",
+      "title": "驗證頁重構",
+      "name": "驗證頁重構",
+      "specification": "統一電子信箱驗證、OTP、TOTP、備用碼及驗證結果頁",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "統一電子信箱驗證、OTP、TOTP、備用碼及驗證結果頁",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM07",
+        "IAM20",
+        "IAM78",
+        "IAM29"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「統一電子信箱驗證、OTP、TOTP、備用碼及驗證結果頁」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam10",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM11",
+      "title": "會員中心重構",
+      "name": "會員中心重構",
+      "specification": "採側欄、內容摘要及分組清單，移除巨大歡迎區塊",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "採側欄、內容摘要及分組清單，移除巨大歡迎區塊",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM07",
+        "IAM79",
+        "IAM80"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「採側欄、內容摘要及分組清單，移除巨大歡迎區塊」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam11",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM12",
+      "title": "公開檔案重構",
+      "name": "公開檔案重構",
+      "specification": "封面、頭像、名稱、個人介紹、公開內容與互動操作",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "封面、頭像、名稱、個人介紹、公開內容與互動操作",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM79",
+        "IAM57"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「封面、頭像、名稱、個人介紹、公開內容與互動操作」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam12",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM13",
+      "title": "個人資料編輯",
+      "name": "個人資料編輯",
+      "specification": "整合姓名、暱稱、頭像、封面、介紹及選填資料",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "整合姓名、暱稱、頭像、封面、介紹及選填資料",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM79",
+        "IAM40"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「整合姓名、暱稱、頭像、封面、介紹及選填資料」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam13",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM14",
+      "title": "安全中心重構",
+      "name": "安全中心重構",
+      "specification": "統一密碼、登入裝置、驗證方式及安全紀錄",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "統一密碼、登入裝置、驗證方式及安全紀錄",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM78",
+        "IAM80",
+        "IAM50",
+        "IAM54"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「統一密碼、登入裝置、驗證方式及安全紀錄」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam14",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM15",
+      "title": "設定頁重構",
+      "name": "設定頁重構",
+      "specification": "整合隱私、通知、語言、外觀、個人化與帳號管理",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "整合隱私、通知、語言、外觀、個人化與帳號管理",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM80",
+        "IAM57",
+        "IAM59"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「整合隱私、通知、語言、外觀、個人化與帳號管理」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam15",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM16",
+      "title": "深淺色及響應式",
+      "name": "深淺色及響應式",
+      "specification": "全頁面套用設計 Tokens、文化素材管理、族語排版及無障礙規範",
+      "category": "視覺設計與頁面重構",
+      "batch": "B03",
+      "requirements": [
+        "全頁面套用設計 Tokens、文化素材管理、族語排版及無障礙規範",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout A3/A4/A5/A7/A10、B1/B6/B8/B9/B15、D2/D8/D10/D11/D19/D20/D22、E1–E8、F1–F5/F7/F10–F12/F14–F16、H2/H3/H4/H7/H13/H14/H22；Style B1/B2/B5/D1/D9/D13；Type 第六節",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM07",
+        "IAM17"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「全頁面套用設計 Tokens、文化素材管理、族語排版及無障礙規範」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam16",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM17",
+      "title": "動畫管理整合",
+      "name": "動畫管理整合",
+      "specification": "所有動效沿用全站動畫管理機制，禁止重複建立動畫控制器",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "所有動效沿用全站動畫管理機制，禁止重複建立動畫控制器",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM04"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「所有動效沿用全站動畫管理機制，禁止重複建立動畫控制器」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam17",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM18",
+      "title": "按鈕互動",
+      "name": "按鈕互動",
+      "specification": "Hover、Press、Focus、Disabled、Loading、Success 完整狀態",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "Hover、Press、Focus、Disabled、Loading、Success 完整狀態",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM17"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「Hover、Press、Focus、Disabled、Loading、Success 完整狀態」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam18",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM19",
+      "title": "表單互動",
+      "name": "表單互動",
+      "specification": "欄位聚焦、適度即時驗證、密碼強度、錯誤摘要及定位",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "欄位聚焦、適度即時驗證、密碼強度、錯誤摘要及定位",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM17",
+        "IAM18"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「欄位聚焦、適度即時驗證、密碼強度、錯誤摘要及定位」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam19",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM20",
+      "title": "OTP 互動",
+      "name": "OTP 互動",
+      "specification": "自動填入、貼上、輸入定位、剩餘時間及重新寄送回饋",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "自動填入、貼上、輸入定位、剩餘時間及重新寄送回饋",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM19",
+        "IAM78"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「自動填入、貼上、輸入定位、剩餘時間及重新寄送回饋」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam20",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM21",
+      "title": "頁面轉場",
+      "name": "頁面轉場",
+      "specification": "登入、註冊、驗證、會員設定及公開檔案自然轉場",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "登入、註冊、驗證、會員設定及公開檔案自然轉場",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM17"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「登入、註冊、驗證、會員設定及公開檔案自然轉場」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam21",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM22",
+      "title": "頭像與選單",
+      "name": "頭像與選單",
+      "specification": "頭像載入、下拉選單、個人摘要及手機底部面板",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "頭像載入、下拉選單、個人摘要及手機底部面板",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM17",
+        "IAM79"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「頭像載入、下拉選單、個人摘要及手機底部面板」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam22",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM23",
+      "title": "骨架屏與結果回饋",
+      "name": "骨架屏與結果回饋",
+      "specification": "依實際版型載入，局部錯誤、空狀態及儲存結果",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "依實際版型載入，局部錯誤、空狀態及儲存結果",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM17",
+        "IAM18"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「依實際版型載入，局部錯誤、空狀態及儲存結果」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam23",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM24",
+      "title": "手機動效與降級",
+      "name": "手機動效與降級",
+      "specification": "支援降低動效、原生返回手勢及可選擇的輕量觸覺回饋",
+      "category": "動態效果與操作回饋",
+      "batch": "B03",
+      "requirements": [
+        "支援降低動效、原生返回手勢及可選擇的輕量觸覺回饋",
+        "完整 PLAN.md 第三、四、五、六、七、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "UI 第六節全部映射；Flow A/B/C/D；Feel F3/H11",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM17"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「支援降低動效、原生返回手勢及可選擇的輕量觸覺回饋」；依 PLAN.md 第三、四、五、六、七、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam24",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM25",
+      "title": "單一認證入口",
+      "name": "單一認證入口",
+      "specification": "Web、CMS、Android 共同沿用既有身分認證中心",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "Web、CMS、Android 共同沿用既有身分認證中心",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM02",
+        "IAM03"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「Web、CMS、Android 共同沿用既有身分認證中心」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam25",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM26",
+      "title": "帳號密碼登入",
+      "name": "帳號密碼登入",
+      "specification": "防止重複送出、帳號枚舉、暴力嘗試及重複工作階段",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "防止重複送出、帳號枚舉、暴力嘗試及重複工作階段",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM49",
+        "IAM51",
+        "IAM56"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「防止重複送出、帳號枚舉、暴力嘗試及重複工作階段」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam26",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM27",
+      "title": "會員註冊",
+      "name": "會員註冊",
+      "specification": "最少資料原則、重複帳號處理、條款版本與必要同意紀錄",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "最少資料原則、重複帳號處理、條款版本與必要同意紀錄",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM40",
+        "IAM49",
+        "IAM59"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「最少資料原則、重複帳號處理、條款版本與必要同意紀錄」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam27",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM28",
+      "title": "電子信箱驗證",
+      "name": "電子信箱驗證",
+      "specification": "驗證連結、重寄、修改信箱、有效期限與一次性使用",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "驗證連結、重寄、修改信箱、有效期限與一次性使用",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM27",
+        "IAM29",
+        "IAM38"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「驗證連結、重寄、修改信箱、有效期限與一次性使用」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam28",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM29",
+      "title": "OTP 驗證整合",
+      "name": "OTP 驗證整合",
+      "specification": "建立統一 Challenge 流程，整合既有合法可用驗證管道",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "建立統一 Challenge 流程，整合既有合法可用驗證管道",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM56"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「建立統一 Challenge 流程，整合既有合法可用驗證管道」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam29",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM30",
+      "title": "忘記及重設密碼",
+      "name": "忘記及重設密碼",
+      "specification": "一次性重設連結、期限、失效處理、成功通知及工作階段撤銷",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "一次性重設連結、期限、失效處理、成功通知及工作階段撤銷",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM49",
+        "IAM51",
+        "IAM38"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「一次性重設連結、期限、失效處理、成功通知及工作階段撤銷」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam30",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM31",
+      "title": "第三方登入",
+      "name": "第三方登入",
+      "specification": "核對已啟用供應商，補齊取消授權、登入失敗及身分衝突",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "核對已啟用供應商，補齊取消授權、登入失敗及身分衝突",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM32",
+        "IAM57"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「核對已啟用供應商，補齊取消授權、登入失敗及身分衝突」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam31",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM32",
+      "title": "OIDC 安全強化",
+      "name": "OIDC 安全強化",
+      "specification": "驗證 Issuer、Audience、簽章、Nonce、State、PKCE 及回呼網址",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "驗證 Issuer、Audience、簽章、Nonce、State、PKCE 及回呼網址",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「驗證 Issuer、Audience、簽章、Nonce、State、PKCE 及回呼網址」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam32",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM33",
+      "title": "通行金鑰",
+      "name": "通行金鑰",
+      "specification": "規劃 WebAuthn／Passkey 註冊、登入、移除及相容性處理",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "規劃 WebAuthn／Passkey 註冊、登入、移除及相容性處理",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM32",
+        "IAM50",
+        "IAM51"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「規劃 WebAuthn／Passkey 註冊、登入、移除及相容性處理」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam33",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM34",
+      "title": "TOTP 兩步驟驗證",
+      "name": "TOTP 兩步驟驗證",
+      "specification": "綁定驗證器、確認驗證成功、重新設定及安全停用",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "綁定驗證器、確認驗證成功、重新設定及安全停用",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM29",
+        "IAM50"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「綁定驗證器、確認驗證成功、重新設定及安全停用」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam34",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM35",
+      "title": "備用碼與帳號復原",
+      "name": "備用碼與帳號復原",
+      "specification": "一次性備用碼、安全重發、遺失裝置及受控復原流程",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "一次性備用碼、安全重發、遺失裝置及受控復原流程",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM34",
+        "IAM49",
+        "IAM50"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「一次性備用碼、安全重發、遺失裝置及受控復原流程」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam35",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM36",
+      "title": "訪客轉會員",
+      "name": "訪客轉會員",
+      "specification": "合併允許遷移的訪客偏好、暫存收藏及瀏覽狀態",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "合併允許遷移的訪客偏好、暫存收藏及瀏覽狀態",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM27",
+        "IAM40",
+        "IAM57"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「合併允許遷移的訪客偏好、暫存收藏及瀏覽狀態」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam36",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM37",
+      "title": "登入後返回",
+      "name": "登入後返回",
+      "specification": "從收藏、CMS、通知或深層連結觸發登入後返回原目的地",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "從收藏、CMS、通知或深層連結觸發登入後返回原目的地",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM32",
+        "IAM58"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「從收藏、CMS、通知或深層連結觸發登入後返回原目的地」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam37",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM38",
+      "title": "認證服務降級",
+      "name": "認證服務降級",
+      "specification": "SMTP、第三方服務或認證 API 異常時顯示真實狀態及替代入口",
+      "category": "登入、註冊與身分認證",
+      "batch": "B02",
+      "requirements": [
+        "SMTP、第三方服務或認證 API 異常時顯示真實狀態及替代入口",
+        "完整 PLAN.md 五、六、八、九、十五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、G01–G13、H01–H08；UI 05/25–28/59、G1/G2；Copy 適用項",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「SMTP、第三方服務或認證 API 異常時顯示真實狀態及替代入口」；依 PLAN.md 五、六、八、九、十五節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam38",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM39",
+      "title": "會員總覽",
+      "name": "會員總覽",
+      "specification": "個人資料摘要、收藏、學習紀錄、安全提醒及常用入口",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "個人資料摘要、收藏、學習紀錄、安全提醒及常用入口",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM11",
+        "IAM40",
+        "IAM57"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「個人資料摘要、收藏、學習紀錄、安全提醒及常用入口」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam39",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM40",
+      "title": "個人資料模型",
+      "name": "個人資料模型",
+      "specification": "統一顯示名稱、暱稱、族語姓名及選填欄位",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "統一顯示名稱、暱稱、族語姓名及選填欄位",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM03",
+        "IAM57"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「統一顯示名稱、暱稱、族語姓名及選填欄位」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam40",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM41",
+      "title": "頭像管理",
+      "name": "頭像管理",
+      "specification": "共用上傳、裁切、縮圖、移除、預設頭像及快取更新",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "共用上傳、裁切、縮圖、移除、預設頭像及快取更新",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM13",
+        "IAM79",
+        "IAM40"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「共用上傳、裁切、縮圖、移除、預設頭像及快取更新」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam41",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM42",
+      "title": "封面管理",
+      "name": "封面管理",
+      "specification": "響應式裁切、預覽、移除、圖片壓縮及授權要求",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "響應式裁切、預覽、移除、圖片壓縮及授權要求",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM13",
+        "IAM40"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「響應式裁切、預覽、移除、圖片壓縮及授權要求」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam42",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM43",
+      "title": "公開個人檔案",
+      "name": "公開個人檔案",
+      "specification": "本人、其他會員、訪客、封鎖關係及停用帳號的差異呈現",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "本人、其他會員、訪客、封鎖關係及停用帳號的差異呈現",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM12",
+        "IAM57",
+        "IAM40"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「本人、其他會員、訪客、封鎖關係及停用帳號的差異呈現」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam43",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM44",
+      "title": "社群身分整合",
+      "name": "社群身分整合",
+      "specification": "統一追蹤、私人訊息、檢舉、封鎖及作者識別入口",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "統一追蹤、私人訊息、檢舉、封鎖及作者識別入口",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM43",
+        "IAM58"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「統一追蹤、私人訊息、檢舉、封鎖及作者識別入口」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam44",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM45",
+      "title": "收藏中心整合",
+      "name": "收藏中心整合",
+      "specification": "沿用現有收藏 API，會員中心不另建收藏資料表",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "沿用現有收藏 API，會員中心不另建收藏資料表",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM39",
+        "IAM25"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「沿用現有收藏 API，會員中心不另建收藏資料表」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam45",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM46",
+      "title": "個人活動紀錄",
+      "name": "個人活動紀錄",
+      "specification": "整合現有瀏覽、學習及活動紀錄，依實際資料提供",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "整合現有瀏覽、學習及活動紀錄，依實際資料提供",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM39",
+        "IAM57"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「整合現有瀏覽、學習及活動紀錄，依實際資料提供」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam46",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM47",
+      "title": "部落與方言偏好",
+      "name": "部落與方言偏好",
+      "specification": "支援多部落、多方言偏好及個人化開關，不推斷族籍",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "支援多部落、多方言偏好及個人化開關，不推斷族籍",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM40",
+        "IAM57"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「支援多部落、多方言偏好及個人化開關，不推斷族籍」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam47",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM48",
+      "title": "會員資料同步",
+      "name": "會員資料同步",
+      "specification": "頭像、名稱、設定及公開狀態異動同步至所有相關模組",
+      "category": "會員中心與公開個人檔案",
+      "batch": "B04",
+      "requirements": [
+        "頭像、名稱、設定及公開狀態異動同步至所有相關模組",
+        "完整 PLAN.md 三、四、五、十、十一、十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout D11、H3/H7；UI 24/52、E1/G5/G8；Flow B/C/D/F；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM41",
+        "IAM42",
+        "IAM43",
+        "IAM47"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「頭像、名稱、設定及公開狀態異動同步至所有相關模組」；依 PLAN.md 三、四、五、十、十一、十二節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam48",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM49",
+      "title": "密碼安全政策",
+      "name": "密碼安全政策",
+      "specification": "強化密碼長度、弱密碼阻擋、安全雜湊及舊格式漸進遷移",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "強化密碼長度、弱密碼阻擋、安全雜湊及舊格式漸進遷移",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM03",
+        "IAM05"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「強化密碼長度、弱密碼阻擋、安全雜湊及舊格式漸進遷移」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam49",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM50",
+      "title": "敏感操作驗證",
+      "name": "敏感操作驗證",
+      "specification": "保留既定 1 小時驗證有效期，區分登入與敏感操作授權",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "保留既定 1 小時驗證有效期，區分登入與敏感操作授權",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM29",
+        "IAM58"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「保留既定 1 小時驗證有效期，區分登入與敏感操作授權」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam50",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM51",
+      "title": "Session 生命週期",
+      "name": "Session 生命週期",
+      "specification": "統一建立、更新、閒置逾時、絕對期限及撤銷機制",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "統一建立、更新、閒置逾時、絕對期限及撤銷機制",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM32"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「統一建立、更新、閒置逾時、絕對期限及撤銷機制」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam51",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM52",
+      "title": "Token 安全治理",
+      "name": "Token 安全治理",
+      "specification": "Refresh Token 輪替、重放偵測、權限變更及撤銷傳播",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "Refresh Token 輪替、重放偵測、權限變更及撤銷傳播",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM51",
+        "IAM32"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「Refresh Token 輪替、重放偵測、權限變更及撤銷傳播」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam52",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM53",
+      "title": "跨分頁及裝置登出",
+      "name": "跨分頁及裝置登出",
+      "specification": "目前裝置、其他裝置、全部裝置登出及私人快取清除",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "目前裝置、其他裝置、全部裝置登出及私人快取清除",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM51",
+        "IAM52"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「目前裝置、其他裝置、全部裝置登出及私人快取清除」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam53",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM54",
+      "title": "登入裝置管理",
+      "name": "登入裝置管理",
+      "specification": "顯示裝置類型、目前工作階段、最近活動時間及撤銷入口",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "顯示裝置類型、目前工作階段、最近活動時間及撤銷入口",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM51",
+        "IAM53"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「顯示裝置類型、目前工作階段、最近活動時間及撤銷入口」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam54",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM55",
+      "title": "安全事件紀錄",
+      "name": "安全事件紀錄",
+      "specification": "登入、密碼、驗證方式、角色權限及敏感操作稽核",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "登入、密碼、驗證方式、角色權限及敏感操作稽核",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM58"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「登入、密碼、驗證方式、角色權限及敏感操作稽核」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam55",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM56",
+      "title": "異常登入防護",
+      "name": "異常登入防護",
+      "specification": "帳號與來源速率限制、異常活動警示及防止惡意鎖定",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "帳號與來源速率限制、異常活動警示及防止惡意鎖定",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM05",
+        "IAM25"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「帳號與來源速率限制、異常活動警示及防止惡意鎖定」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam56",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM57",
+      "title": "隱私與公開範圍",
+      "name": "隱私與公開範圍",
+      "specification": "欄位級隱私、個人檔案可見性、封鎖關係及搜尋索引控制",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "欄位級隱私、個人檔案可見性、封鎖關係及搜尋索引控制",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM03",
+        "IAM58"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「欄位級隱私、個人檔案可見性、封鎖關係及搜尋索引控制」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam57",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM58",
+      "title": "角色權限治理",
+      "name": "角色權限治理",
+      "specification": "延續既有 RBAC 權限矩陣，所有 API 執行伺服器端授權",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "延續既有 RBAC 權限矩陣，所有 API 執行伺服器端授權",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM03",
+        "IAM05"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「延續既有 RBAC 權限矩陣，所有 API 執行伺服器端授權」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam58",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM59",
+      "title": "資料匯出與同意",
+      "name": "資料匯出與同意",
+      "specification": "會員個資匯出、隱私設定、必要同意及版本紀錄",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "會員個資匯出、隱私設定、必要同意及版本紀錄",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM03",
+        "IAM57",
+        "IAM58"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「會員個資匯出、隱私設定、必要同意及版本紀錄」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam59",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM60",
+      "title": "帳號生命週期",
+      "name": "帳號生命週期",
+      "specification": "啟用、停用、限制、刪除申請、復原及依法依政策處理歷史資料",
+      "category": "帳號安全、隱私與權限",
+      "batch": "B02",
+      "requirements": [
+        "啟用、停用、限制、刪除申請、復原及依法依政策處理歷史資料",
+        "完整 PLAN.md 五、八、九、十、十一、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow E01–E12、F07–F13、G/H；Copy D/F/I；UI 28/51/59",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM51",
+        "IAM53",
+        "IAM57",
+        "IAM59"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「啟用、停用、限制、刪除申請、復原及依法依政策處理歷史資料」；依 PLAN.md 五、八、九、十、十一、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam60",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM61",
+      "title": "會員管理首頁",
+      "name": "會員管理首頁",
+      "specification": "以真實會員數、驗證狀態及安全異常摘要呈現管理資訊",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "以真實會員數、驗證狀態及安全異常摘要呈現管理資訊",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM58",
+        "IAM55"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「以真實會員數、驗證狀態及安全異常摘要呈現管理資訊」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam61",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM62",
+      "title": "會員資料表格",
+      "name": "會員資料表格",
+      "specification": "搜尋、複合篩選、排序、分頁、多選及欄位配置",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "搜尋、複合篩選、排序、分頁、多選及欄位配置",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM61",
+        "IAM71"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「搜尋、複合篩選、排序、分頁、多選及欄位配置」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam62",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM63",
+      "title": "會員詳情",
+      "name": "會員詳情",
+      "specification": "整合基本資料、驗證狀態、角色、內容關聯及稽核紀錄",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "整合基本資料、驗證狀態、角色、內容關聯及稽核紀錄",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM62",
+        "IAM40",
+        "IAM55"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「整合基本資料、驗證狀態、角色、內容關聯及稽核紀錄」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam63",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM64",
+      "title": "角色權限介面",
+      "name": "角色權限介面",
+      "specification": "分類權限矩陣、繼承關係、變更差異及權限影響預覽",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "分類權限矩陣、繼承關係、變更差異及權限影響預覽",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM58",
+        "IAM61"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「分類權限矩陣、繼承關係、變更差異及權限影響預覽」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam64",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM65",
+      "title": "會員狀態管理",
+      "name": "會員狀態管理",
+      "specification": "停用、解除限制、撤銷工作階段與受控帳號復原",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "停用、解除限制、撤銷工作階段與受控帳號復原",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM63",
+        "IAM60",
+        "IAM53"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「停用、解除限制、撤銷工作階段與受控帳號復原」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam65",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM66",
+      "title": "批次管理",
+      "name": "批次管理",
+      "specification": "批次選取、操作預覽、權限驗證、背景任務及結果紀錄",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "批次選取、操作預覽、權限驗證、背景任務及結果紀錄",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM62",
+        "IAM65",
+        "IAM75"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「批次選取、操作預覽、權限驗證、背景任務及結果紀錄」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam66",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM67",
+      "title": "認證服務管理",
+      "name": "認證服務管理",
+      "specification": "與外部服務及金鑰管理整合，呈現 SMTP、OTP、OAuth 及 OIDC 狀態",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "與外部服務及金鑰管理整合，呈現 SMTP、OTP、OAuth 及 OIDC 狀態",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM38",
+        "IAM32",
+        "IAM58"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「與外部服務及金鑰管理整合，呈現 SMTP、OTP、OAuth 及 OIDC 狀態」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam67",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM68",
+      "title": "稽核與統計",
+      "name": "稽核與統計",
+      "specification": "安全事件搜尋、登入失敗趨勢、驗證成功率及受控資料匯出",
+      "category": "CMS 會員管理",
+      "batch": "B05",
+      "requirements": [
+        "安全事件搜尋、登入失敗趨勢、驗證成功率及受控資料匯出",
+        "完整 PLAN.md 五、六、十三、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout G8/H22/H4；Chart A2/B1/B7/C9/H1/H3/H8；Flow F04/F08/F11；Copy",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM55",
+        "IAM61",
+        "IAM76"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「安全事件搜尋、登入失敗趨勢、驗證成功率及受控資料匯出」；依 PLAN.md 五、六、十三、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam68",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM69",
+      "title": "認證初始化最佳化",
+      "name": "認證初始化最佳化",
+      "specification": "消除各頁面重複查詢登入狀態及權限",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "消除各頁面重複查詢登入狀態及權限",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM51"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「消除各頁面重複查詢登入狀態及權限」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam69",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM70",
+      "title": "API 請求整合",
+      "name": "API 請求整合",
+      "specification": "合併必要會員摘要資料請求、去重及取消過期請求",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "合併必要會員摘要資料請求、去重及取消過期請求",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM40",
+        "IAM69"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「合併必要會員摘要資料請求、去重及取消過期請求」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam70",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM71",
+      "title": "資料庫最佳化",
+      "name": "資料庫最佳化",
+      "specification": "核對索引、唯一性約束、查詢計畫、N+1 及大量會員分頁",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "核對索引、唯一性約束、查詢計畫、N+1 及大量會員分頁",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM03",
+        "IAM05"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「核對索引、唯一性約束、查詢計畫、N+1 及大量會員分頁」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam71",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM72",
+      "title": "快取治理",
+      "name": "快取治理",
+      "specification": "區分公開檔案、私人資料、權限狀態及安全事件快取",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "區分公開檔案、私人資料、權限狀態及安全事件快取",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM57",
+        "IAM58",
+        "IAM51"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「區分公開檔案、私人資料、權限狀態及安全事件快取」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam72",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM73",
+      "title": "JS／CSS 最佳化",
+      "name": "JS／CSS 最佳化",
+      "specification": "路由分割、延遲載入非關鍵頁面、移除重複依賴",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "路由分割、延遲載入非關鍵頁面、移除重複依賴",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM04",
+        "IAM77",
+        "IAM78",
+        "IAM79",
+        "IAM80"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「路由分割、延遲載入非關鍵頁面、移除重複依賴」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam73",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM74",
+      "title": "圖片資源最佳化",
+      "name": "圖片資源最佳化",
+      "specification": "頭像多尺寸縮圖、WebP／AVIF 適用格式及物件儲存整合",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "頭像多尺寸縮圖、WebP／AVIF 適用格式及物件儲存整合",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM41",
+        "IAM42"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「頭像多尺寸縮圖、WebP／AVIF 適用格式及物件儲存整合」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam74",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM75",
+      "title": "背景任務最佳化",
+      "name": "背景任務最佳化",
+      "specification": "整合郵件、資料匯出、帳號刪除及其他長時間工作",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "整合郵件、資料匯出、帳號刪除及其他長時間工作",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM38",
+        "IAM59",
+        "IAM60"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「整合郵件、資料匯出、帳號刪除及其他長時間工作」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam75",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM76",
+      "title": "可觀測性與負載",
+      "name": "可觀測性與負載",
+      "specification": "記錄認證延遲、錯誤率、Session 儲存、郵件佇列及尖峰負載",
+      "category": "效能與系統架構優化",
+      "batch": "B05",
+      "requirements": [
+        "記錄認證延遲、錯誤率、Session 儲存、郵件佇列及尖峰負載",
+        "完整 PLAN.md 五、六、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Flow B03/B04/B11–B13、C01–C17、H01–H08；Type A10–A12；Layout D20",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM05",
+        "IAM55"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「記錄認證延遲、錯誤率、Session 儲存、郵件佇列及尖峰負載」；依 PLAN.md 五、六、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam76",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM77",
+      "title": "登入元件整合",
+      "name": "登入元件整合",
+      "specification": "統一登入表單、登入提示、登入對話框及認證頁面基礎版型",
+      "category": "重複元件與功能整合清理",
+      "batch": "B03",
+      "requirements": [
+        "統一登入表單、登入提示、登入對話框及認證頁面基礎版型",
+        "完整 PLAN.md 五、十二、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout/ UI /Flow 第六節；NAD05",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM04",
+        "IAM25"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「統一登入表單、登入提示、登入對話框及認證頁面基礎版型」；依 PLAN.md 五、十二、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam77",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM78",
+      "title": "驗證元件整合",
+      "name": "驗證元件整合",
+      "specification": "整合 OTP 輸入、驗證倒數、重寄按鈕及敏感操作驗證",
+      "category": "重複元件與功能整合清理",
+      "batch": "B03",
+      "requirements": [
+        "整合 OTP 輸入、驗證倒數、重寄按鈕及敏感操作驗證",
+        "完整 PLAN.md 五、十二、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout/ UI /Flow 第六節；NAD05",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM04",
+        "IAM29"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「整合 OTP 輸入、驗證倒數、重寄按鈕及敏感操作驗證」；依 PLAN.md 五、十二、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam78",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM79",
+      "title": "頭像元件整合",
+      "name": "頭像元件整合",
+      "specification": "統一尺寸、替代顯示、公開檔案連結及情境操作",
+      "category": "重複元件與功能整合清理",
+      "batch": "B03",
+      "requirements": [
+        "統一尺寸、替代顯示、公開檔案連結及情境操作",
+        "完整 PLAN.md 五、十二、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout/ UI /Flow 第六節；NAD05",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM04",
+        "IAM03"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「統一尺寸、替代顯示、公開檔案連結及情境操作」；依 PLAN.md 五、十二、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam79",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM80",
+      "title": "設定元件整合",
+      "name": "設定元件整合",
+      "specification": "整合分組清單、設定列、開關、儲存提示及危險操作",
+      "category": "重複元件與功能整合清理",
+      "batch": "B03",
+      "requirements": [
+        "整合分組清單、設定列、開關、儲存提示及危險操作",
+        "完整 PLAN.md 五、十二、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout/ UI /Flow 第六節；NAD05",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM04"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「整合分組清單、設定列、開關、儲存提示及危險操作」；依 PLAN.md 五、十二、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam80",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM81",
+      "title": "資料與 API 整合",
+      "name": "資料與 API 整合",
+      "specification": "移除已確認重複的 Auth Store、會員快取及舊 API 實作",
+      "category": "重複元件與功能整合清理",
+      "batch": "B05",
+      "requirements": [
+        "移除已確認重複的 Auth Store、會員快取及舊 API 實作",
+        "完整 PLAN.md 五、十二、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout/ UI /Flow 第六節；NAD05",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM69",
+        "IAM70",
+        "IAM72",
+        "IAM77",
+        "IAM78",
+        "IAM79",
+        "IAM80"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「移除已確認重複的 Auth Store、會員快取及舊 API 實作」；依 PLAN.md 五、十二、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam81",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM82",
+      "title": "舊程式安全退役",
+      "name": "舊程式安全退役",
+      "specification": "完成引用遷移後清理廢棄樣式、路由、元件、測試資料及依賴",
+      "category": "重複元件與功能整合清理",
+      "batch": "B05",
+      "requirements": [
+        "完成引用遷移後清理廢棄樣式、路由、元件、測試資料及依賴",
+        "完整 PLAN.md 五、十二、十四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout/ UI /Flow 第六節；NAD05",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM81",
+        "IAM86"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「完成引用遷移後清理廢棄樣式、路由、元件、測試資料及依賴」；依 PLAN.md 五、十二、十四節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam82",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM83",
+      "title": "Android 會員重構",
+      "name": "Android 會員重構",
+      "specification": "原生登入、會員中心、安全設定及系統返回行為",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B06",
+      "requirements": [
+        "原生登入、會員中心、安全設定及系統返回行為",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM07",
+        "IAM11",
+        "IAM14",
+        "IAM15",
+        "IAM25"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「原生登入、會員中心、安全設定及系統返回行為」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam83",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM84",
+      "title": "Android 認證安全",
+      "name": "Android 認證安全",
+      "specification": "系統瀏覽器授權、深層連結、Keystore 及登出同步",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B06",
+      "requirements": [
+        "系統瀏覽器授權、深層連結、Keystore 及登出同步",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM32",
+        "IAM51",
+        "IAM53"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「系統瀏覽器授權、深層連結、Keystore 及登出同步」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam84",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM85",
+      "title": "iOS 設計規範",
+      "name": "iOS 設計規範",
+      "specification": "同步介面、認證流程、Keychain 及平台安全規格，實機驗收另列",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B06",
+      "requirements": [
+        "同步介面、認證流程、Keychain 及平台安全規格，實機驗收另列",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM32",
+        "IAM16"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「同步介面、認證流程、Keychain 及平台安全規格，實機驗收另列」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam85",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": "iOS 設計與介接規範仍需完成；建置及實機 NOT_VERIFIED 獨立記錄，不可冒充 PASS。"
+    },
+    {
+      "id": "IAM86",
+      "title": "跨模組回歸",
+      "name": "跨模組回歸",
+      "specification": "首頁、社群、收藏、學習、通知、私人訊息及 CMS",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B06",
+      "requirements": [
+        "首頁、社群、收藏、學習、通知、私人訊息及 CMS",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM48",
+        "IAM62",
+        "IAM63",
+        "IAM64",
+        "IAM65",
+        "IAM66",
+        "IAM67",
+        "IAM68",
+        "IAM83",
+        "IAM84"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「首頁、社群、收藏、學習、通知、私人訊息及 CMS」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam86",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM87",
+      "title": "資安回歸",
+      "name": "資安回歸",
+      "specification": "權限繞過、IDOR、CSRF、XSS、Session、Token、帳號枚舉等測試",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B06",
+      "requirements": [
+        "權限繞過、IDOR、CSRF、XSS、Session、Token、帳號枚舉等測試",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM25",
+        "IAM26",
+        "IAM28",
+        "IAM29",
+        "IAM30",
+        "IAM31",
+        "IAM32",
+        "IAM33",
+        "IAM34",
+        "IAM35",
+        "IAM50",
+        "IAM51",
+        "IAM52",
+        "IAM53",
+        "IAM55",
+        "IAM56",
+        "IAM57",
+        "IAM58",
+        "IAM60",
+        "IAM72",
+        "IAM84"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「權限繞過、IDOR、CSRF、XSS、Session、Token、帳號枚舉等測試」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam87",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM88",
+      "title": "全量體驗驗收",
+      "name": "全量體驗驗收",
+      "specification": "視覺比對、動效、無障礙、多語、深淺色及各裝置效能",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B06",
+      "requirements": [
+        "視覺比對、動效、無障礙、多語、深淺色及各裝置效能",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM16",
+        "IAM24",
+        "IAM73",
+        "IAM74",
+        "IAM76",
+        "IAM83",
+        "IAM85",
+        "IAM86",
+        "IAM87",
+        "IAM82"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「視覺比對、動效、無障礙、多語、深淺色及各裝置效能」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam88",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "IAM89",
+      "title": "正式部署",
+      "name": "正式部署",
+      "specification": "備份、資料遷移、相容性、部署鎖、版本核對及回滾準備",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B07",
+      "requirements": [
+        "備份、資料遷移、相容性、部署鎖、版本核對及回滾準備",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM86",
+        "IAM87",
+        "IAM88"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「備份、資料遷移、相容性、部署鎖、版本核對及回滾準備」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam89",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": "確認全量適用驗收、備份、回滾、相容及互斥鎖；不得擅自部署。"
+    },
+    {
+      "id": "IAM90",
+      "title": "正式環境複驗",
+      "name": "正式環境複驗",
+      "specification": "確認正式版本、認證、CMS、會員操作、監控及實際驗收證據",
+      "category": "跨平台整合、驗收與發布",
+      "batch": "B07",
+      "requirements": [
+        "確認正式版本、認證、CMS、會員操作、監控及實際驗收證據",
+        "完整 PLAN.md 五、十六、十七、十八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與既有核准工程必讀"
+      ],
+      "reference_bob": "Layout J4–J7/J9/J13；Flow 全部適用項；UI H1–H5；Type G1–G8；Copy I",
+      "reference_nad": "NAD01–NAD10、NAD17、NAD21–NAD24、NAD25–NAD28（依用途核對）",
+      "dependencies": [
+        "IAM06",
+        "IAM89"
+      ],
+      "preconditions": [
+        "取得相應實作授權；IAM01–06 核對實際路由、舊工號、共享契約、基線及依賴；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格、會員資料及授權，不重複施工；相依可依真實盤點調整"
+      ],
+      "acceptance": "逐項證明「確認正式版本、認證、CMS、會員操作、監控及實際驗收證據」；依 PLAN.md 五、十六、十七、十八節與五類原驗收實際比對正向、失敗、權限及適用平台，保存證據；不適用或阻塞須說明。",
+      "acceptance_ref": "ACCEPTANCE.md#iam90",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    }
+  ]
+}

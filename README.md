@@ -95,3 +95,14 @@ HP 先從 HP01–02 開始，依 DSU、SCF 與各業務模組契約整合，不�
 - `projects/NEWS-V1.0/references/`、`projects/NEWS-V1.0/references.json`：兩份原附件完整原文、雜湊及共用索引定位。
 
 先 NEWS65，依八階段及實際相依施工；相對優先 9 為建議。NEWS 負責新聞、報導、公告及專屬 CMS，EV 負責活動業務；使用共用內容關聯與發布服務，不重複建置。登錄不等同授權施工、正式發布或新排程。
+
+
+## IAM VNext｜（10）會員與身分認證全面升級工程
+
+- `projects/IAM-VNext/PLAN.md`：完整十八節、IAM01–IAM90、10 類／10 階段／7 施工步驟、7 類資訊架構、3 版面示意、九站適用映射、7 種動效、SSO 及登入流程、10 狀態、7 SMTP 情境、14 安全參數、15 頭像情境及 7 尺寸、12 跨模組關聯、20 共用元件責任、15 整併候選、6 CMS 分類、4+14 效能與技術要求、10 文案及原 40 條驗收；圖形與互動示意文字化。
+- `projects/IAM-VNext/tasks.json`：90 項機器可讀任務、批次、初始相依、逐項驗收及狀態與證據欄位。
+- `projects/IAM-VNext/ACCEPTANCE.md`：原 40 條驗收、90 項逐項映射及全部散列附加閘門。
+- `projects/IAM-VNext/STATUS.md`：實際狀態、歷史會員/SSO 原工號待核對、限制、補充指示及交接。
+- `projects/IAM-VNext/references/`、`projects/IAM-VNext/references.json`：兩份原附件完整位元組、雜湊及共用九站索引定位。
+
+先 IAM01–06，依七個原施工步驟與真實依賴；相對優先 10 為登錄建議。保留單一 SSO V3.2、統一會員 ID 及權限、既有 SMTP 輪替、敏感操作 1 小時、既有 OIDC 輪替及資料，依場景統一頭像；不得另建 IdP 或繞過驗證，Android 實測、iOS 暫緩分列；登錄不等同施工、正式發布或新排程授權。
