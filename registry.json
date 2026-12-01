@@ -163,6 +163,55 @@
         "VPS 遷移與正式發布互斥鎖須實時核對",
         "實測、正式複驗與回滾證據必須分開記錄"
       ]
+    },
+    {
+      "id": "CE-R-V1.0",
+      "name": "文化探索全量升級重構工程",
+      "version": "1.0",
+      "priority": 4,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "CE-R01–CE-R64",
+      "tasks_total": 64,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 54,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "CE01–CE24 及後續補充工程",
+        "PDS V5 及後續版本",
+        "RIF",
+        "NAD01–NAD10、NAD12、NAD25–NAD28",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/CE-R-V1.0/PLAN.md",
+      "tasks": "projects/CE-R-V1.0/tasks.json",
+      "acceptance": "projects/CE-R-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/CE-R-V1.0/STATUS.md",
+      "references": [
+        "projects/CE-R-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/CE-R-V1.0/references/去除AI感指令(1).md"
+      ],
+      "reference_manifest": "projects/CE-R-V1.0/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; CE-R applicability separately verified",
+      "next_phase": "CE-R01–CE-R06",
+      "requirements": [
+        "完整原規劃不可縮減",
+        "全量正式產品、非 MVP 或展示版",
+        "原始檔與完整規格優先於索引",
+        "跨工程共用契約、單一責任、禁止重複施工",
+        "文化來源、授權與公開限制及推薦隱私治理",
+        "VPS 遷移與正式發布互斥鎖須實時核對",
+        "實測、正式複驗與回滾證據必須分開記錄"
+      ]
     }
   ]
 }

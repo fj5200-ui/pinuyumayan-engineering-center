@@ -1,0 +1,2231 @@
+{
+  "project_id": "CE-R-V1.0",
+  "total": 64,
+  "phase_count": 8,
+  "batch_count": 8,
+  "priority": 4,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "初始相依為匯出新增閘門。第一批 CE-R01–06；之後依資料、搜尋、CMS、前台相依協同，效能、無障礙、整併盤點自第一批開始；不得只讀 tasks.json。讀完整 PLAN、ACCEPTANCE、STATUS、兩份原文。CE01–CE24 詳細原文及驗收待 CE-R01 核對。",
+  "batches": [
+    {
+      "name": "現況盤點與架構重整",
+      "range": "CE-R01–CE-R06",
+      "phase": 1,
+      "scope": "現況盤點與架構重整"
+    },
+    {
+      "name": "視覺設計與閱讀體驗",
+      "range": "CE-R07–CE-R18",
+      "phase": 2,
+      "scope": "視覺設計與閱讀體驗"
+    },
+    {
+      "name": "動態效果與操作介面",
+      "range": "CE-R19–CE-R26",
+      "phase": 3,
+      "scope": "動態效果與操作介面"
+    },
+    {
+      "name": "文化探索系統功能升級",
+      "range": "CE-R27–CE-R37",
+      "phase": 4,
+      "scope": "文化探索系統功能升級"
+    },
+    {
+      "name": "CMS 文化探索管理升級",
+      "range": "CE-R38–CE-R47",
+      "phase": 5,
+      "scope": "CMS 文化探索管理升級"
+    },
+    {
+      "name": "效能與技術全面優化",
+      "range": "CE-R48–CE-R55",
+      "phase": 6,
+      "scope": "效能與技術全面優化"
+    },
+    {
+      "name": "重複元件及功能整併",
+      "range": "CE-R56–CE-R60",
+      "phase": 7,
+      "scope": "重複元件及功能整併"
+    },
+    {
+      "name": "全量驗收與正式發布",
+      "range": "CE-R61–CE-R64",
+      "phase": 8,
+      "scope": "全量驗收與正式發布"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CE-R01",
+      "title": "現有工程稽核",
+      "requirements": "核對原 CE01–CE24、後續補充工程、Git 提交及發布證據",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "現況盤點與架構重整",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R02",
+      "title": "全頁面盤點",
+      "requirements": "建立所有路由、子頁面、介面、角色及功能清單",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "現況盤點與架構重整",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R03",
+      "title": "共用依賴盤點",
+      "requirements": "確認設計系統、框架、API、CMS、播放器及搜尋依賴",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "現況盤點與架構重整",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R04",
+      "title": "資訊架構重整",
+      "requirements": "區分文化分類、專題、個別文化內容與跨模組關聯",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "現況盤點與架構重整",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R05",
+      "title": "資料完整性基線",
+      "requirements": "統計文化內容、分類、圖片、授權、關聯及發布狀態",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "現況盤點與架構重整",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R06",
+      "title": "缺失與效能基線",
+      "requirements": "建立桌面、手機、深淺色截圖及效能測試紀錄",
+      "phase": 1,
+      "batch": 1,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "現況盤點與架構重整",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R07",
+      "title": "主頁全面重構",
+      "requirements": "採文化策展式布局，降低首屏高度及無效留白",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R08",
+      "title": "主視覺精簡",
+      "requirements": "取消不協調的右側裝飾圖片及重複標題",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R09",
+      "title": "文化策展版型",
+      "requirements": "支援主題大圖、圖文左右排列、專題集合及精選文章",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R10",
+      "title": "文化分類導覽",
+      "requirements": "採緊湊分類標籤列，取代用途不明的大型快捷卡片",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R11",
+      "title": "文化內容卡片",
+      "requirements": "統一封面、標題、摘要、分類及部落資訊",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R12",
+      "title": "全部分類布局",
+      "requirements": "全部與個別分類使用同一套內容集合元件",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R13",
+      "title": "詳細頁閱讀版型",
+      "requirements": "重構文章標題、正文、目錄、圖片、引用及相關內容",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R14",
+      "title": "人物故事版型",
+      "requirements": "突出人物照片、生命故事、相關文化紀錄及來源",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R15",
+      "title": "祭典文化版型",
+      "requirements": "清楚區分祭典介紹、文化背景、部落差異及參與限制",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R16",
+      "title": "歷史與文化時間軸",
+      "requirements": "有可靠年代資料時提供時間軸，保留文字閱讀替代方式",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R17",
+      "title": "圖片與典藏呈現",
+      "requirements": "統一圖片比例、焦點裁切、圖說、授權與燈箱",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R18",
+      "title": "多語及深淺色",
+      "requirements": "統一中文、族語、其他已支援語言及深淺色呈現",
+      "phase": 2,
+      "batch": 2,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "視覺設計與閱讀體驗",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R19",
+      "title": "全站動效接入",
+      "requirements": "沿用共用動畫管理機制及降低動效設定",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R20",
+      "title": "內容卡片微互動",
+      "requirements": "輕微圖片放大、按壓回饋與鍵盤聚焦",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R21",
+      "title": "分類與篩選轉場",
+      "requirements": "分頁底線、選取狀態及合理的網格重排",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R22",
+      "title": "詳細頁轉場",
+      "requirements": "支援時採共用元素轉場，不支援時自然降級",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R23",
+      "title": "圖片檢視動效",
+      "requirements": "燈箱開關、雙指縮放及圖片切換",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R24",
+      "title": "骨架屏與載入狀態",
+      "requirements": "依實際內容版型預留位置，局部更新不鎖定整頁",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R25",
+      "title": "手機操作優化",
+      "requirements": "底部篩選面板、返回手勢、觸控區域及安全區",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R26",
+      "title": "閱讀及操作回饋",
+      "requirements": "閱讀進度、目錄定位、收藏、分享及返回位置恢復",
+      "phase": 3,
+      "batch": 3,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "動態效果與操作介面",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R27",
+      "title": "統一文化分類",
+      "requirements": "建立既有主分類、次分類及標籤映射，避免重複分類",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R28",
+      "title": "文化搜尋升級",
+      "requirements": "支援中文、族語、正式別名、人物、部落及關鍵字",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R29",
+      "title": "複合篩選",
+      "requirements": "支援文化分類、部落、年代、內容類型等已具備資料的條件",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R30",
+      "title": "排序與分批載入",
+      "requirements": "提供策展順序、最新發布、搜尋相關性等合理排序",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R31",
+      "title": "文化專題策展",
+      "requirements": "CMS 可組合多篇文化內容、設定順序及專題封面",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R32",
+      "title": "文化內容關聯",
+      "requirements": "接入全站 CMS 內容關聯系統，維持統一資料來源",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R33",
+      "title": "文化知識圖譜",
+      "requirements": "依實際已公開的文化關聯建立可操作的探索介面",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R34",
+      "title": "跨模組延伸探索",
+      "requirements": "關聯部落、影音、族語、活動及最新消息，不複製其資料或主要功能",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R35",
+      "title": "個人化文化推薦",
+      "requirements": "接入全站個人化演算法，保留多元文化探索機會",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R36",
+      "title": "收藏與閱讀紀錄",
+      "requirements": "接入全站收藏中心及閱讀紀錄，支援繼續閱讀",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R37",
+      "title": "分享與內容回饋",
+      "requirements": "深層連結、分享預覽、資料修正建議及內容侵權回報",
+      "phase": 4,
+      "batch": 4,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "文化探索系統功能升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R38",
+      "title": "CMS 管理主頁重構",
+      "requirements": "清楚分類文化內容、專題策展、分類及頁面配置",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R39",
+      "title": "文化內容管理",
+      "requirements": "統一建立、編輯、複製、預覽、發布及取消發布流程",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R40",
+      "title": "分類與標籤治理",
+      "requirements": "合併重複分類、管理別名、保留舊連結與資料關聯",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R41",
+      "title": "文化內容編輯器",
+      "requirements": "支援圖文、引言、圖說、章節、時間軸及相關內容",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R42",
+      "title": "文化策展管理",
+      "requirements": "控制專題順序、顯示版型、封面及發布期間",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R43",
+      "title": "視覺配置管理",
+      "requirements": "圖片、背景、鋪滿模式、焦點裁切、遮罩透明度及區塊順序",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R44",
+      "title": "關聯內容管理",
+      "requirements": "搜尋及選擇全站相關內容、去重、反向關聯及失效檢查",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R45",
+      "title": "內容來源與文化授權",
+      "requirements": "管理提供者、來源、著作權、公開範圍及文化使用限制",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R46",
+      "title": "版本、審核與權限",
+      "requirements": "沿用既有 SSO、權限矩陣、版本管理、審核及稽核機制",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R47",
+      "title": "批量管理與匯入匯出",
+      "requirements": "批量分類、標籤、關聯、發布及備份；支援預檢、錯誤報告與安全回復",
+      "phase": 5,
+      "batch": 5,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "CMS 文化探索管理升級",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R48",
+      "title": "前端載入優化",
+      "requirements": "路由級程式拆分、延遲載入非必要 JS/CSS、移除重複依賴",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R49",
+      "title": "圖片與物件儲存",
+      "requirements": "接入共用圖片處理、WebP／AVIF、響應式圖片及物件儲存",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R50",
+      "title": "API 查詢優化",
+      "requirements": "合併重複請求、欄位精簡、分頁及關聯資料批量取得",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R51",
+      "title": "資料庫效能",
+      "requirements": "分析查詢計畫、分類與搜尋索引，消除 N+1 查詢",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R52",
+      "title": "快取治理",
+      "requirements": "公開內容快取、發布後失效、返回頁面快取及權限隔離",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R53",
+      "title": "清單渲染優化",
+      "requirements": "分批載入、穩定元素識別、減少不必要重新渲染",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R54",
+      "title": "動效資源治理",
+      "requirements": "優先使用 transform、opacity，停止畫面外及背景動畫",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R55",
+      "title": "效能監控與回歸",
+      "requirements": "接入全站監控、真實使用者效能、API 延遲及異常追蹤",
+      "phase": 6,
+      "batch": 6,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "效能與技術全面優化",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R56",
+      "title": "視覺元件整併",
+      "requirements": "整合文化卡片、精選卡片、圖片容器及標題元件",
+      "phase": 7,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "重複元件及功能整併",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R57",
+      "title": "操作元件整併",
+      "requirements": "統一搜尋、篩選、排序、收藏、分享、選單及對話框",
+      "phase": 7,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "重複元件及功能整併",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R58",
+      "title": "系統功能整併",
+      "requirements": "移除重複播放器、地圖、推薦、搜尋及關聯資料實作",
+      "phase": 7,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "重複元件及功能整併",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R59",
+      "title": "舊程式與資料治理",
+      "requirements": "清理失效路由、舊樣式、未使用資源及測試內容",
+      "phase": 7,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "重複元件及功能整併",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R60",
+      "title": "相容性與遷移",
+      "requirements": "確認舊連結、既有 CMS 設定、歷史資料及功能不受影響",
+      "phase": 7,
+      "batch": 7,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "重複元件及功能整併",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R61",
+      "title": "視覺及無障礙驗收",
+      "requirements": "所有路由、裝置尺寸、深淺色、多語及 WCAG 2.2 AA",
+      "phase": 8,
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "全量驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06",
+        "CE-R07",
+        "CE-R08",
+        "CE-R09",
+        "CE-R10",
+        "CE-R11",
+        "CE-R12",
+        "CE-R13",
+        "CE-R14",
+        "CE-R15",
+        "CE-R16",
+        "CE-R17",
+        "CE-R18",
+        "CE-R19",
+        "CE-R20",
+        "CE-R21",
+        "CE-R22",
+        "CE-R23",
+        "CE-R24",
+        "CE-R25",
+        "CE-R26",
+        "CE-R27",
+        "CE-R28",
+        "CE-R29",
+        "CE-R30",
+        "CE-R31",
+        "CE-R32",
+        "CE-R33",
+        "CE-R34",
+        "CE-R35",
+        "CE-R36",
+        "CE-R37",
+        "CE-R38",
+        "CE-R39",
+        "CE-R40",
+        "CE-R41",
+        "CE-R42",
+        "CE-R43",
+        "CE-R44",
+        "CE-R45",
+        "CE-R46",
+        "CE-R47",
+        "CE-R48",
+        "CE-R49",
+        "CE-R50",
+        "CE-R51",
+        "CE-R52",
+        "CE-R53",
+        "CE-R54",
+        "CE-R55",
+        "CE-R56",
+        "CE-R57",
+        "CE-R58",
+        "CE-R59",
+        "CE-R60"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R62",
+      "title": "功能及資料驗收",
+      "requirements": "搜尋、分類、策展、關聯、收藏、權限及 CMS 端對端測試",
+      "phase": 8,
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "全量驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R01",
+        "CE-R02",
+        "CE-R03",
+        "CE-R04",
+        "CE-R05",
+        "CE-R06",
+        "CE-R07",
+        "CE-R08",
+        "CE-R09",
+        "CE-R10",
+        "CE-R11",
+        "CE-R12",
+        "CE-R13",
+        "CE-R14",
+        "CE-R15",
+        "CE-R16",
+        "CE-R17",
+        "CE-R18",
+        "CE-R19",
+        "CE-R20",
+        "CE-R21",
+        "CE-R22",
+        "CE-R23",
+        "CE-R24",
+        "CE-R25",
+        "CE-R26",
+        "CE-R27",
+        "CE-R28",
+        "CE-R29",
+        "CE-R30",
+        "CE-R31",
+        "CE-R32",
+        "CE-R33",
+        "CE-R34",
+        "CE-R35",
+        "CE-R36",
+        "CE-R37",
+        "CE-R38",
+        "CE-R39",
+        "CE-R40",
+        "CE-R41",
+        "CE-R42",
+        "CE-R43",
+        "CE-R44",
+        "CE-R45",
+        "CE-R46",
+        "CE-R47",
+        "CE-R48",
+        "CE-R49",
+        "CE-R50",
+        "CE-R51",
+        "CE-R52",
+        "CE-R53",
+        "CE-R54",
+        "CE-R55",
+        "CE-R56",
+        "CE-R57",
+        "CE-R58",
+        "CE-R59",
+        "CE-R60"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R63",
+      "title": "整合與發布準備",
+      "requirements": "全站整合測試、資料備份、相容遷移、部署鎖及回滾測試",
+      "phase": 8,
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "全量驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R61",
+        "CE-R62"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    },
+    {
+      "id": "CE-R64",
+      "title": "正式發布及複驗",
+      "requirements": "核對正式版本、路由、功能、效能、資料完整性與監控",
+      "phase": 8,
+      "batch": 8,
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "full_spec": "PLAN.md",
+      "section": "全量驗收與正式發布",
+      "acceptance": "ACCEPTANCE.md",
+      "reference_requirements": [
+        "references/bob.today_元件指令大全 (1).md",
+        "references/去除AI感指令(1).md"
+      ],
+      "related_legacy_ids": [
+        "CE01–CE24 (exact mapping pending CE-R01)"
+      ],
+      "dependencies": [
+        "CE-R63"
+      ],
+      "blockers": [],
+      "evidence": [],
+      "commit": null,
+      "branch": null,
+      "release": null
+    }
+  ]
+}

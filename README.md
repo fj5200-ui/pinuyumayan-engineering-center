@@ -35,3 +35,13 @@ SCF 以 RIF01–RIF20、PDS、NAD 為基礎，與 DSU 協同，框架運行與�
 - `projects/HP-V8.0/references/`、`projects/HP-V8.0/references.json`：原始兩份附件、雜湊核對及共用九站索引定位。
 
 HP 先從 HP01–02 開始，依 DSU、SCF 與各業務模組契約整合，不重複施工。相對優先 3 是建議；登錄非正式站實作／部署授權。
+
+## CE-R V1.0｜文化探索全量升級重構工程
+
+- projects/CE-R-V1.0/PLAN.md：完整十節、CE-R01–CE-R64、八階段／八批、16 類頁面與介面、全部技術規格、20 類整併對象、17 類狀態及 54 條原驗收。
+- projects/CE-R-V1.0/tasks.json：64 項機器可讀任務、相依、狀態與證據欄位。
+- projects/CE-R-V1.0/ACCEPTANCE.md：54 條原清單及所有散列驗收閘門。
+- projects/CE-R-V1.0/STATUS.md：真實狀態、原 CE01–CE24 待查驗、限制及交接。
+- projects/CE-R-V1.0/references/、projects/CE-R-V1.0/references.json：兩份完整原附件、雜湊與九站共用索引定位。
+
+先 CE-R01–06，依八批及實際相依性施工；相對優先 4 為登錄建議。文化探索負責文化內容與策展，跨模組功能接入全站服務，不重複施工。登錄不等同授權施工或正式發布。
