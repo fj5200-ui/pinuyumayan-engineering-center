@@ -1,0 +1,3058 @@
+{
+  "project_id": "NEWS-V1.0",
+  "total": 72,
+  "phase_count": 8,
+  "batch_count": 8,
+  "category_count": 9,
+  "priority": 9,
+  "priority_status": "PROPOSED",
+  "status": "PENDING",
+  "note": "原九類、八階段；初始批次代碼、相依及驗收逐項映射為匯出建議，依 NEWS65 實際核對調整，不得機械等待或重複施工；基線起開始安全、效能、無障礙、備份/相容規劃及整併盤點。完整 PLAN、原附件、所有散列規格必讀。登錄不等同施工/部署授權。",
+  "batches": [
+    {
+      "id": "B01",
+      "name": "現況盤點及基線",
+      "task_range": "NEWS65",
+      "tasks": [
+        "NEWS65"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B02",
+      "name": "共用元件與資料基礎",
+      "task_range": "NEWS57–63、NEWS41–48、NEWS51、54",
+      "tasks": [
+        "NEWS57",
+        "NEWS58",
+        "NEWS59",
+        "NEWS60",
+        "NEWS61",
+        "NEWS62",
+        "NEWS63",
+        "NEWS41",
+        "NEWS42",
+        "NEWS43",
+        "NEWS44",
+        "NEWS45",
+        "NEWS46",
+        "NEWS47",
+        "NEWS48",
+        "NEWS51",
+        "NEWS54"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B03",
+      "name": "前台視覺與閱讀介面",
+      "task_range": "NEWS01–16",
+      "tasks": [
+        "NEWS01",
+        "NEWS02",
+        "NEWS03",
+        "NEWS04",
+        "NEWS05",
+        "NEWS06",
+        "NEWS07",
+        "NEWS08",
+        "NEWS09",
+        "NEWS10",
+        "NEWS11",
+        "NEWS12",
+        "NEWS13",
+        "NEWS14",
+        "NEWS15",
+        "NEWS16"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B04",
+      "name": "操作動效與搜尋",
+      "task_range": "NEWS17–32",
+      "tasks": [
+        "NEWS17",
+        "NEWS18",
+        "NEWS19",
+        "NEWS20",
+        "NEWS21",
+        "NEWS22",
+        "NEWS23",
+        "NEWS24",
+        "NEWS25",
+        "NEWS26",
+        "NEWS27",
+        "NEWS28",
+        "NEWS29",
+        "NEWS30",
+        "NEWS31",
+        "NEWS32"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B05",
+      "name": "全站功能整合",
+      "task_range": "NEWS33–40",
+      "tasks": [
+        "NEWS33",
+        "NEWS34",
+        "NEWS35",
+        "NEWS36",
+        "NEWS37",
+        "NEWS38",
+        "NEWS39",
+        "NEWS40"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B06",
+      "name": "效能與冗餘清理",
+      "task_range": "NEWS49–56 剩餘項目及 NEWS64",
+      "tasks": [
+        "NEWS49",
+        "NEWS50",
+        "NEWS52",
+        "NEWS53",
+        "NEWS55",
+        "NEWS56",
+        "NEWS64"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B07",
+      "name": "全量回歸及資料遷移驗證",
+      "task_range": "NEWS66–70",
+      "tasks": [
+        "NEWS66",
+        "NEWS67",
+        "NEWS68",
+        "NEWS69",
+        "NEWS70"
+      ],
+      "status": "PENDING"
+    },
+    {
+      "id": "B08",
+      "name": "正式發布",
+      "task_range": "NEWS71–72",
+      "tasks": [
+        "NEWS71",
+        "NEWS72"
+      ],
+      "status": "PENDING"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "NEWS01",
+      "title": "主頁整體重構",
+      "name": "主頁整體重構",
+      "specification": "建立新聞策展式版面，重新安排重要公告、精選及一般消息的閱讀順序",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "建立新聞策展式版面，重新安排重要公告、精選及一般消息的閱讀順序",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "新聞策展式頁面按公告、精選、一般消息順序及實際篇數呈現；比對全部版面示意與 CMS 配置。",
+      "acceptance_ref": "ACCEPTANCE.md#news01",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS02",
+      "title": "首屏縮減",
+      "name": "首屏縮減",
+      "specification": "移除占用過多版面的主視覺及重複介紹文字，讓首屏直接呈現消息",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "移除占用過多版面的主視覺及重複介紹文字，讓首屏直接呈現消息",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "首屏可直接瀏覽有效內容，重複標題及無效 Hero 已移除，保留必要導覽。",
+      "acceptance_ref": "ACCEPTANCE.md#news02",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS03",
+      "title": "精選消息",
+      "name": "精選消息",
+      "specification": "採一篇主報導搭配次要消息的不對稱編排，依實際篇數調整版面",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "採一篇主報導搭配次要消息的不對稱編排，依實際篇數調整版面",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "主報導及次要精選配置、零/一/多篇適配、精選與近期列表依 ID 去重。",
+      "acceptance_ref": "ACCEPTANCE.md#news03",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS04",
+      "title": "一般消息",
+      "name": "一般消息",
+      "specification": "採圖文清單及適當卡片配置，依內容密度調整，不強制所有文章使用同一版型",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "採圖文清單及適當卡片配置，依內容密度調整，不強制所有文章使用同一版型",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "圖文清單及卡片適配資料密度、各尺寸及實際內容，不重複入口。",
+      "acceptance_ref": "ACCEPTANCE.md#news04",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS05",
+      "title": "分類導覽",
+      "name": "分類導覽",
+      "specification": "分類、搜尋、篩選及排序整合為統一操作列",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "分類、搜尋、篩選及排序整合為統一操作列",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "分類、搜尋、篩選、排序同一工具列且所有狀態可用。",
+      "acceptance_ref": "ACCEPTANCE.md#news05",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS06",
+      "title": "封面圖片",
+      "name": "封面圖片",
+      "specification": "統一比例、焦點裁切、圖片替代文字及缺圖處理",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "統一比例、焦點裁切、圖片替代文字及缺圖處理",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "16:9 精選、4:3 清單、CMS 焦點裁切、替代文字及無圖狀態正確。",
+      "acceptance_ref": "ACCEPTANCE.md#news06",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS07",
+      "title": "深淺色模式",
+      "name": "深淺色模式",
+      "specification": "分別驗證背景、文章、圖片、分隔線、分類及重要公告對比",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "分別驗證背景、文章、圖片、分隔線、分類及重要公告對比",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "深淺色文字、圖像、分隔線、重要公告及分類狀態對比驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news07",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS08",
+      "title": "響應式重構",
+      "name": "響應式重構",
+      "specification": "針對桌面、平板、手機重新配置資訊優先順序及閱讀密度",
+      "category": "主頁視覺與版面重構",
+      "batch": "B03",
+      "requirements": [
+        "針對桌面、平板、手機重新配置資訊優先順序及閱讀密度",
+        "完整 PLAN.md 第四節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout A4、A5、A6、A10、C9、C16、H16、I1–I5、I11、I14；Style B2、B7、D1",
+      "reference_nad": "NAD01–03、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "桌面、平板、手機按資訊優先順序呈現，無溢出遮擋。",
+      "acceptance_ref": "ACCEPTANCE.md#news08",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS09",
+      "title": "文章詳細頁重構",
+      "name": "文章詳細頁重構",
+      "specification": "標題、分類、發布日期、作者或來源、封面及正文重新編排",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "標題、分類、發布日期、作者或來源、封面及正文重新編排",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "所有詳細頁欄位與單一標題、來源、日期、正文、返回路徑完整。",
+      "acceptance_ref": "ACCEPTANCE.md#news09",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS10",
+      "title": "文章封面管理",
+      "name": "文章封面管理",
+      "specification": "支援 CMS 設定圖片比例、裁切焦點、鋪滿模式、遮罩透明度及圖說",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "支援 CMS 設定圖片比例、裁切焦點、鋪滿模式、遮罩透明度及圖說",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "CMS 比例、焦點、鋪滿、遮罩、圖說配置預覽與發布一致；原始比例保留。",
+      "acceptance_ref": "ACCEPTANCE.md#news10",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS11",
+      "title": "正文排版系統",
+      "name": "正文排版系統",
+      "specification": "統一標題層級、段落、引用、表格、圖片、附件及中英族語混排",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "統一標題層級、段落、引用、表格、圖片、附件及中英族語混排",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "標題層級、內文、引用、表格、圖片、附件、多語混排與建議閱讀規格通過。",
+      "acceptance_ref": "ACCEPTANCE.md#news11",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS12",
+      "title": "多種文章版型",
+      "name": "多種文章版型",
+      "specification": "建立一般報導、圖文專題、簡短公告、版本更新及多媒體文章等版型",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "建立一般報導、圖文專題、簡短公告、版本更新及多媒體文章等版型",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "一般報導、圖文專題、簡短公告、版本更新、多媒體五種版型皆以真實內容驗收。",
+      "acceptance_ref": "ACCEPTANCE.md#news12",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS13",
+      "title": "長文閱讀輔助",
+      "name": "長文閱讀輔助",
+      "specification": "長文章提供閱讀進度、頁內目錄及目前段落定位，短公告不強制顯示",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "長文章提供閱讀進度、頁內目錄及目前段落定位，短公告不強制顯示",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "長文閱讀進度、目錄、定位準確；短公告無多餘導覽。",
+      "acceptance_ref": "ACCEPTANCE.md#news13",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS14",
+      "title": "文章媒體檢視",
+      "name": "文章媒體檢視",
+      "specification": "圖片燈箱、相簿瀏覽、雙指縮放及共用影音播放器",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "圖片燈箱、相簿瀏覽、雙指縮放及共用影音播放器",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "燈箱、相簿、雙指縮放、媒體失敗狀態及共用播放核心通過。",
+      "acceptance_ref": "ACCEPTANCE.md#news14",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS15",
+      "title": "文章操作列",
+      "name": "文章操作列",
+      "specification": "收藏、分享、複製連結及內容問題回報整合為單一工具列",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "收藏、分享、複製連結及內容問題回報整合為單一工具列",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "收藏、分享、複製連結及回報工具列、權限、錯誤及觸控焦點通過。",
+      "acceptance_ref": "ACCEPTANCE.md#news15",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS16",
+      "title": "延伸閱讀",
+      "name": "延伸閱讀",
+      "specification": "關聯文章、部落、活動、文化、影音及上一篇／下一篇導航",
+      "category": "文章詳細頁與閱讀體驗",
+      "batch": "B03",
+      "requirements": [
+        "關聯文章、部落、活動、文化、影音及上一篇／下一篇導航",
+        "完整 PLAN.md 第五節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout H11、B10、B17、D15–D17、D21、K4；Type B10、C5、C6、C10、C12、C17–C21、C25",
+      "reference_nad": "NAD01–04、NAD07、NAD16",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS61",
+        "NEWS42",
+        "NEWS44"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "跨模組相關內容及上一篇/下一篇連結有效，遵守公開限制。",
+      "acceptance_ref": "ACCEPTANCE.md#news16",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS17",
+      "title": "頁面轉場",
+      "name": "頁面轉場",
+      "specification": "主頁、分類、詳細頁之間採自然淡入及共用元素轉場",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "主頁、分類、詳細頁之間採自然淡入及共用元素轉場",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "主頁/分類/詳細轉場符合共用動效 token，無阻塞，降低動效正常。",
+      "acceptance_ref": "ACCEPTANCE.md#news17",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS18",
+      "title": "圖片動效",
+      "name": "圖片動效",
+      "specification": "封面微幅縮放、圖片燈箱開合及模糊預覽載入",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "封面微幅縮放、圖片燈箱開合及模糊預覽載入",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "封面微縮放、燈箱開合、模糊載入與比例穩定，無遮擋。",
+      "acceptance_ref": "ACCEPTANCE.md#news18",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS19",
+      "title": "分類切換",
+      "name": "分類切換",
+      "specification": "分頁底線滑動、篩選狀態切換及必要的列表重排",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "分頁底線滑動、篩選狀態切換及必要的列表重排",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "分類底線 180ms 建議、選中狀態、篩選切換及列表重排正確。",
+      "acceptance_ref": "ACCEPTANCE.md#news19",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS20",
+      "title": "收藏與分享回饋",
+      "name": "收藏與分享回饋",
+      "specification": "書籤狀態動畫、複製成功提示及失敗回滾",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "書籤狀態動畫、複製成功提示及失敗回滾",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "收藏及取消回饋、複製成功、失敗回滾與真實狀態一致。",
+      "acceptance_ref": "ACCEPTANCE.md#news20",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS21",
+      "title": "骨架屏重構",
+      "name": "骨架屏重構",
+      "specification": "精選區、清單、文章及 CMS 使用符合實際版面的共用骨架屏",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "精選區、清單、文章及 CMS 使用符合實際版面的共用骨架屏",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "精選、清單、文章、CMS 骨架尺寸對應、無永遠載入與 CLS 退化。",
+      "acceptance_ref": "ACCEPTANCE.md#news21",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS22",
+      "title": "手機操作優化",
+      "name": "手機操作優化",
+      "specification": "篩選底部面板、圖片縮放、原生返回手勢及合理觸控範圍",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "篩選底部面板、圖片縮放、原生返回手勢及合理觸控範圍",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "手機底部篩選、雙指縮放、返回手勢、觸控、安全區通過。",
+      "acceptance_ref": "ACCEPTANCE.md#news22",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS23",
+      "title": "捲動體驗",
+      "name": "捲動體驗",
+      "specification": "閱讀進度、目錄定位、返回清單保留原捲動位置",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "閱讀進度、目錄定位、返回清單保留原捲動位置",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "閱讀進度、目錄定位、返回清單捲動與已載入狀態正確。",
+      "acceptance_ref": "ACCEPTANCE.md#news23",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS24",
+      "title": "降低動效",
+      "name": "降低動效",
+      "specification": "支援 prefers-reduced-motion、全站動效設定及低效能裝置降級",
+      "category": "動態效果與操作介面",
+      "batch": "B04",
+      "requirements": [
+        "支援 prefers-reduced-motion、全站動效設定及低效能裝置降級",
+        "完整 PLAN.md 第六節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "UI A9、17、16、43、E2、24、E1、47、E3、36、B3、B8",
+      "reference_nad": "NAD05–06、NAD08–09、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS09",
+        "NEWS61"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "prefers-reduced-motion、全站動效設定、低效能降級及不阻塞操作驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news24",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS25",
+      "title": "消息分類重整",
+      "name": "消息分類重整",
+      "specification": "建立統一分類字典，整併同義、重複及無效分類",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "建立統一分類字典，整併同義、重複及無效分類",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "七項建議分類經核定，歷史分類映射與原文章完整保留，無重複無效分類。",
+      "acceptance_ref": "ACCEPTANCE.md#news25",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS26",
+      "title": "內容標籤治理",
+      "name": "內容標籤治理",
+      "specification": "部落、人物、文化主題及方言標籤沿用共用分類資料",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "部落、人物、文化主題及方言標籤沿用共用分類資料",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "共用部落、人物、主題、方言標籤資料契約與公開權限一致。",
+      "acceptance_ref": "ACCEPTANCE.md#news26",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS27",
+      "title": "中文與族語搜尋",
+      "name": "中文與族語搜尋",
+      "specification": "支援文章標題、摘要、正文、族語名稱、部落別名及來源搜尋",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "支援文章標題、摘要、正文、族語名稱、部落別名及來源搜尋",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "中文、族語、別名、標題、摘要、正文、來源的正確搜尋及無結果。",
+      "acceptance_ref": "ACCEPTANCE.md#news27",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS28",
+      "title": "搜尋建議",
+      "name": "搜尋建議",
+      "specification": "自動完成、關鍵字提示、搜尋防抖、請求取消及合理的錯字建議",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "自動完成、關鍵字提示、搜尋防抖、請求取消及合理的錯字建議",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "搜尋建議、自動完成、300ms 防抖、請求取消、競態、錯字提示可驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news28",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS29",
+      "title": "複合篩選",
+      "name": "複合篩選",
+      "specification": "支援分類、部落、日期區間及內容來源等多條件組合",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "支援分類、部落、日期區間及內容來源等多條件組合",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "分類、部落、日期區間、來源等組合及清除/無結果狀態通過。",
+      "acceptance_ref": "ACCEPTANCE.md#news29",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS30",
+      "title": "排序機制",
+      "name": "排序機制",
+      "specification": "最新發布、最早發布及有可靠統計依據的熱門排序",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "最新發布、最早發布及有可靠統計依據的熱門排序",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "新舊時間排序穩定；熱門僅使用可靠統計且標明依據。",
+      "acceptance_ref": "ACCEPTANCE.md#news30",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS31",
+      "title": "歷史消息",
+      "name": "歷史消息",
+      "specification": "依年度、月份、分類查詢歷史文章，支援固定網址",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "依年度、月份、分類查詢歷史文章，支援固定網址",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "年度、月份、分類歷史查詢及固定網址正確。",
+      "acceptance_ref": "ACCEPTANCE.md#news31",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS32",
+      "title": "搜尋狀態管理",
+      "name": "搜尋狀態管理",
+      "specification": "搜尋、排序、篩選、分頁寫入 URL，返回時完整保留狀態",
+      "category": "搜尋、分類與內容探索",
+      "batch": "B04",
+      "requirements": [
+        "搜尋、排序、篩選、分頁寫入 URL，返回時完整保留狀態",
+        "完整 PLAN.md 第七節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout B1、B3、B16、F8、F9、H9；Flow F02、F03、C10、C13、G13、H08",
+      "reference_nad": "NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS58",
+        "NEWS51",
+        "NEWS41"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "搜尋、排序、篩選、分頁 URL 重載/分享/返回與捲動恢復一致。",
+      "acceptance_ref": "ACCEPTANCE.md#news32",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS33",
+      "title": "首頁消息整合",
+      "name": "首頁消息整合",
+      "specification": "首頁近期消息、精選及公告統一讀取同一發布資料來源",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "首頁近期消息、精選及公告統一讀取同一發布資料來源",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "首頁近期、精選、公告與最新消息同一發布來源，撤回同步。",
+      "acceptance_ref": "ACCEPTANCE.md#news33",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS34",
+      "title": "CMS 內容關聯",
+      "name": "CMS 內容關聯",
+      "specification": "支援文章與部落、文化、人物、影音、族語、活動及其他文章建立多向關聯",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "支援文章與部落、文化、人物、影音、族語、活動及其他文章建立多向關聯",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "部落、文化、人物、影音、族語、活動、文章多向關聯及權限通過。",
+      "acceptance_ref": "ACCEPTANCE.md#news34",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS35",
+      "title": "個人化推薦",
+      "name": "個人化推薦",
+      "specification": "接入全站既有偏好演算法，依閱讀、收藏及追蹤偏好調整推薦內容",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "接入全站既有偏好演算法，依閱讀、收藏及追蹤偏好調整推薦內容",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "接全站推薦，核對 35/25/20/10/10 初始建議、偏好控制、完整時間排序、重要公告及多樣性。",
+      "acceptance_ref": "ACCEPTANCE.md#news35",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS36",
+      "title": "收藏與閱讀紀錄",
+      "name": "收藏與閱讀紀錄",
+      "specification": "共用會員收藏及經核准的閱讀紀錄機制，跨裝置同步並遵循隱私設定",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "共用會員收藏及經核准的閱讀紀錄機制，跨裝置同步並遵循隱私設定",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "共用會員收藏及核准閱讀紀錄跨裝置同步，遵守隱私、失敗回饋。",
+      "acceptance_ref": "ACCEPTANCE.md#news36",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS37",
+      "title": "消息通知",
+      "name": "消息通知",
+      "specification": "接入全站通知中心，支援重要公告、追蹤分類及部落消息訂閱",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "接入全站通知中心，支援重要公告、追蹤分類及部落消息訂閱",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "重要公告、追蹤分類、部落訂閱接共用通知；發送紀錄及權限可查。",
+      "acceptance_ref": "ACCEPTANCE.md#news37",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS38",
+      "title": "即時更新",
+      "name": "即時更新",
+      "specification": "透過共用事件機制接收已發布消息，使用者閱讀時不強制插入新內容",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "透過共用事件機制接收已發布消息，使用者閱讀時不強制插入新內容",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "共用發布事件更新，閱讀位置不被新內容強制推移。",
+      "acceptance_ref": "ACCEPTANCE.md#news38",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS39",
+      "title": "社群及分享整合",
+      "name": "社群及分享整合",
+      "specification": "支援原生分享、Open Graph、App Deep Link 及社群引用原始文章",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "支援原生分享、Open Graph、App Deep Link 及社群引用原始文章",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "原生分享、OG、深層連結、社群引用原始文章與下架狀態正確。",
+      "acceptance_ref": "ACCEPTANCE.md#news39",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS40",
+      "title": "內容可信度及侵權處理",
+      "name": "內容可信度及侵權處理",
+      "specification": "建立消息來源、授權、內容更正、下架、侵權回報及編輯查核機制",
+      "category": "系統功能與跨模組整合",
+      "batch": "B05",
+      "requirements": [
+        "建立消息來源、授權、內容更正、下架、侵權回報及編輯查核機制",
+        "完整 PLAN.md 第八節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "全站共用規格；PLAN 八、十三、十五",
+      "reference_nad": "NAD03、NAD08、NAD16、NAD19",
+      "dependencies": [
+        "NEWS65",
+        "NEWS63",
+        "NEWS46",
+        "NEWS48",
+        "NEWS54"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "來源、授權、編輯查核、更正、回報、下架、撤回與所有公開服務同步。",
+      "acceptance_ref": "ACCEPTANCE.md#news40",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS41",
+      "title": "消息管理列表",
+      "name": "消息管理列表",
+      "specification": "重構資料表格、分類、狀態、搜尋、排序、快速編輯及批次操作",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "重構資料表格、分類、狀態、搜尋、排序、快速編輯及批次操作",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "後台列表即時縮圖、實際狀態、分類、搜尋、排序、快速編輯與批量操作。",
+      "acceptance_ref": "ACCEPTANCE.md#news41",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS42",
+      "title": "文章編輯器",
+      "name": "文章編輯器",
+      "specification": "統一富文字與結構化內容編輯，支援圖文、引言、表格、附件、影片及關聯內容",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "統一富文字與結構化內容編輯，支援圖文、引言、表格、附件、影片及關聯內容",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "富文字、結構化圖文、引言、表格、附件、影片、關聯之編輯、預覽、發布渲染一致。",
+      "acceptance_ref": "ACCEPTANCE.md#news42",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS43",
+      "title": "媒體管理整合",
+      "name": "媒體管理整合",
+      "specification": "接入共用媒體庫、即時縮圖、焦點裁切、授權、圖說及替代文字",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "接入共用媒體庫、即時縮圖、焦點裁切、授權、圖說及替代文字",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "共用媒體庫上傳、即時縮圖、授權、替代文字、圖說及焦點裁切正確。",
+      "acceptance_ref": "ACCEPTANCE.md#news43",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS44",
+      "title": "視覺配置中心",
+      "name": "視覺配置中心",
+      "specification": "管理精選順序、文章版型、封面、公告、首頁顯示及區塊開關",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "管理精選順序、文章版型、封面、公告、首頁顯示及區塊開關",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "精選順序、版型、封面、公告、首頁顯示與區塊開關經 CMS 預覽及發布驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news44",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS45",
+      "title": "草稿及版本控制",
+      "name": "草稿及版本控制",
+      "specification": "自動儲存、未儲存提示、版本歷史、差異比較、編輯衝突處理及復原",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "自動儲存、未儲存提示、版本歷史、差異比較、編輯衝突處理及復原",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "約1秒自動儲存草稿、未儲存警告、版本差異、編輯衝突及復原，失敗保留內容。",
+      "acceptance_ref": "ACCEPTANCE.md#news45",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS46",
+      "title": "審核與排程發布",
+      "name": "審核與排程發布",
+      "specification": "支援審核、定時發布、定時下架、撤回、取消排程及發布失敗處理",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "支援審核、定時發布、定時下架、撤回、取消排程及發布失敗處理",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "查核/審核/排程/立即發布/定時下架/撤回/取消及失敗重試；關聯服務分別記錄，不重複發布。",
+      "acceptance_ref": "ACCEPTANCE.md#news46",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS47",
+      "title": "批量操作與匯入匯出",
+      "name": "批量操作與匯入匯出",
+      "specification": "批量分類、標籤、內容關聯、封存、發布及具備驗證的資料匯入匯出",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "批量分類、標籤、內容關聯、封存、發布及具備驗證的資料匯入匯出",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "批量分類、標籤、關聯、封存、發布及匯入匯出驗證，資料完整且有權限。",
+      "acceptance_ref": "ACCEPTANCE.md#news47",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS48",
+      "title": "權限與管理稽核",
+      "name": "權限與管理稽核",
+      "specification": "沿用 SSO、權限矩陣、敏感操作驗證及操作紀錄，禁止另建登入系統",
+      "category": "CMS 全面升級",
+      "batch": "B02",
+      "requirements": [
+        "沿用 SSO、權限矩陣、敏感操作驗證及操作紀錄，禁止另建登入系統",
+        "完整 PLAN.md 第九節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "Layout G8、H22、F10、F14；Flow D04、D06–D08、C12、C16、F04、F07–F11",
+      "reference_nad": "NAD03、NAD05、NAD08、NAD21",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "SSO、權限矩陣、敏感操作驗證、角色及稽核；無額外後台登入。",
+      "acceptance_ref": "ACCEPTANCE.md#news48",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS49",
+      "title": "前端渲染效能",
+      "name": "前端渲染效能",
+      "specification": "優化首屏渲染、JS/CSS 分割、非關鍵模組延遲載入及不必要的重新渲染",
+      "category": "效能、安全與資料品質",
+      "batch": "B06",
+      "requirements": [
+        "優化首屏渲染、JS/CSS 分割、非關鍵模組延遲載入及不必要的重新渲染",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "前端首屏、JS/CSS、渲染及核心指標有前後對照，無功能退化。",
+      "acceptance_ref": "ACCEPTANCE.md#news49",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS50",
+      "title": "圖片資源優化",
+      "name": "圖片資源優化",
+      "specification": "接入既有物件儲存、響應式圖片、WebP／AVIF、適當壓縮及延遲載入",
+      "category": "效能、安全與資料品質",
+      "batch": "B06",
+      "requirements": [
+        "接入既有物件儲存、響應式圖片、WebP／AVIF、適當壓縮及延遲載入",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "物件儲存、響應式 WebP/AVIF、首屏優先、非首屏延遲、比例及缺圖。",
+      "acceptance_ref": "ACCEPTANCE.md#news50",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS51",
+      "title": "API 與查詢優化",
+      "name": "API 與查詢優化",
+      "specification": "整合重複請求、避免 N+1 查詢、最佳化資料欄位及索引",
+      "category": "效能、安全與資料品質",
+      "batch": "B02",
+      "requirements": [
+        "整合重複請求、避免 N+1 查詢、最佳化資料欄位及索引",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "API 去重、N+1、查詢索引與 P95 基線及負載測試。",
+      "acceptance_ref": "ACCEPTANCE.md#news51",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS52",
+      "title": "快取及發布失效機制",
+      "name": "快取及發布失效機制",
+      "specification": "整合既有 CDN、HTTP 快取及發布事件失效策略",
+      "category": "效能、安全與資料品質",
+      "batch": "B06",
+      "requirements": [
+        "整合既有 CDN、HTTP 快取及發布事件失效策略",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "CDN/HTTP 快取、發布事件失效及撤回/侵權下架、草稿隔離測試。",
+      "acceptance_ref": "ACCEPTANCE.md#news52",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS53",
+      "title": "搜尋與分頁效能",
+      "name": "搜尋與分頁效能",
+      "specification": "伺服器端篩選、穩定排序、分頁及大型資料集測試",
+      "category": "效能、安全與資料品質",
+      "batch": "B06",
+      "requirements": [
+        "伺服器端篩選、穩定排序、分頁及大型資料集測試",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "大型資料集、伺服器端篩選、穩定排序、預設12–20篇與搜尋P95驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news53",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS54",
+      "title": "安全防護",
+      "name": "安全防護",
+      "specification": "富文字 XSS 防護、附件驗證、API 權限、CSRF 防護及請求頻率控制",
+      "category": "效能、安全與資料品質",
+      "batch": "B02",
+      "requirements": [
+        "富文字 XSS 防護、附件驗證、API 權限、CSRF 防護及請求頻率控制",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "富文字XSS、附件、API授權、CSRF、限流及未公開資料所有出口檢查。",
+      "acceptance_ref": "ACCEPTANCE.md#news54",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS55",
+      "title": "SEO 與搜尋引擎整合",
+      "name": "SEO 與搜尋引擎整合",
+      "specification": "Canonical、Sitemap、Open Graph、Article／適用的 NewsArticle 結構化資料",
+      "category": "效能、安全與資料品質",
+      "batch": "B06",
+      "requirements": [
+        "Canonical、Sitemap、Open Graph、Article／適用的 NewsArticle 結構化資料",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "Canonical、Sitemap、OG、Article/適用 NewsArticle 及公開索引一致。",
+      "acceptance_ref": "ACCEPTANCE.md#news55",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS56",
+      "title": "資料品質及異常監控",
+      "name": "資料品質及異常監控",
+      "specification": "清理失效連結、重複文章、缺失欄位及測試資料，整合全站錯誤追蹤",
+      "category": "效能、安全與資料品質",
+      "batch": "B06",
+      "requirements": [
+        "清理失效連結、重複文章、缺失欄位及測試資料，整合全站錯誤追蹤",
+        "完整 PLAN.md 第十節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十；Flow、Chart、NAD10",
+      "reference_nad": "NAD07、NAD09–10、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "失效連結、重複文章、缺欄位、測試資料清理有備份和查驗；真實錯誤監控。",
+      "acceptance_ref": "ACCEPTANCE.md#news56",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS57",
+      "title": "文章卡片整合",
+      "name": "文章卡片整合",
+      "specification": "統一首頁、消息主頁、搜尋結果及相關內容的文章資料契約與共用渲染元件",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B02",
+      "requirements": [
+        "統一首頁、消息主頁、搜尋結果及相關內容的文章資料契約與共用渲染元件",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "首頁、主頁、搜尋、相關內容共用資料契約與 canonical/variant，回歸測試。",
+      "acceptance_ref": "ACCEPTANCE.md#news57",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS58",
+      "title": "搜尋與篩選整合",
+      "name": "搜尋與篩選整合",
+      "specification": "移除重複搜尋框、分類選單、日期選擇器及獨立篩選邏輯",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B02",
+      "requirements": [
+        "移除重複搜尋框、分類選單、日期選擇器及獨立篩選邏輯",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "重複搜尋、分類、日期選擇、篩選遷移後無功能退化。",
+      "acceptance_ref": "ACCEPTANCE.md#news58",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS59",
+      "title": "操作按鈕整合",
+      "name": "操作按鈕整合",
+      "specification": "統一收藏、分享、返回、複製、回報及更多操作選單",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B02",
+      "requirements": [
+        "統一收藏、分享、返回、複製、回報及更多操作選單",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "統一收藏、分享、返回、複製、回報及更多操作，必要語意不丟失。",
+      "acceptance_ref": "ACCEPTANCE.md#news59",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS60",
+      "title": "日期元件整合",
+      "name": "日期元件整合",
+      "specification": "沿用全站日期格式、時區及共用日期元件，不另建消息日期系統",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B02",
+      "requirements": [
+        "沿用全站日期格式、時區及共用日期元件，不另建消息日期系統",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "共用日期格式、時區及日期元件；不建重複消息日期系統。",
+      "acceptance_ref": "ACCEPTANCE.md#news60",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS61",
+      "title": "狀態元件整合",
+      "name": "狀態元件整合",
+      "specification": "共用骨架屏、空狀態、錯誤、離線、無權限及載入失敗元件",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B02",
+      "requirements": [
+        "共用骨架屏、空狀態、錯誤、離線、無權限及載入失敗元件",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "骨架、空狀態、錯誤、離線、權限及載入失敗共用且逐狀態驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news61",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS62",
+      "title": "媒體元件整合",
+      "name": "媒體元件整合",
+      "specification": "共用圖片、燈箱、相簿、播放器、媒體選擇與上傳元件",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B02",
+      "requirements": [
+        "共用圖片、燈箱、相簿、播放器、媒體選擇與上傳元件",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "圖片、燈箱、相簿、播放器、媒體選擇、上傳共用契約及回歸。",
+      "acceptance_ref": "ACCEPTANCE.md#news62",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS63",
+      "title": "API 與服務整合",
+      "name": "API 與服務整合",
+      "specification": "合併作用相同的發布、收藏、推薦、索引及通知介面",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B02",
+      "requirements": [
+        "合併作用相同的發布、收藏、推薦、索引及通知介面",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "發布、收藏、推薦、索引、通知採唯一共用服務，無重複請求或工作。",
+      "acceptance_ref": "ACCEPTANCE.md#news63",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS64",
+      "title": "舊程式及樣式清理",
+      "name": "舊程式及樣式清理",
+      "specification": "清除完成遷移後不再使用的元件、CSS、JS、路由及相依套件",
+      "category": "共用元件整合及冗餘清理",
+      "batch": "B06",
+      "requirements": [
+        "清除完成遷移後不再使用的元件、CSS、JS、路由及相依套件",
+        "完整 PLAN.md 第十一節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十一；NAD05",
+      "reference_nad": "NAD05、NAD24",
+      "dependencies": [
+        "NEWS65",
+        "NEWS57",
+        "NEWS58",
+        "NEWS59",
+        "NEWS60",
+        "NEWS61",
+        "NEWS62",
+        "NEWS63",
+        "NEWS01",
+        "NEWS02",
+        "NEWS03",
+        "NEWS04",
+        "NEWS05",
+        "NEWS06",
+        "NEWS07",
+        "NEWS08",
+        "NEWS09",
+        "NEWS10",
+        "NEWS11",
+        "NEWS12",
+        "NEWS13",
+        "NEWS14",
+        "NEWS15",
+        "NEWS16",
+        "NEWS17",
+        "NEWS18",
+        "NEWS19",
+        "NEWS20",
+        "NEWS21",
+        "NEWS22",
+        "NEWS23",
+        "NEWS24",
+        "NEWS25",
+        "NEWS26",
+        "NEWS27",
+        "NEWS28",
+        "NEWS29",
+        "NEWS30",
+        "NEWS31",
+        "NEWS32",
+        "NEWS33",
+        "NEWS34",
+        "NEWS35",
+        "NEWS36",
+        "NEWS37",
+        "NEWS38",
+        "NEWS39",
+        "NEWS40",
+        "NEWS41",
+        "NEWS42",
+        "NEWS43",
+        "NEWS44",
+        "NEWS45",
+        "NEWS46",
+        "NEWS47",
+        "NEWS48",
+        "NEWS49",
+        "NEWS50",
+        "NEWS51",
+        "NEWS52",
+        "NEWS53",
+        "NEWS54",
+        "NEWS55",
+        "NEWS56"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "引用、動態依賴、資料契約、舊路由及永久轉址核對；遷移及測試後才刪除。",
+      "acceptance_ref": "ACCEPTANCE.md#news64",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS65",
+      "title": "現況盤點與基線",
+      "name": "現況盤點與基線",
+      "specification": "掃描現行路由、元件、CMS、API、資料模型、效能及畫面，建立修正前證據",
+      "category": "全量驗收與正式發布",
+      "batch": "B01",
+      "requirements": [
+        "掃描現行路由、元件、CMS、API、資料模型、效能及畫面，建立修正前證據",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "現行路由、程式、CMS/API/資料、基線、舊工程與證據、相依鎖完成核對。",
+      "acceptance_ref": "ACCEPTANCE.md#news65",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS66",
+      "title": "響應式全量驗收",
+      "name": "響應式全量驗收",
+      "specification": "驗證 320、360、390、768、1024、1440px 及實際裝置",
+      "category": "全量驗收與正式發布",
+      "batch": "B07",
+      "requirements": [
+        "驗證 320、360、390、768、1024、1440px 及實際裝置",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS02",
+        "NEWS03",
+        "NEWS04",
+        "NEWS05",
+        "NEWS06",
+        "NEWS07",
+        "NEWS08",
+        "NEWS09",
+        "NEWS10",
+        "NEWS11",
+        "NEWS12",
+        "NEWS13",
+        "NEWS14",
+        "NEWS15",
+        "NEWS16",
+        "NEWS17",
+        "NEWS18",
+        "NEWS19",
+        "NEWS20",
+        "NEWS21",
+        "NEWS22",
+        "NEWS23",
+        "NEWS24",
+        "NEWS25",
+        "NEWS26",
+        "NEWS27",
+        "NEWS28",
+        "NEWS29",
+        "NEWS30",
+        "NEWS31",
+        "NEWS32",
+        "NEWS33",
+        "NEWS34",
+        "NEWS35",
+        "NEWS36",
+        "NEWS37",
+        "NEWS38",
+        "NEWS39",
+        "NEWS40",
+        "NEWS41",
+        "NEWS42",
+        "NEWS43",
+        "NEWS44",
+        "NEWS45",
+        "NEWS46",
+        "NEWS47",
+        "NEWS48",
+        "NEWS49",
+        "NEWS50",
+        "NEWS51",
+        "NEWS52",
+        "NEWS53",
+        "NEWS54",
+        "NEWS55",
+        "NEWS56",
+        "NEWS57",
+        "NEWS58",
+        "NEWS59",
+        "NEWS60",
+        "NEWS61",
+        "NEWS62",
+        "NEWS63",
+        "NEWS64"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "320/360/390/768/1024/1440px 及實際裝置、深淺色、長內容回歸。",
+      "acceptance_ref": "ACCEPTANCE.md#news66",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS67",
+      "title": "無障礙與多語驗收",
+      "name": "無障礙與多語驗收",
+      "specification": "WCAG 2.2 AA、鍵盤、焦點、螢幕報讀、對比、族語及其他既有語言",
+      "category": "全量驗收與正式發布",
+      "batch": "B07",
+      "requirements": [
+        "WCAG 2.2 AA、鍵盤、焦點、螢幕報讀、對比、族語及其他既有語言",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS02",
+        "NEWS03",
+        "NEWS04",
+        "NEWS05",
+        "NEWS06",
+        "NEWS07",
+        "NEWS08",
+        "NEWS09",
+        "NEWS10",
+        "NEWS11",
+        "NEWS12",
+        "NEWS13",
+        "NEWS14",
+        "NEWS15",
+        "NEWS16",
+        "NEWS17",
+        "NEWS18",
+        "NEWS19",
+        "NEWS20",
+        "NEWS21",
+        "NEWS22",
+        "NEWS23",
+        "NEWS24",
+        "NEWS25",
+        "NEWS26",
+        "NEWS27",
+        "NEWS28",
+        "NEWS29",
+        "NEWS30",
+        "NEWS31",
+        "NEWS32",
+        "NEWS33",
+        "NEWS34",
+        "NEWS35",
+        "NEWS36",
+        "NEWS37",
+        "NEWS38",
+        "NEWS39",
+        "NEWS40",
+        "NEWS41",
+        "NEWS42",
+        "NEWS43",
+        "NEWS44",
+        "NEWS45",
+        "NEWS46",
+        "NEWS47",
+        "NEWS48",
+        "NEWS49",
+        "NEWS50",
+        "NEWS51",
+        "NEWS52",
+        "NEWS53",
+        "NEWS54",
+        "NEWS55",
+        "NEWS56",
+        "NEWS57",
+        "NEWS58",
+        "NEWS59",
+        "NEWS60",
+        "NEWS61",
+        "NEWS62",
+        "NEWS63",
+        "NEWS64"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "WCAG 2.2 AA、鍵盤、焦點、報讀、對比、縮放、族語及既有語言驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news67",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS68",
+      "title": "功能端對端驗收",
+      "name": "功能端對端驗收",
+      "specification": "驗證閱讀、搜尋、收藏、分享、CMS 編輯、排程、審核、發布及下架",
+      "category": "全量驗收與正式發布",
+      "batch": "B07",
+      "requirements": [
+        "驗證閱讀、搜尋、收藏、分享、CMS 編輯、排程、審核、發布及下架",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS02",
+        "NEWS03",
+        "NEWS04",
+        "NEWS05",
+        "NEWS06",
+        "NEWS07",
+        "NEWS08",
+        "NEWS09",
+        "NEWS10",
+        "NEWS11",
+        "NEWS12",
+        "NEWS13",
+        "NEWS14",
+        "NEWS15",
+        "NEWS16",
+        "NEWS17",
+        "NEWS18",
+        "NEWS19",
+        "NEWS20",
+        "NEWS21",
+        "NEWS22",
+        "NEWS23",
+        "NEWS24",
+        "NEWS25",
+        "NEWS26",
+        "NEWS27",
+        "NEWS28",
+        "NEWS29",
+        "NEWS30",
+        "NEWS31",
+        "NEWS32",
+        "NEWS33",
+        "NEWS34",
+        "NEWS35",
+        "NEWS36",
+        "NEWS37",
+        "NEWS38",
+        "NEWS39",
+        "NEWS40",
+        "NEWS41",
+        "NEWS42",
+        "NEWS43",
+        "NEWS44",
+        "NEWS45",
+        "NEWS46",
+        "NEWS47",
+        "NEWS48",
+        "NEWS49",
+        "NEWS50",
+        "NEWS51",
+        "NEWS52",
+        "NEWS53",
+        "NEWS54",
+        "NEWS55",
+        "NEWS56",
+        "NEWS57",
+        "NEWS58",
+        "NEWS59",
+        "NEWS60",
+        "NEWS61",
+        "NEWS62",
+        "NEWS63",
+        "NEWS64"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "前台、訪客/會員、CMS各角色、所有正常及失敗路徑端對端通過。",
+      "acceptance_ref": "ACCEPTANCE.md#news68",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS69",
+      "title": "Android／iOS 整合",
+      "name": "Android／iOS 整合",
+      "specification": "Android 實際建置、消息介面、返回、Deep Link、收藏及通知測試；iOS 保留規格",
+      "category": "全量驗收與正式發布",
+      "batch": "B07",
+      "requirements": [
+        "Android 實際建置、消息介面、返回、Deep Link、收藏及通知測試；iOS 保留規格",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS02",
+        "NEWS03",
+        "NEWS04",
+        "NEWS05",
+        "NEWS06",
+        "NEWS07",
+        "NEWS08",
+        "NEWS09",
+        "NEWS10",
+        "NEWS11",
+        "NEWS12",
+        "NEWS13",
+        "NEWS14",
+        "NEWS15",
+        "NEWS16",
+        "NEWS17",
+        "NEWS18",
+        "NEWS19",
+        "NEWS20",
+        "NEWS21",
+        "NEWS22",
+        "NEWS23",
+        "NEWS24",
+        "NEWS25",
+        "NEWS26",
+        "NEWS27",
+        "NEWS28",
+        "NEWS29",
+        "NEWS30",
+        "NEWS31",
+        "NEWS32",
+        "NEWS33",
+        "NEWS34",
+        "NEWS35",
+        "NEWS36",
+        "NEWS37",
+        "NEWS38",
+        "NEWS39",
+        "NEWS40",
+        "NEWS41",
+        "NEWS42",
+        "NEWS43",
+        "NEWS44",
+        "NEWS45",
+        "NEWS46",
+        "NEWS47",
+        "NEWS48",
+        "NEWS49",
+        "NEWS50",
+        "NEWS51",
+        "NEWS52",
+        "NEWS53",
+        "NEWS54",
+        "NEWS55",
+        "NEWS56",
+        "NEWS57",
+        "NEWS58",
+        "NEWS59",
+        "NEWS60",
+        "NEWS61",
+        "NEWS62",
+        "NEWS63",
+        "NEWS64"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "Android實際建置及列表、詳頁、返回、Deep Link、收藏、通知驗收；iOS設計保留、實機NOT_VERIFIED。",
+      "acceptance_ref": "ACCEPTANCE.md#news69",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": "Android 真實建置驗收；iOS 暫緩建置／實機，分列 NOT_VERIFIED。"
+    },
+    {
+      "id": "NEWS70",
+      "title": "資料遷移及回滾",
+      "name": "資料遷移及回滾",
+      "specification": "備份、欄位映射、資料完整性、舊網址相容、回滾及版本驗證",
+      "category": "全量驗收與正式發布",
+      "batch": "B07",
+      "requirements": [
+        "備份、欄位映射、資料完整性、舊網址相容、回滾及版本驗證",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [
+        "NEWS65",
+        "NEWS01",
+        "NEWS02",
+        "NEWS03",
+        "NEWS04",
+        "NEWS05",
+        "NEWS06",
+        "NEWS07",
+        "NEWS08",
+        "NEWS09",
+        "NEWS10",
+        "NEWS11",
+        "NEWS12",
+        "NEWS13",
+        "NEWS14",
+        "NEWS15",
+        "NEWS16",
+        "NEWS17",
+        "NEWS18",
+        "NEWS19",
+        "NEWS20",
+        "NEWS21",
+        "NEWS22",
+        "NEWS23",
+        "NEWS24",
+        "NEWS25",
+        "NEWS26",
+        "NEWS27",
+        "NEWS28",
+        "NEWS29",
+        "NEWS30",
+        "NEWS31",
+        "NEWS32",
+        "NEWS33",
+        "NEWS34",
+        "NEWS35",
+        "NEWS36",
+        "NEWS37",
+        "NEWS38",
+        "NEWS39",
+        "NEWS40",
+        "NEWS41",
+        "NEWS42",
+        "NEWS43",
+        "NEWS44",
+        "NEWS45",
+        "NEWS46",
+        "NEWS47",
+        "NEWS48",
+        "NEWS49",
+        "NEWS50",
+        "NEWS51",
+        "NEWS52",
+        "NEWS53",
+        "NEWS54",
+        "NEWS55",
+        "NEWS56",
+        "NEWS57",
+        "NEWS58",
+        "NEWS59",
+        "NEWS60",
+        "NEWS61",
+        "NEWS62",
+        "NEWS63",
+        "NEWS64"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "備份可恢復、欄位映射與數量/完整性、舊網址、版本相容及回滾驗證。",
+      "acceptance_ref": "ACCEPTANCE.md#news70",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS71",
+      "title": "正式環境部署",
+      "name": "正式環境部署",
+      "specification": "由統一工程總控確認相依性、部署互斥鎖、授權及發布條件後執行",
+      "category": "全量驗收與正式發布",
+      "batch": "B08",
+      "requirements": [
+        "由統一工程總控確認相依性、部署互斥鎖、授權及發布條件後執行",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [
+        "NEWS65",
+        "NEWS66",
+        "NEWS67",
+        "NEWS68",
+        "NEWS69",
+        "NEWS70"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "確認授權、全部必驗閘門、正確目標版本、部署互斥鎖、備份及回滾後實際正式發布。",
+      "acceptance_ref": "ACCEPTANCE.md#news71",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    },
+    {
+      "id": "NEWS72",
+      "title": "正式環境複驗",
+      "name": "正式環境複驗",
+      "specification": "正式網址、API、CMS、首頁、搜尋、會員、快取及監控全面複驗",
+      "category": "全量驗收與正式發布",
+      "batch": "B08",
+      "requirements": [
+        "正式網址、API、CMS、首頁、搜尋、會員、快取及監控全面複驗",
+        "完整 PLAN.md 第十二節及相關散列規格、ACCEPTANCE.md、STATUS.md、原附件與原核准既有工程均必讀"
+      ],
+      "reference_bob": "PLAN 十二、十七；NAD25–28",
+      "reference_nad": "NAD25–28、NAD09–10、NAD23",
+      "dependencies": [
+        "NEWS65",
+        "NEWS71"
+      ],
+      "preconditions": [
+        "已取得相應實作授權；NEWS65 核對實際路由、舊工號、共享契約及初始相依；正式寫入另查部署互斥鎖",
+        "保留原工號、原規格及合法授權資料，不重複施工"
+      ],
+      "acceptance": "正式網址、API、CMS、首頁、搜尋、會員、快取、健康及監控全量複驗並歸檔證據。",
+      "acceptance_ref": "ACCEPTANCE.md#news72",
+      "status": "PENDING",
+      "implementation_verified": false,
+      "production_verified": false,
+      "evidence": [],
+      "blockers": [],
+      "affected_routes": [],
+      "commit": null,
+      "release": null,
+      "rollback": null,
+      "notes": ""
+    }
+  ]
+}
