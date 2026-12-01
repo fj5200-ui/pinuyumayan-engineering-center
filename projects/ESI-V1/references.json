@@ -1,0 +1,27 @@
+{
+  "source_files": [],
+  "notes": "本對話沒有新上傳附件。引用管理中心已存在的共用原文及索引，非本次上傳附件。原聊天 Cloudflare 引用未獨立核實，正式帳戶與官方現行免費額度及計費必查；以下為待查官方文件入口。",
+  "shared_references": [
+    {
+      "path": "../DSU-V1.0/references/bob.today_元件指令大全 (1).md",
+      "git_blob_sha": "33f2b6002785ee9a87b4d245aebb0a6bfc6a591e",
+      "items": 1028
+    },
+    {
+      "path": "../DSU-V1.0/references/去除AI感指令.md",
+      "git_blob_sha": "159153650d345faed56c499bfd37953f7a1e9122",
+      "range": "NAD01–NAD28"
+    }
+  ],
+  "catalog_index": "../DSU-V1.0/bob-catalog-index.json",
+  "catalog_classification": "PENDING_REVIEW",
+  "catalog_classified": 0,
+  "official_documentation_to_verify": [
+    "https://developers.cloudflare.com/turnstile/",
+    "https://developers.cloudflare.com/waf/",
+    "https://developers.cloudflare.com/r2/pricing/",
+    "https://developers.cloudflare.com/ai-gateway/",
+    "https://developers.cloudflare.com/workers/platform/pricing/"
+  ],
+  "legacy_requirements": "ESI01/49 核對原始工程完整規格、歷史驗收、官方服務文件及帳戶狀態，秘密不得保存於本公開倉庫。"
+}

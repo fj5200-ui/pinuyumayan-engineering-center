@@ -964,6 +964,81 @@
         "實查VPS遷移/備份及正式部署互斥鎖",
         "實測、正式複驗與回滾證據分開記錄"
       ]
+    },
+    {
+      "id": "ESI-V1",
+      "name": "外部服務整合全面升級工程",
+      "version": "V1",
+      "priority": 16,
+      "priority_status": "PROPOSED",
+      "registered_on": "2026-12-01",
+      "status": "PENDING",
+      "task_range": "ESI01–ESI80",
+      "tasks_total": 80,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 16,
+      "acceptance_verified": 0,
+      "nad_range": "NAD01–NAD28",
+      "catalog_items": 1028,
+      "catalog_classified": 0,
+      "related_legacy": [
+        "SMTP01–SMTP15、AI Gateway、SSO/OIDC、FCM、S3、Kakarayan、TTS/Modal、Cloudflare、VPS與既有監控（原文與實際證據待 ESI01/49 核對）",
+        "DSU-V1.0",
+        "SCF-V1.0",
+        "HP-V8.0",
+        "CE-R-V1.0",
+        "TMAP-V1.0",
+        "AV-V6.0",
+        "LL-V8.0",
+        "EV-V7.0",
+        "NEWS-V1.0",
+        "IAM-VNext",
+        "SOC-VNext",
+        "NPM-V1.0",
+        "CII-V2",
+        "SSU-V1.0",
+        "ADM-V9",
+        "原生App、VPS基礎設施"
+      ],
+      "legacy_detail_status": "PENDING_VERIFICATION",
+      "plan": "projects/ESI-V1/PLAN.md",
+      "tasks": "projects/ESI-V1/tasks.json",
+      "acceptance": "projects/ESI-V1/ACCEPTANCE.md",
+      "status_file": "projects/ESI-V1/STATUS.md",
+      "references": [
+        "projects/DSU-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/DSU-V1.0/references/去除AI感指令.md"
+      ],
+      "reference_manifest": "projects/ESI-V1/references.json",
+      "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
+      "catalog_index_usage": "SHARED_LOCATOR_ONLY; ESI applicability separately verified; no new uploads in this conversation",
+      "next_phase": "B01 ESI01–ESI08，查驗歷史、正式站/基線/安全/鎖及依賴",
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "實際建置及實機驗收",
+          "status": "NOT_VERIFIED",
+          "reason": "既定暫緩，App 工程分列"
+        },
+        {
+          "platform": "FCM",
+          "scope": "實際裝置推播",
+          "status": "NOT_VERIFIED",
+          "reason": "與原生App工程同步實測"
+        }
+      ],
+      "requirements": [
+        "完整原九節、80原工號、9類、7批、16原指標、11管理入口、13分類、15整併候選、12 Cloudflare 策略及全部散列規格不得縮減",
+        "免費優先、付費預設停用、未授權支出$0；不擅停既有核准 Modal 任務",
+        "單一服務能力閘道/憑證/調度/額度/監控；保留備援供應商，CDN/DNS/公開媒體適用直接基礎設施",
+        "原生OpenAI相容、AI幕後、原收錄決策及OpenVibes不收錄，不任意傳送敏感/私人/未公開文化資料",
+        "SMTP官方額度/逐次記帳/安全餘量；未知投遞不重送；一小時TOTP、重大操作再驗證",
+        "Cloudflare現行官方免費額度及帳戶驗證，不強制遷移既有PG/PostGIS/S3/VPS",
+        "不恢復未授權FB抓取；FCM與原生App協調；四方言資料、翻譯與TTS",
+        "W1/Z1備份、VPS遷移與部署鎖實時核對，不自行切換DNS、遷移服務、中止現有任務、修改正式憑證",
+        "全部服務真實測試及量測、增量和全量驗收、備份與回滾、正式複驗；禁止MVP、展示及部分通過"
+      ]
     }
   ]
 }
