@@ -2934,11 +2934,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1633.md"
+      ],
       "blockers": [],
       "commit": null,
       "release": null,
-      "rollback": null
+      "rollback": null,
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Documented retirement phase expanded into eight child milestones with all 96 original IDs and 240 original edges preserved. 104 nodes/280 edges validated no cycles. No release or retirement executed."
+        }
+      ]
     },
     {
       "id": "OAPI90",
@@ -3236,11 +3245,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1633.md"
+      ],
       "blockers": [],
       "commit": null,
       "release": null,
-      "rollback": null
+      "rollback": null,
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Documented retirement phase expanded into eight child milestones with all 96 original IDs and 240 original edges preserved. 104 nodes/280 edges validated no cycles. No release or retirement executed."
+        }
+      ]
     }
   ]
 }
