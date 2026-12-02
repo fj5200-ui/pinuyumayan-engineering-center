@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00 read-only recovery classifier/collector and real proxy observation verified (38 groups). Actual DB snapshot/authorized reconciliation, runtime SSO/notice/live activation and other applicable gates pending. evidence/ueo/2026-12-02-1615.md",
+      "next_phase": "G00 native PG17.12 and Caddy read-only recovery integration 11/11 isolated groups verified; runtime installation tool blocked, actual authorized binding/writes/notice/SSO and other mandatory gates pending. evidence/ueo/2026-12-02-1624.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
