@@ -59,11 +59,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "blockers": [],
       "commit": null,
       "release": null,
-      "rollback": null
+      "rollback": null,
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Reuse BAPI01 exact static source inventory; public/private route classification and actual client/runtime contracts pending."
+        }
+      ]
     },
     {
       "id": "OAPI02",
