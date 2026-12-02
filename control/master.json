@@ -1067,7 +1067,19 @@
           "original_task_accepted": false
         }
       ],
-      "no_new_formal_completion": true
+      "no_new_formal_completion": true,
+      "local_reuse_tool": {
+        "status": "DRAFT_CANDIDATE_OPEN",
+        "pr": 7,
+        "head": "8b299af969b0fa023124be0516b1d87cc7a83bc0",
+        "tests": {
+          "passed": 15,
+          "total": 15
+        },
+        "actual_production_application": false,
+        "original_task_accepted": false,
+        "evidence": "evidence/ueo/2026-12-03-0115-local-reuse-candidate.md"
+      }
     }
   },
   "gates": {
@@ -1615,7 +1627,7 @@
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-0115-local-reuse-candidate.md",
     "latest_run": "2026-12-03T01:00:32+08:00",
     "stage": "G00",
     "blockers": [
@@ -2045,7 +2057,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T01:09:18+08:00",
+    "last_run": "2026-12-03T01:16:04+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
