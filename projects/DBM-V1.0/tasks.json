@@ -154,10 +154,19 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "129 exact original migration files and PostgreSQL17.12 runtime version verified; live schema catalog not obtained using default local role. No authentication change."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
