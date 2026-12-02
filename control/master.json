@@ -563,7 +563,7 @@
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete"
   },
   "gates": {
-    "preflight": "IN_PROGRESS; mandatory target VPS patch validation and G00 evidence not complete. No new infrastructure/business dispatch before pass.",
+    "preflight": "IN_PROGRESS; GRUB-specific repair excluded per latest explicit user direction; other applicable target VPS/G00 necessary evidence remains mandatory. Dispatch first dependency-ready G01 batch in same round when remaining applicable preflight passes.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -636,12 +636,19 @@
       ],
       "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup.",
       "checkpoint": {
-        "W1": "PATCHED_KERNEL_ACTIVE_GRUB_CONFIGURATION_BLOCKED",
-        "Z1": "PATCHED_KERNEL_ACTIVE_GRUB_CONFIGURATION_BLOCKED",
+        "W1": "PATCHED_KERNEL_ACTIVE_GRUB_DEFERRED_USER_APPROVED",
+        "Z1": "PATCHED_KERNEL_ACTIVE_GRUB_DEFERRED_USER_APPROVED",
         "S3": "INITIAL_INSTALL_EXIT_0_AUTHENTICATED_READ_AND_SERVICE_REVIEW_PENDING",
         "Android": "INITIAL_INSTALL_EXIT_0_START_REVIEW_PORT_COLLISION_BLOCKED",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-0900.md"
+        "evidence": "evidence/ueo/2026-12-02-grub-deferral.md"
+      },
+      "grub_exception": {
+        "status": "DEFERRED_USER_APPROVED",
+        "scope": "W1/Z1 grub-pc half-configured; bootloader-specific repair and rescue/reboot gate excluded from G00 dispatch",
+        "evidence": "evidence/ueo/2026-12-02-grub-deferral.md",
+        "not_a_pass": true,
+        "residual_risk": "Future package installation may fail; isolate the affected task if observed. No forced package installation or reboot for deferred GRUB."
       }
     }
   },
@@ -659,7 +666,14 @@
     "ios": "Existing build/device verification deferred; NOT_VERIFIED separately, design/contracts retained.",
     "subtitles": "Do not revive cancelled added subtitle work.",
     "facebook": "Do not restart unauthorized persistent fetching.",
-    "ai": "Backend only, free first, paid disabled unless authorized."
+    "ai": "Backend only, free first, paid disabled unless authorized.",
+    "grub": {
+      "status": "DEFERRED_USER_APPROVED",
+      "scope": "W1/Z1 grub-pc half-configured; bootloader-specific repair and rescue/reboot gate excluded from G00 dispatch",
+      "evidence": "evidence/ueo/2026-12-02-grub-deferral.md",
+      "not_a_pass": true,
+      "residual_risk": "Future package installation may fail; isolate the affected task if observed. No forced package installation or reboot for deferred GRUB."
+    }
   },
   "reporting": {
     "required": [
@@ -829,9 +843,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "BLOCKED_BOOT_REPAIR_AND_FUNCTIONAL_VERIFICATION",
+    "status": "BLOCKED_REMAINING_G00_FUNCTIONAL_AND_SECURITY_VERIFICATION",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Both patched kernels active and healthy; GRUB configuration still incomplete, independent rescue unavailable. Fresh Android start review candidate rejected by live guard: root-owned ADB port collision. No active review/foreign process modification. Added 416 local dependency checks.",
+    "note": "User-approved GRUB deferral, not PASS. Both patched kernels active. Prioritize remaining Android, S3, backup/security/locks/L1 and first-batch dependencies; G01 dispatch immediately upon applicable gate clearance.",
     "local_dependency_audit": {
       "projects": 10,
       "tasks": 1000,
@@ -845,7 +859,7 @@
       "status": "PENDING_ESTIMATE",
       "updated_at": "2026-12-02T09:00:00+08:00",
       "confidence": "LOW",
-      "reason": "W1/Z1 grub-pc configuration repair; independent rescue/rollback readiness not verified; Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified; S3 authenticated object read unavailable; stale service binaries and current CVE review; G00 full source, backup, lock and L1 mode reconciliation",
+      "reason": "Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified; S3 authenticated object read unavailable; stale service binaries and current CVE review; G00 full source, backup, lock and L1 mode reconciliation",
       "stages": {
         "G00": {
           "status": "BLOCKED",
@@ -927,16 +941,27 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-0900.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-grub-deferral.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "W1/Z1 grub-pc configuration repair; independent rescue/rollback readiness not verified",
       "Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified",
       "S3 authenticated object read unavailable",
       "stale service binaries and current CVE review",
       "G00 full source, backup, lock and L1 mode reconciliation"
     ],
-    "supplemental_check": "2026-12-02T08:19:11+08:00"
+    "supplemental_check": "2026-12-02T08:19:11+08:00",
+    "first_dispatch_forecast": {
+      "status": "CONDITIONAL",
+      "earliest_scheduled_opportunity": "2026-12-02T10:00:00+08:00",
+      "confidence": "LOW",
+      "remaining_conditions": [
+        "Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified",
+        "S3 authenticated object read unavailable",
+        "stale service binaries and current CVE review",
+        "G00 full source, backup, lock and L1 mode reconciliation"
+      ],
+      "rule": "Dispatch same round when remaining applicable G00 gates and first-batch dependencies pass; no unconditional ETA."
+    }
   }
 }
