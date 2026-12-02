@@ -636,12 +636,12 @@
       ],
       "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup.",
       "checkpoint": {
-        "W1": "BLOCKED_HOST_IDENTITY",
-        "Z1": "BLOCKED_HOST_IDENTITY_ORIGINAL_JOB_UNKNOWN",
-        "S3": "INITIAL_INSTALL_EXIT_0_AUTHENTICATED_READ_PENDING",
-        "Android": "INITIAL_INSTALL_EXIT_0_EMULATOR_RECOVERY_IN_PROGRESS",
+        "W1": "PATCHED_KERNEL_ACTIVE_GRUB_CONFIGURATION_BLOCKED",
+        "Z1": "PATCHED_KERNEL_ACTIVE_GRUB_CONFIGURATION_BLOCKED",
+        "S3": "INITIAL_INSTALL_EXIT_0_AUTHENTICATED_READ_AND_SERVICE_REVIEW_PENDING",
+        "Android": "INITIAL_INSTALL_EXIT_0_START_REVIEW_PORT_COLLISION_BLOCKED",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-0700.md"
+        "evidence": "evidence/ueo/2026-12-02-0900.md"
       }
     }
   },
@@ -830,11 +830,11 @@
     "date": "2026-12-02",
     "phase": "G00",
     "status": "BLOCKED_BOOT_REPAIR_AND_FUNCTIONAL_VERIFICATION",
-    "evidence": "evidence/ueo/2026-12-02-0800.md",
-    "note": "W1 and Z1 both rebooted into patched 6.8.0-151 kernel; SSH and systemd health verified, no pending reboot; both grub-pc half-configured. Kernel activation subgate passed; full OS patch and G00 gates remain pending.",
+    "evidence": "evidence/ueo/2026-12-02-0900.md",
+    "note": "Both patched kernels active and healthy; GRUB configuration still incomplete, independent rescue unavailable. Fresh Android start review candidate rejected by live guard: root-owned ADB port collision. No active review/foreign process modification. Added 416 local dependency checks.",
     "local_dependency_audit": {
-      "projects": 6,
-      "tasks": 584,
+      "projects": 10,
+      "tasks": 1000,
       "duplicates": 0,
       "local_cycles": 0,
       "missing_local_ids": 0,
@@ -843,12 +843,12 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T08:19:11+08:00",
+      "updated_at": "2026-12-02T09:00:00+08:00",
       "confidence": "LOW",
-      "reason": "W1/Z1 grub-pc configuration repair and recovery readiness; remaining security verification; Android fresh startup review and actual device verification; S3 authenticated object read unavailable; stale service binaries and CVE review; G00 full source, backup, lock and L1 mode reconciliation",
+      "reason": "W1/Z1 grub-pc configuration repair; independent rescue/rollback readiness not verified; Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified; S3 authenticated object read unavailable; stale service binaries and current CVE review; G00 full source, backup, lock and L1 mode reconciliation",
       "stages": {
         "G00": {
-          "status": "IN_PROGRESS",
+          "status": "BLOCKED",
           "total": "PENDING_ESTIMATE",
           "remaining": "PENDING_ESTIMATE",
           "completion": "PENDING_ESTIMATE",
@@ -927,14 +927,14 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-0819.md",
-    "latest_run": "2026-12-02T08:00:00+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-02-0900.md",
+    "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "W1/Z1 grub-pc configuration repair and recovery readiness; remaining security verification",
-      "Android fresh startup review and actual device verification",
+      "W1/Z1 grub-pc configuration repair; independent rescue/rollback readiness not verified",
+      "Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified",
       "S3 authenticated object read unavailable",
-      "stale service binaries and CVE review",
+      "stale service binaries and current CVE review",
       "G00 full source, backup, lock and L1 mode reconciliation"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00"
