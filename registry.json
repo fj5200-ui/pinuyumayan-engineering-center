@@ -1493,7 +1493,40 @@
         "所有九站與NAD原文依共用索引核對適用性；不新建重複UI或服務",
         "效能數字為原建議，按實際環境與NSR/DBM契約校準，不把示意當實測；Android實測，iOS既定缺環境獨立NOT_VERIFIED",
         "所有正式發布前確認明確授權、可還原備份、相容性、部署鎖、演練與回滾，正式環境完整複驗；不可只用測試環境冒稱完成"
-      ]
+      ],
+      "latest_isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI01",
+        "pr": 5,
+        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
+        "synthetic_tests": {
+          "passed": 14,
+          "total": 14
+        },
+        "static_comparison": {
+          "inventory_handlers": 595,
+          "inventory_supported_route_entries": 594,
+          "openapi_path_items": 336,
+          "openapi_supported_operations": 423,
+          "exact_matches": 418,
+          "inventory_only_shapes": 176,
+          "openapi_only_shapes": 5,
+          "unsupported_inventory_paths": 1,
+          "unsupported_openapi_paths": 1,
+          "parameter_mismatches": 0,
+          "duplicate_shapes": 0,
+          "duplicate_operation_ids": 0,
+          "exit_code": 1,
+          "status": "REVIEW_REQUIRED"
+        },
+        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "production_verified": false,
+        "runtime_verified": false
+      }
     },
     {
       "id": "SDG-V1.1",
