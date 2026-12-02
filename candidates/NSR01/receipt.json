@@ -1,0 +1,24 @@
+{
+  "status": "ISOLATED_CANDIDATE_REVIEW_REQUIRED",
+  "task_id": "NSR01",
+  "base": "08cbbe81e7aa7b99ea602daea33cf80ee79ff248",
+  "placement_blob": "923bff45fd982261beb5cf2b68aa07131f2c6477",
+  "cutover_blob": "ccbdde84f8dc8dfdd20c925e61dddd87f051d3b1",
+  "test_results": {
+    "passed": 14,
+    "total": 14,
+    "execution": "Z1 bounded stdin pure computation; two CPU affinity, address-space limit 8GiB, CPU-time 20s; not cgroup/second heavy-job acceptance"
+  },
+  "graph_nodes": 23,
+  "graph_edges": 25,
+  "formal_acceptance": false,
+  "production_verified": false,
+  "limits": [
+    "actual runtime and security boundaries",
+    "actual provider and search implementation",
+    "complete old feature inheritance",
+    "independent mutable/private recovery",
+    "writer and rollback",
+    "SSO and full formal acceptance"
+  ]
+}
