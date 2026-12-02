@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "status": "ALL_THREE_WORKSPACE_BUILDS_VERIFIED_STAGED_NOT_RELEASE_APPROVED",
+  "observed_at": "2026-12-02T15:21:30+08:00",
+  "evidence": "evidence/ueo/2026-12-02-1522.md",
+  "source": {
+    "revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+    "archive_sha256": "7bdaeede7eba8a878bc7444c06bf424f953dffb238b8bc63837e4aeb9363ae5a",
+    "maintenance_patch_sha256": "210b9bc04ee9423be7b62bf085becd799b770f470ed0e515b931b77890240618",
+    "lockfile_sha256": "0db131641b5ad67ba270453d41cd1744af9d869526453948e65a38404e12a8f9",
+    "runtime": "Node.js 24.22.1",
+    "web_source_equivalence": "Web and shared package trees match live Web revision, verified prior round."
+  },
+  "builds": {
+    "web": {
+      "build": "PASS",
+      "typecheck": "PASS",
+      "completed_at": "2026-12-02T15:03:42+08:00",
+      "exit_code": 0,
+      "live_routes": 127,
+      "build_routes": 127,
+      "matched": 127
+    },
+    "cms": {
+      "build": "PASS",
+      "typecheck": "PASS",
+      "live_routes": 16,
+      "build_routes": 16,
+      "matched": 16,
+      "source_evidence": "evidence/ueo/2026-12-02-1305.md"
+    },
+    "api": {
+      "build": "PASS",
+      "typecheck": "PASS",
+      "source_evidence": "evidence/ueo/2026-12-02-1305.md"
+    }
+  },
+  "static_dependency_inventory": {
+    "source_files": 1651,
+    "literal_references": 10411,
+    "resolved_local": 6800,
+    "initial_missing_generated_references": 9,
+    "generated_references_present_after_build": 9,
+    "external_or_other_alias": 3602,
+    "nonliteral_calls": 35,
+    "runtime_candidate_nodes": 1273,
+    "runtime_unique_edges": 4759,
+    "detected_static_file_cycles": 0,
+    "direct_cross_application_runtime_candidates": 0,
+    "syntax_errors": 0,
+    "test_source_inventory": {
+      "admin": {
+        "files": 53,
+        "named_tests": 14
+      },
+      "api": {
+        "files": 199,
+        "named_tests": 184
+      },
+      "web": {
+        "files": 109,
+        "named_tests": 70
+      }
+    },
+    "source_inventory_sha256": "6b0d16f88a0811f43dfec9eaadac2dd6e8e60abc882621021cc32f3f7b82c31b",
+    "reference_reconciliation_sha256": "078a47c73a31be2c58f1b9ccb43961c30e403a5e520380be1ffb62ebaa8a84c9",
+    "package_level_bidirectional_reference": "interface-ui / interface-motion; individual file DAG did not detect a cycle; review boundary ownership",
+    "limitations": [
+      "35 nonliteral calls and 3602 external or other alias references not resolved by this inventory.",
+      "Static graph is not runtime module loading, HTTP, data flow or full dependency acceptance.",
+      "Test file counts are not executed-test counts."
+    ]
+  },
+  "build_content": {
+    "status": "LOCAL_CONTENT_FINGERPRINTS_NOT_FINAL_DEPLOYABLE_BUNDLES",
+    "files": 6362,
+    "symlinks": 1,
+    "external_links": 0,
+    "bytes": 197384607,
+    "summary_sha256": "0e44e96e861ccbdc429f32f7815df189e76d2e041e4470a9b9559d0b737b76d7",
+    "groups": {
+      "api": {
+        "files": 970,
+        "symlinks": 0,
+        "bytes": 8117602,
+        "manifest_sha256": "97d7596a213a66ebb4d175fdbe83f844029ffdefa1e48bcc4cb4fb031cd8fbfd"
+      },
+      "web": {
+        "files": 3697,
+        "symlinks": 1,
+        "bytes": 115971154,
+        "manifest_sha256": "6a995cbabc74a16da78589cf328cdff487bf79370238be2894df1c50162f77a7"
+      },
+      "cms": {
+        "files": 1695,
+        "symlinks": 0,
+        "bytes": 73295851,
+        "manifest_sha256": "5c75deb16c720985f9e02114472259cad168b45b0f18c7df56c2082b29f5b89d"
+      }
+    },
+    "limitations": [
+      "API dist includes compiled test files; final packaging must exclude them and follow original deployment contract.",
+      "Verify symlink target inside the final release bundle, not just inside workspace.",
+      "No actual release packaging, runtime container test, deployment or production acceptance performed."
+    ]
+  },
+  "backup_reconciliation": {
+    "consistent_w1_records": 25,
+    "consistent_z1_records": 6,
+    "encrypted_archive_records": 6,
+    "checksum_records_passed": 37,
+    "bytes_checked": 262562085,
+    "gzip_streams_passed": 1,
+    "historical_restore_markers": 23,
+    "status": "CHECKSUMS_VERIFIED_HISTORICAL_RESTORE_SCOPE_PENDING"
+  },
+  "regressions": {
+    "status": "TOOL_BLOCKED_NOT_EXECUTED",
+    "planned": [
+      "Web interior relay/content links/post context",
+      "CMS presentation",
+      "CMS search gap"
+    ],
+    "logs_present": 0,
+    "prior_cms_rbac_pass": "37/37 (previous round)",
+    "prior_native_sso": "14/16, corrected test compiled but rerun not verified"
+  },
+  "dispatch": "G00 only; scheduler remains paused, L1 unchanged"
+}
