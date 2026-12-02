@@ -1280,12 +1280,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "W1 official Docker Engine/Buildx/Compose installed and verified, no Docker TCP API listener. Existing local DB structural catalog access verified for 3 DBs. Three original-Dockerfile maintenance candidates built and OCI archive verified. Full original environment and release acceptance pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -1460,12 +1469,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "W1 official Docker Engine/Buildx/Compose installed and verified, no Docker TCP API listener. Existing local DB structural catalog access verified for 3 DBs. Three original-Dockerfile maintenance candidates built and OCI archive verified. Full original environment and release acceptance pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -1540,12 +1558,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "W1 official Docker Engine/Buildx/Compose installed and verified, no Docker TCP API listener. Existing local DB structural catalog access verified for 3 DBs. Three original-Dockerfile maintenance candidates built and OCI archive verified. Full original environment and release acceptance pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -3444,7 +3471,9 @@
         "evidence/ueo/2026-12-02-1230.md",
         "evidence/ueo/2026-12-02-1305.md",
         "evidence/ueo/2026-12-02-1522.md",
-        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3475,6 +3504,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "22 running container roles inventoried, 37 backup checksum records passed, all three workspace build content fingerprints retained under actual staging lease. Complete restore, release packaging, all applicable writer and production gates remain pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "W1 official Docker Engine/Buildx/Compose installed and verified, no Docker TCP API listener. Existing local DB structural catalog access verified for 3 DBs. Three original-Dockerfile maintenance candidates built and OCI archive verified. Full original environment and release acceptance pending."
         }
       ],
       "release": null,
