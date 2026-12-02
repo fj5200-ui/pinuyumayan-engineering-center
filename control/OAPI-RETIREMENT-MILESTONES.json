@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "project": "OAPI-V1.0",
+  "status": "SEMANTIC_PHASE_EXPANSION_VALIDATED_NOT_EXECUTED",
+  "source": {
+    "tasks_blob_sha": "9b35e9abf4a736c09e67ec0f718d1be1bafb3c4b",
+    "original_dependencies": "projects/OAPI-V1.0/dependencies.json#retirement",
+    "plan": "projects/OAPI-V1.0/PLAN.md",
+    "acceptance": "projects/OAPI-V1.0/ACCEPTANCE.md"
+  },
+  "scope": "Resolve the documented replacement-production-before-retirement contract. Child milestones carry evidence, not task completion, and do not authorize operations. All original task IDs and final local prerequisite edges preserved. The G07 retirement chain is not an extra G00 completion gate.",
+  "original_task_count": 96,
+  "original_edges": 240,
+  "expanded_nodes": 104,
+  "expanded_edges": 280,
+  "original_edges_preserved": true,
+  "cycle_count": 0,
+  "missing_node_count": 0,
+  "children": [
+    {
+      "id": "OAPI89#PREPARATION_VERIFIED",
+      "owner": "OAPI89",
+      "requires": [
+        "OAPI01",
+        "OAPI06",
+        "OAPI85",
+        "OAPI86",
+        "OAPI87",
+        "OAPI88"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Verified evidence limited to the original task's applicable pre-retirement preparation, compatibility, contract/security/client testing, rollback readiness or actual replacement deployment; all original requirements for that operation still apply. No original task completion or production acceptance counted from this milestone alone."
+    },
+    {
+      "id": "OAPI90#PRE_RELEASE_COMPATIBILITY_VERIFIED",
+      "owner": "OAPI90",
+      "requires": [
+        "OAPI12",
+        "OAPI89#PREPARATION_VERIFIED"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Verified evidence limited to the original task's applicable pre-retirement preparation, compatibility, contract/security/client testing, rollback readiness or actual replacement deployment; all original requirements for that operation still apply. No original task completion or production acceptance counted from this milestone alone."
+    },
+    {
+      "id": "OAPI91#PRE_RELEASE_CONTRACT_TESTS_VERIFIED",
+      "owner": "OAPI91",
+      "requires": [
+        "OAPI12",
+        "OAPI72",
+        "OAPI78",
+        "OAPI84",
+        "OAPI90#PRE_RELEASE_COMPATIBILITY_VERIFIED"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Verified evidence limited to the original task's applicable pre-retirement preparation, compatibility, contract/security/client testing, rollback readiness or actual replacement deployment; all original requirements for that operation still apply. No original task completion or production acceptance counted from this milestone alone."
+    },
+    {
+      "id": "OAPI92#PRE_RELEASE_SECURITY_TESTS_VERIFIED",
+      "owner": "OAPI92",
+      "requires": [
+        "OAPI54",
+        "OAPI58",
+        "OAPI60",
+        "OAPI66",
+        "OAPI71",
+        "OAPI77",
+        "OAPI91#PRE_RELEASE_CONTRACT_TESTS_VERIFIED"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Verified evidence limited to the original task's applicable pre-retirement preparation, compatibility, contract/security/client testing, rollback readiness or actual replacement deployment; all original requirements for that operation still apply. No original task completion or production acceptance counted from this milestone alone."
+    },
+    {
+      "id": "OAPI93#PRE_RELEASE_CLIENT_INTEGRATION_VERIFIED",
+      "owner": "OAPI93",
+      "requires": [
+        "OAPI42",
+        "OAPI66",
+        "OAPI72",
+        "OAPI85",
+        "OAPI87",
+        "OAPI91#PRE_RELEASE_CONTRACT_TESTS_VERIFIED"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Verified evidence limited to the original task's applicable pre-retirement preparation, compatibility, contract/security/client testing, rollback readiness or actual replacement deployment; all original requirements for that operation still apply. No original task completion or production acceptance counted from this milestone alone."
+    },
+    {
+      "id": "OAPI94#PRE_RELEASE_CICD_ROLLBACK_VERIFIED",
+      "owner": "OAPI94",
+      "requires": [
+        "OAPI91#PRE_RELEASE_CONTRACT_TESTS_VERIFIED",
+        "OAPI92#PRE_RELEASE_SECURITY_TESTS_VERIFIED",
+        "OAPI93#PRE_RELEASE_CLIENT_INTEGRATION_VERIFIED"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Verified evidence limited to the original task's applicable pre-retirement preparation, compatibility, contract/security/client testing, rollback readiness or actual replacement deployment; all original requirements for that operation still apply. No original task completion or production acceptance counted from this milestone alone."
+    },
+    {
+      "id": "OAPI95#REPLACEMENT_DEPLOYED",
+      "owner": "OAPI95",
+      "requires": [
+        "OAPI94#PRE_RELEASE_CICD_ROLLBACK_VERIFIED"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Verified evidence limited to the original task's applicable pre-retirement preparation, compatibility, contract/security/client testing, rollback readiness or actual replacement deployment; all original requirements for that operation still apply. No original task completion or production acceptance counted from this milestone alone."
+    },
+    {
+      "id": "OAPI96#PRE_RETIREMENT_PRODUCTION_REVERIFIED",
+      "owner": "OAPI96",
+      "requires": [
+        "OAPI95#REPLACEMENT_DEPLOYED"
+      ],
+      "status": "NOT_VERIFIED",
+      "acceptance": "Actual replacement production verification of applicable routes, permissions, contract, clients and rollback readiness. No final acceptance or retirement implied."
+    }
+  ],
+  "additional_final_dependencies": {
+    "OAPI89": [
+      "OAPI89#PREPARATION_VERIFIED",
+      "OAPI96#PRE_RETIREMENT_PRODUCTION_REVERIFIED"
+    ],
+    "OAPI90": [
+      "OAPI90#PRE_RELEASE_COMPATIBILITY_VERIFIED"
+    ],
+    "OAPI91": [
+      "OAPI91#PRE_RELEASE_CONTRACT_TESTS_VERIFIED"
+    ],
+    "OAPI92": [
+      "OAPI92#PRE_RELEASE_SECURITY_TESTS_VERIFIED"
+    ],
+    "OAPI93": [
+      "OAPI93#PRE_RELEASE_CLIENT_INTEGRATION_VERIFIED"
+    ],
+    "OAPI94": [
+      "OAPI94#PRE_RELEASE_CICD_ROLLBACK_VERIFIED"
+    ],
+    "OAPI95": [
+      "OAPI95#REPLACEMENT_DEPLOYED"
+    ],
+    "OAPI96": [
+      "OAPI96#PRE_RETIREMENT_PRODUCTION_REVERIFIED"
+    ]
+  },
+  "retirement_gate": {
+    "owner": "OAPI89",
+    "requires": [
+      "OAPI01",
+      "OAPI06",
+      "OAPI85",
+      "OAPI86",
+      "OAPI87",
+      "OAPI88",
+      "OAPI89#PREPARATION_VERIFIED",
+      "OAPI96#PRE_RETIREMENT_PRODUCTION_REVERIFIED"
+    ],
+    "mandatory_conditions": [
+      "replacement production reverified",
+      "equivalent migration and no remaining necessary references",
+      "original retention and backup/restore requirements",
+      "approved rollback plan",
+      "independent authorization and actual release/retirement lock",
+      "actual retirement followed by applicable full regression"
+    ],
+    "rule": "OAPI89 parent cannot close before actual retirement and original acceptance. OAPI90–OAPI95 final parent edges remain original, with child proof; OAPI96 final acceptance remains after OAPI95 and indirectly OAPI89. No deletion or DNS authorization."
+  },
+  "validated_order": [
+    "OAPI89#PREPARATION_VERIFIED",
+    "OAPI90#PRE_RELEASE_COMPATIBILITY_VERIFIED",
+    "OAPI91#PRE_RELEASE_CONTRACT_TESTS_VERIFIED",
+    "OAPI92#PRE_RELEASE_SECURITY_TESTS_VERIFIED",
+    "OAPI93#PRE_RELEASE_CLIENT_INTEGRATION_VERIFIED",
+    "OAPI94#PRE_RELEASE_CICD_ROLLBACK_VERIFIED",
+    "OAPI95#REPLACEMENT_DEPLOYED",
+    "OAPI96#PRE_RETIREMENT_PRODUCTION_REVERIFIED",
+    "OAPI89",
+    "OAPI90",
+    "OAPI91",
+    "OAPI92",
+    "OAPI93",
+    "OAPI94",
+    "OAPI95",
+    "OAPI96"
+  ],
+  "limits": [
+    "This validates expanded local graph semantics, not runtime contract readiness or the full cross-project DAG.",
+    "No task or child milestone has executed; existing original task statuses are unchanged.",
+    "Use current original source and revalidate if task graph changes."
+  ]
+}
