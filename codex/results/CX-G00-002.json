@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "package_id": "CX-G00-002",
+  "agent": "CODEX-04",
+  "status": "CANDIDATE_REVIEW",
+  "base_commit": "7e56799b2464b521cc504f5fef5c7f7d9fcc19e3",
+  "candidate_commit": "6fe96b4c9c668ddcfc32c35e2017d5f9a08273fd",
+  "branch": "codex/cx-g00-002",
+  "original_tasks": [
+    {
+      "project": "AQM-V1.0",
+      "task_id": "AQM01"
+    },
+    {
+      "project": "INF-V2",
+      "task_id": "INF-R111"
+    }
+  ],
+  "changed_paths": [
+    "codex/results/CX-G00-002.json",
+    "codex/work/CX-G00-002/README.md",
+    "codex/work/CX-G00-002/check_evidence.py",
+    "codex/work/CX-G00-002/evidence_catalog.py",
+    "codex/work/CX-G00-002/test_check_evidence.py"
+  ],
+  "tests": [
+    {
+      "command": "python3 -B -m unittest discover -s codex/work/CX-G00-002 -v",
+      "exit_code": 0,
+      "summary": "11 項測試通過，涵蓋缺檔與僅存在標記、錯誤版本、隔離建置冒稱正式、部分還原冒稱全量、合成計數造假、基準驗證與唯讀行為。"
+    },
+    {
+      "command": "python3 -B codex/work/CX-G00-002/check_evidence.py --root .",
+      "exit_code": 0,
+      "summary": "基準 7e56799 的校驗為 REVIEW_REQUIRED，8 筆公開證據的已知版本與限定範圍相符。30 工程、2780 有效工項、904 原驗收、8 取消項，已登錄實作、正式複驗及原驗收通過均為 0。"
+    },
+    {
+      "command": "python3 codex/validate_handoff.py --root .",
+      "exit_code": 0,
+      "summary": "STRUCTURE_VALID，核對 30 工程、2780 工項、6 個包及 3 個手動候選，錯誤 0。"
+    }
+  ],
+  "limitations": [
+    "校驗使用可信 Git 基準中的公開去敏紀錄；程式比對指定機器可讀欄位與對應正文。新增來源或正文格式變動須重新核對。",
+    "AQM01 仍待 UEO 核對完整測試資產清冊及同版本實際回歸。361 個測試及支援檔案、268 個具名測試來源及三工作區建置只涵蓋登錄的範圍。",
+    "INF-R111 的歷史結構稽核仍待 UEO 核對後續變更、原規格語意、實際首批契約及 writer 整合。",
+    "獨立音檔讀回 4086/49535，尚餘 45449；20:00 批次的來源取樣與傳輸重疊未證實。適用私人資產和全量獨立復原、維護 SSO/正式運行與適用當前 CVE 風險證據仍待核驗。",
+    "UEO 負責與正式基準及原驗收獨立複核，並裁定原工項及 G00 狀態。"
+  ],
+  "production_verified": false,
+  "automatic_acceptance": false
+}
