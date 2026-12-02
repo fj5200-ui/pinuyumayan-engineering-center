@@ -265,11 +265,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+      ],
       "legacy_engineering_ids": [],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "1651 code-source files and 10411 static references inventoried; all nine missing generated references reconciled after full builds. 37 additional backup checksum records pass, actual full independent restore coverage still pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -710,11 +719,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+      ],
       "legacy_engineering_ids": [],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "1651 code-source files and 10411 static references inventoried; all nine missing generated references reconciled after full builds. 37 additional backup checksum records pass, actual full independent restore coverage still pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
