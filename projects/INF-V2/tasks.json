@@ -1174,7 +1174,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1230.md",
-        "evidence/ueo/2026-12-02-1305.md"
+        "evidence/ueo/2026-12-02-1305.md",
+        "evidence/ueo/2026-12-02-1615.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -1190,6 +1191,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Full matching-source API/CMS builds, native PG17.12 migration ACL checks and internal signed permit executor compiled. Real complete request/driver integration and SSO retest pending; no production deployment or full original acceptance."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Read-only recovery classifier 26/26, local evidence collector 10/10 and real loopback Caddy observation 2/2 groups verified; no actual recovery write, release authority, complete executor or production activation."
         }
       ],
       "release": null,
@@ -1242,7 +1248,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1230.md",
-        "evidence/ueo/2026-12-02-1305.md"
+        "evidence/ueo/2026-12-02-1305.md",
+        "evidence/ueo/2026-12-02-1615.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -1258,6 +1265,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Full matching-source API/CMS builds, native PG17.12 migration ACL checks and internal signed permit executor compiled. Real complete request/driver integration and SSO retest pending; no production deployment or full original acceptance."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Read-only recovery classifier 26/26, local evidence collector 10/10 and real loopback Caddy observation 2/2 groups verified; no actual recovery write, release authority, complete executor or production activation."
         }
       ],
       "release": null,
@@ -3537,7 +3549,8 @@
         "evidence/ueo/2026-12-02-1230.md",
         "evidence/ueo/2026-12-02-1305.md",
         "evidence/ueo/2026-12-02-1522.md",
-        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "evidence/ueo/2026-12-02-1615.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3573,6 +3586,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "22 running container roles inventoried, 37 backup checksum records passed, all three workspace build content fingerprints retained under actual staging lease. Complete restore, release packaging, all applicable writer and production gates remain pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Read-only recovery classifier 26/26, local evidence collector 10/10 and real loopback Caddy observation 2/2 groups verified; no actual recovery write, release authority, complete executor or production activation."
         }
       ],
       "release": null,
