@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "READY_FOR_USER_MANUAL_PRIVATE_CANDIDATE_DISPATCH",
+  "scope": "G00_ONLY",
+  "parent_package": "CX-G00-005",
+  "source": "verified_initial_private_application_baseline",
+  "source_revision": "f350e78cf3db79722671c7995cf33439d52f032b",
+  "authority": "Narrow candidate code only; original task dependencies, formal acceptance and full parent package remain held. This explicit coordinator admission is not automatic phase dispatch.",
+  "evidence": "evidence/ueo/2026-12-02-private-cloud-build-report.md",
+  "items": [
+    {
+      "id": "CX-G00-005A",
+      "role": "CODEX-03",
+      "lane": "C",
+      "status": "READY_MANUAL_CANDIDATE",
+      "original_tasks": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R113"
+        }
+      ],
+      "branch_preference": "codex/cx-g00-005a",
+      "allowed_write_prefix": "codex/work/CX-G00-005A/",
+      "result_path": "codex/results/CX-G00-005A.json",
+      "objective": "Implement a standalone isolated local-development database Compose candidate and static configuration tests, preserving original application and infrastructure configuration. Existing development configuration has fixed resource names and host port; prove distinct project fixtures do not share container names, volumes, networks or fixed host port reservations.",
+      "requirements": [
+        "Read private AGENTS.md and current original INF plan, INF-R113 and initial placement contract; verify current G00 scope and explicit admission.",
+        "New independent local-only fixture; no fixed global container name or external/shared volume/network; distinct project-scoped resources; no host port by default, optional isolated loopback-only port mechanism only if necessary and separately validated. No real secrets or data.",
+        "Executable static tests using synthetic fixtures, with negative tests for shared resources, hardcoded global names, fixed port collision and external volume/network. Docker Compose config rendering only if the existing environment permits offline non-starting validation; no docker up or external connections.",
+        "Actual test results, candidate source SHA, diff, limitations, original IDs and independent PR; never assert actual writer enforcement, full parent acceptance or deployment."
+      ],
+      "production_authority": false
+    },
+    {
+      "id": "CX-G00-005B",
+      "role": "CODEX-04",
+      "lane": "E",
+      "status": "READY_MANUAL_CANDIDATE",
+      "original_tasks": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R06"
+        },
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R113"
+        }
+      ],
+      "branch_preference": "codex/cx-g00-005b",
+      "allowed_write_prefix": "codex/work/CX-G00-005B/",
+      "result_path": "codex/results/CX-G00-005B.json",
+      "objective": "Implement a read-only Docker build-input preflight checker for the curated private source. Distinguish source-present inputs, intentionally held inputs, missing inputs and stage/ARG-dependent inputs; do not change existing Dockerfiles or create substitutes.",
+      "requirements": [
+        "Read original plan/tasks, source manifest and current approved initial placement. Inspect actual Dockerfile COPY paths, stages, known build args and relevant ignore rules; handle unsupported syntax explicitly rather than false PASS.",
+        "Detect known held runtime inputs as a blocked API image build context; report remaining gaps accurately, not as vulnerabilities. No placeholder files, no removing COPY, no replacing security/backup/health functions.",
+        "Add executable offline tests for local COPY, stage-to-stage COPY, missing/held inputs, ignore rules, ARG and unrecognized constructs. Fail closed on incomplete context; no Docker image builds or service start.",
+        "Provide reproducible test commands, actual exits, candidate revision, independent PR and exact limitations. No original completion count, no production or actual writer claim."
+      ],
+      "production_authority": false
+    }
+  ],
+  "common_rules": [
+    "User starts each distinct Codex Cloud task manually in the approved private environment. Read this admission and original complete management specs; stop if inaccessible or stage changed.",
+    "Only write each candidate-specific prefix and result file in separate private branches; no shared main updates or auto merge.",
+    "Do not access live data/services, use production credentials, deploy, migrate, change DNS, or retry refused operations. Preserve original 005/004 holds and all G00 gates.",
+    "Use candidate receipt fields matching common schema except explicitly admitted subpackage ID 005A or 005B; do not change shared validator or existing management PRs. Results stay in private candidate branches. UEO verifies source, scope and independent tests."
+  ]
+}
