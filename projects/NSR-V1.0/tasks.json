@@ -407,11 +407,20 @@
       "implementation_verified": false,
       "production_verified": false,
       "legacy_engineering_ids": [],
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+      ],
       "branch": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "1273 candidate runtime files and 4759 static edges, no detected file cycles under current parser; interface-ui/interface-motion bidirectional package-level references require boundary review. Nonliteral and external/alias resolution and original full acceptance pending."
+        }
+      ],
       "release": null,
       "production_version": null,
       "rollback": null,
