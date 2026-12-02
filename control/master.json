@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; live resource and exact deployed source baseline verified; mandatory G00 gates remain.",
+    "preflight": "IN_PROGRESS; all three isolated workspace builds/typechecks, nine generated reference files and compiled route baseline match verified. Final package, runtime/security/restore and authorized maintenance gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -704,7 +704,10 @@
           "total": 16,
           "underlying_failure": "Existing test assumes 1000s stale; actual authorized 3600s policy unchanged. Corrected test compiled; retest tool blocked."
         },
-        "executor": "Internal exact-request provenance and signed-permit consumer implemented, typechecked and compiled; pure contract unit test pass; actual driver E2E tool blocked and production binding not verified"
+        "executor": "Internal exact-request provenance and signed-permit consumer implemented, typechecked and compiled; pure contract unit test pass; actual driver E2E tool blocked and production binding not verified",
+        "full_web_build": "PASS",
+        "three_workspace_content_index": "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "latest_build_evidence": "evidence/ueo/2026-12-02-1522.md"
       }
     },
     "pai": {
@@ -961,9 +964,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_LIVE_SOURCE_AND_ROUTE_BASELINE_VERIFIED",
+    "status": "G00_THREE_WORKSPACE_BUILDS_AND_CONTENT_BASELINE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Measured five-host baseline and 24h samples; exact Web and CMS/API deployed revisions and all 595 static declarations resolved; live Web/CMS source entrypoint reconciliation complete. Shared original-task evidence handoff, not a dispatch or production acceptance.",
+    "note": "All three isolated builds and typechecks verified. All nine generated references exist. Rebuilt Web 127 and CMS 16 entrypoints exactly match live manifests. Local content hashes and 37 backup checksum records verified. Additional regression calls blocked; no formal deployment or G01 dispatch.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -979,9 +982,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T14:48:50+08:00",
+      "updated_at": "2026-12-02T15:21:30+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation/applicability pending; prior tool block preserved; Applicable private assets authorized access and full independent restore coverage pending; Exact production source and runtime entrypoint baseline verified (595 static API route-method declarations, 137 matched original Web/CMS entrypoints, 6 generated). First-batch actual semantic contracts, complete live DB catalog and all writer integrations pending; Maintenance r2 build/native migration and prior isolated tests verified; corrected SSO/actual executor-driver/notice/progress/authorized L1 production E2E and reversible activation remain unverified",
+      "reason": "Actual current CVE evaluation and applicability pending; prior tool block preserved; Applicable private asset authorized access and full independent restore coverage; 37 additional backup checksum records passed, historical restore scope not complete; Actual cross-project contract and all applicable writer integration, lawful live DB catalog pending; source inventory and three-workspace builds verified, static package boundaries and final release packaging require further validation; Maintenance r2 native migration and builds verified; actual SSO corrected-test retest, real executor/driver/notice/progress, additional regressions and authorized L1 reversible activation not verified; tool restrictions preserved",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1063,26 +1066,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1449.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1522.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Actual current CVE evaluation/applicability pending; prior tool block preserved",
-      "Applicable private assets authorized access and full independent restore coverage pending",
-      "Exact production source and runtime entrypoint baseline verified (595 static API route-method declarations, 137 matched original Web/CMS entrypoints, 6 generated). First-batch actual semantic contracts, complete live DB catalog and all writer integrations pending",
-      "Maintenance r2 build/native migration and prior isolated tests verified; corrected SSO/actual executor-driver/notice/progress/authorized L1 production E2E and reversible activation remain unverified"
+      "Actual current CVE evaluation and applicability pending; prior tool block preserved",
+      "Applicable private asset authorized access and full independent restore coverage; 37 additional backup checksum records passed, historical restore scope not complete",
+      "Actual cross-project contract and all applicable writer integration, lawful live DB catalog pending; source inventory and three-workspace builds verified, static package boundaries and final release packaging require further validation",
+      "Maintenance r2 native migration and builds verified; actual SSO corrected-test retest, real executor/driver/notice/progress, additional regressions and authorized L1 reversible activation not verified; tool restrictions preserved"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Actual current CVE evaluation/applicability pending; prior tool block preserved",
-        "Applicable private assets authorized access and full independent restore coverage pending",
-        "Exact production source and runtime entrypoint baseline verified (595 static API route-method declarations, 137 matched original Web/CMS entrypoints, 6 generated). First-batch actual semantic contracts, complete live DB catalog and all writer integrations pending",
-        "Maintenance r2 build/native migration and prior isolated tests verified; corrected SSO/actual executor-driver/notice/progress/authorized L1 production E2E and reversible activation remain unverified"
+        "Actual current CVE evaluation and applicability pending; prior tool block preserved",
+        "Applicable private asset authorized access and full independent restore coverage; 37 additional backup checksum records passed, historical restore scope not complete",
+        "Actual cross-project contract and all applicable writer integration, lawful live DB catalog pending; source inventory and three-workspace builds verified, static package boundaries and final release packaging require further validation",
+        "Maintenance r2 native migration and builds verified; actual SSO corrected-test retest, real executor/driver/notice/progress, additional regressions and authorized L1 reversible activation not verified; tool restrictions preserved"
       ],
-      "rule": "No automatic reactivation or blocked-operation bypass; only actual authorized evidence may open required gates; no fabricated ETA."
+      "rule": "No automatic reactivation, no blocked-operation bypass, no premature deployment or invented ETA."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1132,6 +1135,27 @@
       "original_migration_files": 129,
       "live_database_catalog": "NOT_VERIFIED_DEFAULT_LOCAL_ROLE_ABSENT",
       "evidence": "evidence/ueo/2026-12-02-1449.md"
+    },
+    "build_dependency_baseline": {
+      "index": "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+      "evidence": "evidence/ueo/2026-12-02-1522.md",
+      "observed_at": "2026-12-02T15:21:30+08:00",
+      "web_build": "PASS",
+      "cms_build": "PASS",
+      "api_build": "PASS",
+      "typechecks": "PASS_ALL_THREE",
+      "generated_references_present": 9,
+      "static_source_files": 1651,
+      "literal_references": 10411,
+      "runtime_static_file_cycles": 0,
+      "nonliteral_calls_unresolved": 35,
+      "content_files": 6362,
+      "content_bytes": 197384607,
+      "workspace_internal_symlinks": 1,
+      "external_symlinks": 0,
+      "live_compiled_entries_matched": 143,
+      "release_packaging": "NOT_VERIFIED",
+      "additional_regression": "TOOL_BLOCKED_NOT_EXECUTED"
     }
   }
 }
