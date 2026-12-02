@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "UEO-G00-G01-RESTORE-OVERLAP-V1",
+  "status": "ADOPTED_SCOPED_PARALLEL_WORK_POLICY",
+  "user_instruction": "User raises 29.5-day restore bottleneck and inability to enter G01; resolve with scoped overlap and bounded throughput improvement. User is going to sleep; keep existing quiet reporting.",
+  "scope": {
+    "formal_stage": "G00_IN_PROGRESS",
+    "allowed_work": "G00 plus explicitly scoped independent G01 candidate code/design/contract implementation and isolated synthetic verification",
+    "g01_full_dispatch": false,
+    "g02_plus_dispatch": false,
+    "formal_phase_completion": false,
+    "interpretation": "Use the existing implementation authorization for genuinely independent, reversible, isolated engineering; no waiver of original backup or infrastructure-change safety acceptance. No source/protection dependency removed from an original task. Preserve G00_ONLY formal stage for existing validators; the separate candidate scope is an explicit dispatch rule, not an assertion of formal G01 admission."
+  },
+  "gate_matrix": [
+    {
+      "work": "G01 read-only or isolated code-only candidates with synthetic fixtures, no live access or shared writer",
+      "audio_restore_gate": "NOT_GLOBAL_BLOCKER_IF_TASK_INDEPENDENCE_VERIFIED",
+      "other_gates": "Exact task prerequisites, original PLAN, own authorized source, isolation, current resource budget, live workspace/writer lease where applicable, no denied operation."
+    },
+    {
+      "work": "New live service, production host changes, production data migration, use of protected backup, any action dependent on full independent recovery",
+      "audio_restore_gate": "REQUIRED_APPLICABLE_FULL_RESTORE_AND_BACKUP_EVIDENCE",
+      "other_gates": "Preserve all original prerequisites including maintenance/SSO where applicable, actual writer fencing, security, resource, independent acceptance and rollback. No formal dispatch merely due to this policy."
+    },
+    {
+      "work": "Reset, source media mutation/deletion, backup removal, DNS change, public release, L1 cutover/retirement, destructive operations",
+      "audio_restore_gate": "MANDATORY_FULL_APPLICABLE_VERIFICATION",
+      "other_gates": "No new authority. Existing explicit approvals, actual data/rollback and all applicable release gates mandatory; L1 restrictions unchanged."
+    }
+  ],
+  "candidates": [
+    {
+      "project": "NSR-V1.0",
+      "task_id": "NSR01",
+      "work": "Actual architecture contract implementation/validation from existing measured topology and complete source; no live dependency",
+      "original_dependencies": []
+    },
+    {
+      "project": "BAPI-V1.0",
+      "task_id": "BAPI01",
+      "work": "Extend verified source route/controller/dependency inventory into executable contract coverage and unresolved-reference checks; do not duplicate passed static inventory",
+      "original_dependencies": []
+    },
+    {
+      "project": "AQM-V1.0",
+      "task_id": "AQM01",
+      "work": "Implement/verify scoped test inventory and offline safe classification/runner fixtures using existing regression and source evidence; no repeat denied test",
+      "original_dependencies": []
+    }
+  ],
+  "candidate_admission": "These are first candidate selection areas, not automatic admission of entire tasks. For each round actually verify current complete original specifications, local and cross-project semantic dependencies, exact source and task applicability. Authorize only the independently executable child work with an actual isolated branch/workspace, permitted tests and evidence. If a required prerequisite is missing, record only affected work blocked; select other eligible work. No completion count changes or stage promotion based on this document. Continue G00 A–E in same coordinator, no extra master.",
+  "restore": {
+    "state": "OPEN_PARTIAL_VERIFIED",
+    "total": 49535,
+    "verified": 4342,
+    "remaining": 45193,
+    "verified_bytes": 614593284,
+    "total_bytes": 6876853593,
+    "receipt_sha256": "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
+    "worker_limit": 1,
+    "objects_per_batch_max": 64,
+    "initial_max_batches_per_hourly_round": 8,
+    "conditional_max_batches_per_round_after_verified_stable_monitoring": 16,
+    "initial_round_wall_budget_minutes": 12,
+    "min_recovery_interval_seconds": 30,
+    "admission": "First repair and verify actual source-monitor start/stop overlap and prompt bounded response. Before first and every subsequent batch, check real S3 health plus two consecutive 5-second iowait <20%; source monitor running before transfer with actual correlated time, continues until transfer/process exit and postcheck. Use previously approved pinned program and manifest, same durable receipts, actual single destination local lock plus lane and coordinator leases. No new workers, no batch larger than 64. Count or time budgets are upper bounds not required targets. No long unmonitored job, no unattended unbounded loop.",
+    "escalation": "Start first round one small batch to verify full overlap, monitoring control, timely actual stop and source post-recovery. If and only if complete monitoring and normal source health/resource behavior demonstrated, run subsequent small batches up to 8 within same round, at least 30s recovery and fresh admission each. In later rounds allow up to 16 only after recorded stable multi-batch full-overlap evidence; otherwise retain lower cap. Stop whole A round on prior conservative rise trigger, iowait >=35%, sustained upward pressure, health/429/503 error, monitoring gap or uncertain ability to stop. Reconcile actual process tree and lock; do not treat partial monitoring as PASS or increase budget on failure. Never disable existing source protection. Other independent lanes proceed.",
+    "alternate_source_review": "First inspect existing authorized immutable independent copies/archive manifests and existing safe supported transport for same public corpus. Prefer reuse of exact hash-matching copies if available; no re-download verified objects. Do not introduce unverified credential access, new public listener, source configuration, source compression stress, or copy a whole private host. No changes to live S3 source service. If faster method is independently proven safe, record evidence and reconcile identical pinned manifest/receipts before adopting. No evasion of refused operations.",
+    "scenarios": [
+      {
+        "batches_per_round": 1,
+        "objects_per_hour": 64,
+        "hours": 707,
+        "days": 29.458333333333332
+      },
+      {
+        "batches_per_round": 8,
+        "objects_per_hour": 512,
+        "hours": 89,
+        "days": 3.7083333333333335
+      },
+      {
+        "batches_per_round": 16,
+        "objects_per_hour": 1024,
+        "hours": 45,
+        "days": 1.875
+      }
+    ],
+    "forecast": "Conditional uninterrupted upper-budget arithmetic, not observed sustained rate; no guaranteed completion date. Update from verified actual completed bytes/objects per elapsed hour."
+  },
+  "invariants": [
+    "One existing hourly automation, original A-E, max 3 nonconflicting jobs initially; A occupies a storage/backup resource slot. Same lease/fencing, writer and local locks; do not steal active lease. Shared registry writes serialized under current SHA.",
+    "No retries or bypass of previously refused operations. No L1 OS update, reboot, cleanup, reset, DNS, retire or unauthorized activation; no new TTS, paid service, old schedule or second master.",
+    "Keep 30 projects, 2780 active items, 904 original acceptances and 8 cancellations, actual partial evidence not formal completion. Original INF-R11/63/65/68/69, LSI21 and DBM08 and all actual recovery/production gates remain open until proven.",
+    "Continue work without routine notifications during sleep; use existing reporting mode, notify only actual closure or actionable hard blocker when no feasible work. No manual Codex launches assumed; existing user-approved cloud handoff remains manual."
+  ]
+}

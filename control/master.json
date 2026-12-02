@@ -599,12 +599,12 @@
     "dns_cutover_authorized": false,
     "group_order": "Proposed milestone coordination; not whole-project hard dependencies or replacement of original batches.",
     "dependency_resolution": "Normalize depends_on/dependencies, cross_project_dependencies, separate dependency files and PLAN requirements; preserve original fields; distinguish contract readiness, task completion, production verification and coordination edges. Resolve missing nodes/cycles with evidence before dispatch.",
-    "dispatch": "Read latest commit, all applicable original tasks and lane contracts; build dependency-ready queues independently for A–E. Dispatch eligible nonconflicting bounded jobs without waiting for unrelated jobs; resource locks, shared state CAS and real receipts required. G00 only.",
+    "dispatch": "Single hourly coordinator runs A–E. Continue formal G00 and explicitly admit independent isolated G01 candidate child work after actual task/contract/isolation/lock/resource checks per control/G00-G01-RESTORE-OVERLAP.json. No formal G01 full dispatch, live change or stage closure. Multiple monitored <=64 object batches per round if safety verified.",
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
     "automation_paused": false,
-    "pause_reason": "Full multi-stage dispatch remains paused. Existing sole automation is enabled only for G00 remaining authorized and safely executable work, following the latest user instruction to report after G00 completion.",
+    "pause_reason": "Formal full-stage dispatch remains paused; independent G01 isolated candidate implementation may proceed under explicit per-task scope. G00 preservation continues.",
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei.",
     "latest_user_reporting_instruction": "2026-12-02: 繼續完成所有G00項目再回報; consolidate reports until actual G00 closure or an actionable hard blocker prevents all feasible work. No unconditional G01+ dispatch.",
     "active_scope": "G00_ONLY",
@@ -928,6 +928,17 @@
         ],
         "latest_evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
       }
+    },
+    "isolated_g01_candidate_scope": {
+      "status": "ADMITTED_CONDITIONALLY_PER_TASK_NO_FORMAL_PHASE_PROMOTION",
+      "contract": "control/G00-G01-RESTORE-OVERLAP.json",
+      "formal_active_scope": "G00_ONLY",
+      "candidate_scope": "G00_PLUS_INDEPENDENT_G01_ISOLATED_CANDIDATES",
+      "full_g01_dispatch": false,
+      "actual_candidate_jobs_started": 0,
+      "original_g00_completion": false,
+      "source_restore_gate": "OPEN_AFFECTED_OPERATIONS_ONLY",
+      "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md"
     }
   },
   "gates": {
@@ -1152,6 +1163,13 @@
       "acceptance": "projects/OAPI-V1.0/acceptance.json",
       "fint_extension": "projects/FINT-V1.0/extensions/OAPI-V1.0.md",
       "requirement": "All applicable 96 items, original 13 criteria and additional gates. Reuse original BAPI/NSR contracts; no public API until authorized dataset/field whitelist, security, rate limits and docs separation. No MT/TTS/STT public; no paid plan. Z1 production, W1 engineering. Respect L1 maintenance gate and paused automation. No dispatch/authorization added."
+    },
+    "restore_overlap": {
+      "contract": "control/G00-G01-RESTORE-OVERLAP.json",
+      "status": "SCOPE_ADJUSTED_RESTORE_OPEN",
+      "no_global_blocker_for_independent_isolated_candidates": true,
+      "all_original_reset_migration_release_retirement_gates_required": true,
+      "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md"
     }
   },
   "cancelled": [
@@ -1365,9 +1383,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T22:35:26+08:00",
+      "updated_at": "2026-12-02T23:05:00+08:00",
       "confidence": "LOW",
-      "reason": "Published corpus recovery 4342/49535 verified; 45193 remain plus private assets/full independent recovery. Source monitoring partially overlapped at 20.28% I/O wait and stopped early; next batch <=64 and continuous monitoring/timely stop required.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1451,28 +1469,29 @@
       "public_corpus_conditional_cadence": {
         "remaining_objects": 45193,
         "at_64_per_hour_batches": 707,
-        "at_128_per_hour_batches": 354,
-        "scope": "Conditional uninterrupted cadence only, not safety throughput or G00 estimate; next bounded batch <=64."
+        "at_8x64_per_hour_rounds": 89,
+        "at_16x64_per_hour_rounds": 45,
+        "scope": "Conditional uninterrupted cadence only; throughput escalation requires complete safe monitored batches and actual health, not a promise."
       }
     },
     "latest_evidence": "evidence/ueo/2026-12-02-2222.md",
     "latest_run": "2026-12-02T22:23:29+08:00",
     "stage": "G00",
     "blockers": [
-      "Published corpus recovery 4342/49535 verified; 45193 remain plus private assets/full independent recovery. Source monitoring partially overlapped at 20.28% I/O wait and stopped early; next batch <=64 and continuous monitoring/timely stop required.",
+      "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.",
       "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
-      "status": "G00_LIMITED_CONTINUATION_ACTIVE_G01_NOT_DISPATCHED",
+      "status": "G00_OPEN_G01_INDEPENDENT_ISOLATED_CANDIDATE_SCOPE_ADMITTED_FORMAL_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Published corpus recovery 4342/49535 verified; 45193 remain plus private assets/full independent recovery. Source monitoring partially overlapped at 20.28% I/O wait and stopped early; next batch <=64 and continuous monitoring/timely stop required.",
+        "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.",
         "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
-      "rule": "Actual applicable safety gates remain required; blocked independent CVE scanner alone is not a global isolated-development blocker. No blocked-operation bypass or unauthorized production dispatch."
+      "rule": "See control/G00-G01-RESTORE-OVERLAP.json; full restoration remains required for affected operations, not independent isolated candidate tasks. Preserve original dependencies and actual gates; no stage completion claim."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1627,7 +1646,11 @@
         1796221571,
         1796221573
       ],
-      "next_batch_limit": 64
+      "next_batch_limit": 64,
+      "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
+      "initial_max_batches": 8,
+      "conditional_max_batches": 16,
+      "round_wall_budget_minutes": 12
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",

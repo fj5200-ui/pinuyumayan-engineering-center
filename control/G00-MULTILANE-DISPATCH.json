@@ -2,14 +2,14 @@
   "schema_version": 1,
   "policy_id": "UEO-G00-MULTILANE-V1",
   "status": "ADOPTED_SINGLE_COORDINATOR_MULTILANE",
-  "scope": "G00_ONLY_UNTIL_REQUIRED_PREFLIGHT_ACCEPTANCE",
+  "scope": "G00_FORMAL_PREFLIGHT_AND_EXPLICIT_INDEPENDENT_G01_CANDIDATES",
   "source_user_instruction": "改為多線",
   "coordinator": {
     "automation": "統一自動化工程總控",
     "instances": 1,
     "run_lock": "orchestrator-run",
     "interval": "existing hourly cadence",
-    "dispatch": "Build an eligible queue for every lane from original task/evidence state. Start each nonconflicting ready lane without waiting for another independent job to finish. Poll each independently; preserve actual jobs, local locks, owner/fence and receipts. A blocked lane does not end the round while an independent ready lane exists.",
+    "dispatch": "Build independent ready queues. Apply G00-G01-RESTORE-OVERLAP.json for explicitly admitted independent isolated G01 candidate work; no formal stage promotion. Keep original task dependencies and actual lock/resource controls.",
     "not_parallel_orchestrators": true,
     "shared_state_writer": "Coordinator alone serializes public GitHub evidence/master/registry/projection writes using current version checks and a valid lease.",
     "max_concurrent_lane_jobs_initial": 3,
@@ -38,10 +38,18 @@
       ],
       "initial_limits": {
         "workers": 1,
-        "objects_per_batch_max": 128,
+        "objects_per_batch_max": 64,
         "source_health": "HTTP 200 and valid numeric cache usage/capacity bounds from the actual existing health endpoint; no invented health key",
         "source_iowait_precheck": "Two 5s samples each <20%",
-        "source_iowait_stop_pct": 35
+        "source_iowait_stop_pct": 35,
+        "per_round_bounded_batches": {
+          "initial_max": 8,
+          "conditional_max": 16,
+          "wall_budget_minutes": 12,
+          "min_recovery_interval_seconds": 30,
+          "policy": "control/G00-G01-RESTORE-OVERLAP.json",
+          "conditional_on": "Complete actual source monitoring and timely stop; first small batch before escalation; stop on prior conservative rise rule or monitoring gap."
+        }
       },
       "blocked_operations": [
         "No private credential extraction or unauthorized asset access",
@@ -74,15 +82,15 @@
       "hosts": [
         "Z1"
       ],
-      "mode": "READONLY_OR_AUTHORIZED_DISPOSABLE_G00_FIXTURES",
+      "mode": "G00_PREFLIGHT_AND_EXPLICIT_G01_ISOLATED_CANDIDATE_WORK",
       "scope_lock": "g00-z1-preflight",
       "local_lock_required": true,
       "resources": [
         "z1-isolated-preflight-workspace"
       ],
       "ready_conditions": [
-        "An outstanding original G00 preflight contract, actual isolated resource budget and locks",
-        "No formal G01 foundation dispatch, live database mutation, public listener or DNS change"
+        "An actual G00 or narrowly admitted G01 candidate child with verified original applicable task dependencies, complete source and safe isolated resource budget/locks",
+        "No formal G01 full foundation dispatch, live data mutation, public listener, DNS or live infrastructure changes under this exception; see control/G00-G01-RESTORE-OVERLAP.json"
       ],
       "remaining": "Applicable target topology and recovery prerequisite evidence, first-batch runtime and physical resource contracts. Do not repeat passed initial placement or disk probes."
     },
@@ -161,7 +169,9 @@
     "Only launch actually ready tasks; lane classification, plan creation or lock acquisition alone is not completed construction.",
     "Start up to three eligible independent lane jobs initially, not a fixed promise of five concurrent jobs; keep S3 single-worker and one host-mutating/heavy workload per host. Adjust conservatively using measurements.",
     "When a tool or authorization blocks a lane, record concrete missing evidence and continue other eligible lanes rather than reporting only the first failure.",
-    "Original complete specifications, 30 projects, 2780 effective tasks, 904 original acceptance and 8 cancellations, existing CVE scope correction, L1 constraints and G00 completion requirements remain unchanged."
+    "Original complete specifications, 30 projects, 2780 effective tasks, 904 original acceptance and 8 cancellations, existing CVE scope correction, L1 constraints and G00 completion requirements remain unchanged.",
+    "New scoped policy control/G00-G01-RESTORE-OVERLAP.json is authoritative for overlapping isolated G01 candidate work and bounded repeated A batches. Existing G00 formal completion, source protection and all original actual production/recovery gates remain required."
   ],
-  "evidence_state": "CONFIGURATION_ADOPTED_RUNTIME_MULTILANE_SMOKE_IN_PROGRESS_NOT_FULL_PRODUCTION_WRITER_INTEGRATION"
+  "evidence_state": "CONFIGURATION_ADOPTED_RUNTIME_MULTILANE_SMOKE_IN_PROGRESS_NOT_FULL_PRODUCTION_WRITER_INTEGRATION",
+  "scope_extension": "control/G00-G01-RESTORE-OVERLAP.json"
 }
