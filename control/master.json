@@ -868,16 +868,65 @@
         "independent_full_log_review": false,
         "independent_rerun": false,
         "source_static_review": true,
-        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md"
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md",
+        "identified_defects_repaired_and_independently_verified": 2,
+        "full_regression_after_merge": false,
+        "latest_evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
       },
       "private_regression_admissions": {
         "contract": "codex/PRIVATE-REGRESSION-ADMISSION-G00.json",
         "count": 2,
-        "manual_ready": 2,
-        "actual_runs": 0,
-        "actual_accepted_results": 0,
+        "manual_ready": 0,
+        "actual_runs": 2,
+        "actual_accepted_results": 2,
         "scope": "G00_TEST_ONLY",
-        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md"
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md",
+        "changes_required": 0,
+        "reviewed_results": [
+          {
+            "id": "CX-G00-006A",
+            "pr": 3,
+            "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+            "before": {
+              "passed": 4,
+              "total": 5
+            },
+            "after": {
+              "passed": 5,
+              "total": 5
+            },
+            "negative_checks": {
+              "passed": 2,
+              "total": 2
+            },
+            "skipped": 0,
+            "source_scope": "Existing test expectation only; no runtime changes.",
+            "original_task_accepted": false,
+            "production_verified": false,
+            "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+          },
+          {
+            "id": "CX-G00-006B",
+            "pr": 4,
+            "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+            "before": {
+              "entry": "ERR_MODULE_NOT_FOUND",
+              "original_cases_executed": 0
+            },
+            "after": {
+              "passed": 12,
+              "total": 12,
+              "original_cases": 9,
+              "added_cases": 3
+            },
+            "skipped": 0,
+            "source_scope": "Existing test loader only; no runtime changes.",
+            "original_task_accepted": false,
+            "production_verified": false,
+            "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+          }
+        ],
+        "latest_evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
       }
     }
   },
