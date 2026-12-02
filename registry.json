@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00: evidence/ueo/2026-12-02-0900.md; W1/Z1 patched kernel active, GRUB/recovery pending; Android ADB port conflict; S3 authenticated access and remaining patch/backup gates; no G01 dispatch",
+      "next_phase": "G00: evidence/ueo/2026-12-02-grub-deferral.md; GRUB deferred per user (not PASS), both patched kernels active; prioritize Android ADB, S3 authenticated access, remaining applicable security/backup/lock/L1 and first-batch dependency gates; dispatch G01 in same round once cleared.",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
