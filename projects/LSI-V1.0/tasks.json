@@ -730,7 +730,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1522.md",
-        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "evidence/ueo/2026-12-02-1633.md"
       ],
       "legacy_engineering_ids": [],
       "commit": null,
@@ -740,6 +741,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "1651 code-source files and 10411 static references inventoried; all nine missing generated references reconciled after full builds. 37 additional backup checksum records pass, actual full independent restore coverage still pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "8842 retained TTS record files restored to new isolated target with all SHA256, JSON/JSONL and SQLite checks passed. Remaining independent full restoration evidence not claimed."
         }
       ],
       "release": null,
