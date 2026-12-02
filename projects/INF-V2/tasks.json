@@ -580,7 +580,8 @@
         "evidence/ueo/2026-12-02-0500.md",
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-manual-repair.md",
-        "evidence/ueo/2026-12-02-1147.md"
+        "evidence/ueo/2026-12-02-1147.md",
+        "evidence/ueo/2026-12-02-1203.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -611,6 +612,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Primary DB and four encrypted archive checksums reverified; existing 11 restore evidence markers present; remaining applicable private asset restore reconciliation pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Six manifest groups 9243/9243 SHA256 and 10/10 SQLite backup integrity, secondary manifests 3/3 pass. Full asset coverage and independent restore scope reconciliation pending."
         }
       ],
       "release": null,
@@ -666,7 +672,8 @@
         "evidence/ueo/2026-12-02-0900.md",
         "evidence/ueo/2026-12-02-grub-deferral.md",
         "evidence/ueo/2026-12-02-manual-repair.md",
-        "evidence/ueo/2026-12-02-1147.md"
+        "evidence/ueo/2026-12-02-1147.md",
+        "evidence/ueo/2026-12-02-1203.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -717,12 +724,17 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "S3 5/5 live images patched and Compose pins/volume identities/authenticated source reads verified; Z1 official index exit 0, Android Playwright 1.55.1 live audit zero and boot pass; current CVE reconciliation pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Z1 39 comparable package groups meet reported fixed versions; current/fallback kernel and noncomparable residual findings pending applicability/current scan."
         }
       ],
       "release": null,
       "rollback": null,
       "blockers": [
-        "Current CVE reconciliation and residual applicable findings; physical GRUB reinstall deferred per prior approved exception"
+        "Current residual CVE applicability and post-patch scan; retain approved physical bootloader exception"
       ],
       "next_task": null,
       "approved_exception": {
@@ -3279,15 +3291,23 @@
       "description": "納管全部工程規格、相依性、狀態及驗收證據",
       "acceptance": "納管全部工程規格、相依性、狀態及驗收證據；依 PLAN.md 全部適用規格、實測與安全關卡提交可追溯證據。",
       "depends_on": [],
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1203.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "All 30 projects 2780 effective local task graphs, 10794 edges structurally verified; full cross-project contract and semantic audit pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -3376,7 +3396,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-manual-repair.md",
-        "evidence/ueo/2026-12-02-1147.md"
+        "evidence/ueo/2026-12-02-1147.md",
+        "evidence/ueo/2026-12-02-1203.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3392,6 +3413,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual cross-host central leases and local writer locks used for live S3 and Android remediation, all own leases released; full dispatch/migration/DNS writers pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual prior writer lock operations verified; first-batch applicable writer integration pending."
         }
       ],
       "release": null,
