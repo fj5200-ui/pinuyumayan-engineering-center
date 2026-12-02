@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "control_id": "UEO-V1.0",
   "title": "統一自動化工程總控",
-  "status": "G00_MANUAL_REPAIR_AUTOMATION_PAUSED",
+  "status": "G00_PREFLIGHT_IN_PROGRESS",
   "created_on": "2026-12-01",
   "source_snapshot": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
   "source_of_truth": "registry.json",
@@ -603,11 +603,12 @@
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
-    "automation_paused": true,
-    "pause_reason": "User requested manual resolution of remaining preflight issues; do not resume without user direction."
+    "automation_paused": false,
+    "pause_reason": null,
+    "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "MANUAL_REPAIR_PARTIAL_VERIFIED; no automatic G01 dispatch while automation paused. Applicable remaining G00 gates must pass.",
+    "preflight": "IN_PROGRESS; staged approved upgrade artwork and registry-derived progress; remaining applicable G00 security, restore, writer lock, admin and deployment gates required before first G01 dispatch.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -630,18 +631,18 @@
       "required": true,
       "priority": "P0",
       "phase": "G00",
-      "status": "PENDING_NOT_DEPLOYED",
+      "status": "APPROVED_ARTWORK_AND_LIVE_PROGRESS_STAGED_NOT_DEPLOYED",
       "spec": "control/L1-UPGRADE-MODE.md",
       "activation": "After explicit UEO execution and relevant release authorization, live lock and reversible preflight; activate before public-service-impacting construction; do not interrupt existing backup/OIDC or unauthorized service availability.",
       "public_business_entrypoints": [
         "管理入口"
       ],
-      "public_page": "Actual optimized 3D animated video with static accessible fallback; maintenance response; no public navigation or content access.",
+      "public_page": "User-approved original 1536x864 artwork plus independent HTML/CSS/JS progress overlay, live sanitized registry-derived counters. Replaces prior video visual requirement; all actual admin, public isolation, accessibility and rollback gates retained.",
       "admin_entry": "Existing real CMS via existing SSO and server-side RBAC. Logged-in authorized administrator goes directly to CMS; unauthenticated user authenticates then returns to CMS. End-to-end actual management control from exact public button mandatory.",
       "failure": "Do not activate unless verified; if active and management access fails, stop conflicting work, use authorized recovery/rollback; never bypass authentication.",
       "exit": "Only after applicable formal release gates and production verification, authorized public reopening followed by public/admin/cache re-verification; long-term observation tracked separately.",
       "acceptance": [
-        "real_video_and_accessible_fallback",
+        "approved_original_artwork_dynamic_progress_responsive_accessible",
         "public_routes_and_apis_blocked",
         "management_button_to_real_cms_end_to_end",
         "unauthorized_access_denied",
@@ -649,7 +650,31 @@
         "every_round_public_and_admin_health",
         "verified_reopening"
       ],
-      "additional_acceptance_not_in_original_counts": true
+      "additional_acceptance_not_in_original_counts": true,
+      "progress": {
+        "source": "registry.json at exact main commit",
+        "numerator": "sum(implementation_passed)",
+        "denominator": "sum(tasks_total)",
+        "rounding": "floor basis points",
+        "production_and_acceptance": "separate counters",
+        "client_poll_seconds": 15,
+        "refresh": "on each verified registry commit via existing orchestrator under W1 writer lease; publish only sanitized JSON to L1 after authorized mode activation",
+        "stale_behavior": "keep last verified snapshot with stale warning; no fake progress",
+        "asset_sha256": "8b1e3a1a16d3c37e32050360d8152f30d87113d855d255845f2c89fb424ffd91",
+        "builder": "control/upgrade-mode/build_upgrade.py",
+        "evidence": "evidence/ueo/2026-12-02-upgrade-progress.md",
+        "staging_status": "projection unit tests and isolated HTTP assets 5/5 pass; actual browser and L1 admin/activation tests pending",
+        "last_verified": {
+          "projects": 30,
+          "total": 2780,
+          "implemented": 0,
+          "production_verified": 0,
+          "acceptance_total": 904,
+          "acceptance_verified": 0,
+          "basis_points": 0,
+          "source_commit": "fb8a67ed09f227948fb462084576c245c5474e95"
+        }
+      }
     },
     "pai": {
       "required": true,
@@ -680,8 +705,8 @@
       ],
       "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup.",
       "checkpoint": {
-        "W1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_PENDING",
-        "Z1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_PENDING",
+        "W1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_ENDED_NO_PENDING_CANDIDATES",
+        "Z1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_ENDED_WITH_TIMEOUT_WARNING_REVIEW_REQUIRED",
         "S3": "INDEX_REFRESH_PASS_STALE_SERVICES_ZERO_AUTHENTICATED_PUBLISHED_AUDIO_GET_PASS",
         "Android": "INDEX_REFRESH_PASS_STALE_SERVICES_ZERO_EMULATOR_BOOT_AND_ADB_PASS",
         "L1": "EXCLUDED_READONLY",
@@ -896,9 +921,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "MANUAL_REPAIR_PARTIAL_VERIFIED_PAUSED",
+    "status": "G00_PROGRESS_PAGE_STAGED_REMAINING_GATES",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Manual GRUB package configuration repaired without boot sector changes; Android boot/ADB and S3 real published audio origin reads verified; all four stale system services cleared; lock coordinator implemented and isolated tested; scheduler paused.",
+    "note": "Approved original image transferred and staged; verified registry-derived progress exporter and same-origin polling built under W1 lease. Isolated calculation and HTTP tests passed. 30 projects/2780 tasks/904 acceptance. Scheduler resumed; L1 production unchanged.",
     "local_dependency_audit": {
       "projects": 13,
       "tasks": 1280,
@@ -910,12 +935,12 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T10:42:00+08:00",
+      "updated_at": "2026-12-02T11:06:12+08:00",
       "confidence": "LOW",
-      "reason": "W1/Z1 final official index refresh exit and current candidate check; Current CVE reconciliation and applicable container/dependency findings; old fallback kernel and unfixable findings separately documented; Other applicable private asset authenticated access/independent restore evidence; First-batch cross-project dependency and actual writer lock/fence integration; L1 approved real 3D video, legal admin entry end-to-end and reversible activation verification",
+      "reason": "Current CVE reconciliation, Z1 official index timeout verification, applicable container/dependency findings; Applicable private asset authenticated access and independent restore evidence; First-batch cross-project dependency and actual writer lock/fence integration; Approved upgrade page actual browser responsive/dynamic/accessibility validation; L1 authorized administrator entry end-to-end, public route isolation and reversible activation",
       "stages": {
         "G00": {
-          "status": "MANUAL_REPAIR_PARTIAL_PAUSED",
+          "status": "IN_PROGRESS",
           "total": "PENDING_ESTIMATE",
           "remaining": "PENDING_ESTIMATE",
           "completion": "PENDING_ESTIMATE",
@@ -994,28 +1019,28 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-manual-repair.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-upgrade-progress.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "W1/Z1 final official index refresh exit and current candidate check",
-      "Current CVE reconciliation and applicable container/dependency findings; old fallback kernel and unfixable findings separately documented",
-      "Other applicable private asset authenticated access/independent restore evidence",
+      "Current CVE reconciliation, Z1 official index timeout verification, applicable container/dependency findings",
+      "Applicable private asset authenticated access and independent restore evidence",
       "First-batch cross-project dependency and actual writer lock/fence integration",
-      "L1 approved real 3D video, legal admin entry end-to-end and reversible activation verification"
+      "Approved upgrade page actual browser responsive/dynamic/accessibility validation",
+      "L1 authorized administrator entry end-to-end, public route isolation and reversible activation"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
-      "status": "PAUSED_AND_REMAINING_G00_GATES",
+      "status": "CONDITIONAL_ON_REMAINING_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "W1/Z1 final official index refresh exit and current candidate check",
-        "Current CVE reconciliation and applicable container/dependency findings; old fallback kernel and unfixable findings separately documented",
-        "Other applicable private asset authenticated access/independent restore evidence",
+        "Current CVE reconciliation, Z1 official index timeout verification, applicable container/dependency findings",
+        "Applicable private asset authenticated access and independent restore evidence",
         "First-batch cross-project dependency and actual writer lock/fence integration",
-        "L1 approved real 3D video, legal admin entry end-to-end and reversible activation verification"
+        "Approved upgrade page actual browser responsive/dynamic/accessibility validation",
+        "L1 authorized administrator entry end-to-end, public route isolation and reversible activation"
       ],
-      "rule": "No automatic dispatch while paused; actual remaining mandatory gates and first-batch writer fencing must be verified."
+      "rule": "First dependency-ready G01 batch after applicable gates pass; no unconditional ETA."
     }
   }
 }
