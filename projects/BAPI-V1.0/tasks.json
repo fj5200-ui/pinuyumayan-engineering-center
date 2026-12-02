@@ -177,13 +177,22 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "595/595 static registered API route-method declarations from exact original deployed revision; live behavior, client usage and permission contracts not verified; G01 not dispatched."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,
