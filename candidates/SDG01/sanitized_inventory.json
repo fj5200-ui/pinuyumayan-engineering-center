@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "host",
+    "count": 5,
+    "state": "PARTIAL",
+    "evidence": "evidence/ueo/2026-12-03-0445.md"
+  },
+  {
+    "kind": "container",
+    "count": 22,
+    "state": "PARTIAL",
+    "evidence": "evidence/ueo/2026-12-03-0445.md"
+  },
+  {
+    "kind": "database",
+    "count": 3,
+    "state": "PARTIAL",
+    "evidence": "evidence/ueo/2026-12-03-0151.md"
+  },
+  {
+    "kind": "api",
+    "count": 594,
+    "state": "PARTIAL",
+    "evidence": "evidence/ueo/2026-12-03-0041.md"
+  },
+  {
+    "kind": "storage",
+    "count": 1,
+    "state": "PARTIAL",
+    "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
+  }
+]
