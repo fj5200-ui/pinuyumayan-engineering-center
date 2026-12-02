@@ -853,6 +853,31 @@
         "accepted_original_tasks": 0,
         "merged": 0,
         "evidence": "evidence/ueo/2026-12-02-2222.md"
+      },
+      "private_regression_inventory": {
+        "status": "USER_REPORTED_PARTIAL_REGRESSION_STATIC_ROOT_CAUSES_VERIFIED",
+        "base_commit": "a8d5f17906d070c588a75fa5f8893ca69c549f96",
+        "files_inventoried": 268,
+        "files_executed": 52,
+        "not_executed": 216,
+        "reported_cases": 203,
+        "reported_passed": 202,
+        "reported_assertion_failed": 1,
+        "entry_resolution_gap": 1,
+        "web_journey_diagnostic_cases": 9,
+        "independent_full_log_review": false,
+        "independent_rerun": false,
+        "source_static_review": true,
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md"
+      },
+      "private_regression_admissions": {
+        "contract": "codex/PRIVATE-REGRESSION-ADMISSION-G00.json",
+        "count": 2,
+        "manual_ready": 2,
+        "actual_runs": 0,
+        "actual_accepted_results": 0,
+        "scope": "G00_TEST_ONLY",
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md"
       }
     }
   },
