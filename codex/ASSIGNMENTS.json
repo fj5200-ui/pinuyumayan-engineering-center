@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "coordinator": "UEO",
+  "execution_state": "ROLE_TEMPLATES_NO_CLOUD_RUNS_STARTED",
+  "agents": [
+    {
+      "id": "CODEX-01",
+      "role": "後端與資料契約",
+      "lanes": [
+        "B",
+        "C",
+        "E"
+      ],
+      "scope": "NSR/DBM/BAPI/OAPI；公開契約與原始碼工作分開"
+    },
+    {
+      "id": "CODEX-02",
+      "role": "前端與設計系統",
+      "lanes": [
+        "B",
+        "E"
+      ],
+      "scope": "DSU/SCF/Web/CMS；依適用階段，正式應用源碼未綁定"
+    },
+    {
+      "id": "CODEX-03",
+      "role": "基礎設施與 CI/CD",
+      "lanes": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "scope": "INF/CICD/OBS、調度與測試工具"
+    },
+    {
+      "id": "CODEX-04",
+      "role": "測試與品質管理",
+      "lanes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "scope": "AQM、獨立測試、證據審查"
+    }
+  ],
+  "limits": {
+    "max_concurrent_eligible_jobs": 3,
+    "one_cloud_task_per_package": true,
+    "one_distinct_branch_per_package": true,
+    "shared_state_writer": "UEO",
+    "production_access": false,
+    "automatic_paid_api": false
+  }
+}
