@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "status": "MANUAL_CLOUD_HANDOFF_PREPARED_NOT_DISPATCHED",
+  "active_scope": "G00_ONLY",
+  "source_bindings": {
+    "management": {
+      "repository": "fj5200-ui/pinuyumayan-engineering-center",
+      "visibility": "public",
+      "state": "BOUND_MANAGEMENT_ONLY",
+      "cloud_environment": "USER_PUBLISH_REQUIRED"
+    },
+    "website": {
+      "repository": null,
+      "visibility": "private",
+      "state": "UNBOUND_APPROVED_SOURCE_REQUIRED"
+    },
+    "restore": {
+      "repository": null,
+      "visibility": "private",
+      "state": "UNBOUND_APPROVED_SOURCE_REQUIRED"
+    }
+  },
+  "items": [
+    {
+      "id": "CX-G00-001",
+      "agent": "CODEX-03",
+      "lane": "E",
+      "stage": "G00",
+      "source": "management",
+      "status": "READY_MANUAL",
+      "original_tasks": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R111"
+        },
+        {
+          "project": "CICD-V1.0",
+          "task_id": "CICD25"
+        },
+        {
+          "project": "NSR-V1.0",
+          "task_id": "NSR89"
+        }
+      ],
+      "objective": "實作唯讀工程就緒判定器，讀原始 registry、master、tasks、依賴及多線契約，列出候選工項和阻塞原因。只產生候選結果，不實際派發或取得主機鎖。",
+      "acceptance": [
+        "30工程原始工號及來源完整保留；依任務相依區分候選與已授權",
+        "負向測試未知節點、重複工號、循環、取消項、未達相依、階段限制與資源衝突",
+        "跨工程協作不擅自轉成整工程硬依賴",
+        "只新增此包獨立路徑的程式與測試；交付可重跑命令及實際結果"
+      ],
+      "hold_reason": null,
+      "branch_preference": "codex/cx-g00-001",
+      "allowed_write_prefix": "codex/work/CX-G00-001/",
+      "result_path": "codex/results/CX-G00-001.json",
+      "requires": [],
+      "production_authority": false
+    },
+    {
+      "id": "CX-G00-002",
+      "agent": "CODEX-04",
+      "lane": "E",
+      "stage": "G00",
+      "source": "management",
+      "status": "READY_MANUAL",
+      "original_tasks": [
+        {
+          "project": "AQM-V1.0",
+          "task_id": "AQM01"
+        },
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R111"
+        }
+      ],
+      "objective": "實作唯讀證據覆蓋檢查與 G00 閘門測試矩陣；以原規格、去敏證據與合成測試資料核對未驗範圍。不得執行先前被拒的實際操作。",
+      "acceptance": [
+        "核對原驗收、證據範圍、版本、尚缺實證",
+        "測試缺證據、錯誤版本、隔離驗收冒稱正式、局部還原冒稱全量、偽造完成度等",
+        "不得以自述或存在標記代替實際驗收；不修改原始完成數",
+        "交付獨立程式、可重跑測試和待人工核對項"
+      ],
+      "hold_reason": null,
+      "branch_preference": "codex/cx-g00-002",
+      "allowed_write_prefix": "codex/work/CX-G00-002/",
+      "result_path": "codex/results/CX-G00-002.json",
+      "requires": [],
+      "production_authority": false
+    },
+    {
+      "id": "CX-G00-003",
+      "agent": "CODEX-01",
+      "lane": "E",
+      "stage": "G00",
+      "source": "management",
+      "status": "READY_MANUAL",
+      "original_tasks": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R03"
+        },
+        {
+          "project": "NSR-V1.0",
+          "task_id": "NSR01"
+        },
+        {
+          "project": "DBM-V1.0",
+          "task_id": "DBM01"
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "objective": "建立首批跨工程責任及介面就緒證據映射，從原完整規劃、去敏實證與既定拓撲出發；只核對契約，不宣稱已部署或私有程式相容。",
+      "acceptance": [
+        "逐條保留原工號、來源與所有適用要求",
+        "機器可讀的提供方、消費方、介面、相依種類、證據範圍及待驗條件",
+        "測試無效引用、重複責任、相依種類錯誤；未知內容不臆造",
+        "實際原始碼與正式運行待UEO核驗"
+      ],
+      "hold_reason": null,
+      "branch_preference": "codex/cx-g00-003",
+      "allowed_write_prefix": "codex/work/CX-G00-003/",
+      "result_path": "codex/results/CX-G00-003.json",
+      "requires": [],
+      "production_authority": false
+    },
+    {
+      "id": "CX-G00-004",
+      "agent": "CODEX-03",
+      "lane": "A",
+      "stage": "G00",
+      "source": "restore",
+      "status": "WAIT_SOURCE",
+      "original_tasks": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R63"
+        },
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R68"
+        },
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R69"
+        }
+      ],
+      "objective": "在核准私有來源綁定後，審查現有還原程式的離線異常處理、收據一致性及測試覆蓋。",
+      "acceptance": [
+        "先查已驗證版本和原有保護契約",
+        "僅隔離合成資料、不得修改真實來源或備份",
+        "不降低負載限制、不重複下載已驗資產"
+      ],
+      "hold_reason": "私有還原程式來源與隔離測試授權尚未綁定",
+      "branch_preference": "codex/cx-g00-004",
+      "allowed_write_prefix": "codex/work/CX-G00-004/",
+      "result_path": "codex/results/CX-G00-004.json",
+      "requires": [],
+      "production_authority": false
+    },
+    {
+      "id": "CX-G00-005",
+      "agent": "CODEX-03",
+      "lane": "C",
+      "stage": "G00",
+      "source": "website",
+      "status": "WAIT_SOURCE",
+      "original_tasks": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R06"
+        },
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R113"
+        },
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R114"
+        }
+      ],
+      "objective": "在核准私有應用來源綁定後，檢查初始實體落點的配置契約、工作區隔離及獨立測試範圍。",
+      "acceptance": [
+        "固定原始碼版本與獨立分支",
+        "不部署、不觸發正式writer、不繞過拒絕",
+        "提供候選patch、實際測試與未驗範圍"
+      ],
+      "hold_reason": "正式網站源碼尚未綁定，須另核定實際工項和測試條件",
+      "branch_preference": "codex/cx-g00-005",
+      "allowed_write_prefix": "codex/work/CX-G00-005/",
+      "result_path": "codex/results/CX-G00-005.json",
+      "requires": [],
+      "production_authority": false
+    },
+    {
+      "id": "CX-G02-001",
+      "agent": "CODEX-02",
+      "lane": "E",
+      "stage": "G02",
+      "source": "website",
+      "status": "HOLD_STAGE",
+      "original_tasks": [
+        {
+          "project": "DSU-V1.0",
+          "task_id": "DSU01"
+        },
+        {
+          "project": "SCF-V1.0",
+          "task_id": "SCF01"
+        }
+      ],
+      "objective": "適用階段及來源條件通過後接續前端框架及設計系統。",
+      "acceptance": [
+        "完整原規格及單一PDS/共用元件",
+        "保留文化規範、無障礙、響應式及動效",
+        "原工號驗收與獨立PR"
+      ],
+      "hold_reason": "目前 G00_ONLY；G02及應用來源尚未放行",
+      "branch_preference": "codex/cx-g02-001",
+      "allowed_write_prefix": "codex/work/CX-G02-001/",
+      "result_path": "codex/results/CX-G02-001.json",
+      "requires": [],
+      "production_authority": false
+    }
+  ],
+  "note": "CX編號只為交接包，不新增原工項或完成數。READY_MANUAL僅是可由使用者在已發布雲端環境手動派發的候選，不代表已執行、已取得正式寫入權或完成原驗收。"
+}
