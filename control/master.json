@@ -606,7 +606,7 @@
     "automation_paused": false,
     "pause_reason": "Formal full-stage dispatch remains paused; independent G01 isolated candidate implementation may proceed under explicit per-task scope. G00 preservation continues.",
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei.",
-    "latest_user_reporting_instruction": "2026-12-02: 繼續完成所有G00項目再回報; consolidate reports until actual G00 closure or an actionable hard blocker prevents all feasible work. No unconditional G01+ dispatch.",
+    "latest_user_reporting_instruction": "2026-12-03: 好了就開始分配工作執行 我要休息了；zram排除。立即依最新多工作區及共用S3契約分配就緒施工；靜默續作，僅必要人工決策/真阻塞通知。",
     "active_scope": "G00_ONLY",
     "general_dispatch_paused": true,
     "reporting_mode": "G00_CLOSURE_OR_ACTIONABLE_HARD_BLOCKER_ONLY",
@@ -1984,7 +1984,9 @@
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
       "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md",
       "tuned_installed": false,
-      "zram_installed": false
+      "zram_installed": false,
+      "zram_status": "EXCLUDED_BY_USER",
+      "tuned_status": "PRIORITY_REVERSIBLE_EVALUATION_PENDING"
     }
   }
 }
