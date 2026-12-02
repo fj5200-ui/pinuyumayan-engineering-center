@@ -775,13 +775,22 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual pinned source, three full workspace builds, unchanged lockfile and 6362 local content file fingerprints; source audit and build manifest available, not final release package or original task pass."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,
@@ -1081,13 +1090,22 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual pinned source, three full workspace builds, unchanged lockfile and 6362 local content file fingerprints; source audit and build manifest available, not final release package or original task pass."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,
