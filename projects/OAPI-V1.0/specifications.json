@@ -1,0 +1,192 @@
+{
+  "project_id": "OAPI-V1.0",
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "openapi": {
+    "target": "3.2.1",
+    "fallback": "3.1.2",
+    "official_index_verified": true,
+    "toolchain_verified": false
+  },
+  "base_path": "/api/v1/",
+  "public_route_candidates": [
+    "/api/v1/public/tribes",
+    "/api/v1/public/tribes/:id",
+    "/api/v1/public/culture",
+    "/api/v1/public/history",
+    "/api/v1/public/ceremonies",
+    "/api/v1/public/clothing",
+    "/api/v1/public/songs",
+    "/api/v1/public/stories",
+    "/api/v1/public/places",
+    "/api/v1/public/geojson",
+    "/api/v1/public/media",
+    "/api/v1/public/languages",
+    "/api/v1/public/dictionary",
+    "/api/v1/public/sentences",
+    "/api/v1/public/pronunciations",
+    "/api/v1/public/daily-word",
+    "/api/v1/public/events",
+    "/api/v1/public/news",
+    "/api/v1/public/calendar",
+    "/api/v1/public/search",
+    "/api/v1/public/datasets",
+    "/api/v1/public/licenses",
+    "/api/v1/public/changes",
+    "/api/v1/public/status"
+  ],
+  "access_classes": [
+    "Public",
+    "Partner",
+    "Member",
+    "Admin",
+    "Internal"
+  ],
+  "developer_pages": [
+    "開發者首頁",
+    "API Reference",
+    "API Playground",
+    "開放資料中心",
+    "我的應用程式",
+    "API Key 管理",
+    "API 用量中心",
+    "SDK 下載",
+    "Webhook 管理",
+    "Changelog",
+    "服務狀態",
+    "開發者支援"
+  ],
+  "cms_entries": [
+    "API 端點管理",
+    "開發者與應用程式",
+    "金鑰、權限與配額",
+    "開放資料審核",
+    "安全事件與請求稽核",
+    "API 版本與文件發布"
+  ],
+  "quota_defaults": [
+    {
+      "tier": "anonymous",
+      "per_minute": 30,
+      "per_day": 500
+    },
+    {
+      "tier": "developer",
+      "per_minute": 120,
+      "per_day": 20000
+    },
+    {
+      "tier": "verified",
+      "per_minute": 300,
+      "per_day": 100000
+    },
+    {
+      "tier": "partner",
+      "per_minute": 1000,
+      "per_day": 500000
+    },
+    {
+      "tier": "internal",
+      "per_minute": null,
+      "per_day": null,
+      "rule": "per service"
+    }
+  ],
+  "additional_limits": [
+    "concurrency",
+    "query complexity",
+    "bulk download",
+    "media bandwidth",
+    "high-cost resources"
+  ],
+  "technologies": {
+    "framework": "NestJS/TypeScript (verify existing)",
+    "api": "REST",
+    "document_formats": [
+      "JSON",
+      "YAML"
+    ],
+    "identity": [
+      "OAuth 2.0",
+      "OIDC",
+      "API Key"
+    ],
+    "permissions": [
+      "RBAC",
+      "ABAC",
+      "Scope"
+    ],
+    "errors": "RFC9457",
+    "pagination": [
+      "Cursor",
+      "Offset"
+    ],
+    "data_formats": [
+      "JSON",
+      "CSV",
+      "GeoJSON"
+    ],
+    "realtime": [
+      "SSE",
+      "WebSocket"
+    ],
+    "events": "Webhook",
+    "database": [
+      "PostgreSQL",
+      "PostGIS"
+    ],
+    "cache": "Redis",
+    "objects": "S3-compatible",
+    "monitoring": [
+      "OpenTelemetry",
+      "Prometheus",
+      "Grafana"
+    ],
+    "sdks": [
+      "TypeScript",
+      "Python",
+      "Kotlin",
+      "Swift"
+    ]
+  },
+  "data_metadata": [
+    "source",
+    "license",
+    "tribe",
+    "dialect",
+    "updated_at",
+    "citation"
+  ],
+  "ai_public_default": false,
+  "paid_api": false,
+  "ui": {
+    "demo_only": true,
+    "metrics": {
+      "requests_today": 24580,
+      "active_api_keys": 36,
+      "mean_ms": 82,
+      "success_pct": 99.98
+    },
+    "title": "PINUYUMAYAN DEVELOPERS",
+    "hero": "讓文化資料連結更多應用",
+    "responsive": true,
+    "dark_light": true,
+    "multilingual": true,
+    "reduced_motion": true,
+    "accessibility": true,
+    "skeleton": true
+  },
+  "topology": {
+    "historical_proposal": "W1 production ingress; Z1 data/cache/worker (superseded)",
+    "effective": "REBUILD V2: Z1 production; W1 development; S3 data/media; Android/backup testing and restoration; L1 transition only; DB/cache/worker placement pending verification"
+  },
+  "targets": {
+    "docs_pct": 100,
+    "contract_pct": 100,
+    "permission_pct": 100,
+    "cache_p95_ms": 100,
+    "query_p95_ms": 300,
+    "availability_pct": 99.95,
+    "source_license_pct": 100,
+    "high_risk_vulnerabilities": 0
+  }
+}
