@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "control_id": "UEO-V1.0",
   "title": "統一自動化工程總控",
-  "status": "G00_MANUAL_PREFLIGHT_CONTINUATION",
+  "status": "G00_LIMITED_CONTINUATION_ACTIVE",
   "created_on": "2026-12-01",
   "source_snapshot": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
   "source_of_truth": "registry.json",
@@ -603,10 +603,24 @@
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
-    "automation_paused": true,
-    "pause_reason": "Actual scheduler state rechecked as disabled; manual preflight continuation, no unauthorized automatic reactivation.",
+    "automation_paused": false,
+    "pause_reason": "Full multi-stage dispatch remains paused. Existing sole automation is enabled only for G00 remaining authorized and safely executable work, following the latest user instruction to report after G00 completion.",
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei.",
-    "latest_user_reporting_instruction": "2026-12-02: 繼續完成所有G00項目再回報; consolidate reports until actual G00 closure or an actionable hard blocker prevents all feasible work. No unconditional G01+ dispatch."
+    "latest_user_reporting_instruction": "2026-12-02: 繼續完成所有G00項目再回報; consolidate reports until actual G00 closure or an actionable hard blocker prevents all feasible work. No unconditional G01+ dispatch.",
+    "active_scope": "G00_ONLY",
+    "general_dispatch_paused": true,
+    "reporting_mode": "G00_CLOSURE_OR_ACTIONABLE_HARD_BLOCKER_ONLY",
+    "latest_scope_record": {
+      "effective_at": "2026-12-02T17:17:40+08:00",
+      "user_instruction": "繼續完成所有G00項目再回報",
+      "verified_enabled": true,
+      "timing_mode": "condition_watch",
+      "cadence": "existing hourly cadence",
+      "next_scheduled_check": "2026-12-02T18:00:00+08:00",
+      "scope": "G00_ONLY",
+      "no_parallel_orchestrator": true,
+      "stop_condition": "Actual all applicable G00 gates passed, or only non-executable hard blockers remain; no blocked-operation bypass, no unconditional G01 dispatch."
+    }
   },
   "gates": {
     "preflight": "IN_PROGRESS; initial physical placement and scoped independent restore evidence verified. Remaining full applicable restore, actual security, protected maintenance runtime and first-batch writer/contract gates remain.",
@@ -1123,7 +1137,7 @@
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
-      "status": "REMAINING_APPLICABLE_G00_GATES",
+      "status": "G00_LIMITED_CONTINUATION_ACTIVE_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
         "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
