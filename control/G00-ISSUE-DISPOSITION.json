@@ -2,7 +2,7 @@
   "schema_version": 1,
   "observed_at": "2026-12-02T17:16:22+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
-  "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
+  "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
   "closed": [
     {
@@ -114,10 +114,17 @@
   "open": [
     {
       "id": "CURRENT_CVE_APPLICABILITY",
-      "status": "BLOCKED_TOOL_RESTRICTION",
-      "scope": "Actual postpatch evaluation and residual risk reconciliation",
-      "resolution_condition": "Obtain actual authorized supported security audit results for current inventory and applicability. Do not bypass blocked tool calls.",
-      "owner": "INF-V2"
+      "status": "OPEN_STAGE_SCOPED_CVE_REVIEW_TOOL_RESTRICTION_PRESERVED",
+      "scope": "Current vulnerability applicability and residual-risk evaluation, priority INF-R13 / SDG06 / SDG66; mandatory before affected production exposure or high-risk operation. Independent scanner call remains blocked and no actual new scan result obtained.",
+      "resolution_condition": "Obtain actual permitted supported current security evidence, assess applicability/exposure/remediation and meet original applicable acceptance before affected release or operation. Do not bypass blocked tool calls.",
+      "owner": "INF-V2",
+      "gate_scope": {
+        "g00_isolated_dispatch": "NOT_GLOBAL_BLOCKER_BY_TOOL_FAILURE_ALONE",
+        "affected_tasks": "BLOCK_IF_MATERIAL_RISK_OR_REQUIRED_SECURITY_CONTROLS_UNVERIFIED",
+        "g01": "OPEN_PRIORITY_SECURITY_WORK",
+        "production": "MANDATORY_APPLICABLE_CURRENT_SECURITY_EVIDENCE_NOT_VERIFIED",
+        "contract": "control/CVE-GATE-SCOPE.json"
+      }
     },
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
