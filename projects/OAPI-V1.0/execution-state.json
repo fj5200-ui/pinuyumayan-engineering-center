@@ -1,0 +1,23 @@
+{
+  "project_id": "OAPI-V1.0",
+  "status": "PENDING",
+  "total": 96,
+  "acceptance_total": 13,
+  "implementation_passed": 0,
+  "production_passed": 0,
+  "acceptance_verified": 0,
+  "execution_authorized": false,
+  "deployment_authorized": false,
+  "schedule_created": false,
+  "automation_paused_preserved": true,
+  "first_batch": "G1 OAPI01–12",
+  "blockers": [
+    "G00 remaining mandatory gates; automation paused",
+    "Current source/routes, shared contract and OAS toolchain compatibility not verified",
+    "Dataset/source redistribution permission and release approval not verified",
+    "VPS physical placement, resource baseline and load targets pending",
+    "iOS build/device environment not verified"
+  ],
+  "evidence": [],
+  "estimate": "PENDING_ESTIMATE"
+}
