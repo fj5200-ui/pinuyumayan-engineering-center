@@ -934,6 +934,13 @@
         "candidate_base": "844b6fe679810b9ea6104a106df6e14be765107f",
         "independent_tests_executed": 0,
         "evidence": "evidence/ueo/2026-12-02-2350.md"
+      },
+      "latest_001_semantic_review": {
+        "status": "CHANGES_REQUIRED_OR_SCOPE_CLARIFICATION",
+        "pr": 3,
+        "head": "bd847f8fb87fc68353738aee734b748052fcfd1e",
+        "review": "Old resource policy and fixed package; unknown resource admission and current shared-S3/isolated-G01 policy require explicit reconciliation; no new execution.",
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
       }
     },
     "isolated_g01_candidate_scope": {
@@ -942,11 +949,36 @@
       "formal_active_scope": "G00_ONLY",
       "candidate_scope": "G00_PLUS_INDEPENDENT_G01_ISOLATED_CANDIDATES",
       "full_g01_dispatch": false,
-      "actual_candidate_jobs_started": 2,
+      "actual_candidate_jobs_started": 3,
       "original_g00_completion": false,
       "source_restore_gate": "OPEN_AFFECTED_OPERATIONS_ONLY",
       "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md",
       "latest_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "NSR-V1.0",
+        "task_id": "NSR01",
+        "pr": 6,
+        "head": "c90da76fbc93ca3d8dd4859e28708671411e5227",
+        "base": "08cbbe81e7aa7b99ea602daea33cf80ee79ff248",
+        "tests": {
+          "passed": 14,
+          "total": 14,
+          "scope": "13 synthetic negative + 1 pinned public contract integration case; authored candidate executed on Z1"
+        },
+        "graph_nodes": 23,
+        "graph_edges": 25,
+        "production_verified": false,
+        "runtime_verified": false,
+        "formal_acceptance": false,
+        "resource_limit": {
+          "affinity_cpu_count": 2,
+          "address_space_bytes": 8589934592,
+          "cpu_seconds": 20,
+          "second_heavy_job_verified": false
+        },
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
+      },
+      "previous_candidate": {
         "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
         "project": "BAPI-V1.0",
         "task_id": "BAPI01",
@@ -978,22 +1010,6 @@
         "evidence": "evidence/ueo/2026-12-03-0041.md",
         "production_verified": false,
         "runtime_verified": false
-      },
-      "previous_candidate": {
-        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
-        "project": "AQM-V1.0",
-        "task_id": "AQM01",
-        "pr": 4,
-        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
-        "synthetic_tests": {
-          "passed": 17,
-          "total": 17
-        },
-        "initial_source_tree_entries": 2754,
-        "named_test_candidates": 366,
-        "application_tests_executed": 0,
-        "evidence": "evidence/ueo/2026-12-02-2350.md",
-        "production_verified": false
       }
     },
     "conditional_max_concurrent_lane_jobs": 6,
@@ -1456,7 +1472,7 @@
     "phase": "G00",
     "status": "G00_MULTILANE_CONFIGURED_A_E_SMOKE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "BAPI01 isolated route/contract comparison candidate PR #5, synthetic 14/14, actual historical coverage REVIEW_REQUIRED. A metadata alternate-copy review only after source pressure; 4350 verified unchanged. G00 still open.",
+    "note": "NSR01 isolated architecture graph candidate PR #6, actual bounded Z1 14/14 tests, 23 nodes and 25 edges; A idle I/O observation no new restore; source full monitoring remains unverified; G00 open.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1472,9 +1488,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-03T00:46:45+08:00",
+      "updated_at": "2026-12-03T01:07:00+08:00",
       "confidence": "LOW",
-      "reason": "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Independent isolated G01 candidate work continues (AQM01/BAPI01/NSR01); unchanged S3 replica 4350/49535, sustained safe throughput unverified. Shared-S3 cutover evaluation subject to specific residual-risk decision plus all required mutable/private/DB recovery, rollback, SSO, security, writer and full product gates. No reliable schedule baseline.",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1484,7 +1500,7 @@
           "change_from_previous": "NO_NUMERIC_BASELINE"
         },
         "G01": {
-          "status": "PENDING",
+          "status": "ISOLATED_CANDIDATES_ONLY_FORMAL_NOT_DISPATCHED",
           "total": "PENDING_ESTIMATE",
           "remaining": "PENDING_ESTIMATE",
           "completion": "PENDING_ESTIMATE",
@@ -1569,14 +1585,14 @@
         "contract": "control/ACCELERATED-DISPATCH.json",
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
-        "actual_accelerated_throughput": "NOT_VERIFIED; 8-object batch verified but source pressure stopped monitoring",
+        "actual_accelerated_throughput": "NOT_VERIFIED; latest source sample idle with no read IOPS, previous 8-object batch source pressure",
         "full_product": true,
         "minimum_average_objects_per_hour_to_deadline_approx": 273,
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0041.md",
-    "latest_run": "2026-12-03T00:41:16+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-03-0100.md",
+    "latest_run": "2026-12-03T01:00:32+08:00",
     "stage": "G00",
     "blockers": [
       "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.",
@@ -1819,8 +1835,9 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-0041.md",
+      "evidence": "evidence/ueo/2026-12-03-0100.md",
       "active_lanes": [
+        "C",
         "E"
       ],
       "read_only_review_lanes": [
@@ -1828,65 +1845,72 @@
       ],
       "isolated_candidate": {
         "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
-        "project": "BAPI-V1.0",
-        "task_id": "BAPI01",
-        "pr": 5,
-        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
-        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
-        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
-        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
-        "synthetic_tests": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01",
+        "pr": 6,
+        "head": "c90da76fbc93ca3d8dd4859e28708671411e5227",
+        "base": "08cbbe81e7aa7b99ea602daea33cf80ee79ff248",
+        "tests": {
           "passed": 14,
-          "total": 14
+          "total": 14,
+          "scope": "13 synthetic negative + 1 pinned public contract integration case; authored candidate executed on Z1"
         },
-        "static_comparison": {
-          "inventory_handlers": 595,
-          "inventory_supported_route_entries": 594,
-          "openapi_path_items": 336,
-          "openapi_supported_operations": 423,
-          "exact_matches": 418,
-          "inventory_only_shapes": 176,
-          "openapi_only_shapes": 5,
-          "unsupported_inventory_paths": 1,
-          "unsupported_openapi_paths": 1,
-          "parameter_mismatches": 0,
-          "duplicate_shapes": 0,
-          "duplicate_operation_ids": 0,
-          "exit_code": 1,
-          "status": "REVIEW_REQUIRED"
-        },
-        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "graph_nodes": 23,
+        "graph_edges": 25,
         "production_verified": false,
-        "runtime_verified": false
+        "runtime_verified": false,
+        "formal_acceptance": false,
+        "resource_limit": {
+          "affinity_cpu_count": 2,
+          "address_space_bytes": 8589934592,
+          "cpu_seconds": 20,
+          "second_heavy_job_verified": false
+        },
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
       },
-      "storage_hold": false,
       "new_restore_objects": 0,
+      "storage_hold": false,
       "formal_phase_dispatch": false,
       "original_completion_counts_unchanged": true,
-      "alternate_source_review": {
-        "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
-        "observed_at": "2026-12-03T00:45:00+08:00",
-        "precise_asset_site_supplement_entries": 9254,
-        "raw_audio_candidates": 0,
-        "filesystem_scan": {
-          "entries_per_host_limit": 60000,
-          "truncated": true,
-          "raw_audio_observed": 0
-        },
-        "encrypted_archives": {
-          "count": 6,
-          "bytes": 201467278,
-          "contents_not_opened": true
-        },
-        "receipt": {
+      "io_observation": {
+        "status": "READ_ONLY_IDLE_BASELINE_NO_LOAD_COMPARISON",
+        "observed_at": "2026-12-03T01:01:34+08:00",
+        "samples": [
+          {
+            "seconds": 5.002,
+            "iowait_pct": 0,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.001,
+            "write_iops": 0.4
+          },
+          {
+            "seconds": 5.001,
+            "iowait_pct": 0.91,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.063,
+            "write_iops": 8.2
+          }
+        ],
+        "health_before": true,
+        "health_after": true,
+        "cpu_psi_some_avg10": 8.17,
+        "io_psi_some_avg10": 0.72,
+        "memory_psi_some_avg10": 0,
+        "restore_receipt": {
           "verified": 4350,
-          "bytes": 615361161,
           "batches": 10,
-          "quick_check": "ok"
+          "quick_check": "ok",
+          "new_objects": 0
         },
-        "new_objects": 0,
-        "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
-        "evidence": "evidence/ueo/2026-12-03-0041.md"
+        "existing_swap_mib": 1023,
+        "swap_used_mib": 0,
+        "tuned_changed": false,
+        "zram_excluded": true,
+        "limitation": "No observed disk reads in either interval; cannot infer read await or sustained transfer capacity. Last real batch pressure/monitor gap remains; do not expand or start without verified monitor/stop capability."
       }
     },
     "s3_post_resize": {
@@ -1978,7 +2002,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T00:46:45+08:00",
+    "last_run": "2026-12-03T01:07:00+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
@@ -1986,7 +2010,48 @@
       "tuned_installed": false,
       "zram_installed": false,
       "zram_status": "EXCLUDED_BY_USER",
-      "tuned_status": "PRIORITY_REVERSIBLE_EVALUATION_PENDING"
+      "tuned_status": "PRIORITY_REVERSIBLE_EVALUATION_PENDING",
+      "latest_idle_observation": {
+        "status": "READ_ONLY_IDLE_BASELINE_NO_LOAD_COMPARISON",
+        "observed_at": "2026-12-03T01:01:34+08:00",
+        "samples": [
+          {
+            "seconds": 5.002,
+            "iowait_pct": 0,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.001,
+            "write_iops": 0.4
+          },
+          {
+            "seconds": 5.001,
+            "iowait_pct": 0.91,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.063,
+            "write_iops": 8.2
+          }
+        ],
+        "health_before": true,
+        "health_after": true,
+        "cpu_psi_some_avg10": 8.17,
+        "io_psi_some_avg10": 0.72,
+        "memory_psi_some_avg10": 0,
+        "restore_receipt": {
+          "verified": 4350,
+          "batches": 10,
+          "quick_check": "ok",
+          "new_objects": 0
+        },
+        "existing_swap_mib": 1023,
+        "swap_used_mib": 0,
+        "tuned_changed": false,
+        "zram_excluded": true,
+        "limitation": "No observed disk reads in either interval; cannot infer read await or sustained transfer capacity. Last real batch pressure/monitor gap remains; do not expand or start without verified monitor/stop capability.",
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
+      }
     }
   }
 }
