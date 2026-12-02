@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; all three isolated workspace builds/typechecks, nine generated reference files and compiled route baseline match verified. Final package, runtime/security/restore and authorized maintenance gates remain.",
+    "preflight": "IN_PROGRESS; W1 container engine, live DB structural catalog and original-Dockerfile three candidate image archive verified. Remaining actual security/restore, contract/writer and maintenance runtime/release gates retained.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -707,7 +707,13 @@
         "executor": "Internal exact-request provenance and signed-permit consumer implemented, typechecked and compiled; pure contract unit test pass; actual driver E2E tool blocked and production binding not verified",
         "full_web_build": "PASS",
         "three_workspace_content_index": "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
-        "latest_build_evidence": "evidence/ueo/2026-12-02-1522.md"
+        "latest_build_evidence": "evidence/ueo/2026-12-02-1522.md",
+        "candidate_images": {
+          "status": "BUILT_CONTENT_AND_OCI_ARCHIVE_VERIFIED_NOT_DEPLOYED",
+          "images": 3,
+          "archive_sha256": "35cc7d322206868f4abde12de29574d5df2ffc4d9285af55c29782717e2f5557",
+          "evidence": "evidence/ueo/2026-12-02-1540.md"
+        }
       }
     },
     "pai": {
@@ -964,9 +970,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_THREE_WORKSPACE_BUILDS_AND_CONTENT_BASELINE_VERIFIED",
+    "status": "G00_BUILD_ENV_DATABASE_CATALOG_AND_CANDIDATE_PACKAGING_RESOLVED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "All three isolated builds and typechecks verified. All nine generated references exist. Rebuilt Web 127 and CMS 16 entrypoints exactly match live manifests. Local content hashes and 37 backup checksum records verified. Additional regression calls blocked; no formal deployment or G01 dispatch.",
+    "note": "Resolved W1 missing Docker environment, live DB catalog authentication/structural access, clean source packaging and OCI image-index verification. Three exact original-Dockerfile maintenance r2 candidate images and archive verified; no production deployment.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -982,9 +988,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T15:21:30+08:00",
+      "updated_at": "2026-12-02T15:39:37+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; prior tool block preserved; Applicable private asset authorized access and full independent restore coverage; 37 additional backup checksum records passed, historical restore scope not complete; Actual cross-project contract and all applicable writer integration, lawful live DB catalog pending; source inventory and three-workspace builds verified, static package boundaries and final release packaging require further validation; Maintenance r2 native migration and builds verified; actual SSO corrected-test retest, real executor/driver/notice/progress, additional regressions and authorized L1 reversible activation not verified; tool restrictions preserved",
+      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests; Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; live DB structural catalog access and three candidate image packaging defects resolved; Maintenance r2 actual SSO corrected-test retest, executor/driver, notice/progress binding, additional regressions and authorized reversible L1 activation not verified; tool restrictions preserved",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1066,26 +1072,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1522.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1540.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Actual current CVE evaluation and applicability pending; prior tool block preserved",
-      "Applicable private asset authorized access and full independent restore coverage; 37 additional backup checksum records passed, historical restore scope not complete",
-      "Actual cross-project contract and all applicable writer integration, lawful live DB catalog pending; source inventory and three-workspace builds verified, static package boundaries and final release packaging require further validation",
-      "Maintenance r2 native migration and builds verified; actual SSO corrected-test retest, real executor/driver/notice/progress, additional regressions and authorized L1 reversible activation not verified; tool restrictions preserved"
+      "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
+      "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
+      "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; live DB structural catalog access and three candidate image packaging defects resolved",
+      "Maintenance r2 actual SSO corrected-test retest, executor/driver, notice/progress binding, additional regressions and authorized reversible L1 activation not verified; tool restrictions preserved"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Actual current CVE evaluation and applicability pending; prior tool block preserved",
-        "Applicable private asset authorized access and full independent restore coverage; 37 additional backup checksum records passed, historical restore scope not complete",
-        "Actual cross-project contract and all applicable writer integration, lawful live DB catalog pending; source inventory and three-workspace builds verified, static package boundaries and final release packaging require further validation",
-        "Maintenance r2 native migration and builds verified; actual SSO corrected-test retest, real executor/driver/notice/progress, additional regressions and authorized L1 reversible activation not verified; tool restrictions preserved"
+        "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
+        "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
+        "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; live DB structural catalog access and three candidate image packaging defects resolved",
+        "Maintenance r2 actual SSO corrected-test retest, executor/driver, notice/progress binding, additional regressions and authorized reversible L1 activation not verified; tool restrictions preserved"
       ],
-      "rule": "No automatic reactivation, no blocked-operation bypass, no premature deployment or invented ETA."
+      "rule": "Do not repeat closed issues without changed evidence; respect all actual required gates and tool restrictions. No invented ETA."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1133,7 +1139,7 @@
       "source_entries_matched": 137,
       "generated_entries": 6,
       "original_migration_files": 129,
-      "live_database_catalog": "NOT_VERIFIED_DEFAULT_LOCAL_ROLE_ABSENT",
+      "live_database_catalog": "READ_ONLY_STRUCTURAL_CATALOG_VERIFIED_3_DATABASES",
       "evidence": "evidence/ueo/2026-12-02-1449.md"
     },
     "build_dependency_baseline": {
@@ -1156,6 +1162,30 @@
       "live_compiled_entries_matched": 143,
       "release_packaging": "NOT_VERIFIED",
       "additional_regression": "TOOL_BLOCKED_NOT_EXECUTED"
+    },
+    "issue_disposition": "control/G00-ISSUE-DISPOSITION.json",
+    "live_db_catalog": {
+      "status": "READ_ONLY_STRUCTURAL_CATALOG_VERIFIED",
+      "databases": 3,
+      "tables": 247,
+      "columns": 2421,
+      "indexes": 609,
+      "foreign_keys": 403,
+      "constraints": 1554,
+      "triggers": 42,
+      "routines": 1957,
+      "extension_installations": 10,
+      "private_catalog_sha256": "41ffebdc7b88a5f38cc7dcc190e49e4dead4e6f7e031164228ec10302adea135",
+      "full_original_db_acceptance": "NOT_VERIFIED"
+    },
+    "candidate_packaging": {
+      "status": "VERIFIED_LOCAL_OCI_ARCHIVE_NOT_DEPLOYED",
+      "images": 3,
+      "isolated_content_checks": 3,
+      "verified_blobs": 27,
+      "archive_bytes": 169351168,
+      "archive_sha256": "35cc7d322206868f4abde12de29574d5df2ffc4d9285af55c29782717e2f5557",
+      "evidence": "evidence/ueo/2026-12-02-1540.md"
     }
   }
 }
