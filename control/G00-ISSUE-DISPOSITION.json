@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T23:55:55+08:00",
+  "observed_at": "2026-12-03T00:46:45+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -200,6 +200,31 @@
         "remaining": 45185,
         "new_objects_this_round": 8,
         "evidence": "evidence/ueo/2026-12-03-0035.md"
+      },
+      "alternate_source_review": {
+        "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
+        "observed_at": "2026-12-03T00:45:00+08:00",
+        "precise_asset_site_supplement_entries": 9254,
+        "raw_audio_candidates": 0,
+        "filesystem_scan": {
+          "entries_per_host_limit": 60000,
+          "truncated": true,
+          "raw_audio_observed": 0
+        },
+        "encrypted_archives": {
+          "count": 6,
+          "bytes": 201467278,
+          "contents_not_opened": true
+        },
+        "receipt": {
+          "verified": 4350,
+          "bytes": 615361161,
+          "batches": 10,
+          "quick_check": "ok"
+        },
+        "new_objects": 0,
+        "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
+        "evidence": "evidence/ueo/2026-12-03-0041.md"
       }
     },
     {
@@ -281,19 +306,36 @@
       },
       "latest_isolated_candidate": {
         "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
-        "project": "AQM-V1.0",
-        "task_id": "AQM01",
-        "pr": 4,
-        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI01",
+        "pr": 5,
+        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
         "synthetic_tests": {
-          "passed": 17,
-          "total": 17
+          "passed": 14,
+          "total": 14
         },
-        "initial_source_tree_entries": 2754,
-        "named_test_candidates": 366,
-        "application_tests_executed": 0,
-        "evidence": "evidence/ueo/2026-12-02-2350.md",
-        "production_verified": false
+        "static_comparison": {
+          "inventory_handlers": 595,
+          "inventory_supported_route_entries": 594,
+          "openapi_path_items": 336,
+          "openapi_supported_operations": 423,
+          "exact_matches": 418,
+          "inventory_only_shapes": 176,
+          "openapi_only_shapes": 5,
+          "unsupported_inventory_paths": 1,
+          "unsupported_openapi_paths": 1,
+          "parameter_mismatches": 0,
+          "duplicate_shapes": 0,
+          "duplicate_operation_ids": 0,
+          "exit_code": 1,
+          "status": "REVIEW_REQUIRED"
+        },
+        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "production_verified": false,
+        "runtime_verified": false
       },
       "cx_g00_002_r2": {
         "status": "INDEPENDENT_RERUN_NOT_EXECUTED_ISOLATION_UNAVAILABLE",
@@ -303,7 +345,58 @@
         "codex_reported_tests": 21,
         "independent_tests_executed": 0,
         "evidence": "evidence/ueo/2026-12-02-2350.md"
-      }
+      },
+      "isolated_candidates": [
+        {
+          "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+          "project": "AQM-V1.0",
+          "task_id": "AQM01",
+          "pr": 4,
+          "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+          "synthetic_tests": {
+            "passed": 17,
+            "total": 17
+          },
+          "initial_source_tree_entries": 2754,
+          "named_test_candidates": 366,
+          "application_tests_executed": 0,
+          "evidence": "evidence/ueo/2026-12-02-2350.md",
+          "production_verified": false
+        },
+        {
+          "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01",
+          "pr": 5,
+          "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
+          "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+          "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+          "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
+          "synthetic_tests": {
+            "passed": 14,
+            "total": 14
+          },
+          "static_comparison": {
+            "inventory_handlers": 595,
+            "inventory_supported_route_entries": 594,
+            "openapi_path_items": 336,
+            "openapi_supported_operations": 423,
+            "exact_matches": 418,
+            "inventory_only_shapes": 176,
+            "openapi_only_shapes": 5,
+            "unsupported_inventory_paths": 1,
+            "unsupported_openapi_paths": 1,
+            "parameter_mismatches": 0,
+            "duplicate_shapes": 0,
+            "duplicate_operation_ids": 0,
+            "exit_code": 1,
+            "status": "REVIEW_REQUIRED"
+          },
+          "evidence": "evidence/ueo/2026-12-03-0041.md",
+          "production_verified": false,
+          "runtime_verified": false
+        }
+      ]
     }
   ],
   "constraints": [
