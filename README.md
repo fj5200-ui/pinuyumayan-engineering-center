@@ -301,3 +301,15 @@ NSR 是 P0 架構基礎，登錄序號20不是施工第20順位；先現有備�
 ## 10. 第29大工程｜PAI V1.0 卑南族 AI 語言智慧引擎
 
 依使用者「納入」，新增 PAI01–PAI96、32項工程驗收，原28工程不縮減。最新登錄合計 29 工程、2684 有效工項、891 工程驗收（另8取消工項及原附加閘門保留）。讀取 projects/PAI-V1.0/PLAN.md、tasks.json、ACCEPTANCE.md、acceptance.json、STATUS.md、models.json、dependencies.json 及 execution-state.json。FINT 必須讀取 projects/FINT-V1.0/extensions/PAI-V1.0.md。先四方言、模型權限/授權、資料及資源基線，再依G01/G03/G04/G06/G07真實契約協同；不等前28工程全部完工。MT雙向、TTS、STT四方言共16能力驗收＋16共用閘門；MT V3已透過Hugging Face模型庫直接核實模型卡、權重檔清單、四方言雙向支援及官方翻譯程式；V3優先、V2備選。三類模型標記已核實，不等於實際推論或正式品質已驗。Z1輕量共用Gateway、W1隔離CPU推論、S3資產、Android驗收與備份、Modal按需GPU且付費必須核實授權及預算，不增加第五台VPS。幕後AI，不新增聊天機器人；保留已取消字幕及既有資料/權限規範。每輪回報分方言實測、版本、資源、費用、阻塞與估時。全部適用必要正式複驗前不可全站結案。此次僅登錄不啟動施工/部署/重置/付費/排程。
+
+## 第30大工程｜OAPI V1.0 OpenAPI 開放介面與開發者平台
+
+本次完整匯入原十三節、OAPI01–96、16類／6原批、24候選公開路由、5開放等級、5配額等級、12開發者頁、6 CMS入口、4 SDK、13原驗收及全部散列技術規格，原圖與互動示意文字化。第29項已為PAI，本項改第30，原工號不改。最新登錄快照30工程、2,780有效工項、904原驗收；8取消項及全部附加閘門保留。
+- `projects/OAPI-V1.0/PLAN.md`：完整規劃。
+- `projects/OAPI-V1.0/tasks.json`：96逐項任務、初始相依及驗收證據欄位。
+- `projects/OAPI-V1.0/ACCEPTANCE.md`、`projects/OAPI-V1.0/acceptance.json`：13原驗收、96項映射及全部散列閘門。
+- `projects/OAPI-V1.0/STATUS.md`、`projects/OAPI-V1.0/execution-state.json`：真實0/96實作與正式複驗、0/13驗收。
+- `projects/OAPI-V1.0/specifications.json`、`projects/OAPI-V1.0/dependencies.json`、`projects/OAPI-V1.0/references.json`、`projects/OAPI-V1.0/USER-INSTRUCTIONS.md`：機器可讀規格、初始契約相依、引用及原指示。
+- `projects/FINT-V1.0/extensions/OAPI-V1.0.md`：最終全量複驗增補。
+
+先 OAPI01/06 盤點，NSR25–32、BAPI01–96特別是BAPI04/15/23/24/54共享能力由原責任工程實作，OAPI專注對外開放及開發者中心，不重造Gateway、資料庫、認證或監控。依OAPI原G1–G6及真實任務DAG協同UEO G01/G02/G03/G04/G06/G07（G00只核對規格/閘門），安全、欄位白名單、限流、測試、監控前置。OAS 3.2.1目標、3.1.2經驗證備選；實際工具鏈待驗。免費為主，不建付費機制；MT/TTS/STT及外部AI Gateway幕後不公開；依原授權限制，不恢復SDG41–48。REBUILD V2優先：Z1正式、W1開發、S3物件、Android/備份，DB/Redis/Worker實體位置待實證，原W1公開提案保留歷史；L1升級模式禁止公開API/文件/下載/快取繞過。OAPI89先盤點、等效遷移及回滾核對，實際退役需核准與替代正式初步複驗，OAPI96最終退役後全量複驗；不造成發布循環。Android真實驗收，Swift SDK原要求保留、缺iOS環境獨立未驗。完整正式產品、13原驗收及散列閘門全部適用正式通過才能結案。示意、配額、效能值皆非實測，須依實際基線核定。當前暫停排程及G00未解閘門不變；本次不新增實作、部署、重置、退役、DNS、付費或排程授權。
