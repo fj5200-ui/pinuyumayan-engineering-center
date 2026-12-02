@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T00:46:45+08:00",
+  "observed_at": "2026-12-03T01:07:00+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -225,6 +225,47 @@
         "new_objects": 0,
         "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
         "evidence": "evidence/ueo/2026-12-03-0041.md"
+      },
+      "latest_idle_io_observation": {
+        "status": "READ_ONLY_IDLE_BASELINE_NO_LOAD_COMPARISON",
+        "observed_at": "2026-12-03T01:01:34+08:00",
+        "samples": [
+          {
+            "seconds": 5.002,
+            "iowait_pct": 0,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.001,
+            "write_iops": 0.4
+          },
+          {
+            "seconds": 5.001,
+            "iowait_pct": 0.91,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.063,
+            "write_iops": 8.2
+          }
+        ],
+        "health_before": true,
+        "health_after": true,
+        "cpu_psi_some_avg10": 8.17,
+        "io_psi_some_avg10": 0.72,
+        "memory_psi_some_avg10": 0,
+        "restore_receipt": {
+          "verified": 4350,
+          "batches": 10,
+          "quick_check": "ok",
+          "new_objects": 0
+        },
+        "existing_swap_mib": 1023,
+        "swap_used_mib": 0,
+        "tuned_changed": false,
+        "zram_excluded": true,
+        "limitation": "No observed disk reads in either interval; cannot infer read await or sustained transfer capacity. Last real batch pressure/monitor gap remains; do not expand or start without verified monitor/stop capability.",
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
       }
     },
     {
@@ -306,36 +347,28 @@
       },
       "latest_isolated_candidate": {
         "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
-        "project": "BAPI-V1.0",
-        "task_id": "BAPI01",
-        "pr": 5,
-        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
-        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
-        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
-        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
-        "synthetic_tests": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01",
+        "pr": 6,
+        "head": "c90da76fbc93ca3d8dd4859e28708671411e5227",
+        "base": "08cbbe81e7aa7b99ea602daea33cf80ee79ff248",
+        "tests": {
           "passed": 14,
-          "total": 14
+          "total": 14,
+          "scope": "13 synthetic negative + 1 pinned public contract integration case; authored candidate executed on Z1"
         },
-        "static_comparison": {
-          "inventory_handlers": 595,
-          "inventory_supported_route_entries": 594,
-          "openapi_path_items": 336,
-          "openapi_supported_operations": 423,
-          "exact_matches": 418,
-          "inventory_only_shapes": 176,
-          "openapi_only_shapes": 5,
-          "unsupported_inventory_paths": 1,
-          "unsupported_openapi_paths": 1,
-          "parameter_mismatches": 0,
-          "duplicate_shapes": 0,
-          "duplicate_operation_ids": 0,
-          "exit_code": 1,
-          "status": "REVIEW_REQUIRED"
-        },
-        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "graph_nodes": 23,
+        "graph_edges": 25,
         "production_verified": false,
-        "runtime_verified": false
+        "runtime_verified": false,
+        "formal_acceptance": false,
+        "resource_limit": {
+          "affinity_cpu_count": 2,
+          "address_space_bytes": 8589934592,
+          "cpu_seconds": 20,
+          "second_heavy_job_verified": false
+        },
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
       },
       "cx_g00_002_r2": {
         "status": "INDEPENDENT_RERUN_NOT_EXECUTED_ISOLATION_UNAVAILABLE",
@@ -395,8 +428,40 @@
           "evidence": "evidence/ueo/2026-12-03-0041.md",
           "production_verified": false,
           "runtime_verified": false
+        },
+        {
+          "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+          "project": "NSR-V1.0",
+          "task_id": "NSR01",
+          "pr": 6,
+          "head": "c90da76fbc93ca3d8dd4859e28708671411e5227",
+          "base": "08cbbe81e7aa7b99ea602daea33cf80ee79ff248",
+          "tests": {
+            "passed": 14,
+            "total": 14,
+            "scope": "13 synthetic negative + 1 pinned public contract integration case; authored candidate executed on Z1"
+          },
+          "graph_nodes": 23,
+          "graph_edges": 25,
+          "production_verified": false,
+          "runtime_verified": false,
+          "formal_acceptance": false,
+          "resource_limit": {
+            "affinity_cpu_count": 2,
+            "address_space_bytes": 8589934592,
+            "cpu_seconds": 20,
+            "second_heavy_job_verified": false
+          },
+          "evidence": "evidence/ueo/2026-12-03-0100.md"
         }
-      ]
+      ],
+      "cx_g00_001_semantic_review": {
+        "status": "CHANGES_REQUIRED_OR_SCOPE_CLARIFICATION",
+        "pr": 3,
+        "head": "bd847f8fb87fc68353738aee734b748052fcfd1e",
+        "review": "Old resource policy and fixed package; unknown resource admission and current shared-S3/isolated-G01 policy require explicit reconciliation; no new execution.",
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
+      }
     }
   ],
   "constraints": [
