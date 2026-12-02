@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T17:08:30+08:00",
+  "observed_at": "2026-12-02T17:16:22+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -122,18 +122,23 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "48151 remaining published corpus objects plus applicable private assets and full independent recovery; 1384 independent audio copies and 8842 TTS records verified",
+      "scope": "45577 remaining published corpus objects plus applicable private assets and full independent recovery; 3958 independent audio copies and 8842 TTS records verified",
       "resolution_condition": "Resume pinned receipt-based corpus backup without redownloading verified objects; obtain actual remaining applicable private asset/full independent restore evidence. Do not treat public manifest as restored bytes.",
       "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0",
       "audio_restore": {
         "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
         "total": 49535,
-        "verified": 1384,
-        "remaining": 48151,
-        "verified_bytes": 206102159,
-        "receipt_sha256": "337d3f14a9312f75a90546957bbd5fa9f7bc1a977f244a17f22d25878f6950c7",
-        "status": "BATCHES_COMPLETE_FULL_RESTORE_PENDING",
-        "evidence": "evidence/ueo/2026-12-02-1706.md"
+        "verified": 3958,
+        "remaining": 45577,
+        "verified_bytes": 560530456,
+        "receipt_sha256": "d8e567a179a72c46456663c67a8feb79dd6a0248c0ed4878f590db8117c68d61",
+        "status": "PARTIAL_VERIFIED_SOURCE_PRESSURE_PAUSE",
+        "evidence": "evidence/ueo/2026-12-02-1716.md",
+        "next_worker_limit": 1,
+        "source_iowait_peak_sample_pct": 65.2,
+        "source_after_stop_iowait_pct": 0,
+        "uncommitted_temp_files": 0,
+        "local_locks_free": true
       }
     },
     {
