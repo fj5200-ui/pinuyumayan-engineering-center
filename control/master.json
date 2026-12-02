@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "control_id": "UEO-V1.0",
   "title": "統一自動化工程總控",
-  "status": "G00_PREFLIGHT_IN_PROGRESS",
+  "status": "G00_MANUAL_REPAIR_AUTOMATION_PAUSED",
   "created_on": "2026-12-01",
   "source_snapshot": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
   "source_of_truth": "registry.json",
@@ -560,10 +560,12 @@
     "dispatch": "Read latest commit and authoritative plan/task files each run; build dependency-ready queue, order P0/P1 and blocking impact, isolate work, no conflicting writes, checkpoint bounded batches.",
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
-    "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete"
+    "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
+    "automation_paused": true,
+    "pause_reason": "User requested manual resolution of remaining preflight issues; do not resume without user direction."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; GRUB-specific repair excluded per latest explicit user direction; other applicable target VPS/G00 necessary evidence remains mandatory. Dispatch first dependency-ready G01 batch in same round when remaining applicable preflight passes.",
+    "preflight": "MANUAL_REPAIR_PARTIAL_VERIFIED; no automatic G01 dispatch while automation paused. Applicable remaining G00 gates must pass.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -578,7 +580,7 @@
         "production-release",
         "dns-cutover"
       ],
-      "state": "UNVERIFIED_FOR_PRODUCTION; OS patch jobs use local exclusive patch locks",
+      "state": "COORDINATOR_IMPLEMENTED_AND_ISOLATED_TESTED; WRITER_INTEGRATION_AND_LIVE_RELEASE_FENCING_NOT_VERIFIED",
       "rule": "Use live atomic lease/fencing and verified owner, expiry, heartbeat; never equate public JSON with a live lock; stale lease requires proof and reconciliation; release only own lease."
     },
     "approval": "2026-12-02: user authorized target VPS updates and implementation through formal release and full acceptance subject to original gates; user personally completed W1/Z1 reset. No new reset, unverified DNS cutover, retirement, or expansion of scope authorized.",
@@ -624,7 +626,7 @@
       }
     },
     "target_vps_patch": {
-      "status": "IN_PROGRESS",
+      "status": "PARTIAL_VERIFIED_OS_PACKAGES_KERNEL_SERVICE_HEALTH",
       "scope": [
         "W1",
         "Z1",
@@ -636,19 +638,19 @@
       ],
       "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup.",
       "checkpoint": {
-        "W1": "PATCHED_KERNEL_ACTIVE_GRUB_DEFERRED_USER_APPROVED",
-        "Z1": "PATCHED_KERNEL_ACTIVE_GRUB_DEFERRED_USER_APPROVED",
-        "S3": "INITIAL_INSTALL_EXIT_0_AUTHENTICATED_READ_AND_SERVICE_REVIEW_PENDING",
-        "Android": "INITIAL_INSTALL_EXIT_0_START_REVIEW_PORT_COLLISION_BLOCKED",
+        "W1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_PENDING",
+        "Z1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_PENDING",
+        "S3": "INDEX_REFRESH_PASS_STALE_SERVICES_ZERO_AUTHENTICATED_PUBLISHED_AUDIO_GET_PASS",
+        "Android": "INDEX_REFRESH_PASS_STALE_SERVICES_ZERO_EMULATOR_BOOT_AND_ADB_PASS",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-grub-deferral.md"
+        "evidence": "evidence/ueo/2026-12-02-manual-repair.md"
       },
       "grub_exception": {
-        "status": "DEFERRED_USER_APPROVED",
-        "scope": "W1/Z1 grub-pc half-configured; bootloader-specific repair and rescue/reboot gate excluded from G00 dispatch",
-        "evidence": "evidence/ueo/2026-12-02-grub-deferral.md",
-        "not_a_pass": true,
-        "residual_risk": "Future package installation may fail; isolate the affected task if observed. No forced package installation or reboot for deferred GRUB."
+        "status": "PACKAGE_CONFIGURATION_REPAIRED_BOOTLOADER_REINSTALL_DEFERRED",
+        "scope": "W1/Z1 package status clean; existing boot sectors and GPT preserved; lab GRUB install passed. No independent rescue console for actual reinstall.",
+        "evidence": "evidence/ueo/2026-12-02-manual-repair.md",
+        "not_a_full_bootloader_pass": true,
+        "residual_risk": "Existing bootloader retained, old recovery kernel retained. Do not reinstall or reboot solely for GRUB without verified independent recovery."
       }
     }
   },
@@ -668,11 +670,11 @@
     "facebook": "Do not restart unauthorized persistent fetching.",
     "ai": "Backend only, free first, paid disabled unless authorized.",
     "grub": {
-      "status": "DEFERRED_USER_APPROVED",
-      "scope": "W1/Z1 grub-pc half-configured; bootloader-specific repair and rescue/reboot gate excluded from G00 dispatch",
-      "evidence": "evidence/ueo/2026-12-02-grub-deferral.md",
-      "not_a_pass": true,
-      "residual_risk": "Future package installation may fail; isolate the affected task if observed. No forced package installation or reboot for deferred GRUB."
+      "status": "PACKAGE_CONFIGURATION_REPAIRED_BOOTLOADER_REINSTALL_DEFERRED",
+      "scope": "W1/Z1 package status clean; existing boot sectors and GPT preserved; lab GRUB install passed. No independent rescue console for actual reinstall.",
+      "evidence": "evidence/ueo/2026-12-02-manual-repair.md",
+      "not_a_full_bootloader_pass": true,
+      "residual_risk": "Existing bootloader retained, old recovery kernel retained. Do not reinstall or reboot solely for GRUB without verified independent recovery."
     }
   },
   "reporting": {
@@ -843,12 +845,12 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "BLOCKED_REMAINING_G00_FUNCTIONAL_AND_SECURITY_VERIFICATION",
+    "status": "MANUAL_REPAIR_PARTIAL_VERIFIED_PAUSED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "User-approved GRUB deferral, not PASS. Both patched kernels active. Prioritize remaining Android, S3, backup/security/locks/L1 and first-batch dependencies; G01 dispatch immediately upon applicable gate clearance.",
+    "note": "Manual GRUB package configuration repaired without boot sector changes; Android boot/ADB and S3 real published audio origin reads verified; all four stale system services cleared; lock coordinator implemented and isolated tested; scheduler paused.",
     "local_dependency_audit": {
-      "projects": 10,
-      "tasks": 1000,
+      "projects": 13,
+      "tasks": 1280,
       "duplicates": 0,
       "local_cycles": 0,
       "missing_local_ids": 0,
@@ -857,12 +859,12 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T09:00:00+08:00",
+      "updated_at": "2026-12-02T10:42:00+08:00",
       "confidence": "LOW",
-      "reason": "Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified; S3 authenticated object read unavailable; stale service binaries and current CVE review; G00 full source, backup, lock and L1 mode reconciliation",
+      "reason": "W1/Z1 final official index refresh exit and current candidate check; Current CVE reconciliation and applicable container/dependency findings; old fallback kernel and unfixable findings separately documented; Other applicable private asset authenticated access/independent restore evidence; First-batch cross-project dependency and actual writer lock/fence integration; L1 approved real 3D video, legal admin entry end-to-end and reversible activation verification",
       "stages": {
         "G00": {
-          "status": "BLOCKED",
+          "status": "MANUAL_REPAIR_PARTIAL_PAUSED",
           "total": "PENDING_ESTIMATE",
           "remaining": "PENDING_ESTIMATE",
           "completion": "PENDING_ESTIMATE",
@@ -941,27 +943,28 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-grub-deferral.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-manual-repair.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified",
-      "S3 authenticated object read unavailable",
-      "stale service binaries and current CVE review",
-      "G00 full source, backup, lock and L1 mode reconciliation"
+      "W1/Z1 final official index refresh exit and current candidate check",
+      "Current CVE reconciliation and applicable container/dependency findings; old fallback kernel and unfixable findings separately documented",
+      "Other applicable private asset authenticated access/independent restore evidence",
+      "First-batch cross-project dependency and actual writer lock/fence integration",
+      "L1 approved real 3D video, legal admin entry end-to-end and reversible activation verification"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
-      "status": "CONDITIONAL",
-      "earliest_scheduled_opportunity": "2026-12-02T10:00:00+08:00",
+      "status": "PAUSED_AND_REMAINING_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Android root-owned ADB listener conflicts with dedicated startup guard; resolve process ownership before mutation; boot and ADB unverified",
-        "S3 authenticated object read unavailable",
-        "stale service binaries and current CVE review",
-        "G00 full source, backup, lock and L1 mode reconciliation"
+        "W1/Z1 final official index refresh exit and current candidate check",
+        "Current CVE reconciliation and applicable container/dependency findings; old fallback kernel and unfixable findings separately documented",
+        "Other applicable private asset authenticated access/independent restore evidence",
+        "First-batch cross-project dependency and actual writer lock/fence integration",
+        "L1 approved real 3D video, legal admin entry end-to-end and reversible activation verification"
       ],
-      "rule": "Dispatch same round when remaining applicable G00 gates and first-batch dependencies pass; no unconditional ETA."
+      "rule": "No automatic dispatch while paused; actual remaining mandatory gates and first-batch writer fencing must be verified."
     }
   }
 }
