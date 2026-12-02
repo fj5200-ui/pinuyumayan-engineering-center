@@ -12,9 +12,11 @@
     "dispatch": "Build independent ready queues. Apply G00-G01-RESTORE-OVERLAP.json for explicitly admitted independent isolated G01 candidate work; no formal stage promotion. Keep original task dependencies and actual lock/resource controls.",
     "not_parallel_orchestrators": true,
     "shared_state_writer": "Coordinator alone serializes public GitHub evidence/master/registry/projection writes using current version checks and a valid lease.",
-    "max_concurrent_lane_jobs_initial": 3,
+    "max_concurrent_lane_jobs_initial": 4,
     "max_active_workloads_per_target_host_initial": 1,
-    "reporting": "Retain G00 closure or actionable all-feasible-work-exhausted hard blocker notification. Persist every lane's actual status and evidence each round. No routine notification unless user asks."
+    "reporting": "Retain G00 closure or actionable all-feasible-work-exhausted hard blocker notification. Persist every lane's actual status and evidence each round. No routine notification unless user asks.",
+    "max_concurrent_lane_jobs_conditional": 5,
+    "acceleration_contract": "control/ACCELERATED-DISPATCH.json"
   },
   "lanes": [
     {
@@ -170,7 +172,8 @@
     "Start up to three eligible independent lane jobs initially, not a fixed promise of five concurrent jobs; keep S3 single-worker and one host-mutating/heavy workload per host. Adjust conservatively using measurements.",
     "When a tool or authorization blocks a lane, record concrete missing evidence and continue other eligible lanes rather than reporting only the first failure.",
     "Original complete specifications, 30 projects, 2780 effective tasks, 904 original acceptance and 8 cancellations, existing CVE scope correction, L1 constraints and G00 completion requirements remain unchanged.",
-    "New scoped policy control/G00-G01-RESTORE-OVERLAP.json is authoritative for overlapping isolated G01 candidate work and bounded repeated A batches. Existing G00 formal completion, source protection and all original actual production/recovery gates remain required."
+    "New scoped policy control/G00-G01-RESTORE-OVERLAP.json is authoritative for overlapping isolated G01 candidate work and bounded repeated A batches. Existing G00 formal completion, source protection and all original actual production/recovery gates remain required.",
+    "Latest control/ACCELERATED-DISPATCH.json supersedes the old maximum of three only for actually nonconflicting safe workloads. Start up to four; a fifth only after measured resources/locks/independence. Refill eligible queues in the same bounded hourly round. Original stage/safety/one-heavy-per-host/S3 protection remain."
   ],
   "evidence_state": "CONFIGURATION_ADOPTED_RUNTIME_MULTILANE_SMOKE_IN_PROGRESS_NOT_FULL_PRODUCTION_WRITER_INTEGRATION",
   "scope_extension": "control/G00-G01-RESTORE-OVERLAP.json"
