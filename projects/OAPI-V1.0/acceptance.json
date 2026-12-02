@@ -1,0 +1,1369 @@
+{
+  "project_id": "OAPI-V1.0",
+  "total": 13,
+  "verified": 0,
+  "original_acceptance": [
+    {
+      "id": "OAPI-AC01",
+      "name": "API 文件覆蓋率",
+      "target": "100% 核准上架端點",
+      "criteria": "由實際公開、授權路由清冊與公開/合作/受保護契約逐項比對；內部文件不得洩露。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC02",
+      "name": "API 契約測試",
+      "target": "100% 通過",
+      "criteria": "實際請求、回應、錯誤、分頁、格式、版本、SDK相容與breaking-change CI檢查；負向測試亦須通過。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC03",
+      "name": "權限隔離測試",
+      "target": "100% 通過",
+      "criteria": "匿名/Partner/Member/Admin/Internal、物件/欄位、資料下載、文件、Webhook、快取及升級模式負向測試。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC04",
+      "name": "公開 API P95 快取回應",
+      "target": "≤ 100 ms",
+      "criteria": "以核准負載、快取命中、環境、資料量、測點、樣本及期間實測。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC05",
+      "name": "一般資料查詢 P95",
+      "target": "≤ 300 ms",
+      "criteria": "一般查詢端到端實測；明示查詢範圍、併發、快取及資料量；高成本服務分列。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC06",
+      "name": "API 可用性目標",
+      "target": "≥ 99.95%",
+      "criteria": "依 OBS 觀測窗口、有效請求、錯誤預算與服務級別；不足窗口標 NOT_VERIFIED。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC07",
+      "name": "公開資料來源與授權",
+      "target": "100% 完整",
+      "criteria": "逐筆核准公開欄位、來源、授權、部落/語別（適用時）、更新日期、引用；第三方未授權不公開。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC08",
+      "name": "金鑰撤銷與停權",
+      "target": "驗證生效",
+      "criteria": "Key輪替、撤銷、應用停權、權杖/快取失效、Scope、CMS實際操作及稽核。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC09",
+      "name": "高風險安全漏洞",
+      "target": "0 項",
+      "criteria": "OWASP API Security Top 10、權限、輸入、限流、SSRF、防重放、文件及密鑰洩漏實測，去敏證據。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC10",
+      "name": "網站、CMS、Android",
+      "target": "全量串接驗收",
+      "criteria": "真實網站/CMS、Android建置安裝與功能驗證；模擬器與實機分列；非HTTP200代替業務驗收。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC11",
+      "name": "iOS SDK",
+      "target": "建置與契約驗證",
+      "criteria": "Swift SDK實際生成、建置與契約測試；既定缺iOS環境時將未驗能力獨立NOT_VERIFIED，保留補驗與完整規格。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC12",
+      "name": "重複服務",
+      "target": "完成整合清理",
+      "criteria": "與NSR/BAPI及其他原責任工程逐項對照，單一責任、等效遷移、引用與回滾驗證、必要核准、替代正式複驗後才退役，再全量回歸。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-AC13",
+      "name": "部署與回滾",
+      "target": "實際演練通過",
+      "criteria": "CI/CD、不可變產物、備份與獨立還原、真正部署/遷移鎖、授權、Z1發布、L1模式、回滾演練與正式環境複驗。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "additional_gates": [
+    {
+      "id": "OAPI-GATE01",
+      "criteria": "全站正式產品非 MVP/展示/骨架，96項適用必要實作及正式驗收，禁止部分通過。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE02",
+      "criteria": "共用BAPI Gateway/業務服務/API Client/IAM/OBS/媒體/搜尋等，保留既有原工號證據；無第二資料庫、第二登入或重複閘道。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE03",
+      "criteria": "24條公開路由依實際既有路由核定；活動、消息、日曆、搜尋及公開狀態同樣需逐項通過，無漏項。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE04",
+      "criteria": "OpenAPI 3.2.1工具鏈相容實測或經驗證3.1.2備選，JSON/YAML自動生成，分離公開、合作、會員、管理、內部存取面及文件。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE05",
+      "criteria": "開發者中心12頁、CMS 6管理入口及所有設定真實連動；原視覺、深淺色、響應式、多語、無障礙、骨架屏、局部回饋、圖表動態及Reduced Motion。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE06",
+      "criteria": "全部四SDK及互動Playground、範例、授權、隔離和異常；iOS例外分列；不冒稱全部平台已實測。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE07",
+      "criteria": "資料集JSON/CSV/GeoJSON、授權白名單、版本及下載異動，依既有業務授權不復活SDG41–48；受限文化、私有資料、未授權音檔不得外流。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE08",
+      "criteria": "免費優先，不建付費機制；初始五級配額依壓測校準，併發、查詢複雜度、批量下載、頻寬及高成本資源限制；PAI的MT/TTS/STT及外部AI Gateway不公開。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE09",
+      "criteria": "Webhook授權、簽章、防重放、SSR​F防護、有界重試、死信；清除私有網路與敏感資料外洩風險。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE10",
+      "criteria": "REBUILD V2 Z1正式、W1開發、S3物件、Android/備份；資料庫/快取/Worker落點待核定；無新增主機；L1過渡只保留授權管理及必要依賴，不開放公開API，不修補/重啟。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE11",
+      "criteria": "共用 Cloudflare 及正式服務存取控制，驗證維護模式不能藉API、文件、SDK、資料下載或快取繞過；不擅切DNS。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE12",
+      "criteria": "安全、授權白名單、限流、測試、監控及效能自首批前置；不等後期才保護公開資料。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE13",
+      "criteria": "公開repo僅存去敏證據；禁止Key、憑證、會員資料、私人紀錄與敏感操作秘密。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    },
+    {
+      "id": "OAPI-GATE14",
+      "criteria": "原13項與全部散列閘門均必須保留；逐項正式測試、版本、缺陷及證據；總控暫停與既有授權、G00未解閘門不變。",
+      "status": "NOT_VERIFIED",
+      "evidence": []
+    }
+  ],
+  "task_traceability": [
+    {
+      "task_id": "OAPI01",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "核對既有路由、使用端、正式版本、公開狀態與責任，建立清冊",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI02",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "建立 Public/Partner/Member/Admin/Internal 邊界與存取方式",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI03",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "沿用 /api/v1/；查現有路由相容、版本及命名",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI04",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "重用 BAPI Gateway，不另建第二閘道；維護模式不得繞過",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI05",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "透過共用業務服務，禁止另造文化資料庫",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI06",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "核對 NSR25–32、BAPI01–96 及相關工程，重用原工號和證據",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI07",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03"
+      ],
+      "criteria": [
+        "OAS 3.2.1 目標；實測框架、validator、renderer、SDK generator；不相容則記錄採 3.1.2",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI08",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03"
+      ],
+      "criteria": [
+        "共用 JSON Schema、輸入/輸出 DTO、分頁、過濾、例示；來源授權等欄位依資料型別",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI09",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03"
+      ],
+      "criteria": [
+        "獨立輸出公開/合作/管理/內部契約，管理及內部文件需真正保護",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI10",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03"
+      ],
+      "criteria": [
+        "沿用 BAPI RFC 9457 Problem Details，不洩漏內部例外",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI11",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03"
+      ],
+      "criteria": [
+        "NestJS 文件生成、JSON/YAML、文件與正式實作一致",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI12",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03"
+      ],
+      "criteria": [
+        "版本差異、breaking-change CI gate、舊介面相容遷移",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI13",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "tribes 清單與詳細、只公開核准部落及欄位",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI14",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "culture/history 與來源、授權、部落、日期及引用",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI15",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "ceremonies 依原業務公開限制，未核准不公開",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI16",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "clothing 保留來源、語別/部落等適用欄位",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI17",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "songs/stories 原資料和權利，禁止未授權再散布",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI18",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "places/geojson 依 TMAP 共用地理資料及公開精度/權限",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI19",
+      "acceptance_ids": [
+        "OAPI-AC07",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "languages 南王、知本、建和、西群分列，沿用原LL語別契約",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI20",
+      "acceptance_ids": [
+        "OAPI-AC07",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "dictionary 查詢/分頁，依來源授權，不混語別",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI21",
+      "acceptance_ids": [
+        "OAPI-AC07",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "sentences 例句及原始語別/來源",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI22",
+      "acceptance_ids": [
+        "OAPI-AC07",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "pronunciations 僅授權公開音檔，私有儲存不得洩漏",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI23",
+      "acceptance_ids": [
+        "OAPI-AC07",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "daily-word 接入原每日族語及語別切換",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI24",
+      "acceptance_ids": [
+        "OAPI-AC07",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "media 授權影音，重用原播放器/物件服務",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI25",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "datasets 目錄，標明資料範圍/版本",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI26",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "licenses、每筆資料適用來源/授權/引用/部落/語別/更新日",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI27",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "核准欄位白名單，過濾私人及未核准資料；預設拒絕",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI28",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "JSON/CSV 僅授權資料，限制下載資源",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI29",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "GeoJSON 僅公開許可座標與圖資",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI30",
+      "acceptance_ids": [
+        "OAPI-AC07"
+      ],
+      "criteria": [
+        "資料集版本、下載、changes 異動及撤銷/快取失效",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI31",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "PINUYUMAYAN DEVELOPERS 首頁、快速入門、4入口及請求回應示意",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI32",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "API Reference 採網站設計系統，不直接用裸 Swagger",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI33",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "資料集瀏覽/下載、授權與來源",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI34",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "我的應用、金鑰、用量、Webhook、SDK 等完整頁面",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI35",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "沿用 DSU/SCF 品牌及深淺色，概念示意非定案",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI36",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "響應式、多語、無障礙及真實操作",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI37",
+      "acceptance_ids": [
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "共用轉場及動效管理",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI38",
+      "acceptance_ids": [
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "骨架屏代替載入文字，保留錯誤/空狀態",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI39",
+      "acceptance_ids": [
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "Playground 真實等待/成功/錯誤/取消",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI40",
+      "acceptance_ids": [
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "用量與監控圖表局部更新及動效",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI41",
+      "acceptance_ids": [
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "異常回饋、開發者支援、服務狀態",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI42",
+      "acceptance_ids": [
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "Reduced Motion、鍵盤、焦點、對比、讀屏及響應式",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI43",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "既有單一會員及 IAM，不另設登入",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI44",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "匿名/一般/認證開發者分層，申請與審核",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI45",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "我的應用及所屬人/權限管理",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI46",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "Partner API 需審核授權",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI47",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "停權撤銷存取、失效快取及稽核",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI48",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "共用 SSU 案件支援、回報與串接協助",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI49",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "安全隨機生成、避免 URL/log 暴露，明文僅必要一次顯示",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI50",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "不可逆驗證雜湊或等效受控設計，禁止公開 Git 存密鑰",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI51",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "RBAC/ABAC/Scope 與公開/合作/會員/管理/內部隔離",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI52",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "Key rotation、revoke、停權及即時驗證",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI53",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "OAuth 2.0/OIDC、RFC9700，重用 IAM",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI54",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "物件/欄位層授權及 BOLA/BOPLA 負向測試",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI55",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "匿名 30/min、500/day 初始值；分散式計量",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI56",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "一般120/20000、認證300/100000、合作1000/500000、內部依服務；CMS可調",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI57",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "併發、查詢複雜度、下載、媒體頻寬及高成本服務限制",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI58",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "共用 Cloudflare WAF/DDoS/CDN；不公開資料庫",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI59",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "異常偵測、封鎖、429及監控，不記秘密",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI60",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "緊急停用、稽核；L1 升級模式公開 API 阻斷",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI61",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "共用 CMS OpenAPI與開發者管理，真實請求/Key/延遲/成功率及24h圖",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI62",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "開放狀態、欄位白名單、快取、限制，可配置且真實連動",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI63",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "開發者、應用及合作審核",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI64",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "金鑰、Scope、配額管理及真實執行",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI65",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "安全事件與請求稽核、用量歷史、限權去敏",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI66",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC08",
+        "OAPI-AC10"
+      ],
+      "criteria": [
+        "版本與文件發布、設定異動/審核/緊急停用",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI67",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC10",
+        "OAPI-AC11"
+      ],
+      "criteria": [
+        "TypeScript 契約生成與實際請求測試",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI68",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC10",
+        "OAPI-AC11"
+      ],
+      "criteria": [
+        "Python 契約生成與實際請求測試",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI69",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC10",
+        "OAPI-AC11"
+      ],
+      "criteria": [
+        "Kotlin 生成、建置及 Android 串接實測",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI70",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC10",
+        "OAPI-AC11"
+      ],
+      "criteria": [
+        "Swift 生成、建置與契約驗證；缺環境據實 NOT_VERIFIED，保留補驗",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI71",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC10",
+        "OAPI-AC11"
+      ],
+      "criteria": [
+        "隔離式測試，不暴露真實密鑰、私有路由或任意代理",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI72",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC10",
+        "OAPI-AC11"
+      ],
+      "criteria": [
+        "四 SDK 文件、範例、版本和下載",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI73",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC07",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "共用事件契約、核准資料變更 events",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI74",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC07",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "Webhook 訂閱/取消/Scope/授權",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI75",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC07",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "簽章驗證、時間窗、防重放及輪替",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI76",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC07",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "有界重試、死信、去重和觀測",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI77",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC07",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "阻斷私網/metadata/redirect/DNS rebinding 等 SSRF 風險",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI78",
+      "acceptance_ids": [
+        "OAPI-AC03",
+        "OAPI-AC07",
+        "OAPI-AC09"
+      ],
+      "criteria": [
+        "公開 changes、版本、合法異動紀錄及隱私過濾",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI79",
+      "acceptance_ids": [
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06"
+      ],
+      "criteria": [
+        "重用 Redis 及限流，按授權/語別/版本隔離快取",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI80",
+      "acceptance_ids": [
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06"
+      ],
+      "criteria": [
+        "HTTP Cache-Control/ETag；授權撤銷、維護模式及更新失效",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI81",
+      "acceptance_ids": [
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06"
+      ],
+      "criteria": [
+        "PostgreSQL/PostGIS 索引和查詢計畫",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI82",
+      "acceptance_ids": [
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06"
+      ],
+      "criteria": [
+        "共用 OTel/Prometheus/Grafana，去敏，真實監控",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI83",
+      "acceptance_ids": [
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06"
+      ],
+      "criteria": [
+        "慢請求及錯誤分析、P95 與可用性",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI84",
+      "acceptance_ids": [
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06"
+      ],
+      "criteria": [
+        "以實際負載、資料量及邊界測量快取P95≤100ms、一般≤300ms、可用性≥99.95%目標",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI85",
+      "acceptance_ids": [
+        "OAPI-AC10",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "網站/CMS/Android/iOS 契約與 Client，沿用 BAPI",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI86",
+      "acceptance_ids": [
+        "OAPI-AC10",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "統一 SSO 及權限，無獨立登入",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI87",
+      "acceptance_ids": [
+        "OAPI-AC10",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "重用 CII search、LL/AV/S3，events/news/calendar/status共用原業務",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI88",
+      "acceptance_ids": [
+        "OAPI-AC10",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "重用 OBS，禁止重複監控服務",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI89",
+      "acceptance_ids": [
+        "OAPI-AC10",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "盤點重複端點/元件、等效遷移、引用查驗、回滾、授權後才退役",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI90",
+      "acceptance_ids": [
+        "OAPI-AC10",
+        "OAPI-AC12"
+      ],
+      "criteria": [
+        "相容舊介面與破壞性變更治理，保留必要依賴",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI91",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06",
+        "OAPI-AC07",
+        "OAPI-AC08",
+        "OAPI-AC09",
+        "OAPI-AC10",
+        "OAPI-AC11",
+        "OAPI-AC12",
+        "OAPI-AC13"
+      ],
+      "criteria": [
+        "CI 契約/回歸、文件覆蓋率100%、契約測試100%",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI92",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06",
+        "OAPI-AC07",
+        "OAPI-AC08",
+        "OAPI-AC09",
+        "OAPI-AC10",
+        "OAPI-AC11",
+        "OAPI-AC12",
+        "OAPI-AC13"
+      ],
+      "criteria": [
+        "權限隔離100%、高風險漏洞0、OWASP API Security Top 10、Key撤銷與停權",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI93",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06",
+        "OAPI-AC07",
+        "OAPI-AC08",
+        "OAPI-AC09",
+        "OAPI-AC10",
+        "OAPI-AC11",
+        "OAPI-AC12",
+        "OAPI-AC13"
+      ],
+      "criteria": [
+        "網站/CMS/Android 全量實際串接；iOS SDK建置與契約，實機既定暫緩",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI94",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06",
+        "OAPI-AC07",
+        "OAPI-AC08",
+        "OAPI-AC09",
+        "OAPI-AC10",
+        "OAPI-AC11",
+        "OAPI-AC12",
+        "OAPI-AC13"
+      ],
+      "criteria": [
+        "實際 CI/CD、備份/復原、部署鎖及回滾演練",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI95",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06",
+        "OAPI-AC07",
+        "OAPI-AC08",
+        "OAPI-AC09",
+        "OAPI-AC10",
+        "OAPI-AC11",
+        "OAPI-AC12",
+        "OAPI-AC13"
+      ],
+      "criteria": [
+        "核准 Z1 正式發布，L1 管制、公開 API 不繞過；不擅切DNS",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    },
+    {
+      "task_id": "OAPI96",
+      "acceptance_ids": [
+        "OAPI-AC01",
+        "OAPI-AC02",
+        "OAPI-AC03",
+        "OAPI-AC04",
+        "OAPI-AC05",
+        "OAPI-AC06",
+        "OAPI-AC07",
+        "OAPI-AC08",
+        "OAPI-AC09",
+        "OAPI-AC10",
+        "OAPI-AC11",
+        "OAPI-AC12",
+        "OAPI-AC13"
+      ],
+      "criteria": [
+        "原13項驗收及所有散列條件、96工號正式複驗與FINT交接，未通過不可結案",
+        "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。"
+      ]
+    }
+  ]
+}
