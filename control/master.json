@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; pinned source file and cross-contract structural audit verified; actual semantic dependencies and mandatory release/preflight gates remain.",
+    "preflight": "IN_PROGRESS; independent Canonical scanner/data prepared and full public corpus ledger integrity verified; actual security evaluation and other mandatory gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -724,7 +724,7 @@
       }
     },
     "target_vps_patch": {
-      "status": "KNOWN_PATCHES_AND_Z1_REPORTED_FIX_VERSIONS_VERIFIED_RESIDUAL_CVE_APPLICABILITY_PENDING",
+      "status": "OFFICIAL_FEEDS_AND_PORTABLE_SCANNER_READY_EVALUATION_BLOCKED_RESIDUAL_REVIEW_PENDING",
       "scope": [
         "W1",
         "Z1",
@@ -741,7 +741,7 @@
         "S3": "LIVE_PATCHED_OPENSSL_3.5.10-r0_5_OF_5_PINNED_HEALTH_MOUNTS_AND_AUTHENTICATED_ORIGIN_SHA256_RANGE_PASS",
         "Android": "LEGACY_QA_PLAYWRIGHT_1.55.1_NPM_AUDIT_ZERO_EMULATOR_BOOT_PASS_BROWSER_RUNTIME_REVALIDATION_PENDING",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-1203.md"
+        "evidence": "evidence/ueo/2026-12-02-1339.md"
       },
       "grub_exception": {
         "status": "PACKAGE_CONFIGURATION_REPAIRED_BOOTLOADER_REINSTALL_DEFERRED",
@@ -749,6 +749,15 @@
         "evidence": "evidence/ueo/2026-12-02-manual-repair.md",
         "not_a_full_bootloader_pass": true,
         "residual_risk": "Existing bootloader retained, old recovery kernel retained. Do not reinstall or reboot solely for GRUB without verified independent recovery."
+      },
+      "independent_audit": {
+        "status": "PREPARED_NOT_EVALUATED_TOOL_BLOCK",
+        "scanner": "OpenSCAP 1.3.9",
+        "usn_generated_at": "2026-11-30T13:17:59",
+        "cve_generated_at": "2026-11-30T13:40:47",
+        "actual_scan_results": 0,
+        "source": "https://documentation.ubuntu.com/security/security-updates/oval/",
+        "evidence": "evidence/ueo/2026-12-02-1339.md"
       }
     },
     "oapi": {
@@ -952,9 +961,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_SOURCE_CONTRACT_REFERENCE_INTEGRITY_VERIFIED_LIVE_GATES_PENDING",
+    "status": "G00_OFFICIAL_SECURITY_SCAN_PREPARED_CORPUS_LEDGER_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Verified all project files at a pinned commit, cross-contract reference integrity and original retirement/extension rules. Tool blocked notice write; no change. No G01 dispatch or L1 change.",
+    "note": "Four current kernels healthy, all security candidates 0; official OVAL scanner prepared but evaluation tool blocked; complete public audio metadata verified, bounded backup inventory/gzip passed. No L1 change or G01 dispatch.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -970,9 +979,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T13:15:00+08:00",
+      "updated_at": "2026-12-02T13:39:18+08:00",
       "confidence": "LOW",
-      "reason": "Current CVE applicability and fresh post-patch scan reconciliation; four current APT security candidates zero but scanner snapshots unchanged; Applicable private asset authenticated access and full independent restoration coverage; All 302 pinned project blobs and 258 declared paths verified; all 10 dependency manifests and 840 task mirrors match. 219 cross-contract and 1227 candidate references resolve. Actual first-batch semantic contract readiness and writer integration pending; Maintenance r2 full build and native PG17 migration verified previously; corrected SSO retest and real executor/driver integration still blocked by tool restrictions; new notice integration write was blocked and not executed; Approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending",
+      "reason": "Canonical 2026-11-30 USN/CVE OVAL feeds and portable scanner verified; actual evaluation blocked by tool safety, no result. Current four APT security candidates zero; residual CVE applicability and old fallback kernel risk not closed; S3 public audio ledger 49535/49535 metadata and SQLite integrity verified; actual all private asset access and independent restore coverage pending; bounded gzip archive check passed; First-batch actual cross-project contract readiness and all applicable writer integration pending; pinned structural audit preserved; Maintenance r2 full build/native PG17 migration verified; corrected SSO retest and full executor/driver, notice/progress, approved binding and live L1 activation still not verified due tool restrictions and missing authorized end-to-end evidence",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1054,28 +1063,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1315.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1339.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Current CVE applicability and fresh post-patch scan reconciliation; four current APT security candidates zero but scanner snapshots unchanged",
-      "Applicable private asset authenticated access and full independent restoration coverage",
-      "All 302 pinned project blobs and 258 declared paths verified; all 10 dependency manifests and 840 task mirrors match. 219 cross-contract and 1227 candidate references resolve. Actual first-batch semantic contract readiness and writer integration pending",
-      "Maintenance r2 full build and native PG17 migration verified previously; corrected SSO retest and real executor/driver integration still blocked by tool restrictions; new notice integration write was blocked and not executed",
-      "Approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
+      "Canonical 2026-11-30 USN/CVE OVAL feeds and portable scanner verified; actual evaluation blocked by tool safety, no result. Current four APT security candidates zero; residual CVE applicability and old fallback kernel risk not closed",
+      "S3 public audio ledger 49535/49535 metadata and SQLite integrity verified; actual all private asset access and independent restore coverage pending; bounded gzip archive check passed",
+      "First-batch actual cross-project contract readiness and all applicable writer integration pending; pinned structural audit preserved",
+      "Maintenance r2 full build/native PG17 migration verified; corrected SSO retest and full executor/driver, notice/progress, approved binding and live L1 activation still not verified due tool restrictions and missing authorized end-to-end evidence"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Current CVE applicability and fresh post-patch scan reconciliation; four current APT security candidates zero but scanner snapshots unchanged",
-        "Applicable private asset authenticated access and full independent restoration coverage",
-        "All 302 pinned project blobs and 258 declared paths verified; all 10 dependency manifests and 840 task mirrors match. 219 cross-contract and 1227 candidate references resolve. Actual first-batch semantic contract readiness and writer integration pending",
-        "Maintenance r2 full build and native PG17 migration verified previously; corrected SSO retest and real executor/driver integration still blocked by tool restrictions; new notice integration write was blocked and not executed",
-        "Approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
+        "Canonical 2026-11-30 USN/CVE OVAL feeds and portable scanner verified; actual evaluation blocked by tool safety, no result. Current four APT security candidates zero; residual CVE applicability and old fallback kernel risk not closed",
+        "S3 public audio ledger 49535/49535 metadata and SQLite integrity verified; actual all private asset access and independent restore coverage pending; bounded gzip archive check passed",
+        "First-batch actual cross-project contract readiness and all applicable writer integration pending; pinned structural audit preserved",
+        "Maintenance r2 full build/native PG17 migration verified; corrected SSO retest and full executor/driver, notice/progress, approved binding and live L1 activation still not verified due tool restrictions and missing authorized end-to-end evidence"
       ],
-      "rule": "No automatic reactivation; do not equate structural audit with ready work or invent ETA."
+      "rule": "No automatic reactivation, no bypass of blocked actions, require actual approved execution and verification evidence; no fabricated ETA."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1091,6 +1098,23 @@
       "cross_candidates": 1227,
       "unknown_references": 0,
       "semantic_readiness": "NOT_VERIFIED"
+    },
+    "corpus_ledger": {
+      "status": "METADATA_INTEGRITY_VERIFIED_NOT_FULL_OBJECT_RESTORE",
+      "rows": 49535,
+      "unique_asset_keys": 49535,
+      "unique_object_keys": 49535,
+      "unique_sha256": 49137,
+      "invalid": 0,
+      "duplicate_asset_keys": 0,
+      "referenced_bytes": 6876853593,
+      "mime_counts": {
+        "audio/mpeg": 8220,
+        "audio/mp4": 122,
+        "audio/wav": 41193
+      },
+      "sqlite_integrity": "PASS",
+      "evidence": "evidence/ueo/2026-12-02-1339.md"
     }
   }
 }
