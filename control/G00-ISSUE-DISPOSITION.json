@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T16:14:59+08:00",
+  "observed_at": "2026-12-02T16:23:47+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -68,6 +68,13 @@
       "resolution": "Added recovery classifier and read-only local evidence collector, with existing writer-lock mutual exclusion, stable profile/state/journal observation and fail-closed review. 26 classifier tests, 10 collector tests, 2 real loopback Caddy observation groups passed. Staged in existing private runtime. No automated recovery writes or release authorization.",
       "evidence": "evidence/ueo/2026-12-02-1615.md",
       "production_status": "NOT_DEPLOYED"
+    },
+    {
+      "id": "MAINTENANCE_NATIVE_DB_READONLY_OBSERVATION",
+      "status": "RESOLVED_VERIFIED_ISOLATED",
+      "resolution": "Implemented restricted PG17 snapshot query/reader and before-after DB observation under existing shared local lock. Native PG17.12 groups 9/9; combined actual PG + actual loopback Caddy observation groups 11/11 including the same 9. Reviewer cannot read sensitive request columns or write DB. Source remains private isolated test workspace; attempted runtime installation tool blocked, not performed.",
+      "production_status": "NOT_INSTALLED_NOT_DEPLOYED",
+      "evidence": "evidence/ueo/2026-12-02-1624.md"
     }
   ],
   "open": [
@@ -88,8 +95,8 @@
     {
       "id": "MAINTENANCE_RUNTIME_RELEASE_CHAIN",
       "status": "OPEN_NOT_RELEASE_APPROVED",
-      "scope": "Actual SSO retest and protected endpoint, approved request consumer/driver, DB snapshot and independent recovery/write reconciliation, applied notice and authorized reversible L1 activation",
-      "resolution_condition": "Bind and validate actual authorized DB snapshots, release authority and writer leases, actual executor/driver/result and protected SSO/notice flows. Readonly classifier and stable local evidence collection are already implemented and verified in isolation; do not repeat without changed evidence or bypass blocked actions.",
+      "scope": "Corrected SSO/MFA retest and protected endpoint, tested native snapshot reader installation and actual production connection role binding, approved consumer/driver/recovery writes, applied notice and reversible L1 activation",
+      "resolution_condition": "Read-only native PG17.12 + actual proxy observation passed in isolation; do not repeat that component without changed evidence. Obtain permitted actual installation/binding, independent authorization and real writer lease/driver/rollback evidence, protected SSO and announcement publication. Do not bypass blocked actions.",
       "owner": "IAM-VNext / ADM-V9 / INF-V2 / BAPI-V1.0"
     },
     {
