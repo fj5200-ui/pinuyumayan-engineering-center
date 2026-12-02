@@ -1,0 +1,37 @@
+# ISOLATED TEST ONLY: fixture hostnames, synthetic responses.
+# All authentication paths and CMS are intentionally blocked.
+# Never deploy this as the L1 production configuration.
+{
+ auto_https off
+ admin off
+}
+:18080 {
+ header Cache-Control "no-store, max-age=0"
+ @web host web.fixture.test www.fixture.test
+ handle @web {
+  @upgradeAssets {
+   method GET HEAD
+   path /__pinu_upgrade/upgrade.css /__pinu_upgrade/upgrade.js /__pinu_upgrade/upgrade-original.png /__pinu_upgrade/progress.json
+  }
+  handle @upgradeAssets {
+   respond "UPGRADE_ASSET_FIXTURE" 200
+  }
+  handle {
+   respond "UPGRADE_PAGE_FIXTURE" 503
+  }
+ }
+ @api host api.fixture.test
+ handle @api {
+  @privateDocs path /docs /docs/* /openapi.json
+  handle @privateDocs {
+   respond 404
+  }
+  handle {
+   header Content-Type application/json
+   respond "{\"status\":\"maintenance\"}" 503
+  }
+ }
+ handle {
+  respond 403
+ }
+}
