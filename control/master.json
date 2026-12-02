@@ -927,6 +927,13 @@
           }
         ],
         "latest_evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      },
+      "latest_002_r2_review": {
+        "status": "ISOLATION_NOT_AVAILABLE_TEST_NOT_EXECUTED",
+        "head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+        "candidate_base": "844b6fe679810b9ea6104a106df6e14be765107f",
+        "independent_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md"
       }
     },
     "isolated_g01_candidate_scope": {
@@ -935,10 +942,26 @@
       "formal_active_scope": "G00_ONLY",
       "candidate_scope": "G00_PLUS_INDEPENDENT_G01_ISOLATED_CANDIDATES",
       "full_g01_dispatch": false,
-      "actual_candidate_jobs_started": 0,
+      "actual_candidate_jobs_started": 1,
       "original_g00_completion": false,
       "source_restore_gate": "OPEN_AFFECTED_OPERATIONS_ONLY",
-      "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md"
+      "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md",
+      "latest_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "AQM-V1.0",
+        "task_id": "AQM01",
+        "pr": 4,
+        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "synthetic_tests": {
+          "passed": 17,
+          "total": 17
+        },
+        "initial_source_tree_entries": 2754,
+        "named_test_candidates": 366,
+        "application_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md",
+        "production_verified": false
+      }
     },
     "conditional_max_concurrent_lane_jobs": 5,
     "accelerated_dispatch": {
@@ -950,6 +973,12 @@
       "target": "2026-12-09T23:00:00+08:00",
       "actual_acceleration_verified": false,
       "evidence": "evidence/ueo/2026-12-02-2321-dispatch-acceleration.md"
+    },
+    "storage_upgrade_hold": {
+      "status": "HOLD_PENDING_USER_CONFIRMATION_AND_POST_UPGRADE_VERIFICATION",
+      "source": "2026-12-02 23:30 instruction",
+      "scope": "S3 and A dependent restore, maintenance, mutation, load testing",
+      "evidence": "evidence/ueo/2026-12-02-2350.md"
     }
   },
   "gates": {
@@ -1378,7 +1407,7 @@
     "phase": "G00",
     "status": "G00_MULTILANE_CONFIGURED_A_E_SMOKE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "A added 128 verified objects; partial source sample overlap, monitor stopped on conservative rise and batch already completed on observation. E independent baseline 53/53, current 44/53; CX-G00-002 changes required. No original acceptance changed.",
+    "note": "AQM01 first independent isolated G01 child candidate: PR #4, 17 synthetic tests passed, 2754 initial-tree entries classified; original acceptance unchanged. Storage/A HOLD; R2 independent tests not executed due to unavailable isolation. Formal G00 remains open.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1394,9 +1423,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T23:22:00+08:00",
+      "updated_at": "2026-12-02T23:55:55+08:00",
       "confidence": "LOW",
-      "reason": "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Storage provider upgrade HOLD: no new recovery increment, last 4342/49535; target feasibility low, actual safe throughput after verified resumption pending. AQM01 isolated candidate PR open; writer, maintenance/SSO, current security and full recovery remain unresolved.",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1486,17 +1515,17 @@
       },
       "operating_target": {
         "deadline": "2026-12-09T23:00:00+08:00",
-        "status": "USER_REQUESTED_HIGH_RISK_TARGET_NOT_VERIFIED_FORECAST",
+        "status": "HIGH_RISK_TARGET_STORAGE_HOLD_FIRST_DAY_FEASIBILITY_PENDING",
         "confidence": "LOW",
         "contract": "control/ACCELERATED-DISPATCH.json",
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
-        "actual_accelerated_throughput": "NOT_VERIFIED",
+        "actual_accelerated_throughput": "NOT_VERIFIED_STORAGE_HOLD",
         "full_product": true
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-2222.md",
-    "latest_run": "2026-12-02T22:23:29+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-02-2350.md",
+    "latest_run": "2026-12-02T23:50:58+08:00",
     "stage": "G00",
     "blockers": [
       "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.",
@@ -1699,6 +1728,32 @@
         "contract": "control/CVE-GATE-SCOPE.json",
         "rule": "The blocked independent OpenSCAP invocation and stale CVE dataset are an unresolved evidence limitation, not by themselves a global hard blocker of isolated non-production development. Keep actual known applicable material risks as affected-operation blockers. Complete current applicability, remediation and supported verification before the affected production release/exposure or privileged high-risk operation. Never mark the unexecuted scan or unverified residual risk PASS. No alternative execution to evade a tool restriction."
       }
-    ]
+    ],
+    "latest_round": {
+      "evidence": "evidence/ueo/2026-12-02-2350.md",
+      "active_lanes": [
+        "E"
+      ],
+      "isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "AQM-V1.0",
+        "task_id": "AQM01",
+        "pr": 4,
+        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "synthetic_tests": {
+          "passed": 17,
+          "total": 17
+        },
+        "initial_source_tree_entries": 2754,
+        "named_test_candidates": 366,
+        "application_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md",
+        "production_verified": false
+      },
+      "storage_hold": true,
+      "new_restore_objects": 0,
+      "formal_phase_dispatch": false,
+      "original_completion_counts_unchanged": true
+    }
   }
 }
