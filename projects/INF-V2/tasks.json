@@ -627,7 +627,8 @@
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-0700.md",
         "evidence/ueo/2026-12-02-0800.md",
-        "evidence/ueo/2026-12-02-0900.md"
+        "evidence/ueo/2026-12-02-0900.md",
+        "evidence/ueo/2026-12-02-grub-deferral.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -663,16 +664,25 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Both new kernels active, SSH/systemd healthy, no pending reboot. grub-pc remains half-configured. Android fresh start review rejected by live guard due to root-owned ADB port collision; no active review or foreign process mutation. S3/Android stale service checks remain."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "DEFERRED_USER_APPROVED",
+          "summary": "GRUB half-configuration explicitly deferred from dispatch gate by user; no PASS. Patched kernels active; other applicable verification remains required. If package install actually fails, block only affected task."
         }
       ],
       "release": null,
       "rollback": null,
       "blockers": [
-        "W1/Z1 GRUB configuration and independent rescue readiness",
         "Android ADB port ownership conflict; runtime not verified",
         "S3 authenticated read, residual service and CVE review"
       ],
-      "next_task": null
+      "next_task": null,
+      "approved_exception": {
+        "status": "DEFERRED_USER_APPROVED",
+        "scope": "GRUB only",
+        "evidence": "evidence/ueo/2026-12-02-grub-deferral.md"
+      }
     },
     {
       "id": "INF-R14",
