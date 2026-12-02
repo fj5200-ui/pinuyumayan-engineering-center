@@ -225,7 +225,9 @@
         "evidence/ueo/2026-12-02-0800.md",
         "evidence/ueo/2026-12-02-0900.md",
         "evidence/ueo/2026-12-02-manual-repair.md",
-        "evidence/ueo/2026-12-02-1147.md"
+        "evidence/ueo/2026-12-02-1147.md",
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -271,6 +273,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Four target VPS package and service health rechecked; full inventory/long-duration baseline acceptance remains pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Measured all five host resources, service counts and 24h monitoring; actual provider bills, full service purposes and performance tests remain pending."
         }
       ],
       "release": null,
@@ -292,12 +299,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Measured all five host resources, service counts and 24h monitoring; actual provider bills, full service purposes and performance tests remain pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -378,7 +394,9 @@
         "evidence/ueo/2026-12-02-0800.md",
         "evidence/ueo/2026-12-02-0900.md",
         "evidence/ueo/2026-12-02-manual-repair.md",
-        "evidence/ueo/2026-12-02-1147.md"
+        "evidence/ueo/2026-12-02-1147.md",
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -424,6 +442,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Four target VPS package and service health rechecked; full inventory/long-duration baseline acceptance remains pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Measured all five host resources, service counts and 24h monitoring; actual provider bills, full service purposes and performance tests remain pending."
         }
       ],
       "release": null,
