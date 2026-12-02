@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; read-only recovery classifier and local observation collector verified in isolation, all required live runtime, security, restore and release gates retained.",
+    "preflight": "IN_PROGRESS; actual PostgreSQL/Caddy read-only recovery observation verified in isolation, runtime installation blocked; mandatory live runtime and other preflight gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -731,9 +731,25 @@
           "automatic_write": false,
           "classifier_sha256": "11af5fd9a74c577fae527ecef9d96226e72790d04578ae452bcac60a0a8e3bff",
           "collector_sha256": "5aac045ec0cabe8055731e8d37152ddee965667c7b1af65c1ce27d674679e058",
-          "actual_db_snapshot_reader": "NOT_VERIFIED",
+          "actual_db_snapshot_reader": "NATIVE_PG17_12_AND_PROXY_OBSERVATION_VERIFIED_ISOLATED_RUNTIME_INSTALL_BLOCKED",
           "release_reconciliation": "NOT_VERIFIED",
-          "evidence": "evidence/ueo/2026-12-02-1615.md"
+          "evidence": "evidence/ueo/2026-12-02-1615.md",
+          "db_integration": {
+            "status": "ISOLATED_SOURCE_AND_TESTS_VERIFIED_NOT_INSTALLED",
+            "native_tests": 9,
+            "combined_groups": 11,
+            "additional_actual_proxy_groups": 2,
+            "readonly_role_verified": true,
+            "automatic_write": false,
+            "existing_runtime_new_files": 0,
+            "source_hashes": {
+              "grants": "051cdc1c6f25e9ce4d01255c47f7f6a8eb077fa5379ce6c005324fa5d6cd7559",
+              "query": "babe71178d9e78296c5c0729cffbe0e52606a5bcbccae0bee2641bd0e058c9fa",
+              "reader": "a968ac0fd6a9b6ce1ca32bfb3a2af26b29769c31432f84a3ef9ddeb5ea5118a6",
+              "collector": "eeb0234935de4bf19e87c9e871857e2d63260e977564bf2786a3aa6fb9473773"
+            },
+            "evidence": "evidence/ueo/2026-12-02-1624.md"
+          }
         }
       }
     },
@@ -991,9 +1007,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_READONLY_RECOVERY_COMPONENTS_AND_REAL_PROXY_OBSERVATION_VERIFIED",
+    "status": "G00_NATIVE_DB_AND_PROXY_READONLY_OBSERVATION_VERIFIED_INSTALL_BLOCKED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "New read-only recovery classifier and stable local evidence collector staged, 26+10+2 groups passed including actual loopback Caddy read-only observations. Existing SSO dependency source reviewed; no new allowlist, recovery write, production release or dispatch.",
+    "note": "Added restricted PostgreSQL read-only snapshot/grants contract and integrated collector. 11/11 native PG17.12 and joint Caddy observation groups passed, including prior 9. Installing new files into existing maintenance runtime blocked; files remain isolated, no production role, writes or activation.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1009,9 +1025,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T16:14:59+08:00",
+      "updated_at": "2026-12-02T16:23:47+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests; Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; Maintenance r2 corrected SSO retest, actual authorized DB snapshots and executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; isolated frontend startup, dynamic progress bind, and readonly recovery evidence components verified",
+      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests; Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; Maintenance r2 corrected SSO retest, native snapshot reader actual runtime installation (tool blocked) and approved connection binding, real executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; native PG17.12 + real Caddy readonly observations verified in isolation",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1093,14 +1109,14 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1615.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1624.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
       "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
       "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
       "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending",
-      "Maintenance r2 corrected SSO retest, actual authorized DB snapshots and executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; isolated frontend startup, dynamic progress bind, and readonly recovery evidence components verified"
+      "Maintenance r2 corrected SSO retest, native snapshot reader actual runtime installation (tool blocked) and approved connection binding, real executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; native PG17.12 + real Caddy readonly observations verified in isolation"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
@@ -1110,9 +1126,9 @@
         "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
         "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
         "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending",
-        "Maintenance r2 corrected SSO retest, actual authorized DB snapshots and executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; isolated frontend startup, dynamic progress bind, and readonly recovery evidence components verified"
+        "Maintenance r2 corrected SSO retest, native snapshot reader actual runtime installation (tool blocked) and approved connection binding, real executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; native PG17.12 + real Caddy readonly observations verified in isolation"
       ],
-      "rule": "Do not repeat closed component tests without changed evidence; no blocked-operation bypass or release without actual applicable acceptance."
+      "rule": "Keep isolated verified components, no repeated inventory or blocked-operation bypass; actual mandatory gates retained."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
