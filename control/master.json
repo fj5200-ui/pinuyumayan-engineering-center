@@ -9,24 +9,45 @@
   "protocol": "ORCHESTRATOR.md",
   "runbook": "MASTER-CONTROL.md",
   "snapshot_audit": {
-    "project_count": 29,
-    "task_records": 2692,
-    "active_tasks": 2684,
+    "project_count": 30,
+    "task_records": 2788,
+    "active_tasks": 2780,
     "cancelled_tasks": 8,
-    "original_acceptance_count": 891,
+    "original_acceptance_count": 904,
     "registered_implementation_passed": 0,
     "registered_production_passed": 0,
     "registered_acceptance_verified": 0,
-    "task_files_parsed": 29,
+    "task_files_parsed": 30,
     "within_project_duplicate_ids": 0,
     "missing_task_ids": 0,
-    "scope": "Previous verified 28-project structural audit plus new PAI generated task file and registry totals at this commit; original files preserved. Full semantic traceability, live runtime, and cross-project DAG remain unverified.",
+    "scope": "Previous 29-project structural audit retained; new OAPI tasks parsed and locally checked for 96 unique IDs and acyclic local dependencies; registry counts recomputed. No re-audit of other 29 task files, full semantic/cross-project DAG/live state remain unverified.",
     "prior_snapshot_preserved": {
       "source_commit": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
       "project_count": 28,
       "task_records": 2596,
       "active_tasks": 2588,
       "original_acceptance_count": 859
+    },
+    "previous_29_project_snapshot": {
+      "project_count": 29,
+      "task_records": 2692,
+      "active_tasks": 2684,
+      "cancelled_tasks": 8,
+      "original_acceptance_count": 891,
+      "registered_implementation_passed": 0,
+      "registered_production_passed": 0,
+      "registered_acceptance_verified": 0,
+      "task_files_parsed": 29,
+      "within_project_duplicate_ids": 0,
+      "missing_task_ids": 0,
+      "scope": "Previous verified 28-project structural audit plus new PAI generated task file and registry totals at this commit; original files preserved. Full semantic traceability, live runtime, and cross-project DAG remain unverified.",
+      "prior_snapshot_preserved": {
+        "source_commit": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
+        "project_count": 28,
+        "task_records": 2596,
+        "active_tasks": 2588,
+        "original_acceptance_count": 859
+      }
     }
   },
   "projects": [
@@ -435,6 +456,20 @@
       "status_file": "projects/PAI-V1.0/STATUS.md",
       "initial_step": "B01 PAI01–12：先既有AI資產、模型與授權、四方言、語料、容量及品質基線；與原工程協同。",
       "source": "registry.json"
+    },
+    {
+      "id": "OAPI-V1.0",
+      "registration_order": 30,
+      "name": "OpenAPI 開放介面與開發者平台建設",
+      "task_range": "OAPI01–OAPI96",
+      "active_count": 96,
+      "original_acceptance_count": 13,
+      "plan": "projects/OAPI-V1.0/PLAN.md",
+      "tasks": "projects/OAPI-V1.0/tasks.json",
+      "acceptance": "projects/OAPI-V1.0/ACCEPTANCE.md",
+      "status_file": "projects/OAPI-V1.0/STATUS.md",
+      "initial_step": "G1 OAPI01–12（先 OAPI01/06 盤點及BAPI/NSR契約核對）；安全、資料白名單、限流、測試與監控前置。依真實DAG協同UEO G01/G02/G03/G04/G06/G07；G00暫停不解除。",
+      "source": "registry.json"
     }
   ],
   "groups": [
@@ -447,7 +482,8 @@
         "FINT-V1.0",
         "NSR-V1.0",
         "DBM-V1.0",
-        "PAI-V1.0"
+        "PAI-V1.0",
+        "OAPI-V1.0"
       ],
       "milestone": "原始規格完整核對、舊功能/資料/版本/服務清冊；備份獨立還原、授權及重置狀態證據。未過不可重置、切換或新基建施工。",
       "kind": "preflight"
@@ -464,7 +500,8 @@
         "AQM-V1.0",
         "CICD-V1.0",
         "OBS-V1.0",
-        "PAI-V1.0"
+        "PAI-V1.0",
+        "OAPI-V1.0"
       ],
       "milestone": "依核准拓撲、資料契約、API、權限、測試、供應鏈、部署、監控及復原建立可測環境；安全、品質與觀測在第一天前置。",
       "kind": "foundation"
@@ -474,7 +511,8 @@
       "name": "共用設計及框架",
       "projects": [
         "DSU-V1.0",
-        "SCF-V1.0"
+        "SCF-V1.0",
+        "OAPI-V1.0"
       ],
       "milestone": "核定共用設計與運行契約、路由、狀態、動效、骨架屏、無障礙；先共用元件再各模組遷移。九站1028項及NAD01–28逐項核對適用性。",
       "kind": "shared"
@@ -487,7 +525,8 @@
         "CII-V2",
         "ADM-V9",
         "ESI-V1",
-        "PAI-V1.0"
+        "PAI-V1.0",
+        "OAPI-V1.0"
       ],
       "milestone": "單一會員權限、資料/內容關聯、CMS與外部服務契約；先交付可被業務使用的介面，不要求整個工程先結案。",
       "kind": "shared"
@@ -502,7 +541,8 @@
         "LL-V8.0",
         "EV-V7.0",
         "NEWS-V1.0",
-        "PAI-V1.0"
+        "PAI-V1.0",
+        "OAPI-V1.0"
       ],
       "milestone": "各內容模組真實資料、頁面、搜尋、CMS、共同播放器/地圖/語料及遷移等效驗證。",
       "kind": "domain"
@@ -525,7 +565,8 @@
         "HP-V8.0",
         "SEO-V1.0",
         "APP-V1.0",
-        "PAI-V1.0"
+        "PAI-V1.0",
+        "OAPI-V1.0"
       ],
       "milestone": "首頁整合真實資料、SEO規格先期協作、Android實際建置安裝測試；iOS既定實測暫緩獨立NOT_VERIFIED。",
       "kind": "integration"
@@ -542,7 +583,8 @@
         "LSI-V1.0",
         "INF-V2",
         "DBM-V1.0",
-        "PAI-V1.0"
+        "PAI-V1.0",
+        "OAPI-V1.0"
       ],
       "milestone": "先完整適用必要的部署前閘門、備份/復原/授權/鎖，再正式發布與複驗；已獲授權且替代驗證後才退役舊元件，退役後全量回歸。長期觀測未達窗口據實列未驗。",
       "kind": "release"
@@ -652,6 +694,15 @@
         "not_a_full_bootloader_pass": true,
         "residual_risk": "Existing bootloader retained, old recovery kernel retained. Do not reinstall or reboot solely for GRUB without verified independent recovery."
       }
+    },
+    "oapi": {
+      "required": true,
+      "project_id": "OAPI-V1.0",
+      "status": "PENDING",
+      "phase": "G00 read-only scope and preflight; G01 early contracts/security; G02 UI; G03 IAM/CMS; G04 domain API; G06 SDK/integration; G07 formal verification",
+      "acceptance": "projects/OAPI-V1.0/acceptance.json",
+      "fint_extension": "projects/FINT-V1.0/extensions/OAPI-V1.0.md",
+      "requirement": "All applicable 96 items, original 13 criteria and additional gates. Reuse original BAPI/NSR contracts; no public API until authorized dataset/field whitelist, security, rate limits and docs separation. No MT/TTS/STT public; no paid plan. Z1 production, W1 engineering. Respect L1 maintenance gate and paused automation. No dispatch/authorization added."
     }
   },
   "cancelled": [
