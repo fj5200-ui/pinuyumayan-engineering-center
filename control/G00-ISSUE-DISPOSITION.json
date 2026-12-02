@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T01:07:00+08:00",
+  "observed_at": "2026-12-03T01:56:57+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -486,5 +486,41 @@
   "constraints": [
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
-  ]
+  ],
+  "latest_evidence": "evidence/ueo/2026-12-03-0151.md",
+  "latest_dbm01_candidate": {
+    "project": "DBM-V1.0",
+    "task_id": "DBM01",
+    "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+    "pr": 8,
+    "head": "f64ae8de07514e62cd72a1dd4395f159dfc10472",
+    "base": "99ce87cd32a3b1f1767f45bc039fa9cba7636d32",
+    "tests": {
+      "passed": 15,
+      "total": 15
+    },
+    "snapshot_sha256": "41ffebdc7b88a5f38cc7dcc190e49e4dead4e6f7e031164228ec10302adea135",
+    "fk_targets_resolved": 403,
+    "fk_total": 403,
+    "structural_findings": 0,
+    "review_flags": {
+      "domain_identity_missing": 8,
+      "extension_schema_outside_capture": 3,
+      "security_definer_review": 3
+    },
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-0151.md"
+  },
+  "tuned_preflight": {
+    "status": "APT_SIMULATION_ONLY_NO_RUNTIME_CHANGE",
+    "version": "2.21.0-1ubuntu2",
+    "new_packages": 5,
+    "upgraded": 0,
+    "removed": 0,
+    "not_upgraded": 2,
+    "dpkg_audit_empty": true,
+    "source_health_http": 200,
+    "zram_excluded": true,
+    "evidence": "evidence/ueo/2026-12-03-0151.md"
+  }
 }
