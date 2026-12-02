@@ -1,5 +1,6 @@
 """Correlate scoped public evidence without interpreting it as acceptance."""
 
+from datetime import datetime, time
 import re
 
 
@@ -9,8 +10,11 @@ DISPOSITION = "control/G00-ISSUE-DISPOSITION.json"
 MASTER = "control/master.json"
 LANES = "control/G00-MULTILANE-DISPATCH.json"
 CVE_SCOPE = "control/CVE-GATE-SCOPE.json"
-AUDIO_PRIOR_REPORT = "evidence/ueo/2026-12-02-1934-multilane.md"
-AUDIO_LATEST_REPORT = "evidence/ueo/2026-12-02-2000.md"
+AUDIO_ROUND_PATH = re.compile(
+    r"evidence/ueo/(?P<date>[0-9]{4}-[0-9]{2}-[0-9]{2})-"
+    r"(?P<hour>[0-9]{2})(?P<minute>[0-9]{2})(?:-[a-z0-9]+)*\.md"
+)
+PARTIAL_MONITORING = "PARTIAL_OVERLAP_MONITOR_STOPPED_ON_RISE_BATCH_ALREADY_FINISHED_WHEN_OBSERVED"
 
 
 class EvidenceMismatch(ValueError):
@@ -130,33 +134,162 @@ def isolated_build(read_json, read_text, path, report, _management_revision):
                       "maintenance_patch_sha256": patch}
 
 
+def audio_round(path):
+    round_id = AUDIO_ROUND_PATH.fullmatch(path) if isinstance(path, str) else None
+    require(round_id is not None, "invalid_evidence_path")
+    try:
+        datetime.fromisoformat(f"{round_id['date']}T{round_id['hour']}:{round_id['minute']}")
+    except ValueError as exc:
+        raise EvidenceMismatch("invalid_evidence_path") from exc
+    return round_id
+
+
+def audio_checkpoint(read_json):
+    checkpoint = read_json(MASTER)["runtime_checkpoint"]
+    require(checkpoint["issue_disposition"] == DISPOSITION, "evidence_link_mismatch")
+    disposition = read_json(DISPOSITION)
+    item = issue(disposition, "open", "PRIVATE_ASSET_INDEPENDENT_RESTORE")
+    master_restore = checkpoint["corpus_crosshost_restore"]
+    path = item["audio_restore"]["evidence"]
+    record_link(master_restore, path)
+    audio_round(path)
+    transport = issue(disposition, "closed", "CORPUS_CROSS_HOST_RECOVERY_TRANSPORT")
+    require(transport["status"] == "RESOLVED_VERIFIED_SCOPED", "manifest_inventory_mismatch")
+    audio_round(transport["evidence"])
+    return item, master_restore, checkpoint["corpus_ledger"], transport["evidence"]
+
+
+def audio_line(report, marker):
+    lines = [line for line in report.splitlines() if line.startswith("- ") and re.search(marker, line)]
+    require(len(lines) == 1, "narrative_mismatch")
+    return lines[0]
+
+
+def match_once(pattern, text, reason):
+    matches = re.findall(pattern, text)
+    require(len(matches) == 1, reason)
+    return matches[0]
+
+
+def audio_monitoring(report, restore, legacy):
+    state = restore.get("source_during_sample")
+    require((state is None) == legacy, "monitoring_scope_mismatch")
+    if state != PARTIAL_MONITORING:
+        require("source_during_overlap_epoch" not in restore and "source_during_iowait_pct" not in restore,
+                "monitoring_scope_mismatch")
+    observations = {"source_during_sample": state, "source_protection_verified": False}
+    activity = audio_line(report, r"^- A(?:：|解決)")
+    batch = restore["latest_batch_verified"]
+    narrative(activity, f"{batch}/{batch}", "0失敗")
+    if legacy:
+        return observations
+
+    if state == "NOT_CONFIRMED_OVERLAP":
+        narrative(activity, "未取得讀數", "無法確認該樣本與短批傳輸重疊")
+    elif state == "NOT_OVERLAPPING_POST_BATCH":
+        clock = r"([0-9]{2}:[0-9]{2}:[0-9]{2})"
+        sampled = match_once(rf"實際落在{clock}–{clock}", activity, "monitoring_scope_mismatch")
+        transferred = match_once(rf"未與{clock}–{clock}收據時間重疊", activity, "monitoring_scope_mismatch")
+        start, end = map(time.fromisoformat, transferred)
+        sample_start, sample_end = map(time.fromisoformat, sampled)
+        require(start < end <= sample_start < sample_end, "monitoring_scope_mismatch")
+        narrative(activity, "不冒稱期間監測通過")
+    elif state == PARTIAL_MONITORING:
+        window = r"([0-9]+)–([0-9]+)"
+        transferred = match_once(rf"實際收據UTC epoch {window}", activity, "monitoring_scope_mismatch")
+        sampled = match_once(rf"源端採樣UTC epoch {window}", activity, "monitoring_scope_mismatch")
+        start, end = map(int, transferred)
+        sample_start, sample_end = map(int, sampled)
+        overlap = [max(start, sample_start), min(end, sample_end)]
+        require(0 < start < end and 0 < sample_start < sample_end
+                and 0 < overlap[1] - overlap[0] < end - start
+                and restore["source_during_overlap_epoch"] == overlap, "monitoring_scope_mismatch")
+        iowait = float(match_once(r"iowait ([0-9]+(?:\.[0-9]+)?)%、HTTP200", activity,
+                                  "monitoring_scope_mismatch"))
+        require(0 <= iowait <= 100 and type(restore["source_during_iowait_pct"]) in (int, float)
+                and iowait == restore["source_during_iowait_pct"], "monitoring_scope_mismatch")
+        narrative(activity, f"於{sample_end}停止監測(exit 3)", "取得停止訊號時傳輸已完成",
+                  "未實現全程監測/及時停止", "不列來源保護全驗收")
+        observations["source_during_overlap_epoch"] = overlap
+    else:
+        raise EvidenceMismatch("monitoring_scope_mismatch")
+    return observations
+
+
 def audio_restore(read_json, read_text, path, report, _management_revision):
-    item = issue(read_json(DISPOSITION), "open", "PRIVATE_ASSET_INDEPENDENT_RESTORE")
+    item, master_restore, ledger, manifest_report = audio_checkpoint(read_json)
     restore = item["audio_restore"]
     record_link(restore, path)
+    for key in ("status", "manifest_sha256", "receipt_sha256", "total", "verified", "remaining",
+                "verified_bytes", "completed_batches", "latest_batch_verified", "latest_batch_failed"):
+        require(type(restore[key]) is type(master_restore[key]) and restore[key] == master_restore[key],
+                "checkpoint_mismatch")
+    for key in ("source_during_sample", "source_during_overlap_epoch", "source_during_iowait_pct"):
+        require((key in restore) == (key in master_restore) and restore.get(key) == master_restore.get(key),
+                "monitoring_scope_mismatch")
+    for recorded in (restore, master_restore):
+        if "source_during_overlap_epoch" in recorded:
+            interval = recorded["source_during_overlap_epoch"]
+            require(isinstance(interval, list) and all(type(value) is int for value in interval),
+                    "monitoring_scope_mismatch")
+
     manifest = version(restore["manifest_sha256"], 64)
     receipt = version(restore["receipt_sha256"], 64)
     total = count(restore, "total", 1)
+    total_bytes = count(master_restore, "total_bytes", 1)
     verified = count(restore, "verified", 1)
     remaining = count(restore, "remaining", 1)
     verified_bytes = count(restore, "verified_bytes", 1)
     batches = count(restore, "completed_batches", 1)
-    require(verified + remaining == total and restore["status"] == "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED"
+    failed = restore.get("failed", 0)
+    require(verified + remaining == total and verified_bytes <= total_bytes and batches <= verified
+            and count(restore, "latest_batch_verified", 1) <= verified
+            and count(restore, "latest_batch_failed") == count(master_restore, "failed") == 0
+            and type(failed) is int and failed == 0
+            and restore["status"] == "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED"
             and item["status"] == "OPEN_SCOPE_RECONCILIATION", "restore_scope_mismatch")
-    narrative(read_text("evidence/ueo/2026-12-02-1651.md"), f"{total}唯一asset", f"SHA256 {manifest}")
-    if path == AUDIO_PRIOR_REPORT:
-        narrative(report, f"讀回當前{verified}個物件、{verified_bytes} bytes、{batches}個完整批次",
-                  f"receipt SHA256 {receipt}", f"剩{remaining}/{total}", "SQLite integrity_check PASS")
+
+    require(ledger["status"] == "METADATA_INTEGRITY_VERIFIED_NOT_FULL_OBJECT_RESTORE"
+            and all(count(ledger, key) == total for key in ("rows", "unique_asset_keys", "unique_object_keys"))
+            and count(ledger, "referenced_bytes") == total_bytes
+            and count(ledger, "invalid") == count(ledger, "duplicate_asset_keys") == 0
+            and ledger["sqlite_integrity"] == "PASS", "manifest_inventory_mismatch")
+    manifest_line = audio_line(read_text(manifest_report), "壓縮清冊[0-9]+ bytes，SHA256 ")
+    recorded_manifest = match_once(r"壓縮清冊[0-9]+ bytes，SHA256 ([a-f0-9]{64})(?![0-9A-Za-z])",
+                                   manifest_line, "manifest_version_mismatch")
+    require(recorded_manifest == manifest, "manifest_version_mismatch")
+    narrative(manifest_line, f"{total}唯一asset、{total_bytes} bytes", "清冊存在不等於音檔已還原")
+
+    round_id = audio_round(path)
+    narrative(report.split("\n", 1)[0], f"# G00｜{round_id['date']}", f"{round_id['hour']}:{round_id['minute']}")
+    readback = audio_line(report, r"(?:收據SHA256|receipt SHA256) ")
+    recorded_receipt = match_once(r"(?:收據SHA256|receipt SHA256) ([a-f0-9]{64})(?![0-9A-Za-z])",
+                                  readback, "receipt_version_mismatch")
+    require(recorded_receipt == receipt, "receipt_version_mismatch")
+    legacy = "receipt SHA256 " in readback
+    if legacy:
+        narrative(readback, f"讀回當前{verified}個物件、{verified_bytes} bytes、{batches}個完整批次",
+                  f"剩{remaining}/{total}", "逐檔SHA256/長度", "SQLite integrity_check PASS",
+                  "不把部分還原冒稱全部復原")
     else:
-        narrative(report, f"持久化 {verified}/{total}、{verified_bytes} bytes，餘{remaining}",
-                  f"{batches}批收據，所有{verified}檔案重新讀回 SHA256及長度、0錯誤",
-                  f"SQLite integrity_check=ok，收據SHA256 {receipt}", "僅公開音檔部分獨立復原")
-        require(restore["source_during_sample"] == "NOT_CONFIRMED_OVERLAP", "monitoring_scope_mismatch")
-        narrative(report, "無法確認該樣本與短批傳輸重疊")
+        # The published rounds use these readback formats with changing values.
+        readback_formats = (
+            (f"實際持久化 {verified}/{total}、{verified_bytes} bytes，餘{remaining}；{batches}批收據，"
+             f"所有{verified}檔案重新讀回 SHA256及長度、0錯誤，SQLite integrity_check=ok",
+             "僅公開音檔部分獨立復原，未通過完整私人資產或災難復原"),
+            (f"全部當前{verified}個獨立音檔重新讀回、長度及SHA256一致、0錯誤，{verified_bytes} bytes，"
+             f"SQLite integrity_check=ok；{batches}批收據、剩{remaining}。",
+             "仍未驗全部公開音檔、適用私人資產或完整災難復原"),
+            (f"全部當前{verified}個獨立音檔實際重新讀回，SHA256及長度一致、零錯誤，{verified_bytes} bytes，"
+             f"SQLite integrity_check=ok，{batches}批收據，剩{remaining}/{total}。",
+             "完整公開音檔、適用私人資產及獨立災難復原仍未驗"),
+        )
+        require(any(observation in readback and limit in readback for observation, limit in readback_formats),
+                "narrative_mismatch")
     return manifest, {
         "manifest_entries": total, "verified_objects": verified, "remaining_objects": remaining,
         "verified_bytes": verified_bytes, "completed_batches": batches, "receipt_sha256": receipt,
-        "source_during_sample": restore.get("source_during_sample"),
+        **audio_monitoring(report, restore, legacy),
     }
 
 
@@ -245,7 +378,7 @@ CATALOG = (
     ("g00-isolated-build", "1522.md", "application_source_revision", "isolated_build", isolated_build, (
         "由 UEO 對實際候選及發布物版本重驗必要功能、完整回歸及正式環境驗收；確認原產物指紋與版本對應。",
     )),
-    ("g00-audio-restore", "2000.md", "manifest_sha256", "partial_restore", audio_restore, (
+    ("g00-audio-restore", None, "manifest_sha256", "partial_restore", audio_restore, (
         "重讀同版完整清冊、獨立目的地實際資料與最終收據，核對已還原物件覆蓋、長度、雜湊和剩餘項。",
         "核對來源在還原批次期間的有效監測、健康、壓力及來源保護，確認監測時點與批次重疊。",
         "補齊適用私人資產、各資料庫與加密封裝的全量獨立還原，依原規格核對 RPO/RTO。",
@@ -270,17 +403,16 @@ def collect_evidence(read_json, read_text, management_revision):
     """Check known public sources from the selected management Git tree."""
     rows = []
     for gate, name, kind, scope, check, manual_review in CATALOG:
-        path = f"evidence/ueo/2026-12-02-{name}"
+        path = None if name is None else f"evidence/ueo/2026-12-02-{name}"
         row = {
             "gate": gate, "evidence_path": path, "version": None, "version_kind": kind,
             "scope": scope, "observations": {}, "manual_review": list(manual_review),
             "status": "MISSING_PUBLIC_EVIDENCE",
         }
         try:
-            if gate == "g00-audio-restore":
-                current = issue(read_json(DISPOSITION), "open", "PRIVATE_ASSET_INDEPENDENT_RESTORE")
+            if name is None:
+                current, *_ = audio_checkpoint(read_json)
                 path = current["audio_restore"]["evidence"]
-                require(path in (AUDIO_PRIOR_REPORT, AUDIO_LATEST_REPORT), "evidence_link_mismatch")
                 row["evidence_path"] = path
             report = read_text(path)
             narrative(report)

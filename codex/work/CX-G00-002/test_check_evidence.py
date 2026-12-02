@@ -10,6 +10,11 @@ import unittest
 
 CHECKER = Path(__file__).resolve().with_name("check_evidence.py")
 REPOSITORY = CHECKER.parents[3]
+ORIGINAL_BASELINE = "7e56799b2464b521cc504f5fef5c7f7d9fcc19e3"
+REVIEW_BASELINE = "708a11601e9f38fb591817419726125108c40bdb"
+PARTIAL_MONITORING_BASELINE = "67728d889f9313ca18aba06598a4af813ddb31b2"
+SPLIT_CHECKPOINT = "d9ef6bb1734a8a79e10ee36113b9883b1bdfcb3e"
+AUDIO_GATE = "g00-audio-restore"
 
 
 def git(root, *args):
@@ -75,6 +80,34 @@ class EvidenceCheckerTest(unittest.TestCase):
         self.assertIn(code, {issue["code"] for issue in report["issues"]}, report)
         self.assertIs(report["automatic_acceptance"], False)
         self.assertIs(report["production_verified"], False)
+
+    def select_baseline(self, revision):
+        git(self.root, "switch", "--detach", revision)
+        git(self.root, "update-ref", "refs/remotes/origin/main", "HEAD")
+
+    def update_audio_checkpoints(self, **fields):
+        disposition_path = self.root / "control/G00-ISSUE-DISPOSITION.json"
+        disposition = json.loads(disposition_path.read_text(encoding="utf-8"))
+        item = next(row for row in disposition["open"]
+                    if row["id"] == "PRIVATE_ASSET_INDEPENDENT_RESTORE")
+        item["audio_restore"].update(fields)
+        write_json(disposition_path, disposition)
+
+        master_path = self.root / "control/master.json"
+        master = json.loads(master_path.read_text(encoding="utf-8"))
+        master["runtime_checkpoint"]["corpus_crosshost_restore"].update(fields)
+        write_json(master_path, master)
+
+    def commit_trusted_fixture(self):
+        commit_all(self.root)
+        git(self.root, "update-ref", "refs/remotes/origin/main", "HEAD")
+
+    def assert_audio_missing(self, reason):
+        run = self.run_checker()
+        self.assert_failed_with(run, "EVIDENCE_MISSING")
+        row = self.gate(run[1], AUDIO_GATE)
+        self.assertEqual(row["status"], "MISSING_PUBLIC_EVIDENCE", row)
+        self.assertEqual(row["reason"], reason, row)
 
     def test_public_baseline_reports_scoped_evidence_and_remains_read_only(self):
         before = git(self.root, "status", "--porcelain=v1", "--untracked-files=all")
@@ -219,6 +252,124 @@ class EvidenceCheckerTest(unittest.TestCase):
         self.assertFalse(git(self.root, "status", "--porcelain=v1"))
         self.assert_failed_with(self.run_checker(), "PROTECTED_SOURCE_CHANGED")
         self.assert_failed_with(self.run_checker("--baseline-ref", "HEAD"), "BASELINE_UNAVAILABLE")
+
+    def test_consecutive_trusted_rounds_keep_their_own_report_receipt_and_monitoring(self):
+        rounds = (
+            ("583e7a70834cc7dfae0f436baabcb604c37876a3", "1934-multilane", 4022,
+             "75e65768481804877f7ebeb39369b642a5f850e4bca8b6e318ddac90a22d3cdf", None, None),
+            (ORIGINAL_BASELINE, "2000", 4086, "ec5ab0146e8e7ce71ca448bffeaf1fecc452ea0bfda5bb71b1aea318bf6893ef",
+             "NOT_CONFIRMED_OVERLAP", None),
+            (REVIEW_BASELINE, "2119", 4214, "155e0ce5ce99e04d46c99f2dd47f2643b17ca72efb899f61a6a8a39d95c00511",
+             "NOT_OVERLAPPING_POST_BATCH", None),
+            (PARTIAL_MONITORING_BASELINE, "2222", 4342, "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
+             "PARTIAL_OVERLAP_MONITOR_STOPPED_ON_RISE_BATCH_ALREADY_FINISHED_WHEN_OBSERVED",
+             [1796221571, 1796221573]),
+        )
+        for revision, round_id, verified, receipt, monitoring, overlap in rounds:
+            with self.subTest(round=round_id):
+                self.select_baseline(revision)
+                code, report = self.run_checker()
+                self.assertEqual(code, 0, report)
+                row = self.gate(report, AUDIO_GATE)
+                self.assertEqual(row["evidence_path"], f"evidence/ueo/2026-12-02-{round_id}.md")
+                self.assertEqual(row["scope"], "partial_restore")
+                observations = row["observations"]
+                self.assertEqual(observations["verified_objects"], verified)
+                self.assertEqual(observations["receipt_sha256"], receipt)
+                self.assertEqual(observations["source_during_sample"], monitoring)
+                self.assertEqual(observations.get("source_during_overlap_epoch"), overlap)
+                self.assertIs(observations["source_protection_verified"], False)
+
+    def test_a_later_report_can_be_admitted_by_consistent_trusted_links(self):
+        self.select_baseline(PARTIAL_MONITORING_BASELINE)
+        evidence_path = "evidence/ueo/2026-12-02-2230-synthetic.md"
+        receipt = "a" * 64
+        (self.root / evidence_path).write_text(
+            "# G00｜2026-12-02 22:30 合成輪次\n\n"
+            "- A：實際收據UTC epoch 1796221801–1796221817，1/1、0失敗。"
+            "源端採樣UTC epoch 1796221798–1796221803，iowait 20.28%、HTTP200；"
+            "於1796221803停止監測(exit 3)，取得停止訊號時傳輸已完成，"
+            "未實現全程監測/及時停止，不列來源保護全驗收。\n"
+            "- 全部當前4343個獨立音檔實際重新讀回，SHA256及長度一致、零錯誤，"
+            "614593285 bytes，SQLite integrity_check=ok，10批收據，剩45192/49535。"
+            f"收據SHA256 {receipt}。完整公開音檔、適用私人資產及獨立災難復原仍未驗。\n",
+            encoding="utf-8",
+        )
+        self.update_audio_checkpoints(
+            evidence=evidence_path, receipt_sha256=receipt, verified=4343, remaining=45192,
+            verified_bytes=614593285, completed_batches=10, latest_batch_verified=1,
+            source_during_overlap_epoch=[1796221801, 1796221803],
+        )
+        self.commit_trusted_fixture()
+        code, report = self.run_checker()
+        self.assertEqual(code, 0, report)
+        row = self.gate(report, AUDIO_GATE)
+        self.assertEqual(row["evidence_path"], evidence_path)
+        self.assertEqual(row["observations"]["receipt_sha256"], receipt)
+        self.assertIs(row["observations"]["source_protection_verified"], False)
+
+    def test_split_control_commits_cannot_supply_the_current_report(self):
+        self.select_baseline(SPLIT_CHECKPOINT)
+        self.assert_audio_missing("evidence_link_mismatch")
+
+    def test_outside_evidence_namespace_is_rejected_even_if_both_controls_link_it(self):
+        for path in ("control/master.json", "evidence/ueo/2026-99-99-9999.md"):
+            with self.subTest(path=path):
+                self.update_audio_checkpoints(evidence=path)
+                self.commit_trusted_fixture()
+                self.assert_audio_missing("invalid_evidence_path")
+
+    def test_current_report_cannot_reuse_an_earlier_receipt(self):
+        self.select_baseline(PARTIAL_MONITORING_BASELINE)
+        path = self.root / "evidence/ueo/2026-12-02-2222.md"
+        original = path.read_text(encoding="utf-8")
+        wrong = original.replace(
+            "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
+            "155e0ce5ce99e04d46c99f2dd47f2643b17ca72efb899f61a6a8a39d95c00511",
+        )
+        self.assertNotEqual(original, wrong)
+        path.write_text(wrong, encoding="utf-8")
+        self.commit_trusted_fixture()
+        self.assert_audio_missing("receipt_version_mismatch")
+
+    def test_earlier_report_or_wrong_manifest_claim_is_rejected(self):
+        self.select_baseline(PARTIAL_MONITORING_BASELINE)
+        old_path = self.claim(AUDIO_GATE, evidence_path="evidence/ueo/2026-12-02-2119.md")
+        self.assert_failed_with(self.with_claims([old_path]), "EVIDENCE_MISSING")
+        wrong_manifest = self.claim(AUDIO_GATE, version="0" * 64)
+        self.assert_failed_with(self.with_claims([wrong_manifest]), "VERSION_MISMATCH")
+
+    def test_matching_control_records_cannot_replace_the_manifest_version(self):
+        self.select_baseline(PARTIAL_MONITORING_BASELINE)
+        self.update_audio_checkpoints(manifest_sha256="0" * 64)
+        self.commit_trusted_fixture()
+        self.assert_audio_missing("manifest_version_mismatch")
+
+    def test_report_must_substantiate_counts_even_if_both_controls_agree(self):
+        self.select_baseline(PARTIAL_MONITORING_BASELINE)
+        self.update_audio_checkpoints(verified=4343, remaining=45192)
+        self.commit_trusted_fixture()
+        self.assert_audio_missing("narrative_mismatch")
+
+    def test_partial_monitoring_cannot_be_claimed_as_complete(self):
+        self.select_baseline(PARTIAL_MONITORING_BASELINE)
+        claim = self.claim(AUDIO_GATE, scope="full_source_monitoring")
+        self.assert_failed_with(self.with_claims([claim]), "SCOPE_UNSUPPORTED")
+        for overlap in ([1796221571, 1796221587], [1796221571.0, 1796221573.0]):
+            with self.subTest(overlap=overlap):
+                self.update_audio_checkpoints(source_during_overlap_epoch=overlap)
+                self.commit_trusted_fixture()
+                self.assert_audio_missing("monitoring_scope_mismatch")
+
+    def test_post_batch_monitoring_must_follow_the_reported_receipt_window(self):
+        self.select_baseline(REVIEW_BASELINE)
+        path = self.root / "evidence/ueo/2026-12-02-2119.md"
+        original = path.read_text(encoding="utf-8")
+        wrong = original.replace("21:22:02–21:22:07", "21:21:40–21:21:45")
+        self.assertNotEqual(original, wrong)
+        path.write_text(wrong, encoding="utf-8")
+        self.commit_trusted_fixture()
+        self.assert_audio_missing("monitoring_scope_mismatch")
 
 
 if __name__ == "__main__":

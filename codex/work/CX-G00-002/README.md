@@ -26,7 +26,7 @@ python3 -B -m unittest discover -s codex/work/CX-G00-002 -v
   },
   {
     "gate": "g00-audio-restore",
-    "evidence_path": "evidence/ueo/2026-12-02-2000.md",
+    "evidence_path": "evidence/ueo/2026-12-02-2222.md",
     "version": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
     "scope": "partial_restore"
   }
@@ -37,7 +37,9 @@ python3 -B -m unittest discover -s codex/work/CX-G00-002 -v
 python3 -B codex/work/CX-G00-002/check_evidence.py --root . --baseline-ref origin/main --claims /tmp/cx-g00-002-claims.json
 ```
 
-管理庫基準、歷史工程稽核所取的 `main`、實際建置的應用程式來源，以及還原清冊版本各有來源。以同一證據所屬的版本比對。上例兩筆為工程目錄結構稽核和音檔部分還原。2026-12-02 15:22 的公開證據另可用 `aqm-test-inventory` / `inventory_sample` 和 `g00-isolated-build` / `isolated_build` 查核，兩者皆引用 `evidence/ueo/2026-12-02-1522.md`，應用程式來源 commit 為 `7800c285f16c8de4633de32360ceb9b84ac5f5cf`。 [建置與依賴基線](../../../control/G00-BUILD-AND-DEPENDENCY-BASELINE.json) · [工程來源稽核](../../../control/G00-SOURCE-CONTRACT-AUDIT.json) · [G00 缺口紀錄](../../../control/G00-ISSUE-DISPOSITION.json)
+管理庫基準、歷史工程稽核所取的 `main`、實際建置的應用程式來源，以及還原清冊版本各有來源。以同一證據所屬的版本比對。上例為 `f64c68f` 基準下的工程目錄結構稽核和音檔部分還原。基準前進後，從當次校驗輸出的閘門列取得 `evidence_path`、`version` 和 `scope`。2026-12-02 15:22 的公開證據另可用 `aqm-test-inventory` / `inventory_sample` 和 `g00-isolated-build` / `isolated_build` 查核，兩者皆引用 `evidence/ueo/2026-12-02-1522.md`，應用程式來源 commit 為 `7800c285f16c8de4633de32360ceb9b84ac5f5cf`。 [建置與依賴基線](../../../control/G00-BUILD-AND-DEPENDENCY-BASELINE.json) · [工程來源稽核](../../../control/G00-SOURCE-CONTRACT-AUDIT.json) · [G00 缺口紀錄](../../../control/G00-ISSUE-DISPOSITION.json)
+
+音檔閘門從同一可信 Git 提交讀取 `master.runtime_checkpoint.corpus_crosshost_restore` 與 disposition 的 `audio_restore`。兩者必須連到同一份 `evidence/ueo/` 下具日期及輪次的公開報告。校驗會交叉核對清冊 SHA-256 和總量、收據 SHA-256、實際讀回、批次與監測紀錄。分步提交造成的連結分歧、報告錯版、未辨識的正文格式或監測狀態皆須複核。已知傳輸後取樣、未確認重疊及提前停止的部分取樣都保留其限制，對應的 `source_protection_verified` 為 `false`。 [UEO R2 退修意見](https://github.com/fj5200-ui/pinuyumayan-engineering-center/pull/1#pullrequestreview-6152841326)
 
 ## G00 測試矩陣
 
@@ -45,8 +47,10 @@ python3 -B codex/work/CX-G00-002/check_evidence.py --root . --baseline-ref origi
 | --- | --- |
 | 管理庫公開紀錄及一致的範圍聲明 | `REVIEW_REQUIRED`，保留人工核驗項 |
 | 證據缺檔、空標記或還原數值與實際讀回紀錄不符 | `EVIDENCE_MISSING` |
+| 連續可信輪次分別連到各自版本的報告與收據 | `REVIEW_REQUIRED`，保留各輪次的監測限制 |
+| master 與 disposition 連到不同輪次、錯版收據或清冊，以及監測區間不一致 | `EVIDENCE_MISSING` |
 | 範圍適用但來源版本錯誤 | `VERSION_MISMATCH` |
-| 隔離建置冒稱正式，或局部還原冒稱全量 | `SCOPE_UNSUPPORTED` |
+| 隔離建置冒稱正式，局部還原冒稱全量，或部分監測冒稱完整來源保護 | `SCOPE_UNSUPPORTED` |
 | 證據聲明自填完成欄位或重複登錄同一閘門 | `INVALID_CLAIMS` |
 | 候選分支同步竄改登錄與總控的完成數 | `PROTECTED_SOURCE_CHANGED` |
 | 嘗試把候選分支自己當成可信基準 | `BASELINE_UNAVAILABLE` |
@@ -59,7 +63,7 @@ python3 -B codex/work/CX-G00-002/check_evidence.py --root . --baseline-ref origi
 ## UEO 核對清單
 
 - 以 PR 實際 base/head、候選 commit、變更路徑及去敏收據核對寫入邊界。實作、正式複驗和原驗收各自依正式來源計數。所核對的 `main` 快照登錄 30 工程、2,780 有效工項、904 原驗收、8 取消項，已登錄實作、正式複驗及原驗收通過均為 0。 [工程登錄](../../../registry.json) · [UEO 總控](../../../control/master.json)
-- 核對還原的資產類型、來源清冊、獨立目標、實際讀回與原要求。20:00 輪次核對七批音檔收據與持久讀回，確認 4,086 / 49,535 個檔案及 576,554,169 bytes，餘 45,449 個檔案。8,842 份 TTS 記錄是備份主機內的獨立目錄檔案層還原。全量音檔及適用私人資產的獨立復原仍待取得原驗收實證。 [G00 缺口紀錄](../../../control/G00-ISSUE-DISPOSITION.json) · [20:00 音檔還原紀錄](../../../evidence/ueo/2026-12-02-2000.md)
+- 核對還原的資產類型、來源清冊、獨立目標、實際讀回與原要求。22:22 輪次核對九批音檔收據及讀回，確認 4,342 / 49,535 個檔案、614,593,284 bytes，餘 45,193 個檔案。來源取樣與傳輸只重疊 UTC epoch 1796221571–1796221573。8,842 份 TTS 記錄是備份主機內的獨立目錄檔案層還原。全量音檔、適用私人資產與完整來源保護仍待原驗收實證。 [G00 缺口紀錄](../../../control/G00-ISSUE-DISPOSITION.json) · [22:22 音檔還原紀錄](../../../evidence/ueo/2026-12-02-2222.md)
 - 確認受保護 SSO/MFA 路徑、正式配置與 DB 角色綁定、實際消費者與執行器、公告進度及 L1 可逆生效和回滾證據。正式 writer 核對應包含適用資源的實際生效鎖和 fencing。現有 A/E 兩線紀錄覆蓋獨立租約並存及衝突拒絕。 [G00 缺口紀錄](../../../control/G00-ISSUE-DISPOSITION.json) · [A/E 實測紀錄](../../../evidence/ueo/2026-12-02-1934-multilane.md)
 - 留存先前工具拒絕和目前資安證據缺口，依總控記錄的階段與受影響作業確認適用的安全控制及風險。受影響的正式發布、公開曝露和高風險操作仍須取得當前適用風險與支援證據。 [CVE 階段閘門](../../../control/CVE-GATE-SCOPE.json)
 - 重跑測試矩陣，對照缺證據、錯誤版本、隔離結果聲稱正式、局部還原聲稱全量、虛增完成度各項負向案例。候選 JSON 只記錄本次公開對照和待驗範圍。UEO 依仍適用的原驗收、正式權限與鎖裁定原工項和 G00 狀態。 [總控流程](../../../MASTER-CONTROL.md) · [工程協議](../../../ORCHESTRATOR.md)
