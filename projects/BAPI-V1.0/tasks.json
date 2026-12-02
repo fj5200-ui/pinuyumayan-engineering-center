@@ -430,13 +430,22 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Static API/app dependency inventory, 9 generated references present; no direct candidate runtime cross-app imports. Full dependency semantics and original formal validation remain pending."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,
