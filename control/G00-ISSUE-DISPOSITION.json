@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T15:58:15+08:00",
+  "observed_at": "2026-12-02T16:14:59+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -61,6 +61,13 @@
       "compose": "control/upgrade-mode/compose.maintenance-progress.yml",
       "evidence": "evidence/ueo/2026-12-02-1558.md",
       "production_status": "NOT_DEPLOYED"
+    },
+    {
+      "id": "MAINTENANCE_READONLY_RECOVERY_EVIDENCE",
+      "status": "RESOLVED_VERIFIED_ISOLATED",
+      "resolution": "Added recovery classifier and read-only local evidence collector, with existing writer-lock mutual exclusion, stable profile/state/journal observation and fail-closed review. 26 classifier tests, 10 collector tests, 2 real loopback Caddy observation groups passed. Staged in existing private runtime. No automated recovery writes or release authorization.",
+      "evidence": "evidence/ueo/2026-12-02-1615.md",
+      "production_status": "NOT_DEPLOYED"
     }
   ],
   "open": [
@@ -81,8 +88,8 @@
     {
       "id": "MAINTENANCE_RUNTIME_RELEASE_CHAIN",
       "status": "OPEN_NOT_RELEASE_APPROVED",
-      "scope": "Actual corrected SSO/MFA retest, request consumer/executor/driver/recovery, applied notice and authenticated CMS API, real management access and reversible production activation",
-      "resolution_condition": "Actual authorized supported runtime and protected endpoint evidence, independent approval and live lease/fencing, applied notice publication, exact production profile and rollback. Isolated Web/CMS basic startup and dynamic progress mount already verified; do not repeat those without changed evidence or bypass blocked actions.",
+      "scope": "Actual SSO retest and protected endpoint, approved request consumer/driver, DB snapshot and independent recovery/write reconciliation, applied notice and authorized reversible L1 activation",
+      "resolution_condition": "Bind and validate actual authorized DB snapshots, release authority and writer leases, actual executor/driver/result and protected SSO/notice flows. Readonly classifier and stable local evidence collection are already implemented and verified in isolation; do not repeat without changed evidence or bypass blocked actions.",
       "owner": "IAM-VNext / ADM-V9 / INF-V2 / BAPI-V1.0"
     },
     {
