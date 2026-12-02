@@ -12,8 +12,8 @@
     "website": {
       "repository": null,
       "visibility": "private",
-      "state": "PRIVATE_BASELINE_REMOTE_VERIFIED_CLOUD_BINDING_REQUIRED",
-      "note": "User completed initial private source import. Remote main and manifest match fixed local candidate (2754 files). Actual Cloud repository permission and environment not yet verified; WAIT_SOURCE items remain held until explicit package admission. No private location, source contents, or credentials in public queue."
+      "state": "PRIVATE_BASELINE_VERIFIED_CLOUD_BUILD_USER_REPORTED",
+      "note": "Initial source and remote baseline verified; user reports cloud build success. Full logs and independent execution pending. See explicit isolated candidate admission; do not infer broad stage authorization."
     },
     "restore": {
       "repository": null,
@@ -192,12 +192,13 @@
         "不部署、不觸發正式writer、不繞過拒絕",
         "提供候選patch、實際測試與未驗範圍"
       ],
-      "hold_reason": "私有庫已建立，本機來源候選已校驗；待庫專用推送授權、實際匯入及雲端環境綁定，尚不可派工。",
+      "hold_reason": "完整原005仍待適用相依、實際環境/資源及writer證據；私有原始碼已存在、Cloud建置候選由使用者回報。只放行獨立005A/005B候選實作，不是完整原005放行。",
       "branch_preference": "codex/cx-g00-005",
       "allowed_write_prefix": "codex/work/CX-G00-005/",
       "result_path": "codex/results/CX-G00-005.json",
       "requires": [],
-      "production_authority": false
+      "production_authority": false,
+      "scoped_candidate_admission": "codex/PRIVATE-CANDIDATE-ADMISSION-G00.json"
     },
     {
       "id": "CX-G02-001",
