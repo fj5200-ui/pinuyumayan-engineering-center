@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; full matching-source API/CMS builds and native PG17.12 migration/ACL checks verified; actual SSO retest, execution chain and other applicable G00 gates still required.",
+    "preflight": "IN_PROGRESS; pinned source file and cross-contract structural audit verified; actual semantic dependencies and mandatory release/preflight gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -952,9 +952,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_FULL_BUILD_NATIVE_DB_VERIFIED_RETEST_BLOCKED",
+    "status": "G00_SOURCE_CONTRACT_REFERENCE_INTEGRITY_VERIFIED_LIVE_GATES_PENDING",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Exact production tracked build source privately staged; complete API/CMS builds, 37 CMS RBAC tests, 4 native PG17.12 migration/ACL groups and 130 migration files passed. Existing SSO 14/16 with one stale MFA test; test corrected/compiled but rerun blocked. 14-file r2 patch and internal executor compiled, end-to-end and L1 not deployed.",
+    "note": "Verified all project files at a pinned commit, cross-contract reference integrity and original retirement/extension rules. Tool blocked notice write; no change. No G01 dispatch or L1 change.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -970,9 +970,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T13:05:22+08:00",
+      "updated_at": "2026-12-02T13:15:00+08:00",
       "confidence": "LOW",
-      "reason": "Current CVE applicability and post-patch scan reconciliation; Applicable private asset authenticated access and full independent restoration coverage; First-batch cross-project contracts and all applicable writer integration; Maintenance full API/CMS builds and target native PG17.12 migration/ACL verified; existing SSO suite has one underlying stale-test failure (14/16 recorded), corrected test and new access test compiled but rerun blocked by tool safety; combined request consumer/proxy E2E not verified; Actual approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending",
+      "reason": "Current CVE applicability and fresh post-patch scan reconciliation; four current APT security candidates zero but scanner snapshots unchanged; Applicable private asset authenticated access and full independent restoration coverage; All 302 pinned project blobs and 258 declared paths verified; all 10 dependency manifests and 840 task mirrors match. 219 cross-contract and 1227 candidate references resolve. Actual first-batch semantic contract readiness and writer integration pending; Maintenance r2 full build and native PG17 migration verified previously; corrected SSO retest and real executor/driver integration still blocked by tool restrictions; new notice integration write was blocked and not executed; Approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1054,28 +1054,43 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1305.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1315.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Current CVE applicability and post-patch scan reconciliation",
+      "Current CVE applicability and fresh post-patch scan reconciliation; four current APT security candidates zero but scanner snapshots unchanged",
       "Applicable private asset authenticated access and full independent restoration coverage",
-      "First-batch cross-project contracts and all applicable writer integration",
-      "Maintenance full API/CMS builds and target native PG17.12 migration/ACL verified; existing SSO suite has one underlying stale-test failure (14/16 recorded), corrected test and new access test compiled but rerun blocked by tool safety; combined request consumer/proxy E2E not verified",
-      "Actual approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
+      "All 302 pinned project blobs and 258 declared paths verified; all 10 dependency manifests and 840 task mirrors match. 219 cross-contract and 1227 candidate references resolve. Actual first-batch semantic contract readiness and writer integration pending",
+      "Maintenance r2 full build and native PG17 migration verified previously; corrected SSO retest and real executor/driver integration still blocked by tool restrictions; new notice integration write was blocked and not executed",
+      "Approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Current CVE applicability and post-patch scan reconciliation",
+        "Current CVE applicability and fresh post-patch scan reconciliation; four current APT security candidates zero but scanner snapshots unchanged",
         "Applicable private asset authenticated access and full independent restoration coverage",
-        "First-batch cross-project contracts and all applicable writer integration",
-        "Maintenance full API/CMS builds and target native PG17.12 migration/ACL verified; existing SSO suite has one underlying stale-test failure (14/16 recorded), corrected test and new access test compiled but rerun blocked by tool safety; combined request consumer/proxy E2E not verified",
-        "Actual approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
+        "All 302 pinned project blobs and 258 declared paths verified; all 10 dependency manifests and 840 task mirrors match. 219 cross-contract and 1227 candidate references resolve. Actual first-batch semantic contract readiness and writer integration pending",
+        "Maintenance r2 full build and native PG17 migration verified previously; corrected SSO retest and real executor/driver integration still blocked by tool restrictions; new notice integration write was blocked and not executed",
+        "Approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
       ],
-      "rule": "Keep all production gates; no automated reactivation or invented ETA."
+      "rule": "No automatic reactivation; do not equate structural audit with ready work or invent ETA."
+    },
+    "source_contract_audit": {
+      "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
+      "index": "control/G00-SOURCE-CONTRACT-AUDIT.json",
+      "project_files_verified": 302,
+      "bytes": 12062083,
+      "declared_paths": 258,
+      "missing": 0,
+      "dependency_files": 10,
+      "task_mirrors": 840,
+      "mirror_mismatches": 0,
+      "cross_contracts": 219,
+      "cross_candidates": 1227,
+      "unknown_references": 0,
+      "semantic_readiness": "NOT_VERIFIED"
     }
   }
 }
