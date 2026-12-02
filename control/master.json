@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; live S3 image repair, Z1 official index refresh and Android QA dependency repair verified; remaining applicable CVE, private restore, first-batch dependency/lock and authorized L1 administration gates.",
+    "preflight": "IN_PROGRESS; full local DAG, primary and secondary manifest integrity and isolated public-route policy verified; remaining actual CVE/restore coverage, cross-project first-batch contract and authorized L1 activation required.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -662,8 +662,8 @@
         "stale_behavior": "keep last verified snapshot with stale warning; no fake progress",
         "asset_sha256": "8b1e3a1a16d3c37e32050360d8152f30d87113d855d255845f2c89fb424ffd91",
         "builder": "control/upgrade-mode/build_upgrade.py",
-        "evidence": "evidence/ueo/2026-12-02-1124.md",
-        "staging_status": "Six-width isolated Chromium DOM fixture, dynamic polling, failure/recovery, keyboard and reduced motion pass; actual-network and admin E2E pending",
+        "evidence": "evidence/ueo/2026-12-02-1203.md",
+        "staging_status": "Approved artwork; six-width Chromium fixture and dynamic progress tests pass; isolated Caddy public policy 22/22 pass. Actual authorized SSO/CMS, route exceptions, live browser/cache and rollback pending. Fixture is not deployable production config.",
         "last_verified": {
           "projects": 30,
           "total": 2780,
@@ -693,7 +693,7 @@
       }
     },
     "target_vps_patch": {
-      "status": "TARGET_OS_HEALTH_AND_KNOWN_S3_ANDROID_REPAIRS_VERIFIED_CURRENT_CVE_RECONCILIATION_PENDING",
+      "status": "KNOWN_PATCHES_AND_Z1_REPORTED_FIX_VERSIONS_VERIFIED_RESIDUAL_CVE_APPLICABILITY_PENDING",
       "scope": [
         "W1",
         "Z1",
@@ -710,7 +710,7 @@
         "S3": "LIVE_PATCHED_OPENSSL_3.5.10-r0_5_OF_5_PINNED_HEALTH_MOUNTS_AND_AUTHENTICATED_ORIGIN_SHA256_RANGE_PASS",
         "Android": "LEGACY_QA_PLAYWRIGHT_1.55.1_NPM_AUDIT_ZERO_EMULATOR_BOOT_PASS_BROWSER_RUNTIME_REVALIDATION_PENDING",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-1147.md"
+        "evidence": "evidence/ueo/2026-12-02-1203.md"
       },
       "grub_exception": {
         "status": "PACKAGE_CONFIGURATION_REPAIRED_BOOTLOADER_REINSTALL_DEFERRED",
@@ -921,23 +921,27 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_LIVE_STORAGE_AND_QA_REPAIRS_VERIFIED_REMAINING_GATES",
+    "status": "G00_FULL_LOCAL_DAG_BACKUP_AND_ROUTE_FIXTURE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "S3 five live patched containers and persistent Compose pins verified; Z1 index refresh exit 0; Android legacy Playwright 1.55.1 and live npm audit 0; primary DB/encrypted backup checksums pass. Actual manual cross-host leases released. Authorized L1 admin browser context unavailable. Scheduler actually paused.",
+    "note": "All 30 local task DAGs verified; six primary manifests 9243 files, 10 SQLite integrity checks and secondary 3 objects pass; Z1 39 source-package fix comparisons pass; isolated Caddy 22 route tests pass. Actual L1 administrator context unavailable. No G01 dispatch.",
     "local_dependency_audit": {
-      "projects": 13,
-      "tasks": 1280,
+      "projects": 30,
+      "tasks": 2780,
+      "cancelled": 8,
+      "local_edges": 10794,
       "duplicates": 0,
       "local_cycles": 0,
       "missing_local_ids": 0,
-      "cross_project_and_semantic_validation": "PENDING"
+      "count_mismatches": 0,
+      "cross_project_and_semantic_validation": "PENDING",
+      "source_commit": "4776bd50acc0493d6a88a060a1c373d96e1bff54"
     },
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T11:47:31+08:00",
+      "updated_at": "2026-12-02T12:03:00+08:00",
       "confidence": "LOW",
-      "reason": "Current CVE reconciliation against post-patch runtime versions and applicable unfixable findings; S3 live OpenSSL patch and Android dependency audit verified; Applicable private asset authenticated access and independent restoration evidence reconciliation; primary DB and encrypted archive integrity rechecked; First-batch cross-project dependency and all applicable writer lock/fence integration; actual manual cross-host release and component writes verified; L1 actual-network browser and authorized administrator end-to-end, public route/API isolation and reversible activation",
+      "reason": "Current CVE applicability and fresh post-patch scan: Z1 39 comparable source-package groups reach reported fixes; current/fallback kernel, W1 QEMU and Android mpg123 remain applicability review; Private asset authenticated access and full independent restoration coverage: six primary manifests 9243/9243, 10 SQLite integrity checks and secondary 3/3 verified; remaining scope reconciliation; First-batch cross-project contract and writer integration: all 30 projects/2780 effective tasks local DAG verified; root candidates identified, not dispatched; L1 lawful administrator session, exact SSO/API allowlist, real CMS control and reversible production activation; 22 isolated public-route cases passed, auth exceptions deliberately blocked in fixture",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1019,26 +1023,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1147.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1203.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Current CVE reconciliation against post-patch runtime versions and applicable unfixable findings; S3 live OpenSSL patch and Android dependency audit verified",
-      "Applicable private asset authenticated access and independent restoration evidence reconciliation; primary DB and encrypted archive integrity rechecked",
-      "First-batch cross-project dependency and all applicable writer lock/fence integration; actual manual cross-host release and component writes verified",
-      "L1 actual-network browser and authorized administrator end-to-end, public route/API isolation and reversible activation"
+      "Current CVE applicability and fresh post-patch scan: Z1 39 comparable source-package groups reach reported fixes; current/fallback kernel, W1 QEMU and Android mpg123 remain applicability review",
+      "Private asset authenticated access and full independent restoration coverage: six primary manifests 9243/9243, 10 SQLite integrity checks and secondary 3/3 verified; remaining scope reconciliation",
+      "First-batch cross-project contract and writer integration: all 30 projects/2780 effective tasks local DAG verified; root candidates identified, not dispatched",
+      "L1 lawful administrator session, exact SSO/API allowlist, real CMS control and reversible production activation; 22 isolated public-route cases passed, auth exceptions deliberately blocked in fixture"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Current CVE reconciliation against post-patch runtime versions and applicable unfixable findings; S3 live OpenSSL patch and Android dependency audit verified",
-        "Applicable private asset authenticated access and independent restoration evidence reconciliation; primary DB and encrypted archive integrity rechecked",
-        "First-batch cross-project dependency and all applicable writer lock/fence integration; actual manual cross-host release and component writes verified",
-        "L1 actual-network browser and authorized administrator end-to-end, public route/API isolation and reversible activation"
+        "Current CVE applicability and fresh post-patch scan: Z1 39 comparable source-package groups reach reported fixes; current/fallback kernel, W1 QEMU and Android mpg123 remain applicability review",
+        "Private asset authenticated access and full independent restoration coverage: six primary manifests 9243/9243, 10 SQLite integrity checks and secondary 3/3 verified; remaining scope reconciliation",
+        "First-batch cross-project contract and writer integration: all 30 projects/2780 effective tasks local DAG verified; root candidates identified, not dispatched",
+        "L1 lawful administrator session, exact SSO/API allowlist, real CMS control and reversible production activation; 22 isolated public-route cases passed, auth exceptions deliberately blocked in fixture"
       ],
-      "rule": "Verify applicable gates before first G01 dispatch; no automatic reactivation or fabricated ETA."
+      "rule": "Verify applicable gates; roots are candidates only. No fabricated ETA or automatic reactivation."
     }
   }
 }
