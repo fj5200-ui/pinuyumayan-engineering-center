@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00: actual Web/CMS loopback startup and dynamic readonly progress bind verified; missing mount source rejected; protected SSO/maintenance request consumer, applied notice, approved production reversible activation, residual CVE/restore/contracts remain. evidence/ueo/2026-12-02-1558.md",
+      "next_phase": "G00 read-only recovery classifier/collector and real proxy observation verified (38 groups). Actual DB snapshot/authorized reconciliation, runtime SSO/notice/live activation and other applicable gates pending. evidence/ueo/2026-12-02-1615.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
