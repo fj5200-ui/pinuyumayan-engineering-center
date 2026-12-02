@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00 five-lane dispatch; 4342/49535 independent audio copies verified, 45193 remain; continuous source monitoring pending; management 002 rework, original writer/maintenance/restore gates remain. evidence/ueo/2026-12-02-2222.md",
+      "next_phase": "G00: three expired leases recovered, scheduler corrected; exact two API source files merged and actual API runtime image build verified. Audio 4405/49535, media-worker/runtime/actual writer/maintenance gates remain. evidence/ueo/2026-12-03-0730-dispatch-recovery.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
