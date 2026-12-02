@@ -182,7 +182,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-1522.md",
         "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
-        "evidence/ueo/2026-12-02-2222.md"
+        "evidence/ueo/2026-12-02-2222.md",
+        "evidence/ueo/2026-12-02-2350.md"
       ],
       "test_evidence": [],
       "test_results": [
@@ -195,6 +196,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Isolated public Codex candidate independent regressions 53/53 original baseline and 44/53 current baseline; 002 requires correction. Not the full application test asset inventory or previously blocked application regression."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Isolated tree inventory candidate PR #4, 17/17 synthetic tests; 2754 exact initial source entries classified, 366 name-based candidates; no application tests executed, incomplete original inventory and current source reconciliation."
         }
       ],
       "commit_sha": null,
@@ -206,7 +212,23 @@
       "rollback_plan": null,
       "blockers": [],
       "execution_lock": null,
-      "next_task": null
+      "next_task": null,
+      "latest_isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "AQM-V1.0",
+        "task_id": "AQM01",
+        "pr": 4,
+        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "synthetic_tests": {
+          "passed": 17,
+          "total": 17
+        },
+        "initial_source_tree_entries": 2754,
+        "named_test_candidates": 366,
+        "application_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md",
+        "production_verified": false
+      }
     },
     {
       "id": "AQM02",
