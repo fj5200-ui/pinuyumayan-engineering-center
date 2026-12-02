@@ -660,13 +660,13 @@
       "held_stage": 1,
       "actual_cloud_runs": 0,
       "actual_accepted_results": 0,
-      "website_source_binding": "PRIVATE_REPOSITORY_CREATED_LOCAL_CURATED_IMPORT_PREPARED_NOT_PUSHED",
+      "website_source_binding": "PRIVATE_REPOSITORY_CREATED_LOCAL_CURATED_IMPORT_PREPARED_PUSH_BLOCKED",
       "authority": "UEO retains sole dispatch/merge/acceptance authority; cloud workers propose isolated code and evidence only; no VPS/production credentials or deployment",
       "dispatch": "User chooses a published Cloud environment and one package; UEO reviews verified actual candidate PR and tests. No automatic task start through this integration.",
       "gate_scope": "Does not add a global G00 blocker. Existing five lanes, original acceptance, blocked-operation restrictions and G00_ONLY remain.",
       "evidence": "evidence/ueo/2026-12-02-codex-cloud-handoff.md",
       "private_source_import": {
-        "status": "USER_REPO_SCOPED_IMPORT_AUTH_REQUIRED",
+        "status": "DEPLOY_KEY_READ_AUTH_VERIFIED_PUSH_TOOL_BLOCKED",
         "destination_visibility": "private",
         "destination_empty_verified": true,
         "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
@@ -682,7 +682,13 @@
         "cloud_environment": "NOT_BOUND",
         "actual_push": false,
         "held_operational_source": 388,
-        "evidence": "evidence/ueo/2026-12-02-private-source-import.md"
+        "evidence": "evidence/ueo/2026-12-02-private-source-import.md",
+        "deploy_key_read_auth": "PASS",
+        "github_host_fingerprint": "OFFICIAL_ED25519_MATCH",
+        "remote_empty_verified": true,
+        "write_authority_test": "NOT_EXECUTED",
+        "last_verified_at": "2026-12-02T20:56:38+08:00",
+        "restriction": "The attempted import push tool call was rejected before execution. Do not retry or route the refused operation through other tools, agents, environments or automation. No new key request, no false completion; existing independent G00 work remains eligible."
       }
     }
   },
