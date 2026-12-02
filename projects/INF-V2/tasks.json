@@ -223,7 +223,8 @@
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-0700.md",
         "evidence/ueo/2026-12-02-0800.md",
-        "evidence/ueo/2026-12-02-0900.md"
+        "evidence/ueo/2026-12-02-0900.md",
+        "evidence/ueo/2026-12-02-manual-repair.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -259,6 +260,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "All five hosts reachable; W1/Z1 patched kernels verified after operator reboot. Full service/cost reconciliation pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Current target host identity, package and service health rechecked; full original acceptance remains pending."
         }
       ],
       "release": null,
@@ -364,7 +370,8 @@
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-0700.md",
         "evidence/ueo/2026-12-02-0800.md",
-        "evidence/ueo/2026-12-02-0900.md"
+        "evidence/ueo/2026-12-02-0900.md",
+        "evidence/ueo/2026-12-02-manual-repair.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -400,6 +407,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "All five point-in-time RAM/disk/CPU/I/O samples captured; sustained IOPS/network trend pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Current target host identity, package and service health rechecked; full original acceptance remains pending."
         }
       ],
       "release": null,
@@ -554,7 +566,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-0400.md",
         "evidence/ueo/2026-12-02-0500.md",
-        "evidence/ueo/2026-12-02-0600.md"
+        "evidence/ueo/2026-12-02-0600.md",
+        "evidence/ueo/2026-12-02-manual-repair.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -575,6 +588,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Both backup roots readable; complete corpus/audio, credentials and authenticated object read remain unverified."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Primary database and four encrypted archive checksums verified; existing independent restore evidence present; remaining applicable private assets and recovery checks pending."
         }
       ],
       "release": null,
@@ -628,7 +646,8 @@
         "evidence/ueo/2026-12-02-0700.md",
         "evidence/ueo/2026-12-02-0800.md",
         "evidence/ueo/2026-12-02-0900.md",
-        "evidence/ueo/2026-12-02-grub-deferral.md"
+        "evidence/ueo/2026-12-02-grub-deferral.md",
+        "evidence/ueo/2026-12-02-manual-repair.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -669,13 +688,18 @@
           "date": "2026-12-02",
           "status": "DEFERRED_USER_APPROVED",
           "summary": "GRUB half-configuration explicitly deferred from dispatch gate by user; no PASS. Patched kernels active; other applicable verification remains required. If package install actually fails, block only affected task."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "All target kernels active, dpkg and apt clean; grub package configuration fixed, physical bootloader reinstall deferred. Stale system service count zero; Android boot and S3 authenticated audio origin verified. Final CVE and W1/Z1 index refresh pending."
         }
       ],
       "release": null,
       "rollback": null,
       "blockers": [
-        "Android ADB port ownership conflict; runtime not verified",
-        "S3 authenticated read, residual service and CVE review"
+        "Final W1/Z1 official index refresh completion and CVE reconciliation",
+        "Other applicable security/container/dependency and private asset access verification; physical GRUB reinstall deferred"
       ],
       "next_task": null,
       "approved_exception": {
@@ -3285,15 +3309,23 @@
       "depends_on": [
         "INF-R07"
       ],
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-manual-repair.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "W1 lease/fencing coordinator implemented and isolated contention, heartbeat, stale owner and monotonic fence tests passed. Actual all writer integration pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -3310,15 +3342,23 @@
       "depends_on": [
         "INF-R07"
       ],
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-manual-repair.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "W1 lease/fencing coordinator implemented and isolated contention, heartbeat, stale owner and monotonic fence tests passed. Actual all writer integration pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
