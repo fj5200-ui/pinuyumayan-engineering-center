@@ -222,7 +222,8 @@
         "evidence/ueo/2026-12-02-0500.md",
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-0700.md",
-        "evidence/ueo/2026-12-02-0800.md"
+        "evidence/ueo/2026-12-02-0800.md",
+        "evidence/ueo/2026-12-02-0900.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -253,6 +254,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "All five hosts reachable; live inventory sampled; full cost and service reconciliation pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "All five hosts reachable; W1/Z1 patched kernels verified after operator reboot. Full service/cost reconciliation pending."
         }
       ],
       "release": null,
@@ -357,7 +363,8 @@
         "evidence/ueo/2026-12-02-0500.md",
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-0700.md",
-        "evidence/ueo/2026-12-02-0800.md"
+        "evidence/ueo/2026-12-02-0800.md",
+        "evidence/ueo/2026-12-02-0900.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -388,6 +395,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "All five instantaneous CPU, RAM, disk and I/O wait samples acquired; sustained IOPS/network trends pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "All five point-in-time RAM/disk/CPU/I/O samples captured; sustained IOPS/network trend pending."
         }
       ],
       "release": null,
@@ -614,7 +626,8 @@
         "evidence/ueo/2026-12-02-0500.md",
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-0700.md",
-        "evidence/ueo/2026-12-02-0800.md"
+        "evidence/ueo/2026-12-02-0800.md",
+        "evidence/ueo/2026-12-02-0900.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -645,14 +658,19 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "W1/Z1 GRUB partial configuration and safe boot repair pending; Android expired guard discovered, failing restart loop stopped, new private inventory and nine safety self-tests; no runtime pass."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Both new kernels active, SSH/systemd healthy, no pending reboot. grub-pc remains half-configured. Android fresh start review rejected by live guard due to root-owned ADB port collision; no active review or foreign process mutation. S3/Android stale service checks remain."
         }
       ],
       "release": null,
       "rollback": null,
       "blockers": [
-        "W1/Z1 boot repair and independent rescue/rollback readiness; SSH restored.",
-        "S3 authenticated object read and stale service/CVE review pending.",
-        "Android startup review expired; new inventory captured, review and runtime verification pending."
+        "W1/Z1 GRUB configuration and independent rescue readiness",
+        "Android ADB port ownership conflict; runtime not verified",
+        "S3 authenticated read, residual service and CVE review"
       ],
       "next_task": null
     },
