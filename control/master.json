@@ -623,7 +623,7 @@
     }
   },
   "gates": {
-    "preflight": "IN_PROGRESS; initial physical placement and scoped independent restore evidence verified. Remaining full applicable restore, actual security, protected maintenance runtime and first-batch writer/contract gates remain.",
+    "preflight": "IN_PROGRESS; actual independent restoration, protected maintenance runtime and applicable first-batch writer/contract gates remain. CVE evidence limitation alone is not a blanket blocker for isolated development; actual applicable security risks and all mandatory release security acceptance remain gated.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -819,6 +819,15 @@
         "actual_scan_results": 0,
         "source": "https://documentation.ubuntu.com/security/security-updates/oval/",
         "evidence": "evidence/ueo/2026-12-02-1339.md"
+      },
+      "stage_scope": {
+        "contract": "control/CVE-GATE-SCOPE.json",
+        "independent_audit_status": "PREPARED_NOT_EVALUATED_TOOL_BLOCK",
+        "residual_review_status": "OPEN_NOT_VERIFIED",
+        "g00": "NO_GLOBAL_BLOCKER_SOLELY_FROM_UNAVAILABLE_INDEPENDENT_SCANNER",
+        "g01": "PRIORITY_REVIEW_AND_REMEDIATION",
+        "affected_release": "REQUIRED_ACTUAL_APPLICABLE_SECURITY_ACCEPTANCE",
+        "rule": "The blocked independent OpenSCAP invocation and stale CVE dataset are an unresolved evidence limitation, not by themselves a global hard blocker of isolated non-production development. Keep actual known applicable material risks as affected-operation blockers. Complete current applicability, remediation and supported verification before the affected production release/exposure or privileged high-risk operation. Never mark the unexecuted scan or unverified residual risk PASS. No alternative execution to evade a tool restriction."
       }
     },
     "oapi": {
@@ -1044,7 +1053,7 @@
       "status": "PENDING_ESTIMATE",
       "updated_at": "2026-12-02T17:16:22+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved; Published corpus recovery 3958/49535 independently stored and hash verified; 45577 remain plus applicable private assets and full independent recovery. Two-worker long batch stopped for source I/O wait65.2%, receipts and cleanup verified; resume only bounded single-worker work after actual source health/load check.; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Published corpus recovery 3958/49535 independently stored and hash verified; 45577 remain plus applicable private assets and full independent recovery. Two-worker long batch stopped for source I/O wait65.2%, receipts and cleanup verified; resume only bounded single-worker work after actual source health/load check.; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; CVE review remains open as stage-scoped security work and an affected-operation/release gate.",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1130,7 +1139,6 @@
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
       "Published corpus recovery 3958/49535 independently stored and hash verified; 45577 remain plus applicable private assets and full independent recovery. Two-worker long batch stopped for source I/O wait65.2%, receipts and cleanup verified; resume only bounded single-worker work after actual source health/load check.",
       "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
@@ -1140,12 +1148,11 @@
       "status": "G00_LIMITED_CONTINUATION_ACTIVE_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
         "Published corpus recovery 3958/49535 independently stored and hash verified; 45577 remain plus applicable private assets and full independent recovery. Two-worker long batch stopped for source I/O wait65.2%, receipts and cleanup verified; resume only bounded single-worker work after actual source health/load check.",
         "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
-      "rule": "No repeated passed scopes or blocked-operation bypass; no later-stage acceptance invented as unrelated G00 gate."
+      "rule": "Actual applicable safety gates remain required; blocked independent CVE scanner alone is not a global isolated-development blocker. No blocked-operation bypass or unauthorized production dispatch."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1304,6 +1311,14 @@
         "durable_write_p95_ms": 0.33
       },
       "evidence": "evidence/ueo/2026-12-02-1651.md"
-    }
+    },
+    "scoped_security_open_items": [
+      {
+        "id": "CURRENT_CVE_APPLICABILITY",
+        "status": "OPEN_NOT_VERIFIED_TOOL_RESTRICTION",
+        "contract": "control/CVE-GATE-SCOPE.json",
+        "rule": "The blocked independent OpenSCAP invocation and stale CVE dataset are an unresolved evidence limitation, not by themselves a global hard blocker of isolated non-production development. Keep actual known applicable material risks as affected-operation blockers. Complete current applicability, remediation and supported verification before the affected production release/exposure or privileged high-risk operation. Never mark the unexecuted scan or unverified residual risk PASS. No alternative execution to evade a tool restriction."
+      }
+    ]
   }
 }
