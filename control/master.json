@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; W1 container engine, live DB structural catalog and original-Dockerfile three candidate image archive verified. Remaining actual security/restore, contract/writer and maintenance runtime/release gates retained.",
+    "preflight": "IN_PROGRESS; candidate basic frontend startup and actual same-container dynamic progress mount verified; mandatory security, restore, protected runtime and live activation gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -662,8 +662,8 @@
         "stale_behavior": "keep last verified snapshot with stale warning; no fake progress",
         "asset_sha256": "8b1e3a1a16d3c37e32050360d8152f30d87113d855d255845f2c89fb424ffd91",
         "builder": "control/upgrade-mode/build_upgrade.py",
-        "evidence": "evidence/ueo/2026-12-02-1305.md",
-        "staging_status": "Full CMS/API source build passed; prior approved progress and Caddy fixture retained. Actual progress mount, notice application, native SSO retest, executor integration and real L1 E2E pending.",
+        "evidence": "evidence/ueo/2026-12-02-1558.md",
+        "staging_status": "Actual same running candidate API validator read real updated public registry projection across atomic file replace; readonly directory Compose mount validated in fixture; production authenticated API and L1 binding not deployed.",
         "last_verified": {
           "projects": 30,
           "total": 2780,
@@ -713,6 +713,15 @@
           "images": 3,
           "archive_sha256": "35cc7d322206868f4abde12de29574d5df2ffc4d9285af55c29782717e2f5557",
           "evidence": "evidence/ueo/2026-12-02-1540.md"
+        },
+        "runtime_smoke": {
+          "web": "LOOPBACK_STARTUP_ROBOTS_AND_TWO_ASSETS_PASS",
+          "cms": "LOOPBACK_STARTUP_STREAMING_ROOT_REDIRECT_PASS",
+          "api": "ACTUAL_COMPILED_PROGRESS_VALIDATOR_READONLY_DYNAMIC_BIND_PASS_NOT_FULL_API_STARTUP",
+          "protected_endpoint": "NOT_VERIFIED",
+          "compose": "control/upgrade-mode/compose.maintenance-progress.yml",
+          "compose_sha256": "5999c404cca45bc5cdd3f394c0d4f060f968f0c5336486a0c602c8b41b3b32f7",
+          "evidence": "evidence/ueo/2026-12-02-1558.md"
         }
       }
     },
@@ -970,9 +979,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_BUILD_ENV_DATABASE_CATALOG_AND_CANDIDATE_PACKAGING_RESOLVED",
+    "status": "G00_CANDIDATE_FRONTEND_STARTUP_AND_DYNAMIC_PROGRESS_BIND_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Resolved W1 missing Docker environment, live DB catalog authentication/structural access, clean source packaging and OCI image-index verification. Three exact original-Dockerfile maintenance r2 candidate images and archive verified; no production deployment.",
+    "note": "Actual Web and CMS loopback startup verified. Fixed W1 public asset directory nonroot permission, tested same running API candidate validator observing real atomic progress refresh. Compose readonly directory contract and missing path rejection pass; no production activation.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -988,9 +997,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T15:39:37+08:00",
+      "updated_at": "2026-12-02T15:58:15+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests; Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; live DB structural catalog access and three candidate image packaging defects resolved; Maintenance r2 actual SSO corrected-test retest, executor/driver, notice/progress binding, additional regressions and authorized reversible L1 activation not verified; tool restrictions preserved",
+      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests; Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; Maintenance r2 corrected SSO retest, real executor/driver/recovery, applied notice, authenticated CMS endpoint and authorized reversible L1 activation pending; isolated Web/CMS startup and live readonly progress mount verified",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1072,14 +1081,14 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1540.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1558.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
       "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
       "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
-      "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; live DB structural catalog access and three candidate image packaging defects resolved",
-      "Maintenance r2 actual SSO corrected-test retest, executor/driver, notice/progress binding, additional regressions and authorized reversible L1 activation not verified; tool restrictions preserved"
+      "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending",
+      "Maintenance r2 corrected SSO retest, real executor/driver/recovery, applied notice, authenticated CMS endpoint and authorized reversible L1 activation pending; isolated Web/CMS startup and live readonly progress mount verified"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
@@ -1088,10 +1097,10 @@
       "remaining_conditions": [
         "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
         "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
-        "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; live DB structural catalog access and three candidate image packaging defects resolved",
-        "Maintenance r2 actual SSO corrected-test retest, executor/driver, notice/progress binding, additional regressions and authorized reversible L1 activation not verified; tool restrictions preserved"
+        "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending",
+        "Maintenance r2 corrected SSO retest, real executor/driver/recovery, applied notice, authenticated CMS endpoint and authorized reversible L1 activation pending; isolated Web/CMS startup and live readonly progress mount verified"
       ],
-      "rule": "Do not repeat closed issues without changed evidence; respect all actual required gates and tool restrictions. No invented ETA."
+      "rule": "No automatic reactivation or blocked-operation bypass; no repeat of verified work without new evidence; no invented ETA."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
