@@ -116,6 +116,18 @@
       "resolution": "Single coordinator five lanes contract; actual A/E independent leases coexist, competing A owner rejected exit3, E lease remains valid; A resumed 64 verified objects while E registers contract. This does not mark all writers or five lane execution complete.",
       "contract": "control/G00-MULTILANE-DISPATCH.json",
       "evidence": "evidence/ueo/2026-12-02-1934-multilane.md"
+    },
+    {
+      "id": "G00_EXPIRED_COORDINATOR_LEASE_RECOVERY",
+      "status": "RESOLVED_VERIFIED_SCOPED",
+      "resolution": "Three expired leases reconciled with actual four-host exit and local lock checks; fresh coordinator acquire confirmed. Existing automation updated. Future automatic recovery and full writer integration not yet verified.",
+      "evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
+    },
+    {
+      "id": "G00_API_TWO_HELD_BUILD_INPUTS",
+      "status": "RESOLVED_SOURCE_AND_API_RUNTIME_IMAGE_SCOPED",
+      "resolution": "Exact two original files merged in private source; immutable initial manifest and 386 remaining holds preserved; 6/6 tests, both static targets, actual API runtime image build passed. No worker runtime, release, or original task acceptance.",
+      "evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
     }
   ],
   "open": [
@@ -480,7 +492,9 @@
         "head": "bd847f8fb87fc68353738aee734b748052fcfd1e",
         "review": "Old resource policy and fixed package; unknown resource admission and current shared-S3/isolated-G01 policy require explicit reconciliation; no new execution.",
         "evidence": "evidence/ueo/2026-12-03-0100.md"
-      }
+      },
+      "latest_verified_subscope": "Expired lease recovery and exact private API runtime build input gap resolved; complete writer/phase acceptance pending.",
+      "latest_evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
     }
   ],
   "constraints": [
