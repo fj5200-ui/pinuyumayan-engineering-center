@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "policy_id": "UEO-G00-MULTILANE-V1",
+  "status": "ADOPTED_SINGLE_COORDINATOR_MULTILANE",
+  "scope": "G00_ONLY_UNTIL_REQUIRED_PREFLIGHT_ACCEPTANCE",
+  "source_user_instruction": "改為多線",
+  "coordinator": {
+    "automation": "統一自動化工程總控",
+    "instances": 1,
+    "run_lock": "orchestrator-run",
+    "interval": "existing hourly cadence",
+    "dispatch": "Build an eligible queue for every lane from original task/evidence state. Start each nonconflicting ready lane without waiting for another independent job to finish. Poll each independently; preserve actual jobs, local locks, owner/fence and receipts. A blocked lane does not end the round while an independent ready lane exists.",
+    "not_parallel_orchestrators": true,
+    "shared_state_writer": "Coordinator alone serializes public GitHub evidence/master/registry/projection writes using current version checks and a valid lease.",
+    "max_concurrent_lane_jobs_initial": 3,
+    "max_active_workloads_per_target_host_initial": 1,
+    "reporting": "Retain G00 closure or actionable all-feasible-work-exhausted hard blocker notification. Persist every lane's actual status and evidence each round. No routine notification unless user asks."
+  },
+  "lanes": [
+    {
+      "id": "A",
+      "name": "資料還原與備份",
+      "hosts": [
+        "Android/backup",
+        "S3"
+      ],
+      "mode": "S3_READ_ONLY_SOURCE_ANDROID_INDEPENDENT_DESTINATION",
+      "scope_lock": "backup-restore-review",
+      "local_lock_required": true,
+      "resources": [
+        "android-backup-writer",
+        "s3-read-pressure-budget"
+      ],
+      "ready_conditions": [
+        "Approved source, current pinned manifest and verified receipt checkpoint",
+        "Existing source delivery health and pressure gate",
+        "Actual lane lease, actual local destination lock, no conflicting storage/backup mutation"
+      ],
+      "initial_limits": {
+        "workers": 1,
+        "objects_per_batch_max": 128,
+        "source_health": "HTTP 200 and valid numeric cache usage/capacity bounds from the actual existing health endpoint; no invented health key",
+        "source_iowait_precheck": "Two 5s samples each <20%",
+        "source_iowait_stop_pct": 35
+      },
+      "blocked_operations": [
+        "No private credential extraction or unauthorized asset access",
+        "No change to source service, restart, TTS or old backup schedule"
+      ],
+      "remaining": "Complete actual authorized independent restoration and final full manifest/receipt readback."
+    },
+    {
+      "id": "B",
+      "name": "維護模式與SSO",
+      "hosts": [
+        "W1"
+      ],
+      "mode": "ISOLATED_EXISTING_WORKSPACE_ONLY",
+      "scope_lock": "upgrade-mode-staging",
+      "local_lock_required": true,
+      "resources": [
+        "w1-maintenance-workspace"
+      ],
+      "ready_conditions": [
+        "Independent authorized not-yet-verified work, existing exact source and candidate revision",
+        "No repetition, rephrasing, delegation or alternate execution of any refused operation",
+        "Actual resource-specific lease/local lock and isolation"
+      ],
+      "remaining": "Actual protected SSO/management entry, approved runtime/driver/recovery/notice acceptance. Leave denied operations blocked; execute other independent permitted work only."
+    },
+    {
+      "id": "C",
+      "name": "新架構及基礎設施前置",
+      "hosts": [
+        "Z1"
+      ],
+      "mode": "READONLY_OR_AUTHORIZED_DISPOSABLE_G00_FIXTURES",
+      "scope_lock": "g00-z1-preflight",
+      "local_lock_required": true,
+      "resources": [
+        "z1-isolated-preflight-workspace"
+      ],
+      "ready_conditions": [
+        "An outstanding original G00 preflight contract, actual isolated resource budget and locks",
+        "No formal G01 foundation dispatch, live database mutation, public listener or DNS change"
+      ],
+      "remaining": "Applicable target topology and recovery prerequisite evidence, first-batch runtime and physical resource contracts. Do not repeat passed initial placement or disk probes."
+    },
+    {
+      "id": "D",
+      "name": "資安與相依治理",
+      "hosts": [
+        "W1",
+        "Z1",
+        "S3",
+        "Android/backup"
+      ],
+      "mode": "STAGE_SCOPED_SECURITY_REVIEW",
+      "scope_lock": "g00-security-review",
+      "local_lock_required": true,
+      "resources": [
+        "security-evidence-review"
+      ],
+      "ready_conditions": [
+        "Read current permitted existing scanner/package/dependency evidence; select distinct not-yet-verified authorized work",
+        "CVE-GATE-SCOPE.json applies; do not retry the denied independent scanner evaluation or route it elsewhere"
+      ],
+      "remaining": "Current applicable risk assessment and ordinary permitted security/dependency work. Actual affected high-risk and production gates remain mandatory."
+    },
+    {
+      "id": "E",
+      "name": "工程契約與驗收管理",
+      "hosts": [
+        "GitHub",
+        "W1"
+      ],
+      "mode": "CONTRACT_VERIFICATION_AND_SERIALIZED_CONTROL_WRITES",
+      "scope_lock": "g00-contract-review",
+      "local_lock_required": true,
+      "resources": [
+        "first-batch-contract-workspace",
+        "serialized-control-writes"
+      ],
+      "ready_conditions": [
+        "Exact original source, applicable task-level contract and evidence gaps",
+        "One coordinator commits with current SHA; no forged completion or stage dispatch"
+      ],
+      "remaining": "Original first-batch semantic contracts and actual writer readiness; later-stage evidence remains separate."
+    }
+  ],
+  "conflicts": [
+    {
+      "condition": "Same writable resource, host mutation or component",
+      "action": "Serialize; verify real writer lease/fence and local lock; no overlapping writers."
+    },
+    {
+      "condition": "D wants host-changing work while A/B/C uses that host or a dependent service",
+      "action": "Hold affected host-changing work; read-only bounded review can proceed if it does not exceed resource budget."
+    },
+    {
+      "condition": "A source iowait/health failure",
+      "action": "Stop A only; reconcile actual process exit, lock and receipts. Other safe lanes continue."
+    },
+    {
+      "condition": "B denied operation / missing authority",
+      "action": "Keep affected item blocked. Do not repeat, transform, route to another host/tool/agent or automation. Other independent lanes continue."
+    },
+    {
+      "condition": "Global coordinator or writer lock invalid/unknown",
+      "action": "Hold only writes requiring that lock; never assume expiry means safe. No new dispatcher."
+    },
+    {
+      "condition": "Formal release or irreversible/high-risk operation",
+      "action": "Existing actual production-release/database-migration/DNS locks and all applicable original acceptance/authorization gates apply; no release or G01 dispatch under G00-only scope."
+    }
+  ],
+  "operational_rules": [
+    "Each lane has independent actual lease owner/fence, actual destination local lock for mutable jobs, bounded time and resource budget.",
+    "Do not acquire orchestrator-run separately per lane. The coordinator holds it once and owns serialized shared state commits; lane locks are not a replacement for existing resource-specific locks.",
+    "If a job continues after a stop response, verify exact process tree and real local locks before releasing related leases; preserve receipts and reconcile.",
+    "Only launch actually ready tasks; lane classification, plan creation or lock acquisition alone is not completed construction.",
+    "Start up to three eligible independent lane jobs initially, not a fixed promise of five concurrent jobs; keep S3 single-worker and one host-mutating/heavy workload per host. Adjust conservatively using measurements.",
+    "When a tool or authorization blocks a lane, record concrete missing evidence and continue other eligible lanes rather than reporting only the first failure.",
+    "Original complete specifications, 30 projects, 2780 effective tasks, 904 original acceptance and 8 cancellations, existing CVE scope correction, L1 constraints and G00 completion requirements remain unchanged."
+  ],
+  "evidence_state": "CONFIGURATION_ADOPTED_RUNTIME_MULTILANE_SMOKE_IN_PROGRESS_NOT_FULL_PRODUCTION_WRITER_INTEGRATION"
+}
