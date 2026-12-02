@@ -581,7 +581,8 @@
         "evidence/ueo/2026-12-02-0600.md",
         "evidence/ueo/2026-12-02-manual-repair.md",
         "evidence/ueo/2026-12-02-1147.md",
-        "evidence/ueo/2026-12-02-1203.md"
+        "evidence/ueo/2026-12-02-1203.md",
+        "evidence/ueo/2026-12-02-1339.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -617,6 +618,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Six manifest groups 9243/9243 SHA256 and 10/10 SQLite backup integrity, secondary manifests 3/3 pass. Full asset coverage and independent restore scope reconciliation pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Full public audio ledger 49535 entries and SQLite integrity verified; bounded backup gzip read verified; private assets/full object restoration remain unverified."
         }
       ],
       "release": null,
@@ -673,7 +679,8 @@
         "evidence/ueo/2026-12-02-grub-deferral.md",
         "evidence/ueo/2026-12-02-manual-repair.md",
         "evidence/ueo/2026-12-02-1147.md",
-        "evidence/ueo/2026-12-02-1203.md"
+        "evidence/ueo/2026-12-02-1203.md",
+        "evidence/ueo/2026-12-02-1339.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -729,6 +736,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Z1 39 comparable package groups meet reported fixed versions; current/fallback kernel and noncomparable residual findings pending applicability/current scan."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Portable OpenSCAP and official Canonical USN/CVE data prepared/parsed; actual evaluation blocked and no output. Four active kernels current, current security candidates zero; residual applicability not closed."
         }
       ],
       "release": null,
