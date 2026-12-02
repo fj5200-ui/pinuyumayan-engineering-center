@@ -1,0 +1,1012 @@
+{
+  "project_id": "OAPI-V1.0",
+  "status": "PROPOSED_PENDING_LIVE_RECONCILIATION",
+  "original_related": [
+    "NSR25–32",
+    "BAPI01–96"
+  ],
+  "note": "跨工程契約就緒與整工程結案不同；共享候選並非已驗證的硬DAG。G00暫停及授權閘門優先。",
+  "local": [
+    {
+      "id": "OAPI01",
+      "depends_on": [],
+      "shared_owner_candidates": [
+        "BAPI01",
+        "LSI-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI02",
+      "depends_on": [
+        "OAPI01"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI03",
+      "depends_on": [
+        "OAPI01",
+        "OAPI02"
+      ],
+      "shared_owner_candidates": [
+        "BAPI13",
+        "BAPI14"
+      ]
+    },
+    {
+      "id": "OAPI04",
+      "depends_on": [
+        "OAPI01",
+        "OAPI02"
+      ],
+      "shared_owner_candidates": [
+        "BAPI04"
+      ]
+    },
+    {
+      "id": "OAPI05",
+      "depends_on": [
+        "OAPI01",
+        "OAPI02"
+      ],
+      "shared_owner_candidates": [
+        "BAPI-V1.0",
+        "CII-V2"
+      ]
+    },
+    {
+      "id": "OAPI06",
+      "depends_on": [
+        "OAPI01"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI07",
+      "depends_on": [
+        "OAPI03",
+        "OAPI06"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15"
+      ]
+    },
+    {
+      "id": "OAPI08",
+      "depends_on": [
+        "OAPI05",
+        "OAPI07"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15",
+        "BAPI16",
+        "BAPI18"
+      ]
+    },
+    {
+      "id": "OAPI09",
+      "depends_on": [
+        "OAPI02",
+        "OAPI07",
+        "OAPI08"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15"
+      ]
+    },
+    {
+      "id": "OAPI10",
+      "depends_on": [
+        "OAPI08"
+      ],
+      "shared_owner_candidates": [
+        "BAPI17"
+      ]
+    },
+    {
+      "id": "OAPI11",
+      "depends_on": [
+        "OAPI07",
+        "OAPI08",
+        "OAPI09",
+        "OAPI10"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15"
+      ]
+    },
+    {
+      "id": "OAPI12",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI24"
+      ]
+    },
+    {
+      "id": "OAPI13",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI14",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI15",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI16",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI17",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI18",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI19",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI20",
+      "depends_on": [
+        "OAPI19"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI21",
+      "depends_on": [
+        "OAPI19"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI22",
+      "depends_on": [
+        "OAPI19",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI23",
+      "depends_on": [
+        "OAPI19"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI24",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI09",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI25",
+      "depends_on": [
+        "OAPI02",
+        "OAPI08"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI26",
+      "depends_on": [
+        "OAPI25"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI27",
+      "depends_on": [
+        "OAPI02",
+        "OAPI08",
+        "OAPI26"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI28",
+      "depends_on": [
+        "OAPI25",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI29",
+      "depends_on": [
+        "OAPI25",
+        "OAPI27"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI30",
+      "depends_on": [
+        "OAPI25",
+        "OAPI27",
+        "OAPI28",
+        "OAPI29"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI31",
+      "depends_on": [
+        "OAPI09"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI32",
+      "depends_on": [
+        "OAPI11",
+        "OAPI31"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI33",
+      "depends_on": [
+        "OAPI25",
+        "OAPI31"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI34",
+      "depends_on": [
+        "OAPI31",
+        "OAPI43"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI35",
+      "depends_on": [
+        "OAPI31"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI36",
+      "depends_on": [
+        "OAPI31",
+        "OAPI35"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI37",
+      "depends_on": [
+        "OAPI31"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI38",
+      "depends_on": [
+        "OAPI31"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI39",
+      "depends_on": [
+        "OAPI32"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI40",
+      "depends_on": [
+        "OAPI34"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI41",
+      "depends_on": [
+        "OAPI31"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI42",
+      "depends_on": [
+        "OAPI35",
+        "OAPI36",
+        "OAPI37",
+        "OAPI38",
+        "OAPI39",
+        "OAPI40",
+        "OAPI41"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI43",
+      "depends_on": [
+        "OAPI02",
+        "OAPI06"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI44",
+      "depends_on": [
+        "OAPI43"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI45",
+      "depends_on": [
+        "OAPI43",
+        "OAPI44"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI46",
+      "depends_on": [
+        "OAPI44",
+        "OAPI45"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI47",
+      "depends_on": [
+        "OAPI45",
+        "OAPI52"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI48",
+      "depends_on": [
+        "OAPI43"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI49",
+      "depends_on": [
+        "OAPI43",
+        "OAPI45"
+      ],
+      "shared_owner_candidates": [
+        "IAM-VNext",
+        "SDG-V1.1"
+      ]
+    },
+    {
+      "id": "OAPI50",
+      "depends_on": [
+        "OAPI49"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI51",
+      "depends_on": [
+        "OAPI02",
+        "OAPI43"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI52",
+      "depends_on": [
+        "OAPI50",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI53",
+      "depends_on": [
+        "OAPI43",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": [
+        "IAM-VNext"
+      ]
+    },
+    {
+      "id": "OAPI54",
+      "depends_on": [
+        "OAPI27",
+        "OAPI51",
+        "OAPI53"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI55",
+      "depends_on": [
+        "OAPI04",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": [
+        "BAPI54"
+      ]
+    },
+    {
+      "id": "OAPI56",
+      "depends_on": [
+        "OAPI50",
+        "OAPI51",
+        "OAPI55"
+      ],
+      "shared_owner_candidates": [
+        "BAPI54"
+      ]
+    },
+    {
+      "id": "OAPI57",
+      "depends_on": [
+        "OAPI55",
+        "OAPI56"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI58",
+      "depends_on": [
+        "OAPI04",
+        "OAPI55"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI59",
+      "depends_on": [
+        "OAPI55",
+        "OAPI56",
+        "OAPI57",
+        "OAPI58"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI60",
+      "depends_on": [
+        "OAPI47",
+        "OAPI52",
+        "OAPI59"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI61",
+      "depends_on": [
+        "OAPI43",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI62",
+      "depends_on": [
+        "OAPI27",
+        "OAPI54",
+        "OAPI61"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI63",
+      "depends_on": [
+        "OAPI44",
+        "OAPI45",
+        "OAPI46",
+        "OAPI47",
+        "OAPI61"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI64",
+      "depends_on": [
+        "OAPI52",
+        "OAPI56",
+        "OAPI61"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI65",
+      "depends_on": [
+        "OAPI59",
+        "OAPI61"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI66",
+      "depends_on": [
+        "OAPI60",
+        "OAPI62",
+        "OAPI63",
+        "OAPI64",
+        "OAPI65"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI67",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23"
+      ]
+    },
+    {
+      "id": "OAPI68",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23"
+      ]
+    },
+    {
+      "id": "OAPI69",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23",
+        "APP-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI70",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23",
+        "APP-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI71",
+      "depends_on": [
+        "OAPI32",
+        "OAPI54",
+        "OAPI57",
+        "OAPI60"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI72",
+      "depends_on": [
+        "OAPI67",
+        "OAPI68",
+        "OAPI69",
+        "OAPI70",
+        "OAPI71"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI73",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": [
+        "BAPI44"
+      ]
+    },
+    {
+      "id": "OAPI74",
+      "depends_on": [
+        "OAPI45",
+        "OAPI51",
+        "OAPI73"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI75",
+      "depends_on": [
+        "OAPI74"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI76",
+      "depends_on": [
+        "OAPI74",
+        "OAPI75"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI77",
+      "depends_on": [
+        "OAPI74",
+        "OAPI75"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI78",
+      "depends_on": [
+        "OAPI27",
+        "OAPI30",
+        "OAPI73",
+        "OAPI74",
+        "OAPI75",
+        "OAPI76",
+        "OAPI77"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI79",
+      "depends_on": [
+        "OAPI04",
+        "OAPI51",
+        "OAPI54"
+      ],
+      "shared_owner_candidates": [
+        "BAPI65",
+        "OBS-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI80",
+      "depends_on": [
+        "OAPI79"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI81",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI82",
+      "depends_on": [
+        "OAPI04",
+        "OAPI59"
+      ],
+      "shared_owner_candidates": [
+        "OBS-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI83",
+      "depends_on": [
+        "OAPI81",
+        "OAPI82"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI84",
+      "depends_on": [
+        "OAPI57",
+        "OAPI79",
+        "OAPI80",
+        "OAPI81",
+        "OAPI82",
+        "OAPI83"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI85",
+      "depends_on": [
+        "OAPI67",
+        "OAPI69",
+        "OAPI70"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23"
+      ]
+    },
+    {
+      "id": "OAPI86",
+      "depends_on": [
+        "OAPI43",
+        "OAPI53"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI87",
+      "depends_on": [
+        "OAPI05",
+        "OAPI18",
+        "OAPI20",
+        "OAPI24"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI88",
+      "depends_on": [
+        "OAPI82"
+      ],
+      "shared_owner_candidates": [
+        "OBS-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI89",
+      "depends_on": [
+        "OAPI01",
+        "OAPI06",
+        "OAPI85",
+        "OAPI86",
+        "OAPI87",
+        "OAPI88"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI90",
+      "depends_on": [
+        "OAPI12",
+        "OAPI89"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI91",
+      "depends_on": [
+        "OAPI12",
+        "OAPI72",
+        "OAPI78",
+        "OAPI84",
+        "OAPI90"
+      ],
+      "shared_owner_candidates": [
+        "BAPI24",
+        "AQM-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI92",
+      "depends_on": [
+        "OAPI54",
+        "OAPI58",
+        "OAPI60",
+        "OAPI66",
+        "OAPI71",
+        "OAPI77",
+        "OAPI91"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI93",
+      "depends_on": [
+        "OAPI42",
+        "OAPI66",
+        "OAPI72",
+        "OAPI85",
+        "OAPI87",
+        "OAPI91"
+      ],
+      "shared_owner_candidates": []
+    },
+    {
+      "id": "OAPI94",
+      "depends_on": [
+        "OAPI91",
+        "OAPI92",
+        "OAPI93"
+      ],
+      "shared_owner_candidates": [
+        "BAPI95",
+        "CICD-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI95",
+      "depends_on": [
+        "OAPI94"
+      ],
+      "shared_owner_candidates": [
+        "CICD-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI96",
+      "depends_on": [
+        "OAPI95"
+      ],
+      "shared_owner_candidates": []
+    }
+  ],
+  "cross_project": [
+    {
+      "project_id": "NSR-V1.0",
+      "contract": "基礎架構/網路/API合同、NSR25–32",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "BAPI-V1.0",
+      "contract": "統一Gateway、契約、回應、分頁、SDK、限流及共用後端；OAPI專屬開放與開發者體驗",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "DBM-V1.0",
+      "contract": "資料契約、索引及遷移",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "IAM-VNext",
+      "contract": "SSO/OIDC/RBAC/授權",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "DSU-V1.0",
+      "contract": "設計系統",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "SCF-V1.0",
+      "contract": "共用UI及API Client",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "ADM-V9",
+      "contract": "既有CMS",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "CII-V2",
+      "contract": "共用搜尋與資料關聯",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "CE-R-V1.0",
+      "contract": "文化/歷史/祭儀/服飾/歌謠/故事業務授權",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "TMAP-V1.0",
+      "contract": "部落與圖資",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "LL-V8.0",
+      "contract": "四方言與音檔",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "AV-V6.0",
+      "contract": "授權影音",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "EV-V7.0",
+      "contract": "活動日曆",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "NEWS-V1.0",
+      "contract": "消息",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "SSU-V1.0",
+      "contract": "開發者支援與狀態",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "ESI-V1",
+      "contract": "Cloudflare與外部服務",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "INF-V2",
+      "contract": "核定四主機角色及物理配置",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "SDG-V1.1",
+      "contract": "安全治理及取消項保留",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "OBS-V1.0",
+      "contract": "共用監控與SLO",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "AQM-V1.0",
+      "contract": "契約與安全測試",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "CICD-V1.0",
+      "contract": "CI/CD、部署及回滾",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "APP-V1.0",
+      "contract": "原生SDK與真實Android驗證",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "PAI-V1.0",
+      "contract": "MT/TTS/STT幕後不公開",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "FINT-V1.0",
+      "contract": "最終獨立複驗",
+      "readiness": "NOT_VERIFIED"
+    }
+  ],
+  "retirement": "OAPI89盤點/等效遷移可前置，實際退役僅替代正式初驗及獨立核准後；OAPI96先子里程碑、退役後最終驗收，不建立互鎖循環。"
+}
