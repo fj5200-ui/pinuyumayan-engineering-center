@@ -662,8 +662,8 @@
         "stale_behavior": "keep last verified snapshot with stale warning; no fake progress",
         "asset_sha256": "8b1e3a1a16d3c37e32050360d8152f30d87113d855d255845f2c89fb424ffd91",
         "builder": "control/upgrade-mode/build_upgrade.py",
-        "evidence": "evidence/ueo/2026-12-02-upgrade-progress.md",
-        "staging_status": "projection unit tests and isolated HTTP assets 5/5 pass; actual browser and L1 admin/activation tests pending",
+        "evidence": "evidence/ueo/2026-12-02-1124.md",
+        "staging_status": "Six-width isolated Chromium DOM fixture, dynamic polling, failure/recovery, keyboard and reduced motion pass; actual-network and admin E2E pending",
         "last_verified": {
           "projects": 30,
           "total": 2780,
@@ -707,10 +707,10 @@
       "checkpoint": {
         "W1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_ENDED_NO_PENDING_CANDIDATES",
         "Z1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_ENDED_WITH_TIMEOUT_WARNING_REVIEW_REQUIRED",
-        "S3": "INDEX_REFRESH_PASS_STALE_SERVICES_ZERO_AUTHENTICATED_PUBLISHED_AUDIO_GET_PASS",
+        "S3": "OS_HEALTH_AUTH_READ_PASS_OPENSSL_IMAGES_AND_OVERRIDES_STAGED_ROLLOUT_PENDING",
         "Android": "INDEX_REFRESH_PASS_STALE_SERVICES_ZERO_EMULATOR_BOOT_AND_ADB_PASS",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-manual-repair.md"
+        "evidence": "evidence/ueo/2026-12-02-1124.md"
       },
       "grub_exception": {
         "status": "PACKAGE_CONFIGURATION_REPAIRED_BOOTLOADER_REINSTALL_DEFERRED",
@@ -921,9 +921,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_PROGRESS_PAGE_STAGED_REMAINING_GATES",
+    "status": "G00_RESPONSIVE_TESTS_PASS_STORAGE_PATCH_STAGED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Approved original image transferred and staged; verified registry-derived progress exporter and same-origin polling built under W1 lease. Isolated calculation and HTTP tests passed. 30 projects/2780 tasks/904 acceptance. Scheduler resumed; L1 production unchanged.",
+    "note": "Responsive clipping fixed; six Chromium isolated viewport tests and dynamic polling passed. Two S3 patched images and image-only overrides validated. Live S3/L1 unchanged.",
     "local_dependency_audit": {
       "projects": 13,
       "tasks": 1280,
@@ -935,9 +935,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T11:06:12+08:00",
+      "updated_at": "2026-12-02T11:24:00+08:00",
       "confidence": "LOW",
-      "reason": "Current CVE reconciliation, Z1 official index timeout verification, applicable container/dependency findings; Applicable private asset authenticated access and independent restore evidence; First-batch cross-project dependency and actual writer lock/fence integration; Approved upgrade page actual browser responsive/dynamic/accessibility validation; L1 authorized administrator entry end-to-end, public route isolation and reversible activation",
+      "reason": "S3 OpenSSL patched images and image-only Compose overrides ready; actual gated rolling rollout, authenticated read and current CVE verification pending; W1/Z1 current CVE reconciliation, Z1 successful official index refresh evidence, Android legacy QA Playwright applicability; Applicable private asset access and independent restoration evidence; First-batch cross-project dependency and writer lock/fence integration; L1 actual-network browser and authorized administrator end-to-end, public route isolation and reversible activation",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1019,26 +1019,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-upgrade-progress.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1124.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Current CVE reconciliation, Z1 official index timeout verification, applicable container/dependency findings",
-      "Applicable private asset authenticated access and independent restore evidence",
-      "First-batch cross-project dependency and actual writer lock/fence integration",
-      "Approved upgrade page actual browser responsive/dynamic/accessibility validation",
-      "L1 authorized administrator entry end-to-end, public route isolation and reversible activation"
+      "S3 OpenSSL patched images and image-only Compose overrides ready; actual gated rolling rollout, authenticated read and current CVE verification pending",
+      "W1/Z1 current CVE reconciliation, Z1 successful official index refresh evidence, Android legacy QA Playwright applicability",
+      "Applicable private asset access and independent restoration evidence",
+      "First-batch cross-project dependency and writer lock/fence integration",
+      "L1 actual-network browser and authorized administrator end-to-end, public route isolation and reversible activation"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "CONDITIONAL_ON_REMAINING_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Current CVE reconciliation, Z1 official index timeout verification, applicable container/dependency findings",
-        "Applicable private asset authenticated access and independent restore evidence",
-        "First-batch cross-project dependency and actual writer lock/fence integration",
-        "Approved upgrade page actual browser responsive/dynamic/accessibility validation",
-        "L1 authorized administrator entry end-to-end, public route isolation and reversible activation"
+        "S3 OpenSSL patched images and image-only Compose overrides ready; actual gated rolling rollout, authenticated read and current CVE verification pending",
+        "W1/Z1 current CVE reconciliation, Z1 successful official index refresh evidence, Android legacy QA Playwright applicability",
+        "Applicable private asset access and independent restoration evidence",
+        "First-batch cross-project dependency and writer lock/fence integration",
+        "L1 actual-network browser and authorized administrator end-to-end, public route isolation and reversible activation"
       ],
       "rule": "First dependency-ready G01 batch after applicable gates pass; no unconditional ETA."
     }
