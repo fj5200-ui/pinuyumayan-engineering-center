@@ -1123,12 +1123,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1230.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact revision private maintenance patch and isolated real Caddy profile validation/reload/rollback under actual staging leases. Formal route, SSO, request consumer, production release and full original acceptance remain pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -1177,12 +1185,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1230.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact revision private maintenance patch and isolated real Caddy profile validation/reload/rollback under actual staging leases. Formal route, SSO, request consumer, production release and full original acceptance remain pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -3357,7 +3373,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-manual-repair.md",
-        "evidence/ueo/2026-12-02-1147.md"
+        "evidence/ueo/2026-12-02-1147.md",
+        "evidence/ueo/2026-12-02-1230.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3373,6 +3390,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "S3 image-only rollout and Android isolated candidate dependency installation verified with rollback assets retained."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact revision private maintenance patch and isolated real Caddy profile validation/reload/rollback under actual staging leases. Formal route, SSO, request consumer, production release and full original acceptance remain pending."
         }
       ],
       "release": null,
@@ -3397,7 +3419,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-manual-repair.md",
         "evidence/ueo/2026-12-02-1147.md",
-        "evidence/ueo/2026-12-02-1203.md"
+        "evidence/ueo/2026-12-02-1203.md",
+        "evidence/ueo/2026-12-02-1230.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3418,6 +3441,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual prior writer lock operations verified; first-batch applicable writer integration pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact revision private maintenance patch and isolated real Caddy profile validation/reload/rollback under actual staging leases. Formal route, SSO, request consumer, production release and full original acceptance remain pending."
         }
       ],
       "release": null,
