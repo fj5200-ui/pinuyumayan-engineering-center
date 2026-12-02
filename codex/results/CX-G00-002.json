@@ -3,8 +3,8 @@
   "package_id": "CX-G00-002",
   "agent": "CODEX-04",
   "status": "CANDIDATE_REVIEW",
-  "base_commit": "7e56799b2464b521cc504f5fef5c7f7d9fcc19e3",
-  "candidate_commit": "6fe96b4c9c668ddcfc32c35e2017d5f9a08273fd",
+  "base_commit": "1215ffd55e1672866d26fdcdd3fe39c834aecbca",
+  "candidate_commit": "b804539ae0e67a63c6bacec2565ba7c147165a79",
   "branch": "codex/cx-g00-002",
   "original_tasks": [
     {
@@ -25,26 +25,36 @@
   ],
   "tests": [
     {
-      "command": "python3 -B -m unittest discover -s codex/work/CX-G00-002 -v",
+      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B -m unittest discover -s codex/work/CX-G00-002 -v",
       "exit_code": 0,
-      "summary": "11 項測試通過，涵蓋缺檔與僅存在標記、錯誤版本、隔離建置冒稱正式、部分還原冒稱全量、合成計數造假、基準驗證與唯讀行為。"
+      "summary": "在原候選 8bc30c6266df98a0bfe6800dcce17597fc6c8678 與其原始主線基準 7e56799b2464b521cc504f5fef5c7f7d9fcc19e3 獨立重跑，原 11 項全數通過。"
     },
     {
-      "command": "python3 -B codex/work/CX-G00-002/check_evidence.py --root .",
+      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B -m unittest discover -s codex/work/CX-G00-002 -v",
       "exit_code": 0,
-      "summary": "基準 7e56799 的校驗為 REVIEW_REQUIRED，8 筆公開證據的已知版本與限定範圍相符。30 工程、2780 有效工項、904 原驗收、8 取消項，已登錄實作、正式複驗及原驗收通過均為 0。"
+      "summary": "在 R2 候選 b804539ae0e67a63c6bacec2565ba7c147165a79 對最新主線執行，21 項通過。原 11 項測試內容完整保留，新增 10 項，涵蓋歷史與連續可信輪次、下一輪合成報告、分歧連結、錯版清冊／收據、計數及部分監測負向案例。"
     },
     {
-      "command": "python3 codex/validate_handoff.py --root .",
+      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B \"$CX_G00_002_CHECKER\" --root .",
+      "exit_code": 1,
+      "summary": "在乾淨的最新主線 1215ffd55e1672866d26fdcdd3fe39c834aecbca 獨立執行，CX_G00_002_CHECKER 指向原候選的 CLI，重現 g00-audio-restore 的 evidence_link_mismatch。"
+    },
+    {
+      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B \"$CX_G00_002_CHECKER\" --root .",
+      "exit_code": 0,
+      "summary": "在同一個乾淨主線基準獨立執行，CX_G00_002_CHECKER 指向 R2 候選的 CLI。回傳 REVIEW_REQUIRED、8 個限定證據閘門。22:22 輪音檔 4342/49535、剩餘 45193，重疊僅 UTC epoch 1796221571–1796221573，source_protection_verified=false。"
+    },
+    {
+      "command": "python3 -B codex/validate_handoff.py --root .",
       "exit_code": 0,
       "summary": "STRUCTURE_VALID，核對 30 工程、2780 工項、6 個包及 3 個手動候選，錯誤 0。"
     }
   ],
   "limitations": [
-    "校驗使用可信 Git 基準中的公開去敏紀錄；程式比對指定機器可讀欄位與對應正文。新增來源或正文格式變動須重新核對。",
+    "校驗使用同一可信 Git 基準中的 master、disposition 與去敏報告。未知格式、控制紀錄分歧及無法核對的版本須由 UEO 複核。",
     "AQM01 仍待 UEO 核對完整測試資產清冊及同版本實際回歸。361 個測試及支援檔案、268 個具名測試來源及三工作區建置只涵蓋登錄的範圍。",
     "INF-R111 的歷史結構稽核仍待 UEO 核對後續變更、原規格語意、實際首批契約及 writer 整合。",
-    "獨立音檔讀回 4086/49535，尚餘 45449；20:00 批次的來源取樣與傳輸重疊未證實。適用私人資產和全量獨立復原、維護 SSO/正式運行與適用當前 CVE 風險證據仍待核驗。",
+    "獨立音檔讀回 4342/49535，尚餘 45193。22:22 批次只有部分監測且未證實及時停止。適用私人資產和全量獨立復原、維護 SSO/正式運行與適用當前 CVE 風險證據仍待核驗。",
     "UEO 負責與正式基準及原驗收獨立複核，並裁定原工項及 G00 狀態。"
   ],
   "production_verified": false,
