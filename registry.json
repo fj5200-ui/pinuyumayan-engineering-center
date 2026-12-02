@@ -2031,7 +2031,20 @@
         "12項整併對象保留；先依賴盤點、資料遷移、功能等效驗證、回滾與正式複驗，再核准退役。不得直接刪除仍被引用的監控。退役前正式複驗可作子里程碑，不記最終PASS，退役後再全量驗收。",
         "原14階段與160工號不變；安全、無障礙、效能、整併盤點及備份自前期開始。故障注入、壓力測試與破壞性還原優先隔離環境；正式只執行已授權、風險可控且可回滾的測試。",
         "單一總控、最新registry、完整PLAN及真實依賴；核對現有工作與鎖、授權、備份、版本、回滾，禁止重複施工。正式發布後全量複驗，iOS缺環境獨立NOT_VERIFIED，Android真實驗收；公開repo不得存秘密或私人日誌。登錄不新增實作、部署、重置、退役、DNS或排程授權。"
-      ]
+      ],
+      "latest_isolated_candidate": {
+        "scope": "ISOLATED_G01_CHILD_ONLY",
+        "status": "CANDIDATE_PR_OPEN",
+        "pr": 9,
+        "head": "45ce84af24f850144fe1c38ae066c02ccd190ac8",
+        "tests": {
+          "passed": 13,
+          "total": 13
+        },
+        "evidence": "evidence/ueo/2026-12-03-0232.md",
+        "original_task_accepted": false,
+        "production_verified": false
+      }
     },
     {
       "id": "FINT-V1.0",
