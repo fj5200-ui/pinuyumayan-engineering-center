@@ -179,9 +179,18 @@
       "executable": true,
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+      ],
       "test_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "361 test and support code-source files, 268 named test/spec files identified. Three workspace builds/typechecks pass. Additional regression tool blocked, no test execution claimed."
+        }
+      ],
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
