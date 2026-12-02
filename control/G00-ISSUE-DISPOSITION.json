@@ -136,25 +136,25 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "45185 remaining published corpus objects plus applicable private assets/full independent recovery; 4350 independent audio copies and 8842 TTS records verified",
+      "scope": "45130 remaining published corpus objects plus applicable private assets/full independent recovery; 4405 independent audio copies and 8842 TTS records verified",
       "resolution_condition": "Resume pinned receipt-based corpus backup without redownloading verified objects; obtain actual remaining applicable private asset/full independent restore evidence. Do not treat public manifest as restored bytes.",
       "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0",
       "audio_restore": {
         "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
         "total": 49535,
-        "verified": 4350,
-        "remaining": 45185,
-        "verified_bytes": 615361161,
-        "receipt_sha256": "6c52020bd1e49f02ae1297fb43a556f78a5a150b6f65963576dbb78dd7e5228b",
+        "verified": 4405,
+        "remaining": 45130,
+        "verified_bytes": 620717447,
+        "receipt_sha256": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
         "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
-        "evidence": "evidence/ueo/2026-12-03-0035.md",
+        "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
         "next_worker_limit": 1,
         "source_iowait_peak_sample_pct": 65.2,
         "source_after_stop_iowait_pct": 0,
         "uncommitted_temp_files": 0,
         "local_locks_free": true,
-        "completed_batches": 10,
-        "latest_batch_verified": 8,
+        "completed_batches": 11,
+        "latest_batch_verified": 55,
         "latest_batch_failed": 0,
         "source_health_http": 200,
         "source_pre_iowait_pct": [
@@ -162,13 +162,10 @@
           0
         ],
         "source_after_iowait_pct": 0,
-        "source_during_sample": "PARTIAL_OVERLAP_MONITOR_STOPPED_ON_RISE_BATCH_ALREADY_FINISHED_WHEN_OBSERVED",
+        "source_during_sample": "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY",
         "failed": 0,
-        "source_during_iowait_pct": 29.08,
-        "source_during_overlap_epoch": [
-          1796229319,
-          1796229320.742
-        ],
+        "source_during_iowait_pct": null,
+        "source_during_overlap_epoch": null,
         "next_batch_limit": 8,
         "latest_single_worker_objects_per_second": 2.4242424242424243,
         "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
@@ -185,7 +182,29 @@
           "source_monitor_complete": false,
           "stop_actual_transfer_latency_verified": false
         },
-        "structured_evidence": "evidence/ueo/2026-12-03-0035-corpus-monitor.json"
+        "structured_evidence": "evidence/ueo/2026-12-03-0109-local-audio-reuse.json",
+        "latest_batch_method": "INDEPENDENT_LOCAL_VERIFIED_HASH_REUSE",
+        "latest_batch_source_network_reads": 0,
+        "latest_batch_elapsed_seconds": 1.228,
+        "latest_batch_source_monitoring": "NOT_APPLICABLE_LOCAL_COPY",
+        "latest_source_transfer": {
+          "evidence": "evidence/ueo/2026-12-03-0035.md",
+          "verified": 8,
+          "failed": 0,
+          "elapsed_seconds": 3.3,
+          "source_during_iowait_pct": 29.08,
+          "source_during_overlap_epoch": [
+            1796229319,
+            1796229320.742
+          ],
+          "source_monitor_complete": false
+        },
+        "local_reuse": {
+          "verified": 55,
+          "bytes": 5356286,
+          "remaining_duplicate_opportunities": 340,
+          "source_network_reads": 0
+        }
       },
       "gate_scope": {
         "contract": "control/G00-G01-RESTORE-OVERLAP.json",
@@ -196,10 +215,10 @@
       "temporary_storage_hold": {
         "status": "PROVIDER_UPGRADE_HOLD_RELEASED_LIVE_PRESSURE_LIMIT_RETAINED",
         "source": "User confirmed actual 2 vCPU/8 GB/4 TB",
-        "last_verified_objects": 4350,
-        "remaining": 45185,
-        "new_objects_this_round": 8,
-        "evidence": "evidence/ueo/2026-12-03-0035.md"
+        "last_verified_objects": 4405,
+        "remaining": 45130,
+        "new_objects_this_round": 55,
+        "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md"
       },
       "alternate_source_review": {
         "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
