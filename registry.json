@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00: evidence/ueo/2026-12-02-0700.md; restore W1/Z1 trusted SSH; check dedicated Android recovery and target patch/service/backup gates before dispatch",
+      "next_phase": "G00: evidence/ueo/2026-12-02-0800.md; SSH restored; verify rescue access and boot repair W1 then Z1, renew dedicated Android review, verify S3 authenticated access and all patch/backup gates before dispatch",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
