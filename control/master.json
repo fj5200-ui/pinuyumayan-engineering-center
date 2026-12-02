@@ -1010,9 +1010,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_INITIAL_PHYSICAL_PLACEMENT_AND_RESTORE_RESUME_VERIFIED",
+    "status": "G00_CORPUS_RESTORE_PRESSURE_PAUSE_VERIFIED_RECEIPTS",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "1000 additional audio objects independently restored and readback verified; total 1384, no failure. Initial target placement and budget validated from observed live resources and actual target capacity/IO/HTTPS evidence. No formal deployment, no G01 dispatch.",
+    "note": "Long batch stopped for S3 I/O pressure; exact orphan wrapper/children stopped, local locks free. All 3958 independent copies readback verified, 560530456 bytes; 45577 remain. Source recovered. Continue bounded single-worker batches only after actual health and load check.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1028,9 +1028,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T17:08:30+08:00",
+      "updated_at": "2026-12-02T17:16:22+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved; Published corpus cross-host recovery 1384/49535 actual independently stored and hash verified; 48151 remain plus applicable private assets and full independent recovery; TTS record file restore passed; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved; Published corpus recovery 3958/49535 independently stored and hash verified; 45577 remain plus applicable private assets and full independent recovery. Two-worker long batch stopped for source I/O wait65.2%, receipts and cleanup verified; resume only bounded single-worker work after actual source health/load check.; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1112,12 +1112,12 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1706.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1716.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
       "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
-      "Published corpus cross-host recovery 1384/49535 actual independently stored and hash verified; 48151 remain plus applicable private assets and full independent recovery; TTS record file restore passed",
+      "Published corpus recovery 3958/49535 independently stored and hash verified; 45577 remain plus applicable private assets and full independent recovery. Two-worker long batch stopped for source I/O wait65.2%, receipts and cleanup verified; resume only bounded single-worker work after actual source health/load check.",
       "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
@@ -1127,7 +1127,7 @@
       "confidence": "LOW",
       "remaining_conditions": [
         "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
-        "Published corpus cross-host recovery 1384/49535 actual independently stored and hash verified; 48151 remain plus applicable private assets and full independent recovery; TTS record file restore passed",
+        "Published corpus recovery 3958/49535 independently stored and hash verified; 45577 remain plus applicable private assets and full independent recovery. Two-worker long batch stopped for source I/O wait65.2%, receipts and cleanup verified; resume only bounded single-worker work after actual source health/load check.",
         "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
@@ -1251,19 +1251,26 @@
       "evidence": "evidence/ueo/2026-12-02-1633.md"
     },
     "corpus_crosshost_restore": {
-      "status": "PARTIAL_VERIFIED_DURABLE_INDEPENDENT_COPIES",
+      "status": "PARTIAL_VERIFIED_SOURCE_PRESSURE_PAUSE",
       "total": 49535,
-      "verified": 1384,
-      "remaining": 48151,
-      "verified_bytes": 206102159,
+      "verified": 3958,
+      "remaining": 45577,
+      "verified_bytes": 560530456,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "337d3f14a9312f75a90546957bbd5fa9f7bc1a977f244a17f22d25878f6950c7",
+      "receipt_sha256": "d8e567a179a72c46456663c67a8feb79dd6a0248c0ed4878f590db8117c68d61",
       "tested_r2_objects_per_second": 8.31,
-      "conditional_remaining_active_transfer_minutes": 97,
+      "conditional_remaining_active_transfer_minutes": null,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-02-1706.md"
+      "evidence": "evidence/ueo/2026-12-02-1716.md",
+      "completed_batches": 5,
+      "latest_long_job": "STOPPED_RECONCILED",
+      "uncommitted_temp_files": 0,
+      "local_locks_free": true,
+      "source_iowait_peak_sample_pct": 65.2,
+      "source_after_stop_iowait_pct": 0,
+      "next_worker_limit": 1
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
