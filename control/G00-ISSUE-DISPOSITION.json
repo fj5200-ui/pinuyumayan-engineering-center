@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T22:35:26+08:00",
+  "observed_at": "2026-12-02T23:55:55+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -181,6 +181,14 @@
         "status": "OPEN_FULL_RESTORE_REQUIRED_BEFORE_AFFECTED_OPERATIONS",
         "independent_isolated_g01_candidates": "NOT_GLOBAL_BLOCKER_WHEN_TASK_DEPENDENCIES_AND_ISOLATION_VERIFIED",
         "production_and_reset": "ORIGINAL_FULL_APPLICABLE_RESTORE_GATES_RETAINED"
+      },
+      "temporary_storage_hold": {
+        "status": "HOLD_PENDING_USER_CONFIRMED_PROVIDER_UPGRADE_AND_VERIFICATION",
+        "source": "2026-12-02 23:30 instruction",
+        "last_verified_objects": 4342,
+        "remaining": 45193,
+        "new_objects_this_round": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md"
       }
     },
     {
@@ -259,6 +267,31 @@
         ],
         "original_acceptance": false,
         "evidence": "evidence/ueo/2026-12-02-2222.md"
+      },
+      "latest_isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "AQM-V1.0",
+        "task_id": "AQM01",
+        "pr": 4,
+        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "synthetic_tests": {
+          "passed": 17,
+          "total": 17
+        },
+        "initial_source_tree_entries": 2754,
+        "named_test_candidates": 366,
+        "application_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md",
+        "production_verified": false
+      },
+      "cx_g00_002_r2": {
+        "status": "INDEPENDENT_RERUN_NOT_EXECUTED_ISOLATION_UNAVAILABLE",
+        "head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+        "verified_current_base": "844b6fe679810b9ea6104a106df6e14be765107f",
+        "reason": "user namespace uid_map operation not permitted; no fallback or retry of restricted execution",
+        "codex_reported_tests": 21,
+        "independent_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md"
       }
     }
   ],
