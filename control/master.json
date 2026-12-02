@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; full local DAG, primary and secondary manifest integrity and isolated public-route policy verified; remaining actual CVE/restore coverage, cross-project first-batch contract and authorized L1 activation required.",
+    "preflight": "IN_PROGRESS; maintenance CMS/API/SQL source patch and isolated Caddy profile switch verified; production build, actual admin and activation gates remain mandatory.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -631,7 +631,7 @@
       "required": true,
       "priority": "P0",
       "phase": "G00",
-      "status": "APPROVED_ARTWORK_AND_LIVE_PROGRESS_STAGED_NOT_DEPLOYED",
+      "status": "CONTROL_MODULE_AND_SWITCH_PRIMITIVE_STAGED_TESTED_NOT_DEPLOYED",
       "spec": "control/L1-UPGRADE-MODE.md",
       "activation": "After explicit UEO execution and relevant release authorization, live lock and reversible preflight; activate before public-service-impacting construction; do not interrupt existing backup/OIDC or unauthorized service availability.",
       "public_business_entrypoints": [
@@ -662,8 +662,8 @@
         "stale_behavior": "keep last verified snapshot with stale warning; no fake progress",
         "asset_sha256": "8b1e3a1a16d3c37e32050360d8152f30d87113d855d255845f2c89fb424ffd91",
         "builder": "control/upgrade-mode/build_upgrade.py",
-        "evidence": "evidence/ueo/2026-12-02-1203.md",
-        "staging_status": "Approved artwork; six-width Chromium fixture and dynamic progress tests pass; isolated Caddy public policy 22/22 pass. Actual authorized SSO/CMS, route exceptions, live browser/cache and rollback pending. Fixture is not deployable production config.",
+        "evidence": "evidence/ueo/2026-12-02-1230.md",
+        "staging_status": "Original image and actual progress projection retained. CMS progress reader and state control staged, 11/11 isolated program/SQL groups and 7/7 actual loopback Caddy profile switch groups passed; full builds and real administrator SSO, request execution/approval, exact production profiles/cache/rollback pending.",
         "last_verified": {
           "projects": 30,
           "total": 2780,
@@ -672,8 +672,20 @@
           "acceptance_total": 904,
           "acceptance_verified": 0,
           "basis_points": 0,
-          "source_commit": "fb8a67ed09f227948fb462084576c245c5474e95"
+          "source_commit": "0159d09c870b9d4cf21a8ddab07b214613bfa3cc"
         }
+      },
+      "control_implementation": {
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "patch_sha256": "b4dc941c6ed1e2d8cb430ce5fc4ed59a7458b20a3dca49b4f96cae5adeb0c647",
+        "profile_switch_sha256": "e73bfbb496620382b1fd68350d6b968fce13ca0a42ac20320986b4eb305f5e44",
+        "source_files_changed": 9,
+        "isolated_api_sql_groups_passed": 11,
+        "isolated_proxy_groups_passed": 7,
+        "management_route": "/admin/maintenance",
+        "status": "STAGED_TESTED_PRODUCTION_NOT_DEPLOYED",
+        "notes": "Separate observed state and requests; existing interactive CMS, explicit permissions, recent MFA and audit. No actual grants, DB migration, consumer wiring or production deployment; test authorization mocks and SQL fixture; Caddy CMS fixture denies access.",
+        "evidence": "evidence/ueo/2026-12-02-1230.md"
       }
     },
     "pai": {
@@ -921,9 +933,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_FULL_LOCAL_DAG_BACKUP_AND_ROUTE_FIXTURE_VERIFIED",
+    "status": "G00_MAINTENANCE_CONTROL_AND_PROXY_SWITCH_ISOLATED_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "All 30 local task DAGs verified; six primary manifests 9243 files, 10 SQLite integrity checks and secondary 3 objects pass; Z1 39 source-package fix comparisons pass; isolated Caddy 22 route tests pass. Actual L1 administrator context unavailable. No G01 dispatch.",
+    "note": "Exact current L1 revision located, 9-file private source patch reproducible, 11 isolated API/SQL groups plus 7 actual Caddy loopback switching groups pass. L1 unchanged. Full build, migration, executor wiring and live admin gates pending.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -939,9 +951,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T12:03:00+08:00",
+      "updated_at": "2026-12-02T12:30:10+08:00",
       "confidence": "LOW",
-      "reason": "Current CVE applicability and fresh post-patch scan: Z1 39 comparable source-package groups reach reported fixes; current/fallback kernel, W1 QEMU and Android mpg123 remain applicability review; Private asset authenticated access and full independent restoration coverage: six primary manifests 9243/9243, 10 SQLite integrity checks and secondary 3/3 verified; remaining scope reconciliation; First-batch cross-project contract and writer integration: all 30 projects/2780 effective tasks local DAG verified; root candidates identified, not dispatched; L1 lawful administrator session, exact SSO/API allowlist, real CMS control and reversible production activation; 22 isolated public-route cases passed, auth exceptions deliberately blocked in fixture",
+      "reason": "Current CVE applicability and post-patch scan reconciliation; installed version evidence retained; Applicable private asset authenticated access and full independent restoration coverage; manifest checks passed; First-batch cross-project contracts and all applicable writer lock integration; Maintenance CMS/API patch and Caddy switch primitive implemented and tested in isolation; full matching-source build, target PostgreSQL migration, request consumer/independent approval, exact SSO allowlist, authorized administrator E2E and reversible production activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1023,26 +1035,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1203.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1230.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Current CVE applicability and fresh post-patch scan: Z1 39 comparable source-package groups reach reported fixes; current/fallback kernel, W1 QEMU and Android mpg123 remain applicability review",
-      "Private asset authenticated access and full independent restoration coverage: six primary manifests 9243/9243, 10 SQLite integrity checks and secondary 3/3 verified; remaining scope reconciliation",
-      "First-batch cross-project contract and writer integration: all 30 projects/2780 effective tasks local DAG verified; root candidates identified, not dispatched",
-      "L1 lawful administrator session, exact SSO/API allowlist, real CMS control and reversible production activation; 22 isolated public-route cases passed, auth exceptions deliberately blocked in fixture"
+      "Current CVE applicability and post-patch scan reconciliation; installed version evidence retained",
+      "Applicable private asset authenticated access and full independent restoration coverage; manifest checks passed",
+      "First-batch cross-project contracts and all applicable writer lock integration",
+      "Maintenance CMS/API patch and Caddy switch primitive implemented and tested in isolation; full matching-source build, target PostgreSQL migration, request consumer/independent approval, exact SSO allowlist, authorized administrator E2E and reversible production activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Current CVE applicability and fresh post-patch scan: Z1 39 comparable source-package groups reach reported fixes; current/fallback kernel, W1 QEMU and Android mpg123 remain applicability review",
-        "Private asset authenticated access and full independent restoration coverage: six primary manifests 9243/9243, 10 SQLite integrity checks and secondary 3/3 verified; remaining scope reconciliation",
-        "First-batch cross-project contract and writer integration: all 30 projects/2780 effective tasks local DAG verified; root candidates identified, not dispatched",
-        "L1 lawful administrator session, exact SSO/API allowlist, real CMS control and reversible production activation; 22 isolated public-route cases passed, auth exceptions deliberately blocked in fixture"
+        "Current CVE applicability and post-patch scan reconciliation; installed version evidence retained",
+        "Applicable private asset authenticated access and full independent restoration coverage; manifest checks passed",
+        "First-batch cross-project contracts and all applicable writer lock integration",
+        "Maintenance CMS/API patch and Caddy switch primitive implemented and tested in isolation; full matching-source build, target PostgreSQL migration, request consumer/independent approval, exact SSO allowlist, authorized administrator E2E and reversible production activation pending"
       ],
-      "rule": "Verify applicable gates; roots are candidates only. No fabricated ETA or automatic reactivation."
+      "rule": "Do not mistake isolated maintenance test or new source for production pass; no automatic reactivation."
     }
   }
 }
