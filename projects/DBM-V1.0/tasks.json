@@ -158,7 +158,8 @@
         "evidence/ueo/2026-12-02-1449.md",
         "control/G00-LIVE-BASELINE.json",
         "evidence/ueo/2026-12-02-1540.md",
-        "control/G00-ISSUE-DISPOSITION.json"
+        "control/G00-ISSUE-DISPOSITION.json",
+        "evidence/ueo/2026-12-02-1624.md"
       ],
       "commit": null,
       "backup_evidence": [],
@@ -172,6 +173,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Live catalog access blocker resolved: three DBs structural metadata privately collected and independently hash verified; 247 tables, 2421 columns, 609 indexes, 403 FKs, 42 noninternal triggers, 1957 routines, 10 extension installations. Full original DB inventory and semantic/restore acceptance still pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Restricted native PG17.12 read-only snapshot reader and actual Caddy joint observation verified in isolation, 11/11 groups; runtime installation blocked, no production role or recovery write."
         }
       ],
       "release": null,
