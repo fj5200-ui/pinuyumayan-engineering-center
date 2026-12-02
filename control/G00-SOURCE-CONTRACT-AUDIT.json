@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "audit_at": "2026-12-02T13:14:43+08:00",
+  "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
+  "status": "STRUCTURE_VERIFIED_SEMANTIC_READINESS_PENDING",
+  "source_of_truth": "registry.json and the complete original plans, acceptance, tasks, dependencies, references, and extensions",
+  "counts": {
+    "projects": 30,
+    "effective_tasks": 2780,
+    "cancelled_tasks": 8,
+    "original_acceptance": 904,
+    "project_files_read": 302,
+    "project_file_bytes": 12062083,
+    "git_blob_hash_mismatches": 0,
+    "file_read_errors": 0,
+    "unique_declared_local_paths": 258,
+    "missing_declared_paths": 0,
+    "dependency_files": 10,
+    "mirrored_task_rows": 840,
+    "mirror_mismatches": 0,
+    "cross_contract_records": 219,
+    "unknown_project_references": 0,
+    "cross_project_dependency_references": 1190,
+    "shared_owner_candidates": 37,
+    "unknown_or_ambiguous_candidates": 0,
+    "milestone_reference_errors": 0
+  },
+  "dependency_file_audit": [
+    {
+      "project": "DBM-V1.0",
+      "source": "projects/DBM-V1.0/dependencies.json",
+      "mirror_rows": 0,
+      "cross_contract_records": 20,
+      "milestones": 1
+    },
+    {
+      "project": "BAPI-V1.0",
+      "source": "projects/BAPI-V1.0/dependencies.json",
+      "mirror_rows": 0,
+      "cross_contract_records": 21,
+      "milestones": 1
+    },
+    {
+      "project": "SDG-V1.1",
+      "source": "projects/SDG-V1.1/dependencies.json",
+      "mirror_rows": 88,
+      "cross_contract_records": 22,
+      "milestones": 0
+    },
+    {
+      "project": "AQM-V1.0",
+      "source": "projects/AQM-V1.0/dependencies.json",
+      "mirror_rows": 80,
+      "cross_contract_records": 23,
+      "milestones": 0
+    },
+    {
+      "project": "CICD-V1.0",
+      "source": "projects/CICD-V1.0/dependencies.json",
+      "mirror_rows": 80,
+      "cross_contract_records": 24,
+      "milestones": 1
+    },
+    {
+      "project": "SEO-V1.0",
+      "source": "projects/SEO-V1.0/dependencies.json",
+      "mirror_rows": 120,
+      "cross_contract_records": 25,
+      "milestones": 0
+    },
+    {
+      "project": "OBS-V1.0",
+      "source": "projects/OBS-V1.0/dependencies.json",
+      "mirror_rows": 160,
+      "cross_contract_records": 17,
+      "milestones": 0
+    },
+    {
+      "project": "FINT-V1.0",
+      "source": "projects/FINT-V1.0/dependencies.json",
+      "mirror_rows": 120,
+      "cross_contract_records": 27,
+      "milestones": 0
+    },
+    {
+      "project": "PAI-V1.0",
+      "source": "projects/PAI-V1.0/dependencies.json",
+      "mirror_rows": 96,
+      "cross_contract_records": 16,
+      "milestones": 0
+    },
+    {
+      "project": "OAPI-V1.0",
+      "source": "projects/OAPI-V1.0/dependencies.json",
+      "mirror_rows": 96,
+      "cross_contract_records": 24,
+      "milestones": 0
+    }
+  ],
+  "retirement_contracts": [
+    {
+      "project": "DBM-V1.0",
+      "owner": "DBM72",
+      "milestone": "PRODUCTION_REVERIFIED",
+      "start_after": [
+        "DBM70"
+      ],
+      "actual_retirement": "DBM71",
+      "final_completion": "DBM72",
+      "status": "NOT_VERIFIED",
+      "rule": "The milestone is evidence, not owner-task completion. Preserve original retention, restore, rollback and independent authorization gates."
+    },
+    {
+      "project": "BAPI-V1.0",
+      "owner": "BAPI96",
+      "milestone": "PRODUCTION_REVERIFIED",
+      "start_after": [
+        "BAPI95"
+      ],
+      "actual_retirement": "BAPI92",
+      "final_completion": "BAPI96",
+      "status": "NOT_VERIFIED",
+      "rule": "Preparation may occur earlier; actual retirement requires the original independent gates."
+    },
+    {
+      "project": "CICD-V1.0",
+      "owner": "CICD80",
+      "milestone": "PRE_RETIREMENT_PRODUCTION_REVERIFIED",
+      "start_after": [
+        "CICD73",
+        "CICD74",
+        "CICD75",
+        "CICD76",
+        "CICD77",
+        "CICD79"
+      ],
+      "actual_retirement": "CICD78",
+      "final_completion": "CICD80",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "project": "OAPI-V1.0",
+      "owner": "OAPI96",
+      "actual_retirement": "OAPI89",
+      "final_completion": "OAPI96",
+      "source": "projects/OAPI-V1.0/dependencies.json#retirement",
+      "status": "TEXT_CONTRACT_RECONCILIATION_REQUIRED",
+      "rule": "Retirement preparation first; actual retirement only after replacement production verification and approval, then final re-verification; do not invent a hard task edge or mark a milestone complete."
+    }
+  ],
+  "fint_extensions": [
+    {
+      "project": "PAI-V1.0",
+      "tasks": 96,
+      "acceptance": 32,
+      "source": "projects/FINT-V1.0/extensions/PAI-V1.0.md",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "project": "OAPI-V1.0",
+      "tasks": 96,
+      "acceptance": 13,
+      "source": "projects/FINT-V1.0/extensions/OAPI-V1.0.md",
+      "status": "NOT_VERIFIED"
+    }
+  ],
+  "dispatch_policy": {
+    "status": "BLOCKED_BY_APPLICABLE_G00_GATES",
+    "rule": "Reference integrity is not proof of contract readiness. Resolve each first-batch task against original full source, cross-project contract, unique owner, dependencies, actual lease/fence and acceptance evidence. Never treat all cross-project collaboration as hard whole-project completion edges. FINT release-gates G01–G08 and UEO stages G00–G07 are distinct namespaces.",
+    "do_not_inflate_counters": true,
+    "do_not_resume_automation": true
+  },
+  "limitations": [
+    "Full file retrieval and structural validation does not establish a human semantic review of every paragraph or actual historical implementation evidence.",
+    "Cross-project candidate references are not verified runtime contracts or mandatory DAG edges.",
+    "The audit is pinned to its source commit. Reconcile actual changes on a later commit; do not repeatedly redownload unchanged blobs."
+  ]
+}
