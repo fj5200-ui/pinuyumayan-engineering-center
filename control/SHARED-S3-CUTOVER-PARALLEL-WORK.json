@@ -12,13 +12,13 @@
     "original_contract_reconciliation": "FINT14/107/108/109, LSI21/77, INF-R63/65/68, DBM08/70 and original gate checks remain individually traceable. Evaluate separating the public unchanged audio replica from app-only switch with documented user decision; keep actual required backup/restoration outcomes and unfinished task statuses truthful, no fake FINT14 PASS. No blanket waiver of database/private/other required assets, data integrity, production security, writer and rollback conditions. If needed for machine scheduling use a named, user-approved scoped release exception, not a falsified task dependency or completed flag.",
     "post_cutover": "Continue audio independent replica until all 49,535 pinned objects are independently verified. Production responsiveness has priority; do not retire L1 or destroy source/backup before applicable retention, recovery and user approval. User performs separately authorized Cloudflare DNS action. No actual deployment or DNS change authorized by this record.",
     "current": {
-      "verified": 4350,
+      "verified": 4405,
       "total": 49535,
-      "remaining": 45185,
+      "remaining": 45130,
       "source_peak_iowait_pct": 29.08,
       "full_monitoring_verified": false,
       "alternate_complete_independent_copy_verified": false,
-      "source_evidence": "evidence/ueo/2026-12-03-0041.md"
+      "source_evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md"
     }
   },
   "parallel": {
@@ -64,7 +64,22 @@
     "z1_available_mib": 46292,
     "w1_load1m": 0.01,
     "z1_load1m": 0,
-    "actual_parallel_trial": "NOT_YET_VERIFIED"
+    "actual_parallel_trial": "TWO_CGROUP_SLOTS_ON_EACH_W1_Z1_LIGHTWEIGHT_FIXTURE_PASS_NOT_FULL_LOAD",
+    "verified_slot_fixture": {
+      "W1": {
+        "passed": 2,
+        "total": 2,
+        "overlap_seconds": 6.021
+      },
+      "Z1": {
+        "passed": 2,
+        "total": 2,
+        "overlap_seconds": 6.02
+      },
+      "per_job_cpu_max": 2,
+      "per_job_ram_bytes": 8589934592,
+      "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md"
+    }
   },
   "io_review": {
     "observed_at": "2026-12-03T00:52:37+08:00",
@@ -115,7 +130,7 @@
     "formal_scope": "G00_ONLY + admitted independent isolated G01 child work",
     "actual_cutover": false,
     "actual_tuning": false,
-    "actual_new_replica_progress": 0,
+    "actual_new_replica_progress": 55,
     "reporting": "Maintain Dec 9 target; review Dec 3 actual feasibility and Dec 8 go/no-go. Report actual engineering and risk decisions, not repeated specification recitals.",
     "latest_instruction": "User requests immediate work allocation and execution, excludes zram, and is resting. Refill actual ready nonconflicting work, no manual Codex demand; quiet reporting except actionable blockers. Keep TuneD and safe I/O evaluation. No duplicate dispatcher."
   },
