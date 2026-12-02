@@ -1,0 +1,134 @@
+{
+  "original_task": {
+    "project": "BAPI-V1.0",
+    "task_id": "BAPI01"
+  },
+  "sources": [
+    "projects/BAPI-V1.0/PLAN.md",
+    "projects/BAPI-V1.0/tasks.json",
+    "projects/BAPI-V1.0/ACCEPTANCE.md",
+    "projects/BAPI-V1.0/acceptance.json",
+    "projects/BAPI-V1.0/specifications.json",
+    "projects/BAPI-V1.0/dependencies.json",
+    "projects/BAPI-V1.0/references.json"
+  ],
+  "requirements": [
+    {
+      "text": "BAPI01 現有後端盤點（B01、P0）。原驗收：清查路由、API、服務、容器、依賴、呼叫關係；路由、API、服務、容器、依賴與呼叫方清冊對照實際版本及證據；依 PLAN.md、ACCEPTANCE.md、acceptance.json 及適用完整附件驗收。原逐項條件另要求完整原執行規格與散列閘門通過，保留真實證據；未實測不得標 PASS。",
+      "sources": [
+        "projects/BAPI-V1.0/PLAN.md",
+        "projects/BAPI-V1.0/tasks.json",
+        "projects/BAPI-V1.0/ACCEPTANCE.md",
+        "projects/BAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "BAPI01 本地 depends_on 與 dependencies 均為空。BAPI01–02 依 LSI 的現行程式、部署、路由和功能盤點證據，並與 INF 及既有備份協同。原 BAPI03–12 另依 NSR 及 DBM 的實際架構和資料契約。安全、監控、效能基線及測試從首批保留。",
+      "sources": [
+        "projects/BAPI-V1.0/PLAN.md",
+        "projects/BAPI-V1.0/tasks.json",
+        "projects/BAPI-V1.0/dependencies.json"
+      ]
+    },
+    {
+      "text": "保留跨 Web、CMS、Android、iOS 及內部服務的統一 API 和共用業務邏輯。各領域具明確責任與資料所有權，客戶端經 API 存取，實際部署及相依由 NSR、DBM、INF 契約確認。重用既有 SSO/OIDC、權限、介面及共享能力，並保留資料分類、媒體授權、舊功能相容、去敏、安全和既有備份約束。",
+      "sources": [
+        "projects/BAPI-V1.0/PLAN.md",
+        "projects/BAPI-V1.0/ACCEPTANCE.md",
+        "projects/BAPI-V1.0/specifications.json"
+      ]
+    },
+    {
+      "text": "保留原十一節、35 項原驗收、機器逐號映射及原散列規範（含服務、路徑、相依、管理介面、動效、效能、整併及正式發布閘門）。references.json 綁定九站 1028 項和 NAD01–28 原附件及共享索引，按施工情境核對適用性。路徑、介面、架構和門檻的原提案須對照實際版本驗證。",
+      "sources": [
+        "projects/BAPI-V1.0/PLAN.md",
+        "projects/BAPI-V1.0/ACCEPTANCE.md",
+        "projects/BAPI-V1.0/specifications.json",
+        "projects/BAPI-V1.0/references.json"
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "interface": "legacy-backend-route-and-service-inventory",
+      "description": "BAPI01 管理現行 API 靜態宣告與後端盤點證據。OAPI01 直接重用註冊宣告，SDG 和 AQM 引用同一來源。盤點交付適用於後續行為、分類及相容性核驗。",
+      "provider": {"project": "BAPI-V1.0", "task_id": "BAPI01"},
+      "consumers": [
+        {"project": "OAPI-V1.0", "task_id": "OAPI01"},
+        {"project": "SDG-V1.1", "task_id": null},
+        {"project": "AQM-V1.0", "task_id": null}
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "原部署 API 版本 7800c285f16c8de4633de32360ceb9b84ac5f5cf 的 595/595 註冊靜態 route-method 宣告、101 個註冊控制器、282 個 API 來源檔、1947 個 import 宣告與 Web/CMS 58/193 個候選呼叫字串。總控明列下游重用方。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1449.md",
+          "scope": "取得精確原部署來源，靜態盤點未解析項為 0。原私有清冊保留於既有授權範圍。候選字串及靜態宣告的覆蓋有別於完整客戶端呼叫圖、執行中 HTTP、實際公開分類與權限。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "既有九個核心角色與六項已配置內部 URL 依賴樣本，並列未部署的 Z1 初始目標。樣本未涵蓋全部連線、外部服務與執行中網路流。"
+        }
+      ],
+      "pending": [
+        "UEO 依私有實際程式與運行證據完成版本化路由、API、服務、容器、依賴及呼叫方清冊。",
+        "UEO 核實實際 HTTP 契約、公開／私有分類、Web／CMS／原生／內部客戶端呼叫圖、外部依賴、端到端權限及相容性。"
+      ]
+    },
+    {
+      "interface": "legacy-source-and-deployed-version-inventory",
+      "description": "LSI 提供現行來源、部署版本、編譯入口、基礎設施與功能繼承清冊，供 BAPI01 對照盤點。總控基線引用 LSI01、LSI02、LSI08、LSI10 的合併證據。",
+      "provider": {"project": "LSI-V1.0", "task_id": null},
+      "consumers": [{"project": "BAPI-V1.0", "task_id": "BAPI01"}],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/dependencies.json",
+          "scope": "原首批 LSI 功能繼承和舊系統清冊依據。實際完整工程完成與共用證據交付各依原相依。"
+        },
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "正式 Web、CMS、API 版本、原始來源與編譯入口的交接摘要；原始及產生入口各有範圍。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1449.md",
+          "scope": "Web 127 及 CMS 16 編譯入口、共 6 個產生項與精確版本之比對；具部署版本與來源對照證據。"
+        }
+      ],
+      "pending": [
+        "UEO 核對所有有效分支、未合併改動、原生深層連結、歷史及真實功能繼承，並將證據對照到 BAPI01 的實際服務和呼叫方。"
+      ]
+    },
+    {
+      "interface": "backend-inventory-infrastructure-coordination",
+      "description": "INF 提供主機、網路、容器與資源配置證據供 BAPI01 交叉核對。依原首批政策協同既有備份、安全、監控、效能基線及測試。",
+      "provider": {"project": "INF-V2", "task_id": null},
+      "consumers": [{"project": "BAPI-V1.0", "task_id": "BAPI01"}],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "原責任表列 INF 管理主機、網路、容器及資源配置。"
+        },
+        {
+          "path": "projects/BAPI-V1.0/dependencies.json",
+          "scope": "首批與 INF 及既有備份協同，安全、監控、效能基線及測試從首批開始。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "既有 L1 的角色、配置依賴及預算驗證，另有 Z1 初始目標及 W1 工程專用等邊界。目標後續依實際服務連線、資源及故障域驗證。"
+        }
+      ],
+      "pending": [
+        "UEO 結合實際服務用途、完整依賴、網路及授權備份／恢復證據核驗運行契約與首批適用門檻。"
+      ]
+    }
+  ],
+  "unknowns": [
+    "公開去敏證據缺實際容器與服務全量對照、執行中呼叫圖和端點級 HTTP 契約、權限及公開分類。",
+    "已觀測正式來源與目標架構間的真實相容性、原生客戶端使用及完整運行結果待 UEO 核驗。"
+  ]
+}

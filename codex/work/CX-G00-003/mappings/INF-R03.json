@@ -1,0 +1,695 @@
+{
+  "original_task": {
+    "project": "INF-V2",
+    "task_id": "INF-R03"
+  },
+  "sources": [
+    "projects/INF-V2/PLAN.md",
+    "projects/INF-V2/tasks.json",
+    "projects/INF-V2/ACCEPTANCE.md",
+    "projects/INF-V2/STATUS.md",
+    "projects/INF-V2/references.json",
+    "projects/ADM-V9/references/bob.today_元件指令大全 (1).md",
+    "projects/ADM-V9/references/去除AI感指令(1).md",
+    "projects/DSU-V1.0/bob-catalog-index.json",
+    "registry.json",
+    "MASTER-CONTROL.md",
+    "ORCHESTRATOR.md",
+    "codex/QUEUE.json",
+    "control/G00-LIVE-BASELINE.json",
+    "control/master.json",
+    "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+    "control/CVE-GATE-SCOPE.json",
+    "control/L1-UPGRADE-MODE.md",
+    "control/G00-MULTILANE-DISPATCH.json",
+    "control/G00-ISSUE-DISPOSITION.json",
+    "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+    "evidence/ueo/2026-12-02-1706.md",
+    "evidence/ueo/2026-12-02-1651.md",
+    "evidence/ueo/2026-12-02-1934-multilane.md",
+    "evidence/ueo/2026-12-02-2000.md"
+  ],
+  "requirements": [
+    {
+      "text": "建立主機、API、資料庫、快取及外部服務相依關係；依 PLAN.md 全部適用規格、實測與安全關卡提交可追溯證據。",
+      "sources": [
+        "projects/INF-V2/PLAN.md",
+        "projects/INF-V2/tasks.json",
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "INF-R03 原任務前置為 INF-R01 全主機盤點與 INF-R02 全服務盤點。前者涵蓋主機、供應商、CPU、RAM、磁碟、IP、作業系統與租用成本，後者涵蓋服務、容器、程序、連接埠、版本與用途。原任務下游 INF-R06 另有 INF-R01、INF-R05、INF-R09 等前置。公開證據只揭露去敏盤點。",
+      "sources": [
+        "projects/INF-V2/tasks.json",
+        "projects/INF-V2/PLAN.md",
+        "projects/INF-V2/ACCEPTANCE.md",
+        "control/G00-LIVE-BASELINE.json"
+      ]
+    },
+    {
+      "text": "保留 PLAN 第 2 節訪客與原生 App 經 Cloudflare、L1 現行營運、Z1 目標 Web/API/CMS、W1 工程、S3 媒體與備份、Android 建置/模擬器與獨立備份的過渡圖。最新總控僅核定 Z1 初始目標的同機隔離 PostgreSQL/PostGIS、Valkey 和有界核心 Worker，保留 W1 工程隔離與 L1 現行權威。須再驗證容量、磁碟 IOPS、跨主機網路、正式負載、資料/快取/佇列持久性、故障域、回復與單一寫入。",
+      "sources": [
+        "projects/INF-V2/PLAN.md",
+        "control/master.json",
+        "control/G00-INITIAL-PHYSICAL-PLACEMENT.json"
+      ]
+    },
+    {
+      "text": "保留公開入口、內部 API、資料與維運網路隔離，生產、預發布、開發、測試環境各自設定與憑證。評估 Cloudflare DNS/CDN/WAF/Tunnel、TLS、私有連線、限流及統一反向代理，按實際負載檢查容量、重啟順序、健康與降級。所有實際 URL、連接埠、ACL、憑證與完整通訊範圍須由 UEO 去敏核對。",
+      "sources": [
+        "projects/INF-V2/PLAN.md",
+        "projects/INF-V2/ACCEPTANCE.md",
+        "control/G00-INITIAL-PHYSICAL-PLACEMENT.json"
+      ]
+    },
+    {
+      "text": "原 PLAN 第 8 至 11 節保留 PostgreSQL/PostGIS、邏輯備份、WAL/PITR、Redis 相容 Valkey 快取命名空間、TTL 與淘汰、可靠背景任務狀態、去重、冪等、有限重試與失敗佇列。S3 區分公開/受控/私人資產、保存文化原檔、校驗、完整媒體與 Range/續傳、權限、異地加密備份與獨立實際還原。維持原安全基線、主機最小權限、既有 SSO/OIDC、秘密治理及當前適用風險。",
+      "sources": [
+        "projects/INF-V2/PLAN.md",
+        "projects/INF-V2/ACCEPTANCE.md",
+        "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+        "control/CVE-GATE-SCOPE.json"
+      ]
+    },
+    {
+      "text": "原 PLAN 第 18 節 15 類跨工程責任完整保留。DSU 提供共用 token、表格、圖表及動效，SCF 消費健康、錯誤與維護狀態，AV 媒體儲存/傳輸/快取/可用性，LL 語料/音檔/快取/背景工作，IAM SSO 運行與機密治理，SOC 即時、媒體與佇列，NPM 即時事件與通知，CII 搜尋/查詢/快取，SSU 公開狀態與維護事件，ADM 共用管理介面，ESI 外部服務安全連線、資源限制與監控，APP Android 建置、模擬器與 API 相容驗證，DBM 資料模型、Schema 與遷移，SDG 安全基線與適用風險，CICD 建置、部署鎖與發布。INF 負責底層共用能力，各工程原業務責任各自保留。",
+      "sources": [
+        "projects/INF-V2/PLAN.md",
+        "projects/INF-V2/ACCEPTANCE.md",
+        "registry.json"
+      ]
+    },
+    {
+      "text": "保留原兩份完整附件及共享九站定位索引。INF 第 13.2 節的規格適用性須獨立核定。拓撲候選不提供控制台元件、NAD 或正式 UI 驗收證據。",
+      "sources": [
+        "projects/INF-V2/PLAN.md",
+        "projects/INF-V2/ACCEPTANCE.md",
+        "projects/INF-V2/references.json",
+        "projects/DSU-V1.0/bob-catalog-index.json",
+        "projects/ADM-V9/references/bob.today_元件指令大全 (1).md",
+        "projects/ADM-V9/references/去除AI感指令(1).md"
+      ]
+    },
+    {
+      "text": "總控 G00 限可授權唯讀盤點、保全及獨立隔離驗證。G01 尚未派發。維持 W1/Z1 備份且獨立復原與重置授權，L1/S3/Android 本輪不重置，L1 唯讀且不更新/重啟/清理，舊 INF01–15 暫停，既有 OIDC 輪替不干預。正式寫入、切流、DNS 或退役依原授權、備份、排他鎖、單一寫入者、資料水位、回滾與實際複驗；必要 CVE 證據保留且拒絕操作不重試。",
+      "sources": [
+        "control/master.json",
+        "projects/INF-V2/PLAN.md",
+        "projects/INF-V2/ACCEPTANCE.md",
+        "control/L1-UPGRADE-MODE.md",
+        "control/G00-MULTILANE-DISPATCH.json",
+        "control/G00-ISSUE-DISPOSITION.json",
+        "control/CVE-GATE-SCOPE.json"
+      ]
+    },
+    {
+      "text": "W1、Z1 重置前備份及還原驗證完成",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "全部主機資源及服務盤點完成",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式、測試及開發環境確實隔離",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "主機重新啟動後所有必要服務正常",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "架構與主機配置可重現",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "資料庫資料及跨模組關聯完整",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "PostGIS、快取及佇列功能正常",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "物件儲存與族語音檔完整",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "獨立備份副本及加密驗證完成",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "災難復原演練達到核准目標",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "主機及容器安全基線通過",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "無未處理重大漏洞及機密洩漏",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "防火牆與服務權限通過測試",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "監控資料、日誌及告警真實有效",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "故障、自動重試與降級流程正常",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "全部維運介面實作完成",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "全部操作具備真實 API 與權限",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "共用元件與動效完成整合",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "響應式、深淺色及無障礙通過",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "載入、錯誤、離線及資料過期狀態完整",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式環境效能指標取得實測證據",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "壓力測試及持續負載測試通過",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "重複服務與元件完成安全遷移",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "舊容器、映像及過期資源安全清理",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "容量預警及資源成長預測有效",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "GitHub 工程中心資料完整",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "CI/CD、隔離及部署鎖驗收完成",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式資料同步及一致性驗證完成",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式切換及回滾演練完成",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式站與全部相依模組複驗通過",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "原 INF-R01–INF-R120 各項執行內容與驗收要求均為獨立必驗；逐項對照 tasks.json、PLAN.md，不以總體 30 條取代。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "重置前 W1/Z1 全備份、SHA-256 清單及獨立實際還原；L1/S3/Android 禁止重置；舊 INF01–15 維持暫停。鎖、授權、正式 DNS 切換須實查。不得新增未核准 VPS/付費服務。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "主機分工、4項資源預算、RPO/RTO 六組、8類告警門檻及13項效能指標全部按 PLAN 第2、5、10、12、17節驗證；數值為建議，依真實基線核定，SLO有完整觀測期間；合成測試與RUM分列。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "所有網路、容器、資料庫/WAL、快取、背景工作、物件、音檔、備份與安全驗收依原表；不將不同故障域或備援當冗餘，保留文化原始典藏與權限。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "控制台九導航分類、四指標、主機清單、20組九站選型、10類圖表、11類動效、10種風險操作全部按 PLAN 13節及NAD驗收；6種真實健康狀態與7種背景任務狀態，過期/未知不顯示正常，無真實總量不造進度。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "18整併候選逐一盤點，引用、資料、替代、備份、回滾、遷移與全量回歸後才清理；每批完成檢查磁碟、RAM、容器、快取、臨時檔。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "原九批施工順序、15類跨工程責任及各散列要求全部保留，禁止重複施工、禁止MVP、展示版、部分通過視為完工。切換前完成必要驗收、備份可復原與正式資料水位核對，切換後核實正式版本和全站核心模組、App相容、安全、效能、健康；L1退役另行授權。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "已登錄不表示實作PASS或已核准施工/發布。無權限、環境、裝置或監控證據者標 BLOCKED/NOT_VERIFIED，不虛報。",
+      "sources": [
+        "projects/INF-V2/ACCEPTANCE.md"
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "interface": "inf-r03-original-host-inventory-prerequisite",
+      "description": "INF-R01 完整主機清冊是原 INF-R03 任務完成前置。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R01"
+      },
+      "consumers": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R03"
+        }
+      ],
+      "dependency_kind": "task_completion",
+      "evidence": [
+        {
+          "path": "projects/INF-V2/tasks.json",
+          "scope": "INF-R03 depends_on 明列 INF-R01，INF-R01 現仍 IN_PROGRESS。"
+        },
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "UEO 五台主機與 24 小時樣本、服務數及部分去敏清冊。完整資源成本及服務用途仍待驗。"
+        }
+      ],
+      "pending": [
+        "由 UEO 核對供應商方案、實際帳單、受保護的主機識別及完整盤點證據。"
+      ]
+    },
+    {
+      "interface": "inf-r03-original-service-inventory-prerequisite",
+      "description": "INF-R02 完整服務清冊是原 INF-R03 任務完成前置。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R02"
+      },
+      "consumers": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R03"
+        }
+      ],
+      "dependency_kind": "task_completion",
+      "evidence": [
+        {
+          "path": "projects/INF-V2/tasks.json",
+          "scope": "INF-R03 depends_on 明列 INF-R02，INF-R02 現仍 PENDING。"
+        },
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "UEO 五台主機與 24 小時樣本、服務數及部分去敏清冊。完整資源成本及服務用途仍待驗。"
+        },
+        {
+          "path": "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+          "scope": "已盤點的容器/來源工作區和建置範圍，其餘服務待核對。"
+        }
+      ],
+      "pending": [
+        "由 UEO 逐一核對全部服務、容器、程序、連接埠、版本及用途。"
+      ]
+    },
+    {
+      "interface": "inf-r03-observed-core-dependency-topology",
+      "description": "INF 提供去敏主機與服務拓撲。L1 配置的六條有向依賴按消費方→提供方為 web→api、cms→api、api→postgres、media-worker→postgres、mail-worker→postgres、push-worker→postgres。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R03"
+      },
+      "consumers": [
+        {
+          "project": "NSR-V1.0",
+          "task_id": "NSR01"
+        },
+        {
+          "project": "DBM-V1.0",
+          "task_id": "DBM01"
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "evidence/ueo/2026-12-02-1706.md",
+          "scope": "UEO 唯讀確認 L1 核心容器內部 URL 主機分類、網路成員及六條配置相依。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "引用配置分類、初始角色位置與配額，狀態為初始 G01 目標，尚未部署。"
+        }
+      ],
+      "pending": [
+        "以核准的實際程式和執行環境驗證 HTTP/SQL、健康、流量、隔離和權限；建立完整 runtime 呼叫圖。",
+        "Valkey/快取、持久化工作佇列、外部供應商連線及代理所有權未由六條配置證實。"
+      ]
+    },
+    {
+      "interface": "inf-r03-initial-physical-placement",
+      "description": "INF 提供四台目標主機與 L1 過渡的初始部署位置、故障域、資源上限與現行/目標角色對照。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R03"
+      },
+      "consumers": [
+        {
+          "project": "NSR-V1.0",
+          "task_id": "NSR01"
+        },
+        {
+          "project": "DBM-V1.0",
+          "task_id": "DBM01"
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        },
+        {
+          "project": "CICD-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "control/master.json",
+          "scope": "明定最新 REBUILD V2 對舊 NSR 提議的優先順序。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "引用配置分類、初始角色位置與配額，狀態為初始 G01 目標，尚未部署。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1651.md",
+          "scope": "兩台目標主機 64 MiB 隔離磁碟短測，不是正式長時間負載。"
+        }
+      ],
+      "pending": [
+        "以實際工作負載核定容量、網路、持久化、故障復原、性能與其他安全閘門。",
+        "Z1 單一主機／資料庫故障域沒有自動 W1 或 L1 接手保證。"
+      ]
+    },
+    {
+      "interface": "inf-r03-object-delivery-and-recovery",
+      "description": "INF 提供 S3 公開版本化媒體交付、Android 獨立保存與故障域證據，支援影音與族語等原服務。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R03"
+      },
+      "consumers": [
+        {
+          "project": "AV-V6.0",
+          "task_id": null
+        },
+        {
+          "project": "LL-V8.0",
+          "task_id": null
+        },
+        {
+          "project": "LSI-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "DBM-V1.0",
+          "task_id": "DBM01"
+        },
+        {
+          "project": "APP-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "W1/Z1 各 6 個公開版本化 HTTPS 物件逐位元雜湊與長度核對，範圍不含私有寫入或 DB 網路。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-2000.md",
+          "scope": "截至本基準，Android 已重新讀回並核對 4086/49535 個獨立保存的公開音檔及其收據，適用私人資產與完整復原仍待核驗。"
+        }
+      ],
+      "pending": [
+        "適用私人資產、餘下音檔與完整獨立還原、認證讀寫與 Range/串流權限、實際 RPO/RTO 待驗。"
+      ]
+    },
+    {
+      "interface": "inf-r03-shared-host-and-service-evidence",
+      "description": "INF 交接五主機資源、來源服務清冊、監控及依賴基線，適用工作由各原工程各自核對。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R03"
+      },
+      "consumers": [
+        {
+          "project": "LSI-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "NSR-V1.0",
+          "task_id": "NSR01"
+        },
+        {
+          "project": "SDG-V1.1",
+          "task_id": null
+        },
+        {
+          "project": "OBS-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "handoff 對 INF 主機基線和 LSI/NSR/SDG/OBS 的受用關係有明確記載。"
+        },
+        {
+          "path": "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+          "scope": "建置與靜態來源摘要，並未觀察執行時請求或全部外部相依。"
+        },
+        {
+          "path": "projects/INF-V2/PLAN.md",
+          "scope": "第 18 節定義 15 類底層責任；保留各工程業務所有權。"
+        }
+      ],
+      "pending": [
+        "各工程依原規格核對實際介面、真實健康、訊號、權限、服務與外部依賴。"
+      ]
+    },
+    {
+      "interface": "inf-r03-external-integration-boundary",
+      "description": "INF 的底層 Cloudflare、交換網路、TLS、安全連線與監控配合 ESI 的外部供應商、金鑰與額度管理責任。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R03"
+      },
+      "consumers": [
+        {
+          "project": "ESI-V1",
+          "task_id": null
+        },
+        {
+          "project": "NSR-V1.0",
+          "task_id": "NSR01"
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/INF-V2/PLAN.md",
+          "scope": "第 6、18 節明定底層網路與 ESI 供應商治理責任，以及適用外部服務監控。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "外部網路/供應商失效列為故障域，須有有界逾時、適用佇列與降級。"
+        }
+      ],
+      "pending": [
+        "實際適用外部供應商、路由及認證/限額/降級行為由 UEO 核對。"
+      ]
+    },
+    {
+      "interface": "inf-r03-release-topology-verification",
+      "description": "正式拓撲使用既有總控授權、真實互斥及回滾機制，供下游驗證新版服務、資料和 App。",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": "INF-R03"
+      },
+      "consumers": [
+        {
+          "project": "NSR-V1.0",
+          "task_id": "NSR01"
+        },
+        {
+          "project": "DBM-V1.0",
+          "task_id": "DBM01"
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        },
+        {
+          "project": "CICD-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "APP-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "production_verification",
+      "evidence": [
+        {
+          "path": "control/master.json",
+          "scope": "G00 限定、L1 管制、寫入隔離與分階段正式安全要求。"
+        },
+        {
+          "path": "control/G00-ISSUE-DISPOSITION.json",
+          "scope": "適用首批契約、全部實際 writer、完整獨立還原與當前風險尚有待驗。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1934-multilane.md",
+          "scope": "A/E 租約並存及同一 scope 衝突只是局部真實測試。"
+        }
+      ],
+      "pending": [
+        "UEO 覆核實際寫入鎖、部署鎖、切換授權、備份、最終水位、回退、現有權威及正式全量重驗。"
+      ]
+    }
+  ],
+  "unknowns": [
+    "完整 L1 或目標 runtime 依賴、網路允許矩陣、實際私有主機路徑/位址、服務帳號、連接埠與供應商的合法私有資料未提供給 Codex。",
+    "實際 Valkey 呼叫者、工作佇列持久化及故障行為、外部服務清冊與每個提供者的 API 均無本包完整公開證據。",
+    "初始 Z1 資源分工已記錄，尚無正式堆疊部署、實際工作負載、端到端相容、RPO/RTO、完整獨立復原或正式 writer 整合的本包證據。"
+  ],
+  "observed_l1_dependencies": [
+    {
+      "provider": "api",
+      "consumer": "web"
+    },
+    {
+      "provider": "api",
+      "consumer": "cms"
+    },
+    {
+      "provider": "postgres",
+      "consumer": "api"
+    },
+    {
+      "provider": "postgres",
+      "consumer": "media-worker"
+    },
+    {
+      "provider": "postgres",
+      "consumer": "mail-worker"
+    },
+    {
+      "provider": "postgres",
+      "consumer": "push-worker"
+    }
+  ],
+  "initial_z1_roles": [
+    "web",
+    "cms",
+    "api",
+    "postgres",
+    "valkey",
+    "media-worker",
+    "mail-worker",
+    "push-worker",
+    "av-updater",
+    "reverse-proxy",
+    "observability-agent"
+  ]
+}
