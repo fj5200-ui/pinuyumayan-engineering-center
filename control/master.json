@@ -979,6 +979,11 @@
       "source": "2026-12-02 23:30 instruction",
       "scope": "S3 and A dependent restore, maintenance, mutation, load testing",
       "evidence": "evidence/ueo/2026-12-02-2350.md"
+    },
+    "s3_upgrade_hold": {
+      "status": "RELEASED_CONDITIONAL_SAFE_RESUME",
+      "contract": "control/S3-POST-RESIZE-20261203.json",
+      "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     }
   },
   "gates": {
@@ -1700,7 +1705,10 @@
       "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
       "initial_max_batches": 8,
       "conditional_max_batches": 16,
-      "round_wall_budget_minutes": 12
+      "round_wall_budget_minutes": 12,
+      "post_resize_contract": "control/S3-POST-RESIZE-20261203.json",
+      "post_resize_throughput": "NOT_YET_MEASURED",
+      "upgrade_hold": "RELEASED_BY_USER_CONFIRMATION_AND_BASELINE_VERIFICATION"
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
@@ -1754,6 +1762,95 @@
       "new_restore_objects": 0,
       "formal_phase_dispatch": false,
       "original_completion_counts_unchanged": true
+    },
+    "s3_post_resize": {
+      "schema_version": 1,
+      "status": "POST_RESIZE_READONLY_BASELINE_VERIFIED_CONDITIONAL_RESTORE_RESUMPTION",
+      "observed_at": "2026-12-03T00:24:31+08:00",
+      "user_confirmation": "已完成升級；更正方案為2cpu、4切片",
+      "expected": {
+        "vcpu": 2,
+        "provider_slices": 4,
+        "ram_gb": 8
+      },
+      "previous": {
+        "vcpu": 1,
+        "ram_mib": 1967,
+        "virtual_disk": "1000G"
+      },
+      "actual": {
+        "vcpu": 2,
+        "cpu_online": "0-1",
+        "cpu_present": "0-1",
+        "cpu_possible": "0-1",
+        "hypervisor": "KVM",
+        "ram_mib": 7941,
+        "available_ram_mib": 7081,
+        "virtual_disk": "4T",
+        "root_fs_bytes": 4301417631744,
+        "root_used_bytes": 83523231744,
+        "root_available_bytes": 4032360144896,
+        "root_usage_pct": 3,
+        "root_device": "/dev/sda4",
+        "root_fstype": "ext4",
+        "containers_running": 5,
+        "containers_reported_healthy": 4,
+        "failed_units": 0,
+        "cache_health_ok": true,
+        "post_boot_idle_iowait_samples_pct": [
+          1,
+          0,
+          1
+        ]
+      },
+      "cpu_discrepancy": "RESOLVED_BY_USER_PLAN_CORRECTION_NOT_HOST_CHANGE",
+      "readback": {
+        "status": "SAMPLED_PUBLIC_DELIVERY_PASS_NOT_FULL_RESTORE",
+        "https_tls_verified": true,
+        "verified_objects": 3,
+        "verified_bytes": 750939,
+        "samples": [
+          {
+            "ext": ".wav",
+            "bytes": 261676,
+            "elapsed_seconds": 0.942
+          },
+          {
+            "ext": ".mp3",
+            "bytes": 259244,
+            "elapsed_seconds": 0.34
+          },
+          {
+            "ext": ".m4a",
+            "bytes": 230019,
+            "elapsed_seconds": 0.372
+          }
+        ]
+      },
+      "receipt": {
+        "verified": 4342,
+        "remaining": 45193,
+        "total": 49535,
+        "verified_bytes": 614593284,
+        "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
+        "receipt_sha256": "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
+        "restore_program_sha256": "07c96e89be513f0878cd730a89a51df2cb8e825ebe1d872748ec1c3e3ee0a49d",
+        "sqlite_quick_check": "ok",
+        "local_lock_free": true,
+        "counts_unchanged": true
+      },
+      "resume": {
+        "upgrade_hold_released": true,
+        "status": "READY_FOR_NEXT_AUTHORIZED_MONITORED_BATCH_NOT_STARTED",
+        "policy": "control/G00-G01-RESTORE-OVERLAP.json",
+        "workers": 1,
+        "initial_batch_max": 64,
+        "first_full_monitoring_required": true,
+        "initial_max_batches_per_round": 8,
+        "conditional_max_batches_per_round": 16,
+        "rule": "Fresh lease, actual source health, two 5s iowait samples below 20%, continuous overlap and timely stop capability required. Stop on existing conservative rise, >=35% iowait, HTTP 429/503, source health or monitoring gap; reconcile actual process exit, lock and durable receipts. No expansion on capacity alone. Public readback samples are not sustained transfer evidence. Preserve all private/full restore/release gates."
+      },
+      "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     }
   }
 }
