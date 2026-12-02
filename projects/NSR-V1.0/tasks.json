@@ -220,11 +220,22 @@
       "implementation_verified": false,
       "production_verified": false,
       "legacy_engineering_ids": [],
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0100.md"
+      ],
       "branch": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE_ISOLATED_CANDIDATE",
+          "passed": 14,
+          "total": 14,
+          "summary": "PR #6 executable architecture graph, pinned public contracts, 23 nodes/25 edges; no runtime or full acceptance.",
+          "evidence": "evidence/ueo/2026-12-03-0100.md"
+        }
+      ],
       "release": null,
       "production_version": null,
       "rollback": null,
