@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T16:50:43+08:00",
+  "observed_at": "2026-12-02T17:08:30+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -102,6 +102,13 @@
       "status": "RESOLVED_VERIFIED_SCOPED",
       "resolution": "Actual W1/Z1 64MiB isolated O_DIRECT baseline and random read/durable-write latency checks passed; no L1/S3 stress test. Not a full workload or approved final topology.",
       "evidence": "evidence/ueo/2026-12-02-1651.md"
+    },
+    {
+      "id": "INITIAL_TARGET_PHYSICAL_SERVICE_PLACEMENT",
+      "status": "RESOLVED_INITIAL_ALLOCATION_ONLY",
+      "resolution": "Measured target capacity, actual live nine-service limits and configured dependencies, direct I/O baseline, real W1/Z1 TLS-verified S3 delivery. Initial Z1 co-located core/DB/cache/workers decision and arithmetic budget validated; all original workload, security, restore and deployment acceptance remain.",
+      "contract": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+      "evidence": "evidence/ueo/2026-12-02-1706.md"
     }
   ],
   "open": [
@@ -115,18 +122,18 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "49151 remaining published corpus objects, applicable private assets and full independent recovery; 8842 retained TTS records restored, 384 corpus audio objects independently stored/readback verified",
+      "scope": "48151 remaining published corpus objects plus applicable private assets and full independent recovery; 1384 independent audio copies and 8842 TTS records verified",
       "resolution_condition": "Resume pinned receipt-based corpus backup without redownloading verified objects; obtain actual remaining applicable private asset/full independent restore evidence. Do not treat public manifest as restored bytes.",
       "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0",
       "audio_restore": {
         "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
         "total": 49535,
-        "verified": 384,
-        "remaining": 49151,
-        "verified_bytes": 59050564,
-        "receipt_sha256": "81704451f0b6a513f39f0612df262df30ec8282ef63ea4b79fce5f9bf12b0f67",
+        "verified": 1384,
+        "remaining": 48151,
+        "verified_bytes": 206102159,
+        "receipt_sha256": "337d3f14a9312f75a90546957bbd5fa9f7bc1a977f244a17f22d25878f6950c7",
         "status": "BATCHES_COMPLETE_FULL_RESTORE_PENDING",
-        "evidence": "evidence/ueo/2026-12-02-1651.md"
+        "evidence": "evidence/ueo/2026-12-02-1706.md"
       }
     },
     {
@@ -139,7 +146,7 @@
     {
       "id": "FIRST_BATCH_CONTRACT_AND_WRITER_INTEGRATION",
       "status": "OPEN",
-      "scope": "Applicable first-batch semantic contracts and writer integration; OAPI later retirement phase expansion verified and explicitly not a new G00 gate",
+      "scope": "Applicable first-batch contracts and actual writer integration; initial physical allocation and late OAPI retirement contract separately verified",
       "resolution_condition": "Use measured catalogs/builds as shared evidence; resolve each applicable original contract and actual writer enforcement, no whole-project hard-edge invention.",
       "owner": "INF-V2 / NSR-V1.0 / CICD-V1.0"
     }
