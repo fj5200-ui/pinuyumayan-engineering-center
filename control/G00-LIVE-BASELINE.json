@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "status": "LIVE_BASELINE_PARTIAL_EVIDENCE_NOT_DISPATCH_AUTHORIZATION",
+  "observed_at": "2026-12-02T14:48:50+08:00",
+  "source_authority": {
+    "registry": "registry.json",
+    "source_contract_audit": "control/G00-SOURCE-CONTRACT-AUDIT.json",
+    "original_evidence": "evidence/ueo/2026-12-02-1315.md",
+    "current_release_baseline": "evidence/ueo/2026-12-02-1449.md"
+  },
+  "hosts": [
+    {
+      "role": "W1",
+      "purpose": "Development, CI, build, isolated QA",
+      "vcpu": 8,
+      "ram_mib": 47040,
+      "root_fs_size": "756G",
+      "disk_used_percent": 2,
+      "os": "Ubuntu 24.04",
+      "kernel": "6.8.0-151-generic",
+      "running_system_services": 20,
+      "failed_system_services": 0,
+      "process_count": 158,
+      "ntp_synced": true,
+      "history_24h": {
+        "points": 1424,
+        "cpu_avg": 0.58,
+        "cpu_peak": 29.4,
+        "memory_avg": 2.73,
+        "memory_peak": 5.5,
+        "iowait_avg": 1.45,
+        "iowait_peak": 26.4
+      }
+    },
+    {
+      "role": "Z1",
+      "purpose": "New production target; not cut over",
+      "vcpu": 8,
+      "ram_mib": 47040,
+      "root_fs_size": "756G",
+      "disk_used_percent": 1,
+      "os": "Ubuntu 24.04",
+      "kernel": "6.8.0-151-generic",
+      "running_system_services": 20,
+      "failed_system_services": 0,
+      "process_count": 156,
+      "ntp_synced": true,
+      "history_24h": {
+        "points": 1418,
+        "cpu_avg": 0.58,
+        "cpu_peak": 25.7,
+        "memory_avg": 2.39,
+        "memory_peak": 3.9,
+        "iowait_avg": 1.43,
+        "iowait_peak": 35.5
+      }
+    },
+    {
+      "role": "S3",
+      "purpose": "Object storage and backup copy",
+      "vcpu": 1,
+      "ram_mib": 1967,
+      "root_fs_size": "983G",
+      "disk_used_percent": 9,
+      "os": "Ubuntu 24.04",
+      "kernel": "6.8.0-151-generic",
+      "running_system_services": 21,
+      "failed_system_services": 0,
+      "process_count": 117,
+      "running_containers": 5,
+      "healthy_checks": 4,
+      "ntp_synced": true,
+      "history_24h": {
+        "points": 1433,
+        "cpu_avg": 8.79,
+        "cpu_peak": 80.9,
+        "memory_avg": 43.62,
+        "memory_peak": 70.6,
+        "iowait_avg": 1.61,
+        "iowait_peak": 85.5
+      }
+    },
+    {
+      "role": "Android/backup",
+      "purpose": "Android test and independent backup/restore",
+      "vcpu": 4,
+      "ram_mib": 15993,
+      "root_fs_size": "7.7T",
+      "disk_used_percent": 2,
+      "os": "Ubuntu 24.04",
+      "kernel": "6.8.0-151-generic",
+      "running_system_services": 19,
+      "failed_system_services": 0,
+      "process_count": 174,
+      "ntp_synced": true,
+      "history_24h": {
+        "points": 1435,
+        "cpu_avg": 6.23,
+        "cpu_peak": 39.1,
+        "memory_avg": 24.09,
+        "memory_peak": 29,
+        "iowait_avg": 2.1,
+        "iowait_peak": 66.8
+      }
+    },
+    {
+      "role": "L1",
+      "purpose": "Read-only transitional production; excluded from OS patching, cleanup and reboot",
+      "vcpu": 4,
+      "ram_mib": 15614,
+      "root_fs_size": "252G",
+      "disk_used_percent": 93,
+      "os": "Ubuntu 24.04",
+      "kernel": "6.8.0-151-generic",
+      "running_system_services": 29,
+      "failed_system_services": 47,
+      "process_count": 218,
+      "containers_total": 52,
+      "running_containers": 17,
+      "healthy_checks": 13,
+      "ntp_synced": true,
+      "history_24h": {
+        "points": 1431,
+        "cpu_avg": 10.92,
+        "cpu_peak": 35.7,
+        "memory_avg": 29.44,
+        "memory_peak": 30.9,
+        "iowait_avg": 0.64,
+        "iowait_peak": 49.6
+      }
+    }
+  ],
+  "host_limitations": [
+    "Measured host and monitor statistics are different samples; no active IOPS or network stress test was run.",
+    "Monthly invoices, exact provider plans, private address verification and full service purpose inventory remain unverified; do not infer actual costs from candidate offerings.",
+    "Existing backups and release gates remain mandatory; service placement decisions require measured workload and recovery tests."
+  ],
+  "live_release": {
+    "web_revision": "609a81c134200d945650f9ba1e0bde73f77ed216",
+    "cms_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+    "api_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+    "exact_git_objects_present": true,
+    "web_tree_changed_files": 0,
+    "shared_packages_tree_changed_files": 0,
+    "cms_tree_changed_files": 13,
+    "api_tree_changed_files": 6,
+    "web_compiled_routes": 127,
+    "cms_compiled_routes": 16,
+    "web_source_entries_matched": 123,
+    "cms_source_entries_matched": 14,
+    "generated_entries": 6,
+    "source_only_entries": 0,
+    "main_stack_running_healthy": 9,
+    "public_root_http": 200,
+    "public_root_sample_seconds": 0.576901,
+    "postgres_version": "17.12",
+    "database_catalog": "NOT_VERIFIED_LOCAL_DEFAULT_ROLE_ABSENT"
+  },
+  "static_inventory": {
+    "scope": "Source-only, original API/CMS revision; not observed HTTP behavior or authorization",
+    "api_files": 282,
+    "controller_classes": 101,
+    "registered_controller_names": 101,
+    "registered_controllers_present": 101,
+    "registered_handler_declarations": 595,
+    "static_route_method_pairs": 595,
+    "unresolved": 0,
+    "parse_diagnostics": 0,
+    "original_migration_files": 129,
+    "api_import_declarations": 1947,
+    "client_literal_reference_counts": {
+      "web": 58,
+      "admin": 193
+    },
+    "archive_sha256": "7bdaeede7eba8a878bc7444c06bf424f953dffb238b8bc63837e4aeb9363ae5a",
+    "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+    "live_manifest_sha256": {
+      "web": "3edef8726a3389adda3749a83eadcd25f0de5c780812e6d23ca71f51c3b0a419",
+      "cms": "30f0ffd53eae55b59c29890ad4889e607c10263259bcf4e231d6d9cbc2c048bc"
+    },
+    "route_comparison_sha256": "422f9c6b970733c05915b080d471a7a8de0310860c7fd8a0b623a6f05afc8592",
+    "private_inventory_retained_on": "W1"
+  },
+  "handoff": [
+    {
+      "owner": "INF-V2",
+      "tasks": [
+        "INF-R01",
+        "INF-R02",
+        "INF-R05"
+      ],
+      "artifact": "Host resources and 24h baseline",
+      "consumers": [
+        "LSI-V1.0",
+        "NSR-V1.0",
+        "SDG-V1.1",
+        "OBS-V1.0"
+      ],
+      "remaining": "Provider plan/cost, complete service and dependency inventory, active performance and recovery tests."
+    },
+    {
+      "owner": "LSI-V1.0",
+      "tasks": [
+        "LSI01",
+        "LSI02",
+        "LSI08",
+        "LSI10"
+      ],
+      "artifact": "Exact deployed revisions, source and compiled Next entrypoints",
+      "consumers": [
+        "BAPI-V1.0",
+        "NSR-V1.0",
+        "OAPI-V1.0",
+        "FINT-V1.0"
+      ],
+      "remaining": "All active branches and unmerged changes, native deep links, historical and actual feature mapping."
+    },
+    {
+      "owner": "BAPI-V1.0",
+      "tasks": [
+        "BAPI01"
+      ],
+      "artifact": "Registered static API declarations, reused for OAPI01",
+      "consumers": [
+        "OAPI-V1.0",
+        "SDG-V1.1",
+        "AQM-V1.0"
+      ],
+      "remaining": "Actual HTTP contract, public/private classification, client call graph and end-to-end permission evidence. No new gateway."
+    },
+    {
+      "owner": "DBM-V1.0",
+      "tasks": [
+        "DBM01"
+      ],
+      "artifact": "Original migration source inventory and actual PostgreSQL version",
+      "consumers": [
+        "NSR-V1.0",
+        "BAPI-V1.0",
+        "LSI-V1.0"
+      ],
+      "remaining": "Authorized live database schema catalog, data usage, independent restoration coverage. No role guessing or authentication change."
+    },
+    {
+      "owner": "FINT-V1.0",
+      "tasks": [
+        "FINT01"
+      ],
+      "artifact": "Latest source integrity index and cross-project references",
+      "consumers": [
+        "CICD-V1.0",
+        "AQM-V1.0"
+      ],
+      "remaining": "Complete original planning semantic coverage and applicable acceptance reconciliation."
+    }
+  ],
+  "dispatch_status": "G00_EVIDENCE_COLLECTION_ONLY; G01_NOT_DISPATCHED",
+  "constraints": [
+    "Original task dependencies and acceptance conditions preserved; handoff is a shared evidence mapping, not new hard task edges.",
+    "No production configuration, migration, DNS, retirement, authorization or scheduler change.",
+    "S3 has 1 vCPU and 24h CPU/I/O-wait peaks; do not schedule heavyweight build or model inference on it.",
+    "Database and worker placement remain unapproved until actual capacity, network, workload and recovery gates pass."
+  ]
+}
