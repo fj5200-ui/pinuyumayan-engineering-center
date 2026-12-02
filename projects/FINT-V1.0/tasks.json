@@ -257,13 +257,22 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Existing full pinned source audit plus measured deployment baseline and common evidence handoff; original semantic and formal acceptance coverage remains pending."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,
