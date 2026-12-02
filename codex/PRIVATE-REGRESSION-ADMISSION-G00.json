@@ -11,7 +11,7 @@
       "role": "CODEX-04",
       "lane": "E",
       "stage": "G00",
-      "status": "READY_MANUAL_CANDIDATE",
+      "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
       "source": "verified_private_main",
       "base_commit": "a8d5f17906d070c588a75fa5f8893ca69c549f96",
       "original_tasks": [
@@ -49,14 +49,36 @@
         "Do not change home-queries.ts, API content.ts, runtime, package manifests or lockfiles. No skipped assertions or relaxed concurrency; run full existing test file, record before/after exact results, and negative coverage of wrong/missing news order if feasible without changing runtime.",
         "Retain evidence for the fixed base and exact source revision, existing test count and independent PR. This is not full NEWS or AQM acceptance."
       ],
-      "production_authority": false
+      "production_authority": false,
+      "review": {
+        "id": "CX-G00-006A",
+        "pr": 3,
+        "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+        "before": {
+          "passed": 4,
+          "total": 5
+        },
+        "after": {
+          "passed": 5,
+          "total": 5
+        },
+        "negative_checks": {
+          "passed": 2,
+          "total": 2
+        },
+        "skipped": 0,
+        "source_scope": "Existing test expectation only; no runtime changes.",
+        "original_task_accepted": false,
+        "production_verified": false,
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      }
     },
     {
       "id": "CX-G00-006B",
       "role": "CODEX-04",
       "lane": "E",
       "stage": "G00",
-      "status": "READY_MANUAL_CANDIDATE",
+      "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
       "source": "verified_private_main",
       "base_commit": "a8d5f17906d070c588a75fa5f8893ca69c549f96",
       "original_tasks": [
@@ -86,7 +108,27 @@
         "Run the genuine committed test with pinned Node 24.22.1 in an authorized network-isolated non-production environment, without ad hoc source edits, preloaded temporary aliases or extra dependencies. Record actual before/after entry status and test results; no skipped cases. Do not re-run any previously refused suite.",
         "Do not change journey-model.ts, catalog.ts, journey-link.ts, tsconfig.json, runtime, package manifests or lockfiles. Candidate PR and receipt only."
       ],
-      "production_authority": false
+      "production_authority": false,
+      "review": {
+        "id": "CX-G00-006B",
+        "pr": 4,
+        "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+        "before": {
+          "entry": "ERR_MODULE_NOT_FOUND",
+          "original_cases_executed": 0
+        },
+        "after": {
+          "passed": 12,
+          "total": 12,
+          "original_cases": 9,
+          "added_cases": 3
+        },
+        "skipped": 0,
+        "source_scope": "Existing test loader only; no runtime changes.",
+        "original_task_accepted": false,
+        "production_verified": false,
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      }
     }
   ],
   "common_rules": [
