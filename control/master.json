@@ -605,10 +605,11 @@
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
     "automation_paused": true,
     "pause_reason": "Actual scheduler state rechecked as disabled; manual preflight continuation, no unauthorized automatic reactivation.",
-    "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
+    "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei.",
+    "latest_user_reporting_instruction": "2026-12-02: 繼續完成所有G00項目再回報; consolidate reports until actual G00 closure or an actionable hard blocker prevents all feasible work. No unconditional G01+ dispatch."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; corpus independent copy path and bounded disk baseline verified. Full applicable restoration, security, maintenance runtime and first-batch mandatory gates remain.",
+    "preflight": "IN_PROGRESS; initial physical placement and scoped independent restore evidence verified. Remaining full applicable restore, actual security, protected maintenance runtime and first-batch writer/contract gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -946,7 +947,7 @@
   },
   "infrastructure_topology": {
     "policy": "REBUILD_V2_FOUR_VPS_RESOURCE_MAXIMIZATION",
-    "status": "TARGET_ROLES_CONFIRMED_PHYSICAL_PLACEMENT_PENDING",
+    "status": "INITIAL_G01_PHYSICAL_PLACEMENT_VALIDATED_NOT_DEPLOYED",
     "precedence": "Latest accepted REBUILD V2 target roles override conflicting provisional topology suggestions in NSR-V1.0 PLAN section on VPS roles. Preserve original plan and record reconciliation; do not implement conflicting W1 production ingress. INF-V2 PLAN and live inventory guide physical service placement.",
     "target": [
       {
@@ -1002,14 +1003,16 @@
       "Android": "App validation, independent backups and restore",
       "Modal": "On-demand GPU; actual cost and prior explicit authorization required; scale to zero",
       "new_vps_authorized": false
-    }
+    },
+    "initial_placement_contract": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+    "initial_placement": "Z1 local isolated PostgreSQL/PostGIS, Valkey and core workers together with Web/CMS/API; W1 engineering only, S3 media, Android independent recovery/native; L1 existing authority until verified cutover"
   },
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_CORPUS_CROSSHOST_RESTORE_RESUMABLE_AND_TARGET_DISK_BASELINE_VERIFIED",
+    "status": "G00_INITIAL_PHYSICAL_PLACEMENT_AND_RESTORE_RESUME_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Full published audio manifest transferred and verified, 384 objects actually saved/readback verified with durable receipt, second batch 6.89 objects/s. Actual W1/Z1 bounded O_DIRECT disk baseline passed. Full restore and other mandatory gates remain; no G01 dispatch.",
+    "note": "1000 additional audio objects independently restored and readback verified; total 1384, no failure. Initial target placement and budget validated from observed live resources and actual target capacity/IO/HTTPS evidence. No formal deployment, no G01 dispatch.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1025,9 +1028,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T16:50:43+08:00",
+      "updated_at": "2026-12-02T17:08:30+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved; Published corpus cross-host recovery transport established, 384/49535 audio objects independently restored and verified; 49151 objects plus applicable private assets and full independent recovery remain; 8842 TTS record file-level restore passed; Applicable first-batch cross-project contracts and actual writer enforcement remain; W1/Z1 direct I/O short baseline verified, physical topology still needs applicable network/workload/recovery evidence; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved; Published corpus cross-host recovery 1384/49535 actual independently stored and hash verified; 48151 remain plus applicable private assets and full independent recovery; TTS record file restore passed; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1109,26 +1112,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1651.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1706.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
       "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
-      "Published corpus cross-host recovery transport established, 384/49535 audio objects independently restored and verified; 49151 objects plus applicable private assets and full independent recovery remain; 8842 TTS record file-level restore passed",
-      "Applicable first-batch cross-project contracts and actual writer enforcement remain; W1/Z1 direct I/O short baseline verified, physical topology still needs applicable network/workload/recovery evidence",
+      "Published corpus cross-host recovery 1384/49535 actual independently stored and hash verified; 48151 remain plus applicable private assets and full independent recovery; TTS record file restore passed",
+      "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
-      "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
+      "status": "REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
         "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
-        "Published corpus cross-host recovery transport established, 384/49535 audio objects independently restored and verified; 49151 objects plus applicable private assets and full independent recovery remain; 8842 TTS record file-level restore passed",
-        "Applicable first-batch cross-project contracts and actual writer enforcement remain; W1/Z1 direct I/O short baseline verified, physical topology still needs applicable network/workload/recovery evidence",
+        "Published corpus cross-host recovery 1384/49535 actual independently stored and hash verified; 48151 remain plus applicable private assets and full independent recovery; TTS record file restore passed",
+        "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
-      "rule": "Resume verified object receipt without repeat; no blocked-operation bypass; no later-stage gates invented; no unsupported completion date."
+      "rule": "No repeated passed scopes or blocked-operation bypass; no later-stage acceptance invented as unrelated G00 gate."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1250,17 +1253,17 @@
     "corpus_crosshost_restore": {
       "status": "PARTIAL_VERIFIED_DURABLE_INDEPENDENT_COPIES",
       "total": 49535,
-      "verified": 384,
-      "remaining": 49151,
-      "verified_bytes": 59050564,
+      "verified": 1384,
+      "remaining": 48151,
+      "verified_bytes": 206102159,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "81704451f0b6a513f39f0612df262df30ec8282ef63ea4b79fce5f9bf12b0f67",
-      "tested_r2_objects_per_second": 6.89,
-      "conditional_remaining_active_transfer_minutes": 119,
+      "receipt_sha256": "337d3f14a9312f75a90546957bbd5fa9f7bc1a977f244a17f22d25878f6950c7",
+      "tested_r2_objects_per_second": 8.31,
+      "conditional_remaining_active_transfer_minutes": 97,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-02-1651.md"
+      "evidence": "evidence/ueo/2026-12-02-1706.md"
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
