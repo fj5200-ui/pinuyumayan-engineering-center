@@ -326,3 +326,15 @@ B01 FINT01–10：先 FINT01 讀取全部 27 大工程最新完整規格及核�
 ## UEO 階段及整體完工估時強制回報
 
 依 MASTER-CONTROL.md 第7.1節及 control/master.json reporting.eta 的 stage_forecast／overall_forecast 執行。每輪完整呈現 G00–G07 各階段與整體預估總工期、剩餘用時、台灣時間完工區間及較上輪變動；整體實作、Z1發布、公開站恢復、最終驗收結案四里程碑分列。未取得基線或阻塞須如實列待估／條件式預測；不省略欄位、不累加重疊階段、不虛構日期。保留既有回報及授權閘門。
+
+## 第30大工程｜OAPI V1.0 OpenAPI 開放介面與開發者平台
+
+本次完整匯入原十三節、OAPI01–96、16類／6原批、24候選公開路由、5開放等級、5配額等級、12開發者頁、6 CMS入口、4 SDK、13原驗收及全部散列技術規格，原圖與互動示意文字化。第29項已為PAI，本項改第30，原工號不改。最新登錄快照30工程、2,780有效工項、904原驗收；8取消項及全部附加閘門保留。
+- `projects/OAPI-V1.0/PLAN.md`：完整規劃。
+- `projects/OAPI-V1.0/tasks.json`：96逐項任務、初始相依及驗收證據欄位。
+- `projects/OAPI-V1.0/ACCEPTANCE.md`、`projects/OAPI-V1.0/acceptance.json`：13原驗收、96項映射及全部散列閘門。
+- `projects/OAPI-V1.0/STATUS.md`、`projects/OAPI-V1.0/execution-state.json`：真實0/96實作與正式複驗、0/13驗收。
+- `projects/OAPI-V1.0/specifications.json`、`projects/OAPI-V1.0/dependencies.json`、`projects/OAPI-V1.0/references.json`、`projects/OAPI-V1.0/USER-INSTRUCTIONS.md`：機器可讀規格、初始契約相依、引用及原指示。
+- `projects/FINT-V1.0/extensions/OAPI-V1.0.md`：最終全量複驗增補。
+
+先 OAPI01/06 盤點，NSR25–32、BAPI01–96特別是BAPI04/15/23/24/54共享能力由原責任工程實作，OAPI專注對外開放及開發者中心，不重造Gateway、資料庫、認證或監控。依OAPI原G1–G6及真實任務DAG協同UEO G01/G02/G03/G04/G06/G07（G00只核對規格/閘門），安全、欄位白名單、限流、測試、監控前置。OAS 3.2.1目標、3.1.2經驗證備選；實際工具鏈待驗。免費為主，不建付費機制；MT/TTS/STT及外部AI Gateway幕後不公開；依原授權限制，不恢復SDG41–48。REBUILD V2優先：Z1正式、W1開發、S3物件、Android/備份，DB/Redis/Worker實體位置待實證，原W1公開提案保留歷史；L1升級模式禁止公開API/文件/下載/快取繞過。OAPI89先盤點、等效遷移及回滾核對，實際退役需核准與替代正式初步複驗，OAPI96最終退役後全量複驗；不造成發布循環。Android真實驗收，Swift SDK原要求保留、缺iOS環境獨立未驗。完整正式產品、13原驗收及散列閘門全部適用正式通過才能結案。示意、配額、效能值皆非實測，須依實際基線核定。當前暫停排程及G00未解閘門不變；本次不新增實作、部署、重置、退役、DNS、付費或排程授權。
