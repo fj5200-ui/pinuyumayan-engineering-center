@@ -181,7 +181,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1522.md",
-        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "evidence/ueo/2026-12-02-2222.md"
       ],
       "test_evidence": [],
       "test_results": [
@@ -189,6 +190,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "361 test and support code-source files, 268 named test/spec files identified. Three workspace builds/typechecks pass. Additional regression tool blocked, no test execution claimed."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Isolated public Codex candidate independent regressions 53/53 original baseline and 44/53 current baseline; 002 requires correction. Not the full application test asset inventory or previously blocked application regression."
         }
       ],
       "commit_sha": null,

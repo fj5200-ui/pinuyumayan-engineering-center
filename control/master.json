@@ -645,7 +645,7 @@
       "evidence": "evidence/ueo/2026-12-02-1934-multilane.md"
     },
     "codex_cloud_handoff": {
-      "status": "MANAGEMENT_REPOSITORY_READY_USER_ENVIRONMENT_NOT_PUBLISHED",
+      "status": "MANAGEMENT_PRS_INDEPENDENT_REGRESSION_001_003_PASS_002_CHANGES_REQUIRED",
       "mode": "MANUAL_MOBILE_CODEX_CLOUD",
       "contract": "codex/CONTRACT.md",
       "queue": "codex/QUEUE.json",
@@ -658,13 +658,276 @@
       "manual_candidates": 3,
       "waiting_private_source": 2,
       "held_stage": 1,
-      "actual_cloud_runs": 0,
+      "actual_cloud_runs": 3,
       "actual_accepted_results": 0,
-      "website_source_binding": "UNBOUND_PRIVATE_SOURCE_REQUIRED",
+      "website_source_binding": "PRIVATE_BASELINE_VERIFIED_CLOUD_BUILD_USER_REPORTED",
       "authority": "UEO retains sole dispatch/merge/acceptance authority; cloud workers propose isolated code and evidence only; no VPS/production credentials or deployment",
       "dispatch": "User chooses a published Cloud environment and one package; UEO reviews verified actual candidate PR and tests. No automatic task start through this integration.",
       "gate_scope": "Does not add a global G00 blocker. Existing five lanes, original acceptance, blocked-operation restrictions and G00_ONLY remain.",
-      "evidence": "evidence/ueo/2026-12-02-codex-cloud-handoff.md"
+      "evidence": "evidence/ueo/2026-12-02-codex-cloud-handoff.md",
+      "private_source_import": {
+        "status": "USER_PUSH_COMPLETED_REMOTE_MAIN_AND_MANIFEST_VERIFIED",
+        "destination_visibility": "private",
+        "destination_empty_verified": false,
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "local_commit": "f350e78cf3db79722671c7995cf33439d52f032b",
+        "local_tree": "730aaef5e4b1924542459f7361707a756bc8c3a0",
+        "tracked_files": 2754,
+        "git_object_integrity": "PASS",
+        "contract_checks": {
+          "passed": 4,
+          "total": 4
+        },
+        "full_build": "USER_REPORTED_WEB_CMS_API_BUILD_PASS_NOT_INDEPENDENTLY_REEXECUTED",
+        "cloud_environment": "USER_REPORTED_SOURCE_ACCESS_AND_BUILD_SUCCESS",
+        "actual_push": true,
+        "held_operational_source": 388,
+        "evidence": "evidence/ueo/2026-12-02-private-source-import-verified.md",
+        "deploy_key_read_auth": "PASS",
+        "github_host_fingerprint": "OFFICIAL_ED25519_MATCH",
+        "remote_empty_verified": false,
+        "write_authority_test": "USER_PUSH_SUCCESS",
+        "last_verified_at": "2026-12-02T21:29:14+08:00",
+        "restriction": "No additional push needed. Previous refused tool action not retried. User completed initial import; coordinator independently verified remote ref and manifest. Do not assume full build, stage admission or deployment.",
+        "remote_head_matches_local": true,
+        "remote_manifest_matches_local": true,
+        "push_performed_by": "USER",
+        "temporary_deploy_key": "USER_REVOCATION_RECOMMENDED",
+        "cloud_build_candidate": {
+          "source_revision": "f350e78cf3db79722671c7995cf33439d52f032b",
+          "status": "CANDIDATE_REPORTED_PASS",
+          "source_manifest_files": 2753,
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "installed_packages": 561,
+          "contracts_passed": 4,
+          "workspace_typechecks_passed": 3,
+          "workspace_builds_passed": 3,
+          "independent_full_log_review": false,
+          "independent_ueo_rerun": false,
+          "production_verified": false,
+          "dependency_warning": "tsconfck@3.1.6 deprecated",
+          "evidence": "evidence/ueo/2026-12-02-private-cloud-build-report.md"
+        }
+      },
+      "actual_candidate_prs": 3,
+      "latest_candidate_evidence": "evidence/ueo/2026-12-02-2222.md",
+      "candidate_prs": [
+        {
+          "package": "CX-G00-001",
+          "pr": 3,
+          "head": "bd847f8fb87fc68353738aee734b748052fcfd1e"
+        },
+        {
+          "package": "CX-G00-002",
+          "pr": 1,
+          "head": "8bc30c6266df98a0bfe6800dcce17597fc6c8678"
+        },
+        {
+          "package": "CX-G00-003",
+          "pr": 2,
+          "head": "58960a8a734a940d66119a95b99e49a5771d78a5"
+        }
+      ],
+      "actual_cloud_runs_basis": "Three distinct submitted candidate PRs with Codex result receipts; cloud environment execution details not independently verified",
+      "private_candidate_admissions": {
+        "contract": "codex/PRIVATE-CANDIDATE-ADMISSION-G00.json",
+        "parent_package": "CX-G00-005",
+        "count": 2,
+        "manual_ready": 0,
+        "actual_runs": 2,
+        "actual_accepted_results": 2,
+        "changes_required": 0,
+        "reviewed_results": [
+          {
+            "package": "CX-G00-005A",
+            "status": "STATIC_CANDIDATE_ACCEPTED_MERGED",
+            "pr": 1,
+            "independent_static_tests": {
+              "passed": 12,
+              "total": 12
+            },
+            "independent_compose_config_cases": {
+              "passed": 2,
+              "total": 2
+            },
+            "production_verified": false,
+            "original_task_accepted": false,
+            "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-review.md"
+          },
+          {
+            "package": "CX-G00-005B",
+            "status": "STATIC_CANDIDATE_ACCEPTED_MERGED",
+            "pr": 2,
+            "revision": "R2",
+            "independent_original_tests": {
+              "passed": 31,
+              "total": 31
+            },
+            "additional_semantic_cases": {
+              "passed": 6,
+              "total": 6
+            },
+            "static_baseline_matrix": {
+              "checked": 5,
+              "expected_results": 5,
+              "api_held_inputs": 2
+            },
+            "production_verified": false,
+            "original_task_accepted": false,
+            "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-r2-review.md"
+          }
+        ],
+        "latest_evidence": "evidence/ueo/2026-12-02-codex-private-candidate-r2-review.md",
+        "verified_rework_rounds": 1
+      },
+      "user_reported_private_cloud_baseline_runs": 1,
+      "private_held_build_inputs": {
+        "status": "ORIGINALS_LOCATED_HASH_VERIFIED_REVIEW_PENDING",
+        "count": 2,
+        "source_imported": false,
+        "actual_image_build_verified": false,
+        "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-r2-review.md"
+      },
+      "management_candidate_reviews": {
+        "baseline": "708a11601e9f38fb591817419726125108c40bdb",
+        "base_tests": {
+          "passed": 53,
+          "total": 53
+        },
+        "current_tests": {
+          "passed": 44,
+          "total": 53
+        },
+        "reviews": [
+          {
+            "package": "CX-G00-001",
+            "pr": 3,
+            "head": "bd847f8fb87fc68353738aee734b748052fcfd1e",
+            "status": "INDEPENDENT_REGRESSION_PASS_SEMANTIC_REVIEW_PENDING",
+            "base_tests": {
+              "passed": 18,
+              "total": 18
+            },
+            "current_tests": {
+              "passed": 18,
+              "total": 18
+            },
+            "current_cli_exit": 0
+          },
+          {
+            "package": "CX-G00-002",
+            "pr": 1,
+            "head": "8bc30c6266df98a0bfe6800dcce17597fc6c8678",
+            "status": "CHANGES_REQUIRED_CURRENT_BASELINE_REGRESSION",
+            "base_tests": {
+              "passed": 11,
+              "total": 11
+            },
+            "current_tests": {
+              "passed": 2,
+              "total": 11
+            },
+            "current_cli_exit": 1,
+            "root_cause": "g00-audio-restore evidence_link_mismatch: fixed prior report allowlist rejects evolving trusted checkpoint",
+            "review_channel": "COMMENT; GitHub own-PR formal request changes unsupported"
+          },
+          {
+            "package": "CX-G00-003",
+            "pr": 2,
+            "head": "58960a8a734a940d66119a95b99e49a5771d78a5",
+            "status": "INDEPENDENT_REGRESSION_PASS_SEMANTIC_REVIEW_PENDING",
+            "base_tests": {
+              "passed": 24,
+              "total": 24
+            },
+            "current_tests": {
+              "passed": 24,
+              "total": 24
+            },
+            "current_cli_exit": 0,
+            "mapped_tasks": 5,
+            "responsibilities": 69
+          }
+        ],
+        "accepted_original_tasks": 0,
+        "merged": 0,
+        "evidence": "evidence/ueo/2026-12-02-2222.md"
+      },
+      "private_regression_inventory": {
+        "status": "USER_REPORTED_PARTIAL_REGRESSION_STATIC_ROOT_CAUSES_VERIFIED",
+        "base_commit": "a8d5f17906d070c588a75fa5f8893ca69c549f96",
+        "files_inventoried": 268,
+        "files_executed": 52,
+        "not_executed": 216,
+        "reported_cases": 203,
+        "reported_passed": 202,
+        "reported_assertion_failed": 1,
+        "entry_resolution_gap": 1,
+        "web_journey_diagnostic_cases": 9,
+        "independent_full_log_review": false,
+        "independent_rerun": false,
+        "source_static_review": true,
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md",
+        "identified_defects_repaired_and_independently_verified": 2,
+        "full_regression_after_merge": false,
+        "latest_evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      },
+      "private_regression_admissions": {
+        "contract": "codex/PRIVATE-REGRESSION-ADMISSION-G00.json",
+        "count": 2,
+        "manual_ready": 0,
+        "actual_runs": 2,
+        "actual_accepted_results": 2,
+        "scope": "G00_TEST_ONLY",
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md",
+        "changes_required": 0,
+        "reviewed_results": [
+          {
+            "id": "CX-G00-006A",
+            "pr": 3,
+            "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+            "before": {
+              "passed": 4,
+              "total": 5
+            },
+            "after": {
+              "passed": 5,
+              "total": 5
+            },
+            "negative_checks": {
+              "passed": 2,
+              "total": 2
+            },
+            "skipped": 0,
+            "source_scope": "Existing test expectation only; no runtime changes.",
+            "original_task_accepted": false,
+            "production_verified": false,
+            "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+          },
+          {
+            "id": "CX-G00-006B",
+            "pr": 4,
+            "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+            "before": {
+              "entry": "ERR_MODULE_NOT_FOUND",
+              "original_cases_executed": 0
+            },
+            "after": {
+              "passed": 12,
+              "total": 12,
+              "original_cases": 9,
+              "added_cases": 3
+            },
+            "skipped": 0,
+            "source_scope": "Existing test loader only; no runtime changes.",
+            "original_task_accepted": false,
+            "production_verified": false,
+            "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+          }
+        ],
+        "latest_evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      }
     }
   },
   "gates": {
@@ -1086,7 +1349,7 @@
     "phase": "G00",
     "status": "G00_MULTILANE_CONFIGURED_A_E_SMOKE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "A bounded 64-object batch and complete current receipt readback passed. E recorded scoped original-task evidence; no original acceptance count changed. Other lanes remain subject to actual eligibility.",
+    "note": "A added 128 verified objects; partial source sample overlap, monitor stopped on conservative rise and batch already completed on observation. E independent baseline 53/53, current 44/53; CX-G00-002 changes required. No original acceptance changed.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1102,9 +1365,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T20:05:34+08:00",
+      "updated_at": "2026-12-02T22:35:26+08:00",
       "confidence": "LOW",
-      "reason": "Published corpus recovery 4086/49535 independently stored and hash verified; 45449 remain plus applicable private assets/full independent recovery. Latest 64-object single-worker batch passed; source pre/post health passed, concurrent sampling overlap not confirmed. Next batch requires valid overlapping monitoring.; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; independent multi-lane dispatch configured, actual overall throughput not established.",
+      "reason": "Published corpus recovery 4342/49535 verified; 45193 remain plus private assets/full independent recovery. Source monitoring partially overlapped at 20.28% I/O wait and stopped early; next batch <=64 and continuous monitoring/timely stop required.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1186,18 +1449,18 @@
         }
       },
       "public_corpus_conditional_cadence": {
-        "remaining_objects": 45449,
-        "at_64_per_hour_batches": 711,
-        "at_128_per_hour_batches": 356,
-        "scope": "Conditional uninterrupted batch cadence only, not G00 completion forecast."
+        "remaining_objects": 45193,
+        "at_64_per_hour_batches": 707,
+        "at_128_per_hour_batches": 354,
+        "scope": "Conditional uninterrupted cadence only, not safety throughput or G00 estimate; next bounded batch <=64."
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-2000.md",
-    "latest_run": "2026-12-02T20:00:08+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-02-2222.md",
+    "latest_run": "2026-12-02T22:23:29+08:00",
     "stage": "G00",
     "blockers": [
-      "Published corpus recovery 4086/49535 independently stored and hash verified; 45449 remain plus applicable private assets/full independent recovery. Latest 64-object single-worker batch passed; source pre/post health passed, concurrent sampling overlap not confirmed. Next batch requires valid overlapping monitoring.",
-      "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
+      "Published corpus recovery 4342/49535 verified; 45193 remain plus private assets/full independent recovery. Source monitoring partially overlapped at 20.28% I/O wait and stopped early; next batch <=64 and continuous monitoring/timely stop required.",
+      "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
@@ -1205,8 +1468,8 @@
       "status": "G00_LIMITED_CONTINUATION_ACTIVE_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Published corpus recovery 4086/49535 independently stored and hash verified; 45449 remain plus applicable private assets/full independent recovery. Latest 64-object single-worker batch passed; source pre/post health passed, concurrent sampling overlap not confirmed. Next batch requires valid overlapping monitoring.",
-        "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
+        "Published corpus recovery 4342/49535 verified; 45193 remain plus private assets/full independent recovery. Source monitoring partially overlapped at 20.28% I/O wait and stopped early; next batch <=64 and continuous monitoring/timely stop required.",
+        "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
       "rule": "Actual applicable safety gates remain required; blocked independent CVE scanner alone is not a global isolated-development blocker. No blocked-operation bypass or unauthorized production dispatch."
@@ -1331,34 +1594,40 @@
     "corpus_crosshost_restore": {
       "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
       "total": 49535,
-      "verified": 4086,
-      "remaining": 45449,
-      "verified_bytes": 576554169,
+      "verified": 4342,
+      "remaining": 45193,
+      "verified_bytes": 614593284,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "ec5ab0146e8e7ce71ca448bffeaf1fecc452ea0bfda5bb71b1aea318bf6893ef",
+      "receipt_sha256": "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
       "tested_r2_objects_per_second": 8.31,
       "conditional_remaining_active_transfer_minutes": null,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-02-2000.md",
-      "completed_batches": 7,
+      "evidence": "evidence/ueo/2026-12-02-2222.md",
+      "completed_batches": 9,
       "latest_long_job": "STOPPED_RECONCILED",
       "uncommitted_temp_files": 0,
       "local_locks_free": true,
       "source_iowait_peak_sample_pct": 65.2,
-      "source_after_stop_iowait_pct": 0,
+      "source_after_stop_iowait_pct": 0.2,
       "next_worker_limit": 1,
-      "latest_batch_verified": 64,
+      "latest_batch_verified": 128,
       "latest_batch_failed": 0,
-      "latest_single_worker_objects_per_second": 5.512489233419466,
+      "latest_single_worker_objects_per_second": 7.790626902008521,
       "source_health_http": 200,
       "source_pre_iowait_pct": [
-        0,
+        0.2,
         0
       ],
-      "source_during_sample": "NOT_CONFIRMED_OVERLAP",
-      "source_after_iowait_pct": 0
+      "source_during_sample": "PARTIAL_OVERLAP_MONITOR_STOPPED_ON_RISE_BATCH_ALREADY_FINISHED_WHEN_OBSERVED",
+      "source_after_iowait_pct": 0.2,
+      "source_during_iowait_pct": 20.28,
+      "source_during_overlap_epoch": [
+        1796221571,
+        1796221573
+      ],
+      "next_batch_limit": 64
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",

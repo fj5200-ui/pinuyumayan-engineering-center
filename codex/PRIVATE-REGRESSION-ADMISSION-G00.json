@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "status": "READY_FOR_USER_MANUAL_PRIVATE_CANDIDATE_DISPATCH",
+  "scope": "G00_ONLY",
+  "source_revision": "a8d5f17906d070c588a75fa5f8893ca69c549f96",
+  "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-inventory.md",
+  "authority": "Explicit narrow G00 test-only admission. Existing app production behavior, original phase dependencies and all formal acceptance remain unchanged.",
+  "items": [
+    {
+      "id": "CX-G00-006A",
+      "role": "CODEX-04",
+      "lane": "E",
+      "stage": "G00",
+      "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+      "source": "verified_private_main",
+      "base_commit": "a8d5f17906d070c588a75fa5f8893ca69c549f96",
+      "original_tasks": [
+        {
+          "project": "AQM-V1.0",
+          "task_id": "AQM01"
+        },
+        {
+          "project": "AQM-V1.0",
+          "task_id": "AQM03"
+        },
+        {
+          "project": "AQM-V1.0",
+          "task_id": "AQM04"
+        },
+        {
+          "project": "NEWS-V1.0",
+          "task_id": "NEWS30"
+        },
+        {
+          "project": "NEWS-V1.0",
+          "task_id": "NEWS33"
+        }
+      ],
+      "branch_preference": "codex/cx-g00-006a",
+      "allowed_write_paths": [
+        "apps/web/tests/home-reading-behavior.test.mjs"
+      ],
+      "allowed_write_prefix": "codex/work/CX-G00-006A/",
+      "result_path": "codex/results/CX-G00-006A.json",
+      "objective": "Correct stale homepage news request assertion in the existing isolated test, not the production query or API.",
+      "requirements": [
+        "Inspect original NEWS30/NEWS33 and AQM test asset contracts. Reproduce reported assertion failure using only the independently authorized existing pure offline test; if restricted stop and report; do not retry any refused test.",
+        "Require the existing exact endpoint, type, locale, limit and published news order; preserve request order, all current assertions, peak concurrency 3, rejected request slot release and active=0. Semantic URL assertion allowed only if it preserves all contractual parameters and catches missing/incorrect order.",
+        "Do not change home-queries.ts, API content.ts, runtime, package manifests or lockfiles. No skipped assertions or relaxed concurrency; run full existing test file, record before/after exact results, and negative coverage of wrong/missing news order if feasible without changing runtime.",
+        "Retain evidence for the fixed base and exact source revision, existing test count and independent PR. This is not full NEWS or AQM acceptance."
+      ],
+      "production_authority": false,
+      "review": {
+        "id": "CX-G00-006A",
+        "pr": 3,
+        "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+        "before": {
+          "passed": 4,
+          "total": 5
+        },
+        "after": {
+          "passed": 5,
+          "total": 5
+        },
+        "negative_checks": {
+          "passed": 2,
+          "total": 2
+        },
+        "skipped": 0,
+        "source_scope": "Existing test expectation only; no runtime changes.",
+        "original_task_accepted": false,
+        "production_verified": false,
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      }
+    },
+    {
+      "id": "CX-G00-006B",
+      "role": "CODEX-04",
+      "lane": "E",
+      "stage": "G00",
+      "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+      "source": "verified_private_main",
+      "base_commit": "a8d5f17906d070c588a75fa5f8893ca69c549f96",
+      "original_tasks": [
+        {
+          "project": "AQM-V1.0",
+          "task_id": "AQM01"
+        },
+        {
+          "project": "AQM-V1.0",
+          "task_id": "AQM02"
+        },
+        {
+          "project": "AQM-V1.0",
+          "task_id": "AQM06"
+        }
+      ],
+      "branch_preference": "codex/cx-g00-006b",
+      "allowed_write_paths": [
+        "apps/web/src/features/journeys/journey-model.test.mjs"
+      ],
+      "allowed_write_prefix": "codex/work/CX-G00-006B/",
+      "result_path": "codex/results/CX-G00-006B.json",
+      "objective": "Repair the existing Node-only journey-model test entry point to resolve actual Web tsconfig alias without modifying application code.",
+      "requirements": [
+        "Read actual Web tsconfig.json, journey-model.test.mjs, journey-model.ts, journey-link.ts and catalog.ts. Restore direct resolution of the genuine @/lib/catalog source using existing Node 24 hooks and the actual @/* mapping. Keep the change test-only, narrow and temporary; do not add runtime aliases, replace actual exports with stubs, or globally alter package resolution.",
+        "Keep existing 9 test cases unchanged in intent; preserve existing relative journey-link resolution and deregister hooks on completion/failure. Support only allowed actual source mappings; fail closed on out-of-root or unknown path rather than broad unverified fallback. Add focused test coverage within this package or test entry for correct mapping, no accidental outside-root resolution, and cleanup if feasible.",
+        "Run the genuine committed test with pinned Node 24.22.1 in an authorized network-isolated non-production environment, without ad hoc source edits, preloaded temporary aliases or extra dependencies. Record actual before/after entry status and test results; no skipped cases. Do not re-run any previously refused suite.",
+        "Do not change journey-model.ts, catalog.ts, journey-link.ts, tsconfig.json, runtime, package manifests or lockfiles. Candidate PR and receipt only."
+      ],
+      "production_authority": false,
+      "review": {
+        "id": "CX-G00-006B",
+        "pr": 4,
+        "status": "TEST_CANDIDATE_ACCEPTED_MERGED",
+        "before": {
+          "entry": "ERR_MODULE_NOT_FOUND",
+          "original_cases_executed": 0
+        },
+        "after": {
+          "passed": 12,
+          "total": 12,
+          "original_cases": 9,
+          "added_cases": 3
+        },
+        "skipped": 0,
+        "source_scope": "Existing test loader only; no runtime changes.",
+        "original_task_accepted": false,
+        "production_verified": false,
+        "evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      }
+    }
+  ],
+  "common_rules": [
+    "User manually starts distinct Cloud tasks in private Pinuyumayan Platform environment; verify G00_ONLY and the exact admission against current original specs and pinned base; if unavailable or scope changed, stop affected work.",
+    "Each task has unique independent branch, explicit allowed existing test file plus own codex/work prefix and result receipt only. No direct main commits, no auto-merge, no unrelated changes.",
+    "No production data, credentials, VPS, deployment, migrations, paid services, TTS or retry/bypass of any refused operation. Use only independently authorized pure offline tests. Original phase and formal acceptance gates remain.",
+    "Record actual source, changes, commands/exits, before/after findings, limitations and candidate PR. Use common result schema except explicitly admitted package IDs 006A/006B; no shared validator or control edits. No formal completion count increase."
+  ]
+}
