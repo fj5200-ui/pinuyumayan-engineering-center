@@ -2091,7 +2091,12 @@
         "退役前確認替代、功能等效、無必要引用、回滾與必要授權；FINT103–105 可先盤點，需部署後退役者先正式複驗子里程碑，退役後全量回歸，不把子里程碑算最終 PASS。禁止循環相依及不經核准破壞性操作。",
         "正式前核對全部必要閘門、已驗證不可變產物、授權、鎖、備份、獨立還原與回滾；失敗停止衝突施工保留證據及已授權回滾；不可逆 DB 遷移須先確認資料相容與復原，不盲目回舊版。",
         "實作、測試、正式部署、正式複驗結果分開；證據保存原工號、程式版本、測試環境、結果、缺陷、正式版本及證據引用。不得以提交、HTTP 200、容器已啟動、可開頁面、測試環境或人工勾選冒充正式完成。公共 GitHub 不存 API Key、密碼、私人訊息、個資備份或未去敏日誌。",
-        "本次僅匯出登錄；不新增施工、排程、正式發布、重置、DNS 切換或退役授權。未實查主機、正式功能、歷史證據或備份還原，不得捏造進度。"
+        "本次僅匯出登錄；不新增施工、排程、正式發布、重置、DNS 切換或退役授權。未實查主機、正式功能、歷史證據或備份還原，不得捏造進度。",
+        "最新上游含PAI-V1.0及OAPI-V1.0，原FINT 27上游歷史快照保留；執行必讀 projects/FINT-V1.0/extensions/PAI-V1.0.md 與 projects/FINT-V1.0/extensions/OAPI-V1.0.md 及最新registry全部工程；不重複工號、全量必要正式驗收未通過不可結案。"
+      ],
+      "extensions": [
+        "projects/FINT-V1.0/extensions/PAI-V1.0.md",
+        "projects/FINT-V1.0/extensions/OAPI-V1.0.md"
       ]
     },
     {
@@ -2131,6 +2136,58 @@
           "scope": "建置及實機",
           "reason": "既定暫緩，保留API、設計與補驗"
         }
+      ]
+    },
+    {
+      "id": "OAPI-V1.0",
+      "name": "OpenAPI 開放介面與開發者平台建設",
+      "version": "1.0",
+      "priority": 30,
+      "priority_status": "REGISTERED",
+      "execution_priority": "P0_CONTRACT_SECURITY_FOUNDATION_P1_DEVELOPER_PLATFORM",
+      "registered_on": "2026-12-02",
+      "status": "PENDING",
+      "task_range": "OAPI01–OAPI96",
+      "tasks_total": 96,
+      "implementation_passed": 0,
+      "production_passed": 0,
+      "acceptance_total": 13,
+      "acceptance_verified": 0,
+      "category_count": 16,
+      "batch_count": 6,
+      "plan": "projects/OAPI-V1.0/PLAN.md",
+      "tasks": "projects/OAPI-V1.0/tasks.json",
+      "acceptance": "projects/OAPI-V1.0/ACCEPTANCE.md",
+      "machine_acceptance": "projects/OAPI-V1.0/acceptance.json",
+      "status_file": "projects/OAPI-V1.0/STATUS.md",
+      "specifications_file": "projects/OAPI-V1.0/specifications.json",
+      "dependencies_file": "projects/OAPI-V1.0/dependencies.json",
+      "execution_state": "projects/OAPI-V1.0/execution-state.json",
+      "user_instructions": "projects/OAPI-V1.0/USER-INSTRUCTIONS.md",
+      "reference_manifest": "projects/OAPI-V1.0/references.json",
+      "references": [
+        "projects/OAPI-V1.0/references.json"
+      ],
+      "next_phase": "G1 OAPI01–12（先 OAPI01/06 盤點及BAPI/NSR契約核對）；安全、資料白名單、限流、測試與監控前置。依真實DAG協同UEO G01/G02/G03/G04/G06/G07；G00暫停不解除。",
+      "execution_authorized": false,
+      "deployment_authorized": false,
+      "platform_exceptions": [
+        {
+          "platform": "iOS",
+          "scope": "Swift SDK 建置/契約或實機缺環境部分",
+          "status": "NOT_VERIFIED",
+          "reason": "保留原SDK建置及契約要求，依既定暫緩實機、適用環境獨立補驗；不能假PASS"
+        }
+      ],
+      "requirements": [
+        "完整原十三節、96工號、16類、6批、13原驗收與全部散列條件；非MVP或展示版。",
+        "24候選公開路由、5開放等級、5配額等級、12開發者頁、6 CMS入口、四SDK及完整UI規格。",
+        "OAS 3.2.1為目標、3.1.2經驗證備選；工具鏈未實測。分離公開/合作/會員/管理/內部存取與文件。",
+        "沿用BAPI Gateway、契約、SDK及共用服務，NSR25–32與BAPI01–96逐項核對；不得重複施工。",
+        "資料來源、授權、欄位白名單，第三方未授權不公開；免費為主不建付費機制；PAI/MT/TTS/STT與外部AI Gateway幕後不公開。",
+        "REBUILD V2 Z1正式、W1開發、S3物件、Android/備份；DB/Redis/Worker物理落點待核定；原W1提案保留歷史但不施工。L1升級模式不能藉API/文件/快取/下載繞過。",
+        "全量契約、資安、效能、真實串接、正式發布/回滾及FINT複驗；所有示意值為非實測，未驗不可PASS。",
+        "登錄序號由原提案29改30因PAI已登錄；不改OAPI工號。總控暫停與G00授權閘門不變，不新增施工/部署/付費/重置/切DNS/退役/排程授權。"
       ]
     }
   ]
