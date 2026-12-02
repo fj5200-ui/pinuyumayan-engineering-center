@@ -156,7 +156,9 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1449.md",
-        "control/G00-LIVE-BASELINE.json"
+        "control/G00-LIVE-BASELINE.json",
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
       ],
       "commit": null,
       "backup_evidence": [],
@@ -165,6 +167,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "129 exact original migration files and PostgreSQL17.12 runtime version verified; live schema catalog not obtained using default local role. No authentication change."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Live catalog access blocker resolved: three DBs structural metadata privately collected and independently hash verified; 247 tables, 2421 columns, 609 indexes, 403 FKs, 42 noninternal triggers, 1957 routines, 10 extension installations. Full original DB inventory and semantic/restore acceptance still pending."
         }
       ],
       "release": null,
