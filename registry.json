@@ -1705,7 +1705,23 @@
         "所有數值為建議待基線；CWV RUM p75與合成分列，WCAG含人工；Android實測、iOS暫緩分列。",
         "不重新啟用取消字幕或SDG41–48，不擅重置／切DNS／干擾現行備份與OIDC輪替；正式部署須授權、互斥鎖、可還原備份、完整複驗及回滾。",
         "非MVP、展示版、部分通過；目前只登錄80/80規劃，實際施工、正式驗收皆0；不另建排程。"
-      ]
+      ],
+      "latest_isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "AQM-V1.0",
+        "task_id": "AQM01",
+        "pr": 4,
+        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "synthetic_tests": {
+          "passed": 17,
+          "total": 17
+        },
+        "initial_source_tree_entries": 2754,
+        "named_test_candidates": 366,
+        "application_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md",
+        "production_verified": false
+      }
     },
     {
       "id": "CICD-V1.0",
