@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00 native PG17.12 and Caddy read-only recovery integration 11/11 isolated groups verified; runtime installation tool blocked, actual authorized binding/writes/notice/SSO and other mandatory gates pending. evidence/ueo/2026-12-02-1624.md",
+      "next_phase": "G00: retained TTS records 8842/8842 restored and verified in isolation; other actual audio/private cross-host restoration, current CVE, maintenance runtime and first-batch gates remain. evidence/ueo/2026-12-02-1633.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
@@ -2168,7 +2168,7 @@
       "references": [
         "projects/OAPI-V1.0/references.json"
       ],
-      "next_phase": "G1 OAPI01–12（先 OAPI01/06 盤點及BAPI/NSR契約核對）；安全、資料白名單、限流、測試與監控前置。依真實DAG協同UEO G01/G02/G03/G04/G06/G07；G00暫停不解除。",
+      "next_phase": "OAPI later-stage retirement contract resolved with 8 evidence-only children, original 96 tasks/240 edges preserved; G00 source scope and actual original acceptance/authorization unchanged. evidence/ueo/2026-12-02-1633.md",
       "execution_authorized": false,
       "deployment_authorized": false,
       "platform_exceptions": [
