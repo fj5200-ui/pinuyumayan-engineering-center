@@ -1,0 +1,82 @@
+{
+  "original_task": "AQM01",
+  "phase": "G01_ISOLATED_CANDIDATE_ONLY",
+  "status": "CANDIDATE_REVIEW",
+  "synthetic_tests": {
+    "passed": 17,
+    "total": 17
+  },
+  "inventory": {
+    "counts": {
+      "fixture_or_data_review": 7,
+      "named_test": 366,
+      "other_unclassified": 2298,
+      "report_or_evidence_review": 11,
+      "script_purpose_review": 13,
+      "test_directory_support_review": 47,
+      "tool_config_review": 12
+    },
+    "coverage": "NOT_VERIFIED",
+    "inventory_sha256": "bb890b8260ec1dbb5084b8812c3976f641c030e31cc2d6b9be0f9b2b3e0f2e3d",
+    "limitations": [
+      "Path and Git metadata classification only; no content-based discovery, test enumeration, runner safety admission or receipt matching.",
+      "Other/unclassified and review classes remain open; no report presence implies a pass.",
+      "Exact supplied tree only; held/untracked sources, newer revisions, actual CI and deployment evidence require independent reconciliation."
+    ],
+    "original_task_accepted": false,
+    "production_verified": false,
+    "schema_version": 1,
+    "scopes": {
+      "apps/admin": {
+        "named_test": 27,
+        "other_unclassified": 464,
+        "test_directory_support_review": 26,
+        "tool_config_review": 1
+      },
+      "apps/android": {
+        "named_test": 59,
+        "other_unclassified": 194,
+        "test_directory_support_review": 3,
+        "tool_config_review": 7
+      },
+      "apps/api": {
+        "fixture_or_data_review": 7,
+        "named_test": 184,
+        "other_unclassified": 412,
+        "report_or_evidence_review": 4,
+        "test_directory_support_review": 8,
+        "tool_config_review": 1
+      },
+      "apps/ios": {
+        "other_unclassified": 80
+      },
+      "apps/web": {
+        "named_test": 96,
+        "other_unclassified": 1063,
+        "report_or_evidence_review": 7,
+        "test_directory_support_review": 10,
+        "tool_config_review": 1
+      },
+      "infra": {
+        "other_unclassified": 7,
+        "script_purpose_review": 4
+      },
+      "other": {
+        "other_unclassified": 14,
+        "tool_config_review": 2
+      },
+      "packages": {
+        "other_unclassified": 64
+      },
+      "scripts": {
+        "script_purpose_review": 9
+      }
+    },
+    "source_revision": "f350e78cf3db79722671c7995cf33439d52f032b",
+    "status": "CLASSIFIED_METADATA_ONLY",
+    "test_execution": "NOT_RUN",
+    "tracked_entries": 2754
+  },
+  "source_spec": "projects/AQM-V1.0/PLAN.md",
+  "production_verified": false
+}
