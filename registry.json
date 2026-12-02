@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00 measured five-host and exact deployed source/runtime route baseline; 595 static API pairs, 137 source entrypoints, 6 generated entries. Actual contracts, live DB catalog, restore, residual CVE and maintenance E2E gates pending. evidence/ueo/2026-12-02-1449.md",
+      "next_phase": "G00: all three workspace builds/typechecks, 9 generated references, 143 compiled Next entries, 6362 local content file fingerprints and 37 backup checksum records verified; final packaging and mandatory runtime/security/restore/L1 gates pending. evidence/ueo/2026-12-02-1522.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
