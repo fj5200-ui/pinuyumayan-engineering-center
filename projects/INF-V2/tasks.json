@@ -224,7 +224,8 @@
         "evidence/ueo/2026-12-02-0700.md",
         "evidence/ueo/2026-12-02-0800.md",
         "evidence/ueo/2026-12-02-0900.md",
-        "evidence/ueo/2026-12-02-manual-repair.md"
+        "evidence/ueo/2026-12-02-manual-repair.md",
+        "evidence/ueo/2026-12-02-1147.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -265,6 +266,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Current target host identity, package and service health rechecked; full original acceptance remains pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Four target VPS package and service health rechecked; full inventory/long-duration baseline acceptance remains pending."
         }
       ],
       "release": null,
@@ -371,7 +377,8 @@
         "evidence/ueo/2026-12-02-0700.md",
         "evidence/ueo/2026-12-02-0800.md",
         "evidence/ueo/2026-12-02-0900.md",
-        "evidence/ueo/2026-12-02-manual-repair.md"
+        "evidence/ueo/2026-12-02-manual-repair.md",
+        "evidence/ueo/2026-12-02-1147.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -412,6 +419,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Current target host identity, package and service health rechecked; full original acceptance remains pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Four target VPS package and service health rechecked; full inventory/long-duration baseline acceptance remains pending."
         }
       ],
       "release": null,
@@ -567,7 +579,8 @@
         "evidence/ueo/2026-12-02-0400.md",
         "evidence/ueo/2026-12-02-0500.md",
         "evidence/ueo/2026-12-02-0600.md",
-        "evidence/ueo/2026-12-02-manual-repair.md"
+        "evidence/ueo/2026-12-02-manual-repair.md",
+        "evidence/ueo/2026-12-02-1147.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -593,6 +606,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Primary database and four encrypted archive checksums verified; existing independent restore evidence present; remaining applicable private assets and recovery checks pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Primary DB and four encrypted archive checksums reverified; existing 11 restore evidence markers present; remaining applicable private asset restore reconciliation pending."
         }
       ],
       "release": null,
@@ -647,7 +665,8 @@
         "evidence/ueo/2026-12-02-0800.md",
         "evidence/ueo/2026-12-02-0900.md",
         "evidence/ueo/2026-12-02-grub-deferral.md",
-        "evidence/ueo/2026-12-02-manual-repair.md"
+        "evidence/ueo/2026-12-02-manual-repair.md",
+        "evidence/ueo/2026-12-02-1147.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -693,13 +712,17 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "All target kernels active, dpkg and apt clean; grub package configuration fixed, physical bootloader reinstall deferred. Stale system service count zero; Android boot and S3 authenticated audio origin verified. Final CVE and W1/Z1 index refresh pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "S3 5/5 live images patched and Compose pins/volume identities/authenticated source reads verified; Z1 official index exit 0, Android Playwright 1.55.1 live audit zero and boot pass; current CVE reconciliation pending."
         }
       ],
       "release": null,
       "rollback": null,
       "blockers": [
-        "Final W1/Z1 official index refresh completion and CVE reconciliation",
-        "Other applicable security/container/dependency and private asset access verification; physical GRUB reinstall deferred"
+        "Current CVE reconciliation and residual applicable findings; physical GRUB reinstall deferred per prior approved exception"
       ],
       "next_task": null,
       "approved_exception": {
@@ -3313,7 +3336,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-manual-repair.md"
+        "evidence/ueo/2026-12-02-manual-repair.md",
+        "evidence/ueo/2026-12-02-1147.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3324,6 +3348,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "W1 lease/fencing coordinator implemented and isolated contention, heartbeat, stale owner and monotonic fence tests passed. Actual all writer integration pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "S3 image-only rollout and Android isolated candidate dependency installation verified with rollback assets retained."
         }
       ],
       "release": null,
@@ -3346,7 +3375,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-manual-repair.md"
+        "evidence/ueo/2026-12-02-manual-repair.md",
+        "evidence/ueo/2026-12-02-1147.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3357,11 +3387,18 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "W1 lease/fencing coordinator implemented and isolated contention, heartbeat, stale owner and monotonic fence tests passed. Actual all writer integration pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual cross-host central leases and local writer locks used for live S3 and Android remediation, all own leases released; full dispatch/migration/DNS writers pending."
         }
       ],
       "release": null,
       "rollback": null,
-      "blockers": [],
+      "blockers": [
+        "Integrate actual first-batch, migration, formal release and DNS writer checks as applicable"
+      ],
       "next_task": null
     },
     {
