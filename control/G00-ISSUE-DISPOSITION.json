@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T16:23:47+08:00",
+  "observed_at": "2026-12-02T16:33:00+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -75,6 +75,21 @@
       "resolution": "Implemented restricted PG17 snapshot query/reader and before-after DB observation under existing shared local lock. Native PG17.12 groups 9/9; combined actual PG + actual loopback Caddy observation groups 11/11 including the same 9. Reviewer cannot read sensitive request columns or write DB. Source remains private isolated test workspace; attempted runtime installation tool blocked, not performed.",
       "production_status": "NOT_INSTALLED_NOT_DEPLOYED",
       "evidence": "evidence/ueo/2026-12-02-1624.md"
+    },
+    {
+      "id": "TTS_RECORD_FILE_LEVEL_RESTORE",
+      "status": "RESOLVED_VERIFIED_ISOLATED",
+      "resolution": "Restored 8842 retained Puyuma TTS record files to a new private directory on Android backup host; hash 8842/8842, JSON 8105/8105, JSONL 731/731 and SQLite 6/6 verified; 13916 JSONL records, 88665735 bytes. No obsolete projects, private configs or synthesis. Original backups unchanged.",
+      "receipt_sha256": "ff029847d54784197e991f78f33fc5dc0d02e1a15f42e77db0e9eebe2135526e",
+      "scope_limit": "Same backup host isolated file restoration, not audio object or all private assets/cross-host restore",
+      "evidence": "evidence/ueo/2026-12-02-1633.md"
+    },
+    {
+      "id": "OAPI_RETIREMENT_PHASE_CYCLE_SEMANTICS",
+      "status": "RESOLVED_VALIDATED_CONTRACT_NOT_EXECUTED",
+      "resolution": "Preserved all 96 original tasks and 240 edges. Eight child milestones yield 104 nodes/280 edges with no cycle or missing references. Original full task acceptance and mandatory actual retirement/release gates remain.",
+      "contract": "control/OAPI-RETIREMENT-MILESTONES.json",
+      "evidence": "evidence/ueo/2026-12-02-1633.md"
     }
   ],
   "open": [
@@ -88,8 +103,8 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "Only assets/restore domains lacking evidence",
-      "resolution_condition": "Actual authorized private object access and independent restoration evidence covering missing domains; no unnecessary repeat of passed manifests.",
+      "scope": "Remaining actual audio-object and private asset access/restore coverage and independent cross-host recovery; 8842 retained TTS record files now restored and verified in isolation; exclude obsolete WFFTC/Warfighter projects",
+      "resolution_condition": "Obtain actual authorized remaining asset/independent restoration evidence without repeating the completed TTS record file-level restore or passed manifests.",
       "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0"
     },
     {
@@ -102,7 +117,7 @@
     {
       "id": "FIRST_BATCH_CONTRACT_AND_WRITER_INTEGRATION",
       "status": "OPEN",
-      "scope": "Actual applicable task-level cross-project contracts, release and migration writers",
+      "scope": "Applicable first-batch semantic contracts and writer integration; OAPI later retirement phase expansion verified and explicitly not a new G00 gate",
       "resolution_condition": "Use measured catalogs/builds as shared evidence; resolve each applicable original contract and actual writer enforcement, no whole-project hard-edge invention.",
       "owner": "INF-V2 / NSR-V1.0 / CICD-V1.0"
     }
