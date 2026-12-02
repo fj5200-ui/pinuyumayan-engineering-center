@@ -1,0 +1,12 @@
+# Staged maintenance projection mount. Not a production deployment by itself.
+# Set PINU_UPGRADE_PUBLIC_DIR to the verified public-asset directory.
+# Bind the directory, not the individual file: the publisher atomically replaces progress.json.
+services:
+  api:
+    volumes:
+      - type: bind
+        source: "${PINU_UPGRADE_PUBLIC_DIR:?verified public asset directory required}"
+        target: /run/pinu-maintenance
+        read_only: true
+        bind:
+          create_host_path: false
