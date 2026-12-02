@@ -599,7 +599,7 @@
     "dns_cutover_authorized": false,
     "group_order": "Proposed milestone coordination; not whole-project hard dependencies or replacement of original batches.",
     "dependency_resolution": "Normalize depends_on/dependencies, cross_project_dependencies, separate dependency files and PLAN requirements; preserve original fields; distinguish contract readiness, task completion, production verification and coordination edges. Resolve missing nodes/cycles with evidence before dispatch.",
-    "dispatch": "Single hourly coordinator runs A–E. Continue formal G00 and explicitly admit independent isolated G01 candidate child work after actual task/contract/isolation/lock/resource checks per control/G00-G01-RESTORE-OVERLAP.json. No formal G01 full dispatch, live change or stage closure. Multiple monitored <=64 object batches per round if safety verified.",
+    "dispatch": "Single hourly coordinator; control/ACCELERATED-DISPATCH.json governs bounded parallel work, same-round ready queue refill and critical path; control/G00-G01-RESTORE-OVERLAP.json governs only isolated independent G01 candidate scope. Formal phases and actual mandatory gates retained. When actual phase acceptance passes, immediately advance eligible phase with evidence, no arbitrary hourly wait.",
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
@@ -623,7 +623,7 @@
     },
     "dispatch_mode": "SINGLE_COORDINATOR_MULTI_LANE",
     "multilane_contract": "control/G00-MULTILANE-DISPATCH.json",
-    "initial_max_concurrent_lane_jobs": 3,
+    "initial_max_concurrent_lane_jobs": 4,
     "latest_multilane_scope": {
       "instruction": "改為多線",
       "scope": "G00_ONLY",
@@ -939,6 +939,17 @@
       "original_g00_completion": false,
       "source_restore_gate": "OPEN_AFFECTED_OPERATIONS_ONLY",
       "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md"
+    },
+    "conditional_max_concurrent_lane_jobs": 5,
+    "accelerated_dispatch": {
+      "status": "ADOPTED",
+      "contract": "control/ACCELERATED-DISPATCH.json",
+      "initial_max_parallel": 4,
+      "conditional_max_parallel": 5,
+      "same_round_queue_refill": true,
+      "target": "2026-12-09T23:00:00+08:00",
+      "actual_acceleration_verified": false,
+      "evidence": "evidence/ueo/2026-12-02-2321-dispatch-acceleration.md"
     }
   },
   "gates": {
@@ -1383,7 +1394,7 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T23:05:00+08:00",
+      "updated_at": "2026-12-02T23:22:00+08:00",
       "confidence": "LOW",
       "reason": "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
@@ -1472,6 +1483,16 @@
         "at_8x64_per_hour_rounds": 89,
         "at_16x64_per_hour_rounds": 45,
         "scope": "Conditional uninterrupted cadence only; throughput escalation requires complete safe monitored batches and actual health, not a promise."
+      },
+      "operating_target": {
+        "deadline": "2026-12-09T23:00:00+08:00",
+        "status": "USER_REQUESTED_HIGH_RISK_TARGET_NOT_VERIFIED_FORECAST",
+        "confidence": "LOW",
+        "contract": "control/ACCELERATED-DISPATCH.json",
+        "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
+        "actual_launch_estimate": "PENDING_ESTIMATE",
+        "actual_accelerated_throughput": "NOT_VERIFIED",
+        "full_product": true
       }
     },
     "latest_evidence": "evidence/ueo/2026-12-02-2222.md",
