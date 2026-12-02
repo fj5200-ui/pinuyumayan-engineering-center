@@ -2194,7 +2194,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-2000.md"
+        "evidence/ueo/2026-12-02-2000.md",
+        "evidence/ueo/2026-12-02-2119.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2205,6 +2206,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "64 additional independent copies verified; cumulative 4086/49535 with full readback of current receipts and SQLite integrity. Full original backup/recovery acceptance remains pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "128 new verified independent copies, cumulative 4214/49535, full current readback and SQLite integrity passed. During-transfer source monitoring not overlapping; full backup/recovery acceptance pending."
         }
       ],
       "release": null,
@@ -2334,7 +2340,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-1633.md",
         "evidence/ueo/2026-12-02-1651.md",
-        "evidence/ueo/2026-12-02-2000.md"
+        "evidence/ueo/2026-12-02-2000.md",
+        "evidence/ueo/2026-12-02-2119.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2355,6 +2362,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "64 additional independent copies verified; cumulative 4086/49535 with full readback of current receipts and SQLite integrity. Full original backup/recovery acceptance remains pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "128 new verified independent copies, cumulative 4214/49535, full current readback and SQLite integrity passed. During-transfer source monitoring not overlapping; full backup/recovery acceptance pending."
         }
       ],
       "release": null,
@@ -2383,7 +2395,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-1633.md",
         "evidence/ueo/2026-12-02-1651.md",
-        "evidence/ueo/2026-12-02-2000.md"
+        "evidence/ueo/2026-12-02-2000.md",
+        "evidence/ueo/2026-12-02-2119.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2404,6 +2417,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "64 additional independent copies verified; cumulative 4086/49535 with full readback of current receipts and SQLite integrity. Full original backup/recovery acceptance remains pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "128 new verified independent copies, cumulative 4214/49535, full current readback and SQLite integrity passed. During-transfer source monitoring not overlapping; full backup/recovery acceptance pending."
         }
       ],
       "release": null,
@@ -3504,7 +3522,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1203.md",
-        "evidence/ueo/2026-12-02-1315.md"
+        "evidence/ueo/2026-12-02-1315.md",
+        "evidence/ueo/2026-12-02-2119.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3520,6 +3539,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "302 project blobs, 258 declared paths, 10 dependency files, 840 mirror rows, 219 contract records and 1227 candidate references verified structurally. Live contracts, complete original semantic review and task dispatch acceptance pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Three open Codex candidate PRs, allowed file scopes and receipt flags verified. 53 candidate tests reported, independent regression and original contract acceptance pending."
         }
       ],
       "release": null,
