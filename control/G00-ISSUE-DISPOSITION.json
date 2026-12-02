@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T17:16:22+08:00",
+  "observed_at": "2026-12-02T20:05:34+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -136,24 +136,24 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "45513 remaining published corpus objects plus applicable private assets and full independent recovery; 4022 independent audio copies and 8842 TTS records verified",
+      "scope": "45449 remaining published corpus objects plus applicable private assets and full independent recovery; 4086 independent audio copies and 8842 TTS records verified",
       "resolution_condition": "Resume pinned receipt-based corpus backup without redownloading verified objects; obtain actual remaining applicable private asset/full independent restore evidence. Do not treat public manifest as restored bytes.",
       "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0",
       "audio_restore": {
         "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
         "total": 49535,
-        "verified": 4022,
-        "remaining": 45513,
-        "verified_bytes": 569106584,
-        "receipt_sha256": "75e65768481804877f7ebeb39369b642a5f850e4bca8b6e318ddac90a22d3cdf",
+        "verified": 4086,
+        "remaining": 45449,
+        "verified_bytes": 576554169,
+        "receipt_sha256": "ec5ab0146e8e7ce71ca448bffeaf1fecc452ea0bfda5bb71b1aea318bf6893ef",
         "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
-        "evidence": "evidence/ueo/2026-12-02-1934-multilane.md",
+        "evidence": "evidence/ueo/2026-12-02-2000.md",
         "next_worker_limit": 1,
         "source_iowait_peak_sample_pct": 65.2,
         "source_after_stop_iowait_pct": 0,
         "uncommitted_temp_files": 0,
         "local_locks_free": true,
-        "completed_batches": 6,
+        "completed_batches": 7,
         "latest_batch_verified": 64,
         "latest_batch_failed": 0,
         "source_health_http": 200,
@@ -161,7 +161,8 @@
           0,
           0
         ],
-        "source_after_iowait_pct": 0
+        "source_after_iowait_pct": 0,
+        "source_during_sample": "NOT_CONFIRMED_OVERLAP"
       }
     },
     {
