@@ -12,7 +12,8 @@
     "website": {
       "repository": null,
       "visibility": "private",
-      "state": "UNBOUND_APPROVED_SOURCE_REQUIRED"
+      "state": "PRIVATE_REPO_CREATED_LOCAL_SOURCE_PREPARED_AUTH_REQUIRED",
+      "note": "Private destination exists; local curated baseline verified, actual Git push and private Cloud environment binding not yet completed. No private location/credential in public queue."
     },
     "restore": {
       "repository": null,
@@ -191,7 +192,7 @@
         "不部署、不觸發正式writer、不繞過拒絕",
         "提供候選patch、實際測試與未驗範圍"
       ],
-      "hold_reason": "正式網站源碼尚未綁定，須另核定實際工項和測試條件",
+      "hold_reason": "私有庫已建立，本機來源候選已校驗；待庫專用推送授權、實際匯入及雲端環境綁定，尚不可派工。",
       "branch_preference": "codex/cx-g00-005",
       "allowed_write_prefix": "codex/work/CX-G00-005/",
       "result_path": "codex/results/CX-G00-005.json",
