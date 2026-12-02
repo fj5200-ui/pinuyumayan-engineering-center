@@ -159,7 +159,8 @@
         "control/G00-LIVE-BASELINE.json",
         "evidence/ueo/2026-12-02-1540.md",
         "control/G00-ISSUE-DISPOSITION.json",
-        "evidence/ueo/2026-12-02-1624.md"
+        "evidence/ueo/2026-12-02-1624.md",
+        "evidence/ueo/2026-12-03-0151.md"
       ],
       "commit": null,
       "backup_evidence": [],
@@ -178,6 +179,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Restricted native PG17.12 read-only snapshot reader and actual Caddy joint observation verified in isolation, 11/11 groups; runtime installation blocked, no production role or recovery write."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "PR #8, 15/15 synthetic tests and pinned offline structural audit: 403/403 FK targets and attributes resolved, zero detected structural findings; domain identity, extension scope, SECURITY DEFINER review and full DBM01 acceptance remain open."
         }
       ],
       "release": null,
