@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; independent Canonical scanner/data prepared and full public corpus ledger integrity verified; actual security evaluation and other mandatory gates remain.",
+    "preflight": "IN_PROGRESS; live resource and exact deployed source baseline verified; mandatory G00 gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -961,9 +961,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_OFFICIAL_SECURITY_SCAN_PREPARED_CORPUS_LEDGER_VERIFIED",
+    "status": "G00_LIVE_SOURCE_AND_ROUTE_BASELINE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Four current kernels healthy, all security candidates 0; official OVAL scanner prepared but evaluation tool blocked; complete public audio metadata verified, bounded backup inventory/gzip passed. No L1 change or G01 dispatch.",
+    "note": "Measured five-host baseline and 24h samples; exact Web and CMS/API deployed revisions and all 595 static declarations resolved; live Web/CMS source entrypoint reconciliation complete. Shared original-task evidence handoff, not a dispatch or production acceptance.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -979,9 +979,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T13:39:18+08:00",
+      "updated_at": "2026-12-02T14:48:50+08:00",
       "confidence": "LOW",
-      "reason": "Canonical 2026-11-30 USN/CVE OVAL feeds and portable scanner verified; actual evaluation blocked by tool safety, no result. Current four APT security candidates zero; residual CVE applicability and old fallback kernel risk not closed; S3 public audio ledger 49535/49535 metadata and SQLite integrity verified; actual all private asset access and independent restore coverage pending; bounded gzip archive check passed; First-batch actual cross-project contract readiness and all applicable writer integration pending; pinned structural audit preserved; Maintenance r2 full build/native PG17 migration verified; corrected SSO retest and full executor/driver, notice/progress, approved binding and live L1 activation still not verified due tool restrictions and missing authorized end-to-end evidence",
+      "reason": "Actual current CVE evaluation/applicability pending; prior tool block preserved; Applicable private assets authorized access and full independent restore coverage pending; Exact production source and runtime entrypoint baseline verified (595 static API route-method declarations, 137 matched original Web/CMS entrypoints, 6 generated). First-batch actual semantic contracts, complete live DB catalog and all writer integrations pending; Maintenance r2 build/native migration and prior isolated tests verified; corrected SSO/actual executor-driver/notice/progress/authorized L1 production E2E and reversible activation remain unverified",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1063,26 +1063,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1339.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1449.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Canonical 2026-11-30 USN/CVE OVAL feeds and portable scanner verified; actual evaluation blocked by tool safety, no result. Current four APT security candidates zero; residual CVE applicability and old fallback kernel risk not closed",
-      "S3 public audio ledger 49535/49535 metadata and SQLite integrity verified; actual all private asset access and independent restore coverage pending; bounded gzip archive check passed",
-      "First-batch actual cross-project contract readiness and all applicable writer integration pending; pinned structural audit preserved",
-      "Maintenance r2 full build/native PG17 migration verified; corrected SSO retest and full executor/driver, notice/progress, approved binding and live L1 activation still not verified due tool restrictions and missing authorized end-to-end evidence"
+      "Actual current CVE evaluation/applicability pending; prior tool block preserved",
+      "Applicable private assets authorized access and full independent restore coverage pending",
+      "Exact production source and runtime entrypoint baseline verified (595 static API route-method declarations, 137 matched original Web/CMS entrypoints, 6 generated). First-batch actual semantic contracts, complete live DB catalog and all writer integrations pending",
+      "Maintenance r2 build/native migration and prior isolated tests verified; corrected SSO/actual executor-driver/notice/progress/authorized L1 production E2E and reversible activation remain unverified"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Canonical 2026-11-30 USN/CVE OVAL feeds and portable scanner verified; actual evaluation blocked by tool safety, no result. Current four APT security candidates zero; residual CVE applicability and old fallback kernel risk not closed",
-        "S3 public audio ledger 49535/49535 metadata and SQLite integrity verified; actual all private asset access and independent restore coverage pending; bounded gzip archive check passed",
-        "First-batch actual cross-project contract readiness and all applicable writer integration pending; pinned structural audit preserved",
-        "Maintenance r2 full build/native PG17 migration verified; corrected SSO retest and full executor/driver, notice/progress, approved binding and live L1 activation still not verified due tool restrictions and missing authorized end-to-end evidence"
+        "Actual current CVE evaluation/applicability pending; prior tool block preserved",
+        "Applicable private assets authorized access and full independent restore coverage pending",
+        "Exact production source and runtime entrypoint baseline verified (595 static API route-method declarations, 137 matched original Web/CMS entrypoints, 6 generated). First-batch actual semantic contracts, complete live DB catalog and all writer integrations pending",
+        "Maintenance r2 build/native migration and prior isolated tests verified; corrected SSO/actual executor-driver/notice/progress/authorized L1 production E2E and reversible activation remain unverified"
       ],
-      "rule": "No automatic reactivation, no bypass of blocked actions, require actual approved execution and verification evidence; no fabricated ETA."
+      "rule": "No automatic reactivation or blocked-operation bypass; only actual authorized evidence may open required gates; no fabricated ETA."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1115,6 +1115,23 @@
       },
       "sqlite_integrity": "PASS",
       "evidence": "evidence/ueo/2026-12-02-1339.md"
+    },
+    "live_baseline": {
+      "index": "control/G00-LIVE-BASELINE.json",
+      "observed_at": "2026-12-02T14:48:50+08:00",
+      "hosts": 5,
+      "ntp_synced": 5,
+      "api_source_files": 282,
+      "registered_controllers": 101,
+      "static_route_method_pairs": 595,
+      "unresolved": 0,
+      "web_compiled_entries": 127,
+      "cms_compiled_entries": 16,
+      "source_entries_matched": 137,
+      "generated_entries": 6,
+      "original_migration_files": 129,
+      "live_database_catalog": "NOT_VERIFIED_DEFAULT_LOCAL_ROLE_ABSENT",
+      "evidence": "evidence/ueo/2026-12-02-1449.md"
     }
   }
 }
