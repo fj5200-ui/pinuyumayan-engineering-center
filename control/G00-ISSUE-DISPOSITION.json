@@ -109,6 +109,13 @@
       "resolution": "Measured target capacity, actual live nine-service limits and configured dependencies, direct I/O baseline, real W1/Z1 TLS-verified S3 delivery. Initial Z1 co-located core/DB/cache/workers decision and arithmetic budget validated; all original workload, security, restore and deployment acceptance remain.",
       "contract": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
       "evidence": "evidence/ueo/2026-12-02-1706.md"
+    },
+    {
+      "id": "G00_MULTI_LANE_COORDINATION_SCOPE",
+      "status": "CONFIGURED_AND_SCOPED_ACTUAL_LOCK_SMOKE_VERIFIED",
+      "resolution": "Single coordinator five lanes contract; actual A/E independent leases coexist, competing A owner rejected exit3, E lease remains valid; A resumed 64 verified objects while E registers contract. This does not mark all writers or five lane execution complete.",
+      "contract": "control/G00-MULTILANE-DISPATCH.json",
+      "evidence": "evidence/ueo/2026-12-02-1934-multilane.md"
     }
   ],
   "open": [
@@ -129,23 +136,32 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "45577 remaining published corpus objects plus applicable private assets and full independent recovery; 3958 independent audio copies and 8842 TTS records verified",
+      "scope": "45513 remaining published corpus objects plus applicable private assets and full independent recovery; 4022 independent audio copies and 8842 TTS records verified",
       "resolution_condition": "Resume pinned receipt-based corpus backup without redownloading verified objects; obtain actual remaining applicable private asset/full independent restore evidence. Do not treat public manifest as restored bytes.",
       "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0",
       "audio_restore": {
         "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
         "total": 49535,
-        "verified": 3958,
-        "remaining": 45577,
-        "verified_bytes": 560530456,
-        "receipt_sha256": "d8e567a179a72c46456663c67a8feb79dd6a0248c0ed4878f590db8117c68d61",
-        "status": "PARTIAL_VERIFIED_SOURCE_PRESSURE_PAUSE",
-        "evidence": "evidence/ueo/2026-12-02-1716.md",
+        "verified": 4022,
+        "remaining": 45513,
+        "verified_bytes": 569106584,
+        "receipt_sha256": "75e65768481804877f7ebeb39369b642a5f850e4bca8b6e318ddac90a22d3cdf",
+        "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
+        "evidence": "evidence/ueo/2026-12-02-1934-multilane.md",
         "next_worker_limit": 1,
         "source_iowait_peak_sample_pct": 65.2,
         "source_after_stop_iowait_pct": 0,
         "uncommitted_temp_files": 0,
-        "local_locks_free": true
+        "local_locks_free": true,
+        "completed_batches": 6,
+        "latest_batch_verified": 64,
+        "latest_batch_failed": 0,
+        "source_health_http": 200,
+        "source_pre_iowait_pct": [
+          0,
+          0
+        ],
+        "source_after_iowait_pct": 0
       }
     },
     {
