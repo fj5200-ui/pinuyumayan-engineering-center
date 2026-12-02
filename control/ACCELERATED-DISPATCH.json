@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "UEO-7DAY-OPERATING-TARGET-20261202",
+  "status": "ADOPTED_HIGH_RISK_TARGET_NOT_FORECAST",
+  "target": {
+    "milestone": "New Z1 platform operating publicly with required launch acceptance, authorized DNS/cutover and verified management access",
+    "deadline": "2026-12-09T23:00:00+08:00",
+    "timezone": "Asia/Taipei",
+    "requested_by_user": "希望一週內能讓新平台正式營運",
+    "confidence": "LOW_NOT_YET_FEASIBILITY_VERIFIED",
+    "not_a_commitment": true,
+    "full_product_required": true,
+    "not_mvp": true,
+    "rule": "This is a deadline to optimize toward, not permission to skip any mandatory original launch gate. Keep full original scope. Separate genuinely post-launch long-term observation/authorized retirement from actual go-live only where original specifications allow; never silently defer an applicable required feature or pre-release acceptance."
+  },
+  "baseline": {
+    "evidence": "evidence/ueo/2026-12-02-2222.md",
+    "projects": 30,
+    "active_original_tasks": 2780,
+    "original_acceptance": 904,
+    "cancelled": 8,
+    "registered_implementation_passed": 0,
+    "registered_production_passed": 0,
+    "registered_acceptance_verified": 0,
+    "interpretation": "Zero new-round registered completion is not zero existing functional implementation. Reuse proven existing implementations and exact evidence after matching original requirements, current source, environment and required tests. No blind PASS, no fabricated count or rewriting mature components merely to make activity."
+  },
+  "resources": {
+    "observed_at": "2026-12-02T23:20:54+08:00",
+    "w1": {
+      "vcpu": 8,
+      "mem_total_mib": 47040,
+      "mem_available_mib": 45970,
+      "load_1m": 0,
+      "disk_pct": 2
+    },
+    "z1": {
+      "vcpu": 8,
+      "mem_total_mib": 47040,
+      "mem_available_mib": 46257,
+      "load_1m": 0,
+      "disk_pct": 1
+    },
+    "note": "Point-in-time read-only measurements, not sustained workload qualification. Each host has independent safe workload budget. No new VPS or paid service."
+  },
+  "dispatch": {
+    "coordinator_count": 1,
+    "automation": "existing hourly 統一自動化工程總控",
+    "initial_max_concurrent_eligible_lane_jobs": 4,
+    "conditional_max": 5,
+    "condition_for_fifth": "Actual separate workload, scope/resource leases and local locks, no shared writer, confirmed measured headroom and safe I/O; no forced five-way concurrency. If conditions not proven use lower cap.",
+    "heavy_or_mutating_per_host_max": 1,
+    "light_parallelism": "Only independently isolated low-cost read-only/code/test work with explicit budget, no conflicting write path or host service mutation; light jobs must not become a second heavy job.",
+    "aggregate_budget": "Preserve original 70% sustained CPU, 75% working memory, 70% normal disk thresholds and applicable more conservative source rules. Monitor actual pressure and cap jobs. Never infer S3 budget from W1/Z1 idle state.",
+    "round_execution": "Within each allowed hourly round, start all eligible nonconflicting work, collect actual results, replenish ready queue as soon as a job exits and lease reconciles; no arbitrary one-item-per-lane quota or wait for a different lane. Prefer bounded jobs and durable receipts; use a practical round work budget up to 40 minutes when runtime/lease/tools permit; stop before unsupported execution, verify live exit/heartbeat and locks, persist actual partials. Do not create detached unmonitored jobs, overlap another coordinator, or claim unsupported async capabilities.",
+    "work_selection": "Rank by actual dependencies that unblock the most work or mandatory launch acceptance, and by availability of reusable exact-version evidence. Run eligible implementations and verification across independent original projects, not just static audits. Batch compatible original acceptance mappings around shared real artifacts and tests while preserving every criterion. Only repeat tests if needed by actual changes, newer evidence, original mandatory current/production acceptance or explicit rework. Do not repeatedly regenerate status reports."
+  },
+  "scope": {
+    "formal": "G00_ONLY until actual applicable mandatory phase conditions fulfilled",
+    "candidate_scope": "Existing control/G00-G01-RESTORE-OVERLAP.json scoped independent G01 candidate work remains allowed after exact task-level dependency, source, environment and safety checks",
+    "transition_rule": "Re-evaluate genuine phase readiness after each meaningful result. When actual applicable gates and original authorized scope pass, immediately record exact evidence and advance the eligible next phase within that round; no need to wait for next hour or a routine report. If not passed, retain formal state, continue independent admitted candidate work. No global G02+ exception merely from schedule target.",
+    "production": "Original complete recovery, maintenance/SSO, writer enforcement, authorized data change, security, final release and rollback gates are unchanged. Never retry/route around blocked operations. No new deployment or DNS authorization from target alone; user performs final Cloudflare DNS change only when separately verified and instructed. Existing L1 no-update/reset/reboot/cleanup restrictions unchanged."
+  },
+  "restore": {
+    "contract": "control/G00-G01-RESTORE-OVERLAP.json",
+    "verified": 4342,
+    "total": 49535,
+    "remaining": 45193,
+    "minimum_avg_objects_per_hour_for_168h": 270,
+    "target_budget": "Earlier agreed up to 8 x <=64 =512 per hour after full monitoring verified, 16 x <=64=1024 only after demonstrated stable monitored repetition; single worker and actual safety controls unchanged. Reuse authorized independent copies of exact hash if available. Finish before migration/cutover, not merely at day seven.",
+    "first_day_feasibility": "Prove complete overlap and timely stop, collect actual sustained safe completed objects/elapsed hour and bytes, including pauses, failures, remaining private assets. If insufficient for release preparation, prioritize supported alternative recovery method or explicit actionable blocker. No promise of 3.7d/1.9d arithmetic."
+  },
+  "milestones": [
+    {
+      "target": "2026-12-03T23:00:00+08:00",
+      "name": "First 24h feasibility and prerequisites",
+      "deliverable": "Establish actual monitored restore throughput or safe alternative; verify backup/data and writer scope; resolve admissible G00 contract and source gaps; independently review submitted candidate PRs; produce validated release critical path and task-level reuse evidence. Establish permitted test/deployment preflight. Start actual isolated G01 child work only if admitted.",
+      "gate": "If critical safety/tools/restore throughput not proven, flag target risk immediately; do not claim G00 passed."
+    },
+    {
+      "target": "2026-12-04T23:00:00+08:00",
+      "name": "Reproducible technical foundation",
+      "deliverable": "Target G00 required completion and G01 actual target infrastructure/data/API/security/quality contracts, reproducible isolated build/run and permitted test evidence; complete current private build context restoration/review. Advance only upon actual prerequisites.",
+      "gate": "Actual original prerequisites, resource and writer locks, recovery and security; no live mutation by deadline alone."
+    },
+    {
+      "target": "2026-12-06T23:00:00+08:00",
+      "name": "Integrated product implementation candidate",
+      "deliverable": "Target verified shared design/framework, identity/CMS, domain features, social/messages, external services and Android work using existing implementation and current planned deltas; resolve cross-module dependencies and run applicable regressions concurrently. Full original product scope, no MVP.",
+      "gate": "Original G02–G06 phase and task gates, no new scope exception."
+    },
+    {
+      "target": "2026-12-07T23:00:00+08:00",
+      "name": "Data and pre-release readiness",
+      "deliverable": "Target complete independent applicable audio/private/database restore evidence, actual migration rehearsal, compatibility, rollback and writer/maintenance evidence; production-equivalent integrated candidate; final required security/quality checks underway or completed.",
+      "gate": "No unverified data, rollback, security or writer claims."
+    },
+    {
+      "target": "2026-12-08T23:00:00+08:00",
+      "name": "Release candidate and go/no-go",
+      "deliverable": "Target complete mandatory pre-release original acceptance incl FINT107/108, DBM08/70 prerequisites, CICD48, relevant AQM gates; actual Z1 candidate, management/access, final migration reconciliation, rollback and user DNS instructions. If not ready, record specific missing gates and revised estimate.",
+      "gate": "No launch before all applicable original requirements."
+    },
+    {
+      "target": "2026-12-09T23:00:00+08:00",
+      "name": "Formal public operation",
+      "deliverable": "Only after actual mandatory go-live acceptance and authorized cutover, verify public Web/CMS/API, data, auth, key service flows, health, rollback and original launch-required scope. User handles Cloudflare DNS authorization/cutover as already agreed. Continue permitted post-launch long-term verification/retirement per original plan.",
+      "gate": "No fake on-time outcome; no unauthorized DNS or destructive retirement."
+    }
+  ],
+  "critical_paths": [
+    {
+      "owner": "INF / LSI / DBM",
+      "tasks": [
+        "INF-R11",
+        "INF-R63",
+        "INF-R65",
+        "INF-R68",
+        "INF-R69",
+        "LSI21",
+        "DBM08"
+      ],
+      "constraint": "Full applicable actual recovery for affected operations."
+    },
+    {
+      "owner": "INF / NSR / CICD / IAM / ADM",
+      "tasks": [
+        "INF-R113",
+        "INF-R114"
+      ],
+      "constraint": "Real writer/maintenance/SSO security and approved runtime evidence; prior denied operations remain blocked."
+    },
+    {
+      "owner": "FINT / DBM / CICD / AQM",
+      "tasks": [
+        "FINT107",
+        "FINT108",
+        "FINT109",
+        "FINT110",
+        "DBM70",
+        "CICD48",
+        "AQM74",
+        "AQM80"
+      ],
+      "constraint": "Read full original tasks and dependencies; listed anchors do not define or replace entire DAG. Mandatory release and final acceptance distinctly tracked."
+    }
+  ],
+  "reporting": {
+    "mode": "Quiet continuation overnight; persist actual per-lane results and milestone forecast each round. Notify only actual meaningful closure or actionable hard blocker, including credible evidence that launch target is infeasible or needs timely user authorization. Existing quiet reporting mode otherwise unchanged.",
+    "forecast": "Mark target versus forecast explicitly; update actual elapsed, remaining critical-path work, observed throughput and realistic estimate/confidence. No linear extrapolation of raw original item count, no invented finish date or fabricated progress. At 24h checkpoint compare actual launch-critical progress to target; do not wait until Dec 9 to acknowledge infeasibility."
+  },
+  "codex": "UEO review existing public CX-G00-002 R2 once supported tools available; 001/003 semantic verification; four private merged candidates already accepted, no repeat. Manual mobile Cloud dispatch only; no automatic task start claimed. User sleeping: do not wait for new manual Cloud tasks if another authorized UEO item ready.",
+  "evidence": "evidence/ueo/2026-12-02-2321-dispatch-acceleration.md"
+}
