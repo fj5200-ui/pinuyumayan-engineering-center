@@ -12,8 +12,8 @@
     "website": {
       "repository": null,
       "visibility": "private",
-      "state": "PRIVATE_REPO_CREATED_LOCAL_SOURCE_READY_PUSH_TOOL_BLOCKED",
-      "note": "Repository-scoped key read authentication and host identity verified. Initial push call rejected, remote remains empty. No private source bound, no write verified. Do not retry or bypass refused operations; unrelated work continues."
+      "state": "PRIVATE_BASELINE_REMOTE_VERIFIED_CLOUD_BINDING_REQUIRED",
+      "note": "User completed initial private source import. Remote main and manifest match fixed local candidate (2754 files). Actual Cloud repository permission and environment not yet verified; WAIT_SOURCE items remain held until explicit package admission. No private location, source contents, or credentials in public queue."
     },
     "restore": {
       "repository": null,
