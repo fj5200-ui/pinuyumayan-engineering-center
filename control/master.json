@@ -1001,6 +1001,19 @@
         },
         "formal_acceptance": false,
         "evidence": "evidence/ueo/2026-12-03-0151.md"
+      },
+      "latest_attempt": {
+        "task_id": "CICD25",
+        "project": "CICD-V1.0",
+        "status": "BLOCKED_TOOL_RESTRICTION",
+        "tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-03-0416.md"
+      },
+      "latest_partial_inventory": {
+        "task_id": "CICD17",
+        "project": "CICD-V1.0",
+        "status": "PARTIAL_EVIDENCE",
+        "evidence": "evidence/ueo/2026-12-03-0416.md"
       }
     },
     "conditional_max_concurrent_lane_jobs": 6,
@@ -1618,7 +1631,7 @@
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0232.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-0416.md",
     "latest_run": "2026-12-03T02:32:58+08:00",
     "stage": "G00",
     "blockers": [
@@ -1904,72 +1917,51 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-0232.md",
+      "evidence": "evidence/ueo/2026-12-03-0416.md",
+      "observed_at": "2026-12-03T04:23:32+08:00",
       "active_lanes": [
-        "E",
-        "D"
+        "E"
       ],
       "read_only_review_lanes": [
         "A"
       ],
-      "isolated_candidate": {
-        "project": "OBS-V1.0",
-        "task_id": "OBS01",
-        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
-        "pr": 9,
-        "head": "45ce84af24f850144fe1c38ae066c02ccd190ac8",
-        "base": "ac6be2614f0c60a7a94852a90234e942b28555fc",
-        "tests": {
-          "passed": 13,
-          "total": 13
-        },
-        "target_roles": 11,
-        "observed_legacy_roles": 9,
-        "mapped_families": 7,
-        "unmapped_families": 5,
-        "unmapped": [
-          "object-storage",
-          "ai-gateway",
-          "language",
-          "search",
-          "social"
-        ],
-        "runtime_verified": false,
-        "formal_acceptance": false,
-        "evidence": "evidence/ueo/2026-12-03-0232.md"
+      "cicd17": {
+        "status": "PARTIAL_REPOSITORY_AND_WORKSPACE_METADATA_VERIFIED",
+        "visible_repositories": 8,
+        "public": 7,
+        "private": 1,
+        "exact_refs_checked": 3,
+        "private_application_manifests": 3,
+        "root_manifest_checked": true,
+        "original_acceptance": false
       },
-      "tuned_package_review": {
-        "status": "EXACT_PACKAGE_STATIC_PROFILE_REVIEW_ONLY",
-        "version": "2.21.0-1ubuntu2",
-        "package_sha256": "7a8a6728196dfcc9392d76fd5a7e377f6f455e11d67d7963d36c6af0d16cafe8",
-        "package_inspected_on": "Z1",
-        "throughput_profile": {
-          "dirty_ratio": 40,
-          "dirty_background_ratio": 10,
-          "readahead_kib": 4096,
-          "governor": "performance"
-        },
-        "virtual_guest": {
-          "inherits": "throughput-performance",
-          "dirty_ratio": 30
-        },
-        "postinst_service_enable_start": true,
-        "pre_remove_service_stop": true,
-        "s3_installed": false,
-        "s3_parameters_changed": false,
-        "zram_excluded": true,
-        "evidence": "evidence/ueo/2026-12-03-0232.md"
+      "cicd25": {
+        "status": "BLOCKED_TOOL_RESTRICTION",
+        "base": "9a8db729db0230e7685d46593ef0b3b920ae206b",
+        "tracked_project_paths": 302,
+        "loader_files_created": 0,
+        "tests_executed": 0,
+        "original_acceptance": false
       },
-      "new_restore_objects": 0,
-      "formal_phase_dispatch": false,
-      "original_completion_counts_unchanged": true,
+      "restore": {
+        "verified": 4405,
+        "total": 49535,
+        "remaining": 45130,
+        "batches": 11,
+        "sqlite_quick_check": "ok",
+        "receipt_unchanged": true,
+        "new_objects": 0,
+        "source_health_ok": true
+      },
       "host_disk_percent": {
         "W1": 2,
         "Z1": 1,
         "S3": 3,
         "Android": 2,
         "L1": 93
-      }
+      },
+      "formal_phase_dispatch": false,
+      "original_completion_counts_unchanged": true
     },
     "s3_post_resize": {
       "schema_version": 1,
@@ -2060,7 +2052,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T02:37:31+08:00",
+    "last_run": "2026-12-03T04:23:32+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",

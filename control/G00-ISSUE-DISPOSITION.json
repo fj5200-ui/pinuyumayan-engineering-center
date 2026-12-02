@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T02:37:31+08:00",
+  "observed_at": "2026-12-03T04:23:32+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -487,7 +487,7 @@
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-0232.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-0416.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -570,5 +570,52 @@
     "s3_parameters_changed": false,
     "zram_excluded": true,
     "evidence": "evidence/ueo/2026-12-03-0232.md"
+  },
+  "latest_cicd_review": {
+    "evidence": "evidence/ueo/2026-12-03-0416.md",
+    "observed_at": "2026-12-03T04:23:32+08:00",
+    "active_lanes": [
+      "E"
+    ],
+    "read_only_review_lanes": [
+      "A"
+    ],
+    "cicd17": {
+      "status": "PARTIAL_REPOSITORY_AND_WORKSPACE_METADATA_VERIFIED",
+      "visible_repositories": 8,
+      "public": 7,
+      "private": 1,
+      "exact_refs_checked": 3,
+      "private_application_manifests": 3,
+      "root_manifest_checked": true,
+      "original_acceptance": false
+    },
+    "cicd25": {
+      "status": "BLOCKED_TOOL_RESTRICTION",
+      "base": "9a8db729db0230e7685d46593ef0b3b920ae206b",
+      "tracked_project_paths": 302,
+      "loader_files_created": 0,
+      "tests_executed": 0,
+      "original_acceptance": false
+    },
+    "restore": {
+      "verified": 4405,
+      "total": 49535,
+      "remaining": 45130,
+      "batches": 11,
+      "sqlite_quick_check": "ok",
+      "receipt_unchanged": true,
+      "new_objects": 0,
+      "source_health_ok": true
+    },
+    "host_disk_percent": {
+      "W1": 2,
+      "Z1": 1,
+      "S3": 3,
+      "Android": 2,
+      "L1": 93
+    },
+    "formal_phase_dispatch": false,
+    "original_completion_counts_unchanged": true
   }
 }
