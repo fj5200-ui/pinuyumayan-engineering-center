@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00 initial Z1 physical placement validated using measured resources; 1384/49535 published audio objects independently restored. Remaining applicable restoration/security/maintenance and writer contracts pending. evidence/ueo/2026-12-02-1706.md",
+      "next_phase": "G00: initial Z1 physical placement validated; 3958/49535 actual independent audio copies verified. Long batch stopped for S3 pressure; resume single-worker only with health/load gate. Remaining applicable restoration/security/maintenance/writer gates pending. evidence/ueo/2026-12-02-1716.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
