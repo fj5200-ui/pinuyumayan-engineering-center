@@ -734,9 +734,45 @@
         "contract": "codex/PRIVATE-CANDIDATE-ADMISSION-G00.json",
         "parent_package": "CX-G00-005",
         "count": 2,
-        "manual_ready": 2,
-        "actual_runs": 0,
-        "actual_accepted_results": 0
+        "manual_ready": 0,
+        "actual_runs": 2,
+        "actual_accepted_results": 1,
+        "changes_required": 1,
+        "reviewed_results": [
+          {
+            "package": "CX-G00-005A",
+            "status": "STATIC_CANDIDATE_ACCEPTED_MERGED",
+            "pr": 1,
+            "independent_static_tests": {
+              "passed": 12,
+              "total": 12
+            },
+            "independent_compose_config_cases": {
+              "passed": 2,
+              "total": 2
+            },
+            "production_verified": false,
+            "original_task_accepted": false,
+            "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-review.md"
+          },
+          {
+            "package": "CX-G00-005B",
+            "status": "CHANGES_REQUIRED",
+            "pr": 2,
+            "independent_original_tests": {
+              "passed": 27,
+              "total": 27
+            },
+            "additional_semantic_cases": {
+              "passed": 0,
+              "total": 3
+            },
+            "production_verified": false,
+            "original_task_accepted": false,
+            "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-review.md"
+          }
+        ],
+        "latest_evidence": "evidence/ueo/2026-12-02-codex-private-candidate-review.md"
       },
       "user_reported_private_cloud_baseline_runs": 1
     }
