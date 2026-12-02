@@ -599,7 +599,7 @@
     "dns_cutover_authorized": false,
     "group_order": "Proposed milestone coordination; not whole-project hard dependencies or replacement of original batches.",
     "dependency_resolution": "Normalize depends_on/dependencies, cross_project_dependencies, separate dependency files and PLAN requirements; preserve original fields; distinguish contract readiness, task completion, production verification and coordination edges. Resolve missing nodes/cycles with evidence before dispatch.",
-    "dispatch": "Single hourly coordinator; control/ACCELERATED-DISPATCH.json governs bounded parallel work, same-round ready queue refill and critical path; control/G00-G01-RESTORE-OVERLAP.json governs only isolated independent G01 candidate scope. Formal phases and actual mandatory gates retained. When actual phase acceptance passes, immediately advance eligible phase with evidence, no arbitrary hourly wait.",
+    "dispatch": "Single hourly coordinator; control/SHARED-S3-CUTOVER-PARALLEL-WORK.json latest scoped cutover and bounded parallel admission; G00 plus admitted independent G01 candidate work. Keep actual dependencies and safe task-level dispatch, refill ready queues.",
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
@@ -623,7 +623,7 @@
     },
     "dispatch_mode": "SINGLE_COORDINATOR_MULTI_LANE",
     "multilane_contract": "control/G00-MULTILANE-DISPATCH.json",
-    "initial_max_concurrent_lane_jobs": 4,
+    "initial_max_concurrent_lane_jobs": 5,
     "latest_multilane_scope": {
       "instruction": "改為多線",
       "scope": "G00_ONLY",
@@ -996,16 +996,17 @@
         "production_verified": false
       }
     },
-    "conditional_max_concurrent_lane_jobs": 5,
+    "conditional_max_concurrent_lane_jobs": 6,
     "accelerated_dispatch": {
       "status": "ADOPTED",
       "contract": "control/ACCELERATED-DISPATCH.json",
-      "initial_max_parallel": 4,
-      "conditional_max_parallel": 5,
+      "initial_max_parallel": 5,
+      "conditional_max_parallel": 6,
       "same_round_queue_refill": true,
       "target": "2026-12-09T23:00:00+08:00",
       "actual_acceleration_verified": false,
-      "evidence": "evidence/ueo/2026-12-02-2321-dispatch-acceleration.md"
+      "evidence": "evidence/ueo/2026-12-02-2321-dispatch-acceleration.md",
+      "host_slot_policy": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
     },
     "storage_upgrade_hold": {
       "status": "HOLD_PENDING_USER_CONFIRMATION_AND_POST_UPGRADE_VERIFICATION",
@@ -1017,6 +1018,16 @@
       "status": "RELEASED_CONDITIONAL_SAFE_RESUME",
       "contract": "control/S3-POST-RESIZE-20261203.json",
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
+    },
+    "shared_s3_cutover": {
+      "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
+      "status": "SCOPED_SEQUENCING_ADOPTED_GO_NO_GO_PENDING",
+      "target": "2026-12-09T23:00:00+08:00",
+      "actual_cutover": false,
+      "audio_replica_continues": true,
+      "residual_risk_review_required": true,
+      "source_reused": true,
+      "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md"
     }
   },
   "gates": {
@@ -1553,14 +1564,15 @@
       },
       "operating_target": {
         "deadline": "2026-12-09T23:00:00+08:00",
-        "status": "HIGH_RISK_TARGET_POST_RESIZE_STORAGE_THROUGHPUT_NOT_PROVEN",
+        "status": "HIGH_RISK_SHARED_S3_CONDITIONAL_CUTOVER_REVIEW",
         "confidence": "LOW",
         "contract": "control/ACCELERATED-DISPATCH.json",
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
         "actual_accelerated_throughput": "NOT_VERIFIED; 8-object batch verified but source pressure stopped monitoring",
         "full_product": true,
-        "minimum_average_objects_per_hour_to_deadline_approx": 273
+        "minimum_average_objects_per_hour_to_deadline_approx": 273,
+        "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
     "latest_evidence": "evidence/ueo/2026-12-03-0041.md",
@@ -1966,6 +1978,13 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T00:46:45+08:00"
+    "last_run": "2026-12-03T00:46:45+08:00",
+    "s3_io_review": {
+      "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
+      "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
+      "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md",
+      "tuned_installed": false,
+      "zram_installed": false
+    }
   }
 }
