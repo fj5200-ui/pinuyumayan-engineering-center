@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T16:33:00+08:00",
+  "observed_at": "2026-12-02T16:50:43+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -90,6 +90,18 @@
       "resolution": "Preserved all 96 original tasks and 240 edges. Eight child milestones yield 104 nodes/280 edges with no cycle or missing references. Original full task acceptance and mandatory actual retirement/release gates remain.",
       "contract": "control/OAPI-RETIREMENT-MILESTONES.json",
       "evidence": "evidence/ueo/2026-12-02-1633.md"
+    },
+    {
+      "id": "CORPUS_CROSS_HOST_RECOVERY_TRANSPORT",
+      "status": "RESOLVED_VERIFIED_SCOPED",
+      "resolution": "Pinned public 49535-asset manifest directly transferred from S3 to independent backup host, SHA verified. Actual full bytes and durable readback saved 384/384 selected objects in two successful resumable batches. Full corpus restoration remains open.",
+      "evidence": "evidence/ueo/2026-12-02-1651.md"
+    },
+    {
+      "id": "TARGET_ROOT_DISK_DIRECT_IO_BASELINE",
+      "status": "RESOLVED_VERIFIED_SCOPED",
+      "resolution": "Actual W1/Z1 64MiB isolated O_DIRECT baseline and random read/durable-write latency checks passed; no L1/S3 stress test. Not a full workload or approved final topology.",
+      "evidence": "evidence/ueo/2026-12-02-1651.md"
     }
   ],
   "open": [
@@ -103,9 +115,19 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "Remaining actual audio-object and private asset access/restore coverage and independent cross-host recovery; 8842 retained TTS record files now restored and verified in isolation; exclude obsolete WFFTC/Warfighter projects",
-      "resolution_condition": "Obtain actual authorized remaining asset/independent restoration evidence without repeating the completed TTS record file-level restore or passed manifests.",
-      "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0"
+      "scope": "49151 remaining published corpus objects, applicable private assets and full independent recovery; 8842 retained TTS records restored, 384 corpus audio objects independently stored/readback verified",
+      "resolution_condition": "Resume pinned receipt-based corpus backup without redownloading verified objects; obtain actual remaining applicable private asset/full independent restore evidence. Do not treat public manifest as restored bytes.",
+      "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0",
+      "audio_restore": {
+        "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
+        "total": 49535,
+        "verified": 384,
+        "remaining": 49151,
+        "verified_bytes": 59050564,
+        "receipt_sha256": "81704451f0b6a513f39f0612df262df30ec8282ef63ea4b79fce5f9bf12b0f67",
+        "status": "BATCHES_COMPLETE_FULL_RESTORE_PENDING",
+        "evidence": "evidence/ueo/2026-12-02-1651.md"
+      }
     },
     {
       "id": "MAINTENANCE_RUNTIME_RELEASE_CHAIN",
