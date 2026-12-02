@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "decision_id": "G00-INF-NSR-INITIAL-PLACEMENT-20261202",
+  "status": "INITIAL_G01_PHYSICAL_PLACEMENT_AND_BUDGET_VALIDATED_NOT_DEPLOYED",
+  "as_of": "2026-12-02T17:05:42+08:00",
+  "owner": "INF-V2 / NSR-V1.0",
+  "supporting_tasks": [
+    "INF-R03",
+    "INF-R05",
+    "INF-R06",
+    "INF-R09",
+    "INF-R14",
+    "INF-R15",
+    "INF-R17",
+    "INF-R18",
+    "NSR01",
+    "DBM01",
+    "BAPI01"
+  ],
+  "sources": [
+    "projects/INF-V2/PLAN.md#二、全新 VPS 架構與資源分工",
+    "projects/NSR-V1.0/PLAN.md#九、VPS 重建與服務配置",
+    "control/master.json",
+    "control/G00-LIVE-BASELINE.json",
+    "evidence/ueo/2026-12-02-1651.md",
+    "evidence/ueo/2026-12-02-1706.md"
+  ],
+  "decision": "Use Z1 as initial production failure domain for Web/CMS/API, local PostgreSQL/PostGIS, Redis-compatible Valkey and existing bounded core workers. W1 remains engineering only, avoiding cross-site production database dependency and parallel live writers. S3 retains media; Android retains independent recovery and native build/QA. This is the initial target for G01 validation, not an assertion that all service dependencies or production readiness are verified.",
+  "live_basis": {
+    "l1_main_roles": [
+      "web",
+      "cms",
+      "api",
+      "postgres",
+      "valkey",
+      "media-worker",
+      "mail-worker",
+      "push-worker",
+      "av-updater"
+    ],
+    "observed_cpu_quota_sum": 7,
+    "observed_memory_limits_mib_sum": 8096,
+    "live_catalog_db_bytes": 649102361,
+    "l1_public_http_status": 200,
+    "limitations": "Container environment URL host matching identifies six observed configured dependencies; it is not a complete runtime flow or network access matrix."
+  },
+  "target_capacity": {
+    "W1": {
+      "vcpus": 8,
+      "memory_mib": 47040,
+      "free_disk_bytes": 756118425600
+    },
+    "Z1": {
+      "vcpus": 8,
+      "memory_mib": 47040,
+      "free_disk_bytes": 765794209792
+    },
+    "initial_Z1_cpu_limits_sum": 7.5,
+    "initial_Z1_memory_limits_mib_sum": 9632,
+    "unallocated_memory_mib": 37408,
+    "initial_sustained_cpu_warning_pct": 70,
+    "working_set_budget_pct": 75,
+    "normal_disk_budget_pct": 70,
+    "warning_policy": "Original proposed limits; actual sustained utilization and workload must be validated at applicable G01/G07 gates, quotas are maxima not reservations or guaranteed performance."
+  },
+  "services": [
+    {
+      "role": "web",
+      "host": "Z1",
+      "cpu_limit": 1.25,
+      "memory_limit_mib": 768,
+      "observed_internal_url_dependencies": [
+        "api"
+      ],
+      "observed_network_classes": [
+        "app"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "cms",
+      "host": "Z1",
+      "cpu_limit": 0.75,
+      "memory_limit_mib": 512,
+      "observed_internal_url_dependencies": [
+        "api"
+      ],
+      "observed_network_classes": [
+        "app"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "api",
+      "host": "Z1",
+      "cpu_limit": 1.25,
+      "memory_limit_mib": 512,
+      "observed_internal_url_dependencies": [
+        "postgres"
+      ],
+      "observed_network_classes": [
+        "app",
+        "data"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "postgres",
+      "host": "Z1",
+      "cpu_limit": 1.5,
+      "memory_limit_mib": 1024,
+      "observed_internal_url_dependencies": [],
+      "observed_network_classes": [
+        "data"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "valkey",
+      "host": "Z1",
+      "cpu_limit": 0.25,
+      "memory_limit_mib": 160,
+      "observed_internal_url_dependencies": [],
+      "observed_network_classes": [
+        "app"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "media-worker",
+      "host": "Z1",
+      "cpu_limit": 1,
+      "memory_limit_mib": 4096,
+      "observed_internal_url_dependencies": [
+        "postgres"
+      ],
+      "observed_network_classes": [
+        "app",
+        "data"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "mail-worker",
+      "host": "Z1",
+      "cpu_limit": 0.25,
+      "memory_limit_mib": 256,
+      "observed_internal_url_dependencies": [
+        "postgres"
+      ],
+      "observed_network_classes": [
+        "data"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "push-worker",
+      "host": "Z1",
+      "cpu_limit": 0.5,
+      "memory_limit_mib": 512,
+      "observed_internal_url_dependencies": [
+        "postgres"
+      ],
+      "observed_network_classes": [
+        "app",
+        "data"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "av-updater",
+      "host": "Z1",
+      "cpu_limit": 0.25,
+      "memory_limit_mib": 256,
+      "observed_internal_url_dependencies": [],
+      "observed_network_classes": [
+        "app"
+      ],
+      "status": "INITIAL_TARGET_INHERITS_OBSERVED_L1_LIMITS_NOT_DEPLOYED"
+    },
+    {
+      "role": "reverse-proxy",
+      "host": "Z1",
+      "cpu_limit": 0.25,
+      "memory_limit_mib": 512,
+      "observed_internal_url_dependencies": [],
+      "observed_network_classes": [
+        "app"
+      ],
+      "status": "INITIAL_PROPOSED_NEW_ALLOCATION"
+    },
+    {
+      "role": "observability-agent",
+      "host": "Z1",
+      "cpu_limit": 0.25,
+      "memory_limit_mib": 1024,
+      "observed_internal_url_dependencies": [],
+      "observed_network_classes": [
+        "management"
+      ],
+      "status": "INITIAL_PROPOSED_NEW_ALLOCATION"
+    }
+  ],
+  "network_evidence": {
+    "scope": "Existing TLS-validated published versioned S3 delivery, not private S3 write or DB network",
+    "W1": {
+      "samples": 6,
+      "dns_ms": 17.39,
+      "connect_ms": 25.41,
+      "median_ttfb_ms": 223.17,
+      "median_complete_ms": 385.38
+    },
+    "Z1": {
+      "samples": 6,
+      "dns_ms": 62.08,
+      "connect_ms": 31.9,
+      "median_ttfb_ms": 213.59,
+      "median_complete_ms": 454.83
+    },
+    "full_hash_matches": 12
+  },
+  "failure_domains": [
+    {
+      "failure": "Z1 host/database",
+      "impact": "Core site and authoritative state unavailable; single node, not HA",
+      "control": "Independent backup and tested recovery, WAL/RPO/RTO verification, no automatic failover to W1/L1 without actual data consistency and authorization."
+    },
+    {
+      "failure": "S3 host",
+      "impact": "Media/object operations unavailable",
+      "control": "Independent Android copies; graceful unavailable states, no heavy compute on S3; private access and full independent restoration remain mandatory."
+    },
+    {
+      "failure": "W1 host",
+      "impact": "Build/QA/engineering control unavailable",
+      "control": "Production service must not depend on W1 at runtime; no production database write role or public ingress."
+    },
+    {
+      "failure": "Android host",
+      "impact": "Native QA and secondary recovery delayed",
+      "control": "Separate backups/failure domains and verified restore; maintain capacity isolation from emulator."
+    },
+    {
+      "failure": "External network/provider",
+      "impact": "Public delivery and integrations may degrade",
+      "control": "Bounded timeouts, fail-safe queues and provider-dependent status; avoid false local success."
+    },
+    {
+      "failure": "L1 during transition",
+      "impact": "Existing production affected",
+      "control": "No OS change, reboot, reset, cleanup, DNS or retirement; L1 remains authoritative until separately approved cutover."
+    }
+  ],
+  "constraints": [
+    "Initial quotas inherit actual live main limits plus explicit proxy/observability allowance; not measured production load target.",
+    "No new paid resource, no new public listener, no active production DB or DNS change.",
+    "Formal performance, migration, backup, actual writer/lease, privacy, security and rollback acceptance retained. G00 cannot be marked complete on placement decision alone.",
+    "Keep database, cache and queue persistent authority separation; no cross-module database writes without original contracts."
+  ],
+  "validation": {
+    "role_count": 11,
+    "cpu_budget_pass": true,
+    "ram_budget_pass": true,
+    "original_main_roles_preserved": true,
+    "public_storage_hash_probe_pass": true,
+    "status": "PASS_INITIAL_ALLOCATION_ARITHMETIC_AND_ACTUAL_EVIDENCE_NOT_PRODUCTION"
+  }
+}
