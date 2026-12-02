@@ -831,7 +831,7 @@
     "phase": "G00",
     "status": "BLOCKED_BOOT_REPAIR_AND_FUNCTIONAL_VERIFICATION",
     "evidence": "evidence/ueo/2026-12-02-0800.md",
-    "note": "All SSH reachable. W1/Z1 GRUB half-configured, rescue access unverified. Android expired guard and restart loop stopped, fresh inventory captured, review/runtime pending. No new full pass.",
+    "note": "Operator reboot verified: Z1 now running patched kernel, W1 remains on old kernel with reboot required; both SSH healthy and grub-pc half-configured, boot repair gate remains. No additional reboot or partition writes.",
     "local_dependency_audit": {
       "projects": 6,
       "tasks": 584,
@@ -843,9 +843,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T08:04:00+08:00",
+      "updated_at": "2026-12-02T08:13:46+08:00",
       "confidence": "LOW",
-      "reason": "W1/Z1 independent rescue/rollback readiness and bootloader repair; Android fresh startup review and actual device verification; S3 authenticated object read unavailable; stale service binaries and CVE review; G00 full source, backup, lock and L1 mode reconciliation",
+      "reason": "W1 pending safe reboot; both W1/Z1 grub-pc boot repair and recovery readiness; Android fresh startup review and actual device verification; S3 authenticated object read unavailable; stale service binaries and CVE review; G00 full source, backup, lock and L1 mode reconciliation",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -927,16 +927,16 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-0800.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-0813.md",
     "latest_run": "2026-12-02T08:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "W1/Z1 independent rescue/rollback readiness and bootloader repair",
+      "W1 pending safe reboot; both W1/Z1 grub-pc boot repair and recovery readiness",
       "Android fresh startup review and actual device verification",
       "S3 authenticated object read unavailable",
       "stale service binaries and CVE review",
       "G00 full source, backup, lock and L1 mode reconciliation"
     ],
-    "supplemental_check": "2026-12-02T07:08:00+08:00"
+    "supplemental_check": "2026-12-02T08:13:46+08:00"
   }
 }
