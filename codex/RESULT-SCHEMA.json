@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UEO Codex candidate receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "package_id",
+    "agent",
+    "status",
+    "base_commit",
+    "candidate_commit",
+    "branch",
+    "original_tasks",
+    "changed_paths",
+    "tests",
+    "limitations",
+    "production_verified",
+    "automatic_acceptance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "package_id": {
+      "type": "string",
+      "pattern": "^CX-G0[0-7]-[0-9]{3}$"
+    },
+    "agent": {
+      "enum": [
+        "CODEX-01",
+        "CODEX-02",
+        "CODEX-03",
+        "CODEX-04"
+      ]
+    },
+    "status": {
+      "enum": [
+        "CANDIDATE_REVIEW",
+        "PARTIAL",
+        "BLOCKED"
+      ]
+    },
+    "base_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "candidate_commit": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "branch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "original_tasks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "project",
+          "task_id"
+        ],
+        "properties": {
+          "project": {
+            "type": "string"
+          },
+          "task_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "changed_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "command",
+          "exit_code",
+          "summary"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "command": {
+            "type": "string"
+          },
+          "exit_code": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "production_verified": {
+      "const": false
+    },
+    "automatic_acceptance": {
+      "const": false
+    }
+  }
+}
