@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; retained TTS record file-level restoration and OAPI late-stage retirement contract verified. Remaining actual mandatory security, restore, maintenance runtime and first-batch gates retained.",
+    "preflight": "IN_PROGRESS; corpus independent copy path and bounded disk baseline verified. Full applicable restoration, security, maintenance runtime and first-batch mandatory gates remain.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -1007,9 +1007,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_TTS_FILE_RESTORE_AND_OAPI_RETIREMENT_CONTRACT_VERIFIED",
+    "status": "G00_CORPUS_CROSSHOST_RESTORE_RESUMABLE_AND_TARGET_DISK_BASELINE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "8842 retained TTS record files actually restored to a new isolated directory, all hashes and format/integrity checks pass. OAPI original 96 tasks/240 edges retained and 8 child milestones validated in expanded DAG. Other actual mandatory G00 gates remain.",
+    "note": "Full published audio manifest transferred and verified, 384 objects actually saved/readback verified with durable receipt, second batch 6.89 objects/s. Actual W1/Z1 bounded O_DIRECT disk baseline passed. Full restore and other mandatory gates remain; no G01 dispatch.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1025,9 +1025,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T16:33:00+08:00",
+      "updated_at": "2026-12-02T16:50:43+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Remaining private asset access, actual audio object restoration and independent cross-host/full restore coverage pending; 8842 retained TTS record files restored and verified in isolation; exclude obsolete projects and do not repeat passed scopes; Applicable first-batch cross-project semantic contracts and writer enforcement pending; OAPI later retirement phase dependency validated separately, not an extra G00 gate; Maintenance r2 corrected SSO retest, tested snapshot reader actual runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and reversible L1 activation pending; native PG17.12 and Caddy readonly observation passed in isolation",
+      "reason": "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved; Published corpus cross-host recovery transport established, 384/49535 audio objects independently restored and verified; 49151 objects plus applicable private assets and full independent recovery remain; 8842 TTS record file-level restore passed; Applicable first-batch cross-project contracts and actual writer enforcement remain; W1/Z1 direct I/O short baseline verified, physical topology still needs applicable network/workload/recovery evidence; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1109,26 +1109,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1633.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1651.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
-      "Remaining private asset access, actual audio object restoration and independent cross-host/full restore coverage pending; 8842 retained TTS record files restored and verified in isolation; exclude obsolete projects and do not repeat passed scopes",
-      "Applicable first-batch cross-project semantic contracts and writer enforcement pending; OAPI later retirement phase dependency validated separately, not an extra G00 gate",
-      "Maintenance r2 corrected SSO retest, tested snapshot reader actual runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and reversible L1 activation pending; native PG17.12 and Caddy readonly observation passed in isolation"
+      "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
+      "Published corpus cross-host recovery transport established, 384/49535 audio objects independently restored and verified; 49151 objects plus applicable private assets and full independent recovery remain; 8842 TTS record file-level restore passed",
+      "Applicable first-batch cross-project contracts and actual writer enforcement remain; W1/Z1 direct I/O short baseline verified, physical topology still needs applicable network/workload/recovery evidence",
+      "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
-        "Remaining private asset access, actual audio object restoration and independent cross-host/full restore coverage pending; 8842 retained TTS record files restored and verified in isolation; exclude obsolete projects and do not repeat passed scopes",
-        "Applicable first-batch cross-project semantic contracts and writer enforcement pending; OAPI later retirement phase dependency validated separately, not an extra G00 gate",
-        "Maintenance r2 corrected SSO retest, tested snapshot reader actual runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and reversible L1 activation pending; native PG17.12 and Caddy readonly observation passed in isolation"
+        "Actual current CVE evaluation and applicability pending; source scanner timestamps unchanged and prior tool restriction preserved",
+        "Published corpus cross-host recovery transport established, 384/49535 audio objects independently restored and verified; 49151 objects plus applicable private assets and full independent recovery remain; 8842 TTS record file-level restore passed",
+        "Applicable first-batch cross-project contracts and actual writer enforcement remain; W1/Z1 direct I/O short baseline verified, physical topology still needs applicable network/workload/recovery evidence",
+        "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
-      "rule": "No repeated passed restore scope, no later-stage retirement as extra G00 gate, no blocked-operation bypass, no invented date."
+      "rule": "Resume verified object receipt without repeat; no blocked-operation bypass; no later-stage gates invented; no unsupported completion date."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
@@ -1246,6 +1246,40 @@
       "expanded_edges": 280,
       "cycles": 0,
       "evidence": "evidence/ueo/2026-12-02-1633.md"
+    },
+    "corpus_crosshost_restore": {
+      "status": "PARTIAL_VERIFIED_DURABLE_INDEPENDENT_COPIES",
+      "total": 49535,
+      "verified": 384,
+      "remaining": 49151,
+      "verified_bytes": 59050564,
+      "total_bytes": 6876853593,
+      "failed": 0,
+      "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
+      "receipt_sha256": "81704451f0b6a513f39f0612df262df30ec8282ef63ea4b79fce5f9bf12b0f67",
+      "tested_r2_objects_per_second": 6.89,
+      "conditional_remaining_active_transfer_minutes": 119,
+      "confidence": "LOW",
+      "evidence": "evidence/ueo/2026-12-02-1651.md"
+    },
+    "target_disk_baseline": {
+      "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
+      "fixture_mib": 64,
+      "w1": {
+        "seq_write_mib_s": 1265.68,
+        "seq_read_mib_s": 958.07,
+        "random_read_iops": 10363.36,
+        "durable_write_iops": 3148.02,
+        "durable_write_p95_ms": 0.48
+      },
+      "z1": {
+        "seq_write_mib_s": 289.03,
+        "seq_read_mib_s": 336.72,
+        "random_read_iops": 10678.79,
+        "durable_write_iops": 4384.62,
+        "durable_write_p95_ms": 0.33
+      },
+      "evidence": "evidence/ueo/2026-12-02-1651.md"
     }
   }
 }
