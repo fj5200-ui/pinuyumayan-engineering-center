@@ -1,0 +1,44 @@
+{
+  "task": "DBM01",
+  "status": "ISOLATED_CANDIDATE_REVIEW_REQUIRED",
+  "base": "99ce87cd32a3b1f1767f45bc039fa9cba7636d32",
+  "fixture_tests": {
+    "passed": 15,
+    "total": 15
+  },
+  "snapshot_sha256": "41ffebdc7b88a5f38cc7dcc190e49e4dead4e6f7e031164228ec10302adea135",
+  "source_blobs": {
+    "catalog_audit": "a1eea59ee4a7c79bab9c3202430c918307f8e1f0",
+    "test_catalog_audit": "ec70e525324688ab724782f631cd3d46c614d130"
+  },
+  "aggregate": {
+    "capture_completeness_verified": false,
+    "counts": {
+      "columns": 2421,
+      "constraints": 1554,
+      "databases": 3,
+      "extensions": 10,
+      "fk_targets_resolved": 403,
+      "foreign_keys": 403,
+      "indexes": 609,
+      "relations": 869,
+      "rls_tables": 29,
+      "routines": 1957,
+      "schemas": 6,
+      "tables": 247,
+      "triggers": 42
+    },
+    "data_rows_verified": false,
+    "formal_acceptance": false,
+    "review_flags": {
+      "domain_constraint_identity_not_captured": 8,
+      "extension_schema_outside_capture": 3,
+      "security_definer_routine": 3
+    },
+    "status": "REVIEW_REQUIRED",
+    "structural_findings": {}
+  },
+  "source": "Existing approved read-only structural metadata capture; not refreshed",
+  "formal_acceptance": false,
+  "limitations": "No live database connection, row validation, domain identity, canonical target OIDs, full schema completeness, restoration or authorization acceptance; prior original gates remain."
+}
