@@ -104,7 +104,9 @@
         "upstream": "https://github.com/systemd/zram-generator",
         "apt_candidate": "1.1.2-3",
         "installed": false,
-        "decision": "Defer; swap unused and memory ample; compression uses scarce CPU. Not a primary fix for random object reads."
+        "decision": "EXCLUDED_BY_USER_DO_NOT_INSTALL_CONFIGURE_TEST_OR_REINTRODUCE",
+        "status": "EXCLUDED",
+        "excluded": true
       }
     },
     "evaluation": "First capture bounded real delivery latency, IOPS/read await/queue, CPU steal, PSI, health, actual verified object/hour under safe source monitoring. Do not treat isolated iowait spike alone as proof of disk hardware limit. Test reversible one-variable read-ahead/scheduler candidates and existing safe rate controls only in supported authorized conditions. Review cache sizing (24MiB app limit), OS page cache, existing SeaweedFS backup/index/volume transfer compatibility; one-pass unique reads may not benefit from larger LRU. Prefer existing valid independent archive or supported consistent backup with fewer random reads; no raw live-volume copy, no destructive cache dropping, no unbounded fio or production service outage. Need real A/B evidence before deploying live tuning; no package installed or changed by this assessment."
@@ -114,7 +116,8 @@
     "actual_cutover": false,
     "actual_tuning": false,
     "actual_new_replica_progress": 0,
-    "reporting": "Maintain Dec 9 target; review Dec 3 actual feasibility and Dec 8 go/no-go. Report actual engineering and risk decisions, not repeated specification recitals."
+    "reporting": "Maintain Dec 9 target; review Dec 3 actual feasibility and Dec 8 go/no-go. Report actual engineering and risk decisions, not repeated specification recitals.",
+    "latest_instruction": "User requests immediate work allocation and execution, excludes zram, and is resting. Refill actual ready nonconflicting work, no manual Codex demand; quiet reporting except actionable blockers. Keep TuneD and safe I/O evaluation. No duplicate dispatcher."
   },
   "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md"
 }
