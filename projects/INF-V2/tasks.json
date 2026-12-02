@@ -1175,7 +1175,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-1230.md",
         "evidence/ueo/2026-12-02-1305.md",
-        "evidence/ueo/2026-12-02-1615.md"
+        "evidence/ueo/2026-12-02-1615.md",
+        "evidence/ueo/2026-12-02-1624.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -1196,6 +1197,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Read-only recovery classifier 26/26, local evidence collector 10/10 and real loopback Caddy observation 2/2 groups verified; no actual recovery write, release authority, complete executor or production activation."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Restricted native PG17.12 read-only snapshot reader and actual Caddy joint observation verified in isolation, 11/11 groups; runtime installation blocked, no production role or recovery write."
         }
       ],
       "release": null,
@@ -1249,7 +1255,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-1230.md",
         "evidence/ueo/2026-12-02-1305.md",
-        "evidence/ueo/2026-12-02-1615.md"
+        "evidence/ueo/2026-12-02-1615.md",
+        "evidence/ueo/2026-12-02-1624.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -1270,6 +1277,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Read-only recovery classifier 26/26, local evidence collector 10/10 and real loopback Caddy observation 2/2 groups verified; no actual recovery write, release authority, complete executor or production activation."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Restricted native PG17.12 read-only snapshot reader and actual Caddy joint observation verified in isolation, 11/11 groups; runtime installation blocked, no production role or recovery write."
         }
       ],
       "release": null,
@@ -3550,7 +3562,8 @@
         "evidence/ueo/2026-12-02-1305.md",
         "evidence/ueo/2026-12-02-1522.md",
         "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
-        "evidence/ueo/2026-12-02-1615.md"
+        "evidence/ueo/2026-12-02-1615.md",
+        "evidence/ueo/2026-12-02-1624.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3591,6 +3604,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Read-only recovery classifier 26/26, local evidence collector 10/10 and real loopback Caddy observation 2/2 groups verified; no actual recovery write, release authority, complete executor or production activation."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Restricted native PG17.12 read-only snapshot reader and actual Caddy joint observation verified in isolation, 11/11 groups; runtime installation blocked, no production role or recovery write."
         }
       ],
       "release": null,
