@@ -301,7 +301,9 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1449.md",
-        "control/G00-LIVE-BASELINE.json"
+        "control/G00-LIVE-BASELINE.json",
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -312,6 +314,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Measured all five host resources, service counts and 24h monitoring; actual provider bills, full service purposes and performance tests remain pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "22 running container roles inventoried, 37 backup checksum records passed, all three workspace build content fingerprints retained under actual staging lease. Complete restore, release packaging, all applicable writer and production gates remain pending."
         }
       ],
       "release": null,
@@ -605,7 +612,9 @@
         "evidence/ueo/2026-12-02-manual-repair.md",
         "evidence/ueo/2026-12-02-1147.md",
         "evidence/ueo/2026-12-02-1203.md",
-        "evidence/ueo/2026-12-02-1339.md"
+        "evidence/ueo/2026-12-02-1339.md",
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -646,6 +655,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Full public audio ledger 49535 entries and SQLite integrity verified; bounded backup gzip read verified; private assets/full object restoration remain unverified."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "22 running container roles inventoried, 37 backup checksum records passed, all three workspace build content fingerprints retained under actual staging lease. Complete restore, release packaging, all applicable writer and production gates remain pending."
         }
       ],
       "release": null,
@@ -3428,7 +3442,9 @@
         "evidence/ueo/2026-12-02-manual-repair.md",
         "evidence/ueo/2026-12-02-1147.md",
         "evidence/ueo/2026-12-02-1230.md",
-        "evidence/ueo/2026-12-02-1305.md"
+        "evidence/ueo/2026-12-02-1305.md",
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3454,6 +3470,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Full matching-source API/CMS builds, native PG17.12 migration ACL checks and internal signed permit executor compiled. Real complete request/driver integration and SSO retest pending; no production deployment or full original acceptance."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "22 running container roles inventoried, 37 backup checksum records passed, all three workspace build content fingerprints retained under actual staging lease. Complete restore, release packaging, all applicable writer and production gates remain pending."
         }
       ],
       "release": null,
@@ -3480,7 +3501,9 @@
         "evidence/ueo/2026-12-02-1147.md",
         "evidence/ueo/2026-12-02-1203.md",
         "evidence/ueo/2026-12-02-1230.md",
-        "evidence/ueo/2026-12-02-1305.md"
+        "evidence/ueo/2026-12-02-1305.md",
+        "evidence/ueo/2026-12-02-1522.md",
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3511,6 +3534,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Full matching-source API/CMS builds, native PG17.12 migration ACL checks and internal signed permit executor compiled. Real complete request/driver integration and SSO retest pending; no production deployment or full original acceptance."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "22 running container roles inventoried, 37 backup checksum records passed, all three workspace build content fingerprints retained under actual staging lease. Complete restore, release packaging, all applicable writer and production gates remain pending."
         }
       ],
       "release": null,
