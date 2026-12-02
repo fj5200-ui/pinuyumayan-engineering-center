@@ -1428,9 +1428,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T23:55:55+08:00",
+      "updated_at": "2026-12-03T00:37:00+08:00",
       "confidence": "LOW",
-      "reason": "Storage provider upgrade HOLD: no new recovery increment, last 4342/49535; target feasibility low, actual safe throughput after verified resumption pending. AQM01 isolated candidate PR open; writer, maintenance/SSO, current security and full recovery remain unresolved.",
+      "reason": "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1512,28 +1512,28 @@
         }
       },
       "public_corpus_conditional_cadence": {
-        "remaining_objects": 45193,
-        "at_64_per_hour_batches": 707,
+        "remaining_objects": 45185,
+        "at_8_per_hour_batches": 5649,
         "at_8x64_per_hour_rounds": 89,
         "at_16x64_per_hour_rounds": 45,
-        "scope": "Conditional uninterrupted cadence only; throughput escalation requires complete safe monitored batches and actual health, not a promise."
+        "scope": "Only hypothetical cadence; latest pressure trigger does not authorize increased batch sizes or demonstrate sustained throughput."
       },
       "operating_target": {
         "deadline": "2026-12-09T23:00:00+08:00",
-        "status": "HIGH_RISK_TARGET_STORAGE_HOLD_FIRST_DAY_FEASIBILITY_PENDING",
+        "status": "HIGH_RISK_TARGET_POST_RESIZE_STORAGE_THROUGHPUT_NOT_PROVEN",
         "confidence": "LOW",
         "contract": "control/ACCELERATED-DISPATCH.json",
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
-        "actual_accelerated_throughput": "NOT_VERIFIED_STORAGE_HOLD",
+        "actual_accelerated_throughput": "NOT_VERIFIED; 8-object batch verified but source pressure stopped monitoring",
         "full_product": true
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-2350.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-0035.md",
     "latest_run": "2026-12-02T23:50:58+08:00",
     "stage": "G00",
     "blockers": [
-      "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.",
+      "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.",
       "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
@@ -1542,7 +1542,7 @@
       "status": "G00_OPEN_G01_INDEPENDENT_ISOLATED_CANDIDATE_SCOPE_ADMITTED_FORMAL_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.",
+        "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.",
         "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
@@ -1668,47 +1668,57 @@
     "corpus_crosshost_restore": {
       "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
       "total": 49535,
-      "verified": 4342,
-      "remaining": 45193,
-      "verified_bytes": 614593284,
+      "verified": 4350,
+      "remaining": 45185,
+      "verified_bytes": 615361161,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
+      "receipt_sha256": "6c52020bd1e49f02ae1297fb43a556f78a5a150b6f65963576dbb78dd7e5228b",
       "tested_r2_objects_per_second": 8.31,
       "conditional_remaining_active_transfer_minutes": null,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-02-2222.md",
-      "completed_batches": 9,
+      "evidence": "evidence/ueo/2026-12-03-0035.md",
+      "completed_batches": 10,
       "latest_long_job": "STOPPED_RECONCILED",
       "uncommitted_temp_files": 0,
       "local_locks_free": true,
       "source_iowait_peak_sample_pct": 65.2,
-      "source_after_stop_iowait_pct": 0.2,
+      "source_after_stop_iowait_pct": 0,
       "next_worker_limit": 1,
-      "latest_batch_verified": 128,
+      "latest_batch_verified": 8,
       "latest_batch_failed": 0,
-      "latest_single_worker_objects_per_second": 7.790626902008521,
+      "latest_single_worker_objects_per_second": 2.4242424242424243,
       "source_health_http": 200,
       "source_pre_iowait_pct": [
-        0.2,
+        1.52,
         0
       ],
       "source_during_sample": "PARTIAL_OVERLAP_MONITOR_STOPPED_ON_RISE_BATCH_ALREADY_FINISHED_WHEN_OBSERVED",
-      "source_after_iowait_pct": 0.2,
-      "source_during_iowait_pct": 20.28,
+      "source_after_iowait_pct": 0,
+      "source_during_iowait_pct": 29.08,
       "source_during_overlap_epoch": [
-        1796221571,
-        1796221573
+        1796229319,
+        1796229320.742
       ],
-      "next_batch_limit": 64,
+      "next_batch_limit": 8,
       "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
       "initial_max_batches": 8,
       "conditional_max_batches": 16,
       "round_wall_budget_minutes": 12,
       "post_resize_contract": "control/S3-POST-RESIZE-20261203.json",
-      "post_resize_throughput": "NOT_YET_MEASURED",
-      "upgrade_hold": "RELEASED_BY_USER_CONFIRMATION_AND_BASELINE_VERIFICATION"
+      "post_resize_throughput": "SHORT_BATCH_8_VERIFIED_PRESSURE_TRIGGER_MONITOR_PARTIAL_NOT_SUSTAINED",
+      "upgrade_hold": "RELEASED_BY_USER_CONFIRMATION_AND_BASELINE_VERIFICATION",
+      "source_protection_verified": false,
+      "post_resize_sample": {
+        "batch_objects": 8,
+        "elapsed_seconds": 3.3,
+        "bytes": 767877,
+        "source_peak_iowait_pct": 29.08,
+        "source_monitor_complete": false,
+        "stop_actual_transfer_latency_verified": false
+      },
+      "structured_evidence": "evidence/ueo/2026-12-03-0035-corpus-monitor.json"
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
@@ -1851,6 +1861,7 @@
         "rule": "Fresh lease, actual source health, two 5s iowait samples below 20%, continuous overlap and timely stop capability required. Stop on existing conservative rise, >=35% iowait, HTTP 429/503, source health or monitoring gap; reconcile actual process exit, lock and durable receipts. No expansion on capacity alone. Public readback samples are not sustained transfer evidence. Preserve all private/full restore/release gates."
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
-    }
+    },
+    "last_run": "2026-12-03T00:35:18+08:00"
   }
 }
