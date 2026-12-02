@@ -1,0 +1,44 @@
+{
+  "project_id": "OAPI-V1.0",
+  "new_attachments": false,
+  "official_sources": [
+    {
+      "url": "https://spec.openapis.org/oas/",
+      "status": "VERIFIED_2026-12-02"
+    },
+    {
+      "url": "https://spec.openapis.org/oas/v3.2.1.html",
+      "status": "VERIFIED_2026-12-02",
+      "publication": "2026-09-10"
+    },
+    {
+      "url": "https://spec.openapis.org/oas/v3.1.2.html",
+      "status": "VERIFIED_2026-12-02"
+    },
+    {
+      "url": "https://docs.nestjs.com/openapi/introduction",
+      "status": "VERIFIED_DOCUMENT_GENERATION_NOT_TOOLCHAIN"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9700",
+      "status": "REFERENCE_VERIFY_AT_IMPLEMENTATION"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9457",
+      "status": "REFERENCE_VERIFY_AT_IMPLEMENTATION"
+    },
+    {
+      "url": "https://owasp.org/API-Security/",
+      "status": "REFERENCE_VERIFY_AT_IMPLEMENTATION"
+    }
+  ],
+  "shared": [
+    "projects/DSU-V1.0/PLAN.md",
+    "projects/DSU-V1.0/bob-catalog-index.json",
+    "projects/SCF-V1.0/PLAN.md",
+    "projects/BAPI-V1.0/PLAN.md",
+    "MASTER-CONTROL.md",
+    "control/master.json"
+  ],
+  "notes": "No new attachment in this conversation. Shared catalog locator not inherited acceptance."
+}
