@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; maintenance CMS/API/SQL source patch and isolated Caddy profile switch verified; production build, actual admin and activation gates remain mandatory.",
+    "preflight": "IN_PROGRESS; full matching-source API/CMS builds and native PG17.12 migration/ACL checks verified; actual SSO retest, execution chain and other applicable G00 gates still required.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -631,7 +631,7 @@
       "required": true,
       "priority": "P0",
       "phase": "G00",
-      "status": "CONTROL_MODULE_AND_SWITCH_PRIMITIVE_STAGED_TESTED_NOT_DEPLOYED",
+      "status": "FULL_BUILD_NATIVE_MIGRATION_VERIFIED_EXECUTOR_AND_SSO_RETEST_PENDING",
       "spec": "control/L1-UPGRADE-MODE.md",
       "activation": "After explicit UEO execution and relevant release authorization, live lock and reversible preflight; activate before public-service-impacting construction; do not interrupt existing backup/OIDC or unauthorized service availability.",
       "public_business_entrypoints": [
@@ -662,8 +662,8 @@
         "stale_behavior": "keep last verified snapshot with stale warning; no fake progress",
         "asset_sha256": "8b1e3a1a16d3c37e32050360d8152f30d87113d855d255845f2c89fb424ffd91",
         "builder": "control/upgrade-mode/build_upgrade.py",
-        "evidence": "evidence/ueo/2026-12-02-1230.md",
-        "staging_status": "Original image and actual progress projection retained. CMS progress reader and state control staged, 11/11 isolated program/SQL groups and 7/7 actual loopback Caddy profile switch groups passed; full builds and real administrator SSO, request execution/approval, exact production profiles/cache/rollback pending.",
+        "evidence": "evidence/ueo/2026-12-02-1305.md",
+        "staging_status": "Full CMS/API source build passed; prior approved progress and Caddy fixture retained. Actual progress mount, notice application, native SSO retest, executor integration and real L1 E2E pending.",
         "last_verified": {
           "projects": 30,
           "total": 2780,
@@ -677,15 +677,34 @@
       },
       "control_implementation": {
         "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
-        "patch_sha256": "b4dc941c6ed1e2d8cb430ce5fc4ed59a7458b20a3dca49b4f96cae5adeb0c647",
+        "patch_sha256": "210b9bc04ee9423be7b62bf085becd799b770f470ed0e515b931b77890240618",
         "profile_switch_sha256": "e73bfbb496620382b1fd68350d6b968fce13ca0a42ac20320986b4eb305f5e44",
-        "source_files_changed": 9,
+        "source_files_changed": 14,
         "isolated_api_sql_groups_passed": 11,
         "isolated_proxy_groups_passed": 7,
         "management_route": "/admin/maintenance",
-        "status": "STAGED_TESTED_PRODUCTION_NOT_DEPLOYED",
+        "status": "FULL_BUILD_AND_NATIVE_MIGRATION_STAGED_NOT_DEPLOYED",
         "notes": "Separate observed state and requests; existing interactive CMS, explicit permissions, recent MFA and audit. No actual grants, DB migration, consumer wiring or production deployment; test authorization mocks and SQL fixture; Caddy CMS fixture denies access.",
-        "evidence": "evidence/ueo/2026-12-02-1230.md"
+        "evidence": "evidence/ueo/2026-12-02-1305.md",
+        "source_insertions": 536,
+        "source_deletions": 1,
+        "full_api_build": "PASS",
+        "full_cms_build": "PASS",
+        "cms_rbac_regression": {
+          "pass": 37,
+          "total": 37
+        },
+        "native_pg17_12_migration_acl_groups": {
+          "pass": 4,
+          "total": 4
+        },
+        "native_full_migration_files": 130,
+        "native_sso": {
+          "pass": 14,
+          "total": 16,
+          "underlying_failure": "Existing test assumes 1000s stale; actual authorized 3600s policy unchanged. Corrected test compiled; retest tool blocked."
+        },
+        "executor": "Internal exact-request provenance and signed-permit consumer implemented, typechecked and compiled; pure contract unit test pass; actual driver E2E tool blocked and production binding not verified"
       }
     },
     "pai": {
@@ -933,9 +952,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_MAINTENANCE_CONTROL_AND_PROXY_SWITCH_ISOLATED_VERIFIED",
+    "status": "G00_FULL_BUILD_NATIVE_DB_VERIFIED_RETEST_BLOCKED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Exact current L1 revision located, 9-file private source patch reproducible, 11 isolated API/SQL groups plus 7 actual Caddy loopback switching groups pass. L1 unchanged. Full build, migration, executor wiring and live admin gates pending.",
+    "note": "Exact production tracked build source privately staged; complete API/CMS builds, 37 CMS RBAC tests, 4 native PG17.12 migration/ACL groups and 130 migration files passed. Existing SSO 14/16 with one stale MFA test; test corrected/compiled but rerun blocked. 14-file r2 patch and internal executor compiled, end-to-end and L1 not deployed.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -951,9 +970,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T12:30:10+08:00",
+      "updated_at": "2026-12-02T13:05:22+08:00",
       "confidence": "LOW",
-      "reason": "Current CVE applicability and post-patch scan reconciliation; installed version evidence retained; Applicable private asset authenticated access and full independent restoration coverage; manifest checks passed; First-batch cross-project contracts and all applicable writer lock integration; Maintenance CMS/API patch and Caddy switch primitive implemented and tested in isolation; full matching-source build, target PostgreSQL migration, request consumer/independent approval, exact SSO allowlist, authorized administrator E2E and reversible production activation pending",
+      "reason": "Current CVE applicability and post-patch scan reconciliation; Applicable private asset authenticated access and full independent restoration coverage; First-batch cross-project contracts and all applicable writer integration; Maintenance full API/CMS builds and target native PG17.12 migration/ACL verified; existing SSO suite has one underlying stale-test failure (14/16 recorded), corrected test and new access test compiled but rerun blocked by tool safety; combined request consumer/proxy E2E not verified; Actual approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1035,26 +1054,28 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1230.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1305.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "Current CVE applicability and post-patch scan reconciliation; installed version evidence retained",
-      "Applicable private asset authenticated access and full independent restoration coverage; manifest checks passed",
-      "First-batch cross-project contracts and all applicable writer lock integration",
-      "Maintenance CMS/API patch and Caddy switch primitive implemented and tested in isolation; full matching-source build, target PostgreSQL migration, request consumer/independent approval, exact SSO allowlist, authorized administrator E2E and reversible production activation pending"
+      "Current CVE applicability and post-patch scan reconciliation",
+      "Applicable private asset authenticated access and full independent restoration coverage",
+      "First-batch cross-project contracts and all applicable writer integration",
+      "Maintenance full API/CMS builds and target native PG17.12 migration/ACL verified; existing SSO suite has one underlying stale-test failure (14/16 recorded), corrected test and new access test compiled but rerun blocked by tool safety; combined request consumer/proxy E2E not verified",
+      "Actual approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
       "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Current CVE applicability and post-patch scan reconciliation; installed version evidence retained",
-        "Applicable private asset authenticated access and full independent restoration coverage; manifest checks passed",
-        "First-batch cross-project contracts and all applicable writer lock integration",
-        "Maintenance CMS/API patch and Caddy switch primitive implemented and tested in isolation; full matching-source build, target PostgreSQL migration, request consumer/independent approval, exact SSO allowlist, authorized administrator E2E and reversible production activation pending"
+        "Current CVE applicability and post-patch scan reconciliation",
+        "Applicable private asset authenticated access and full independent restoration coverage",
+        "First-batch cross-project contracts and all applicable writer integration",
+        "Maintenance full API/CMS builds and target native PG17.12 migration/ACL verified; existing SSO suite has one underlying stale-test failure (14/16 recorded), corrected test and new access test compiled but rerun blocked by tool safety; combined request consumer/proxy E2E not verified",
+        "Actual approved executor binding, expired/uncertain request reconciliation, notice/progress integration, authorized L1 admin/browser, exact production profiles, backup/migration and reversible activation pending"
       ],
-      "rule": "Do not mistake isolated maintenance test or new source for production pass; no automatic reactivation."
+      "rule": "Keep all production gates; no automated reactivation or invented ETA."
     }
   }
 }
