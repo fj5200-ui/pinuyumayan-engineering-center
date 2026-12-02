@@ -1022,7 +1022,9 @@
       "target": "2026-12-09T23:00:00+08:00",
       "actual_acceleration_verified": false,
       "evidence": "evidence/ueo/2026-12-02-2321-dispatch-acceleration.md",
-      "host_slot_policy": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
+      "host_slot_policy": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
+      "slot_isolation_verified": true,
+      "latest_evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md"
     },
     "storage_upgrade_hold": {
       "status": "HOLD_PENDING_USER_CONFIRMATION_AND_POST_UPGRADE_VERIFICATION",
@@ -1044,6 +1046,28 @@
       "residual_risk_review_required": true,
       "source_reused": true,
       "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md"
+    },
+    "immediate_manual_dispatch": {
+      "status": "FOUR_HOST_BOUNDED_WORK_COMPLETED",
+      "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
+      "actual_new_audio": 55,
+      "independent_candidate_reviews": [
+        {
+          "task": "AQM01",
+          "pr": 4,
+          "tests_passed": 17,
+          "tests_total": 17,
+          "original_task_accepted": false
+        },
+        {
+          "task": "NSR01",
+          "pr": 6,
+          "tests_passed": 14,
+          "tests_total": 14,
+          "original_task_accepted": false
+        }
+      ],
+      "no_new_formal_completion": true
     }
   },
   "gates": {
@@ -1585,17 +1609,17 @@
         "contract": "control/ACCELERATED-DISPATCH.json",
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
-        "actual_accelerated_throughput": "NOT_VERIFIED; latest source sample idle with no read IOPS, previous 8-object batch source pressure",
+        "actual_accelerated_throughput": "TWO_SLOT_LIGHTWEIGHT_LIMIT_PROBE_PASS; LOCAL_AUDIO_REUSE_55_PASS; SUSTAINED_SOURCE_THROUGHPUT_NOT_VERIFIED",
         "full_product": true,
         "minimum_average_objects_per_hour_to_deadline_approx": 273,
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0100.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
     "latest_run": "2026-12-03T01:00:32+08:00",
     "stage": "G00",
     "blockers": [
-      "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.",
+      "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.",
       "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
@@ -1604,7 +1628,7 @@
       "status": "G00_OPEN_G01_INDEPENDENT_ISOLATED_CANDIDATE_SCOPE_ADMITTED_FORMAL_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.",
+        "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.",
         "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
@@ -1730,25 +1754,25 @@
     "corpus_crosshost_restore": {
       "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
       "total": 49535,
-      "verified": 4350,
-      "remaining": 45185,
-      "verified_bytes": 615361161,
+      "verified": 4405,
+      "remaining": 45130,
+      "verified_bytes": 620717447,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "6c52020bd1e49f02ae1297fb43a556f78a5a150b6f65963576dbb78dd7e5228b",
+      "receipt_sha256": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
       "tested_r2_objects_per_second": 8.31,
       "conditional_remaining_active_transfer_minutes": null,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-03-0035.md",
-      "completed_batches": 10,
+      "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
+      "completed_batches": 11,
       "latest_long_job": "STOPPED_RECONCILED",
       "uncommitted_temp_files": 0,
       "local_locks_free": true,
       "source_iowait_peak_sample_pct": 65.2,
       "source_after_stop_iowait_pct": 0,
       "next_worker_limit": 1,
-      "latest_batch_verified": 8,
+      "latest_batch_verified": 55,
       "latest_batch_failed": 0,
       "latest_single_worker_objects_per_second": 2.4242424242424243,
       "source_health_http": 200,
@@ -1756,13 +1780,10 @@
         1.52,
         0
       ],
-      "source_during_sample": "PARTIAL_OVERLAP_MONITOR_STOPPED_ON_RISE_BATCH_ALREADY_FINISHED_WHEN_OBSERVED",
+      "source_during_sample": "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY",
       "source_after_iowait_pct": 0,
-      "source_during_iowait_pct": 29.08,
-      "source_during_overlap_epoch": [
-        1796229319,
-        1796229320.742
-      ],
+      "source_during_iowait_pct": null,
+      "source_during_overlap_epoch": null,
       "next_batch_limit": 8,
       "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
       "initial_max_batches": 8,
@@ -1780,7 +1801,7 @@
         "source_monitor_complete": false,
         "stop_actual_transfer_latency_verified": false
       },
-      "structured_evidence": "evidence/ueo/2026-12-03-0035-corpus-monitor.json",
+      "structured_evidence": "evidence/ueo/2026-12-03-0109-local-audio-reuse.json",
       "alternate_source_review": {
         "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
         "observed_at": "2026-12-03T00:45:00+08:00",
@@ -1805,6 +1826,28 @@
         "new_objects": 0,
         "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
         "evidence": "evidence/ueo/2026-12-03-0041.md"
+      },
+      "latest_batch_method": "INDEPENDENT_LOCAL_VERIFIED_HASH_REUSE",
+      "latest_batch_source_network_reads": 0,
+      "latest_batch_elapsed_seconds": 1.228,
+      "latest_batch_source_monitoring": "NOT_APPLICABLE_LOCAL_COPY",
+      "latest_source_transfer": {
+        "evidence": "evidence/ueo/2026-12-03-0035.md",
+        "verified": 8,
+        "failed": 0,
+        "elapsed_seconds": 3.3,
+        "source_during_iowait_pct": 29.08,
+        "source_during_overlap_epoch": [
+          1796229319,
+          1796229320.742
+        ],
+        "source_monitor_complete": false
+      },
+      "local_reuse": {
+        "verified": 55,
+        "bytes": 5356286,
+        "remaining_duplicate_opportunities": 340,
+        "source_network_reads": 0
       }
     },
     "target_disk_baseline": {
@@ -2002,7 +2045,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T01:07:00+08:00",
+    "last_run": "2026-12-03T01:09:18+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
