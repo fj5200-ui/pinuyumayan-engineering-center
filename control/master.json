@@ -942,11 +942,44 @@
       "formal_active_scope": "G00_ONLY",
       "candidate_scope": "G00_PLUS_INDEPENDENT_G01_ISOLATED_CANDIDATES",
       "full_g01_dispatch": false,
-      "actual_candidate_jobs_started": 1,
+      "actual_candidate_jobs_started": 2,
       "original_g00_completion": false,
       "source_restore_gate": "OPEN_AFFECTED_OPERATIONS_ONLY",
       "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md",
       "latest_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI01",
+        "pr": 5,
+        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
+        "synthetic_tests": {
+          "passed": 14,
+          "total": 14
+        },
+        "static_comparison": {
+          "inventory_handlers": 595,
+          "inventory_supported_route_entries": 594,
+          "openapi_path_items": 336,
+          "openapi_supported_operations": 423,
+          "exact_matches": 418,
+          "inventory_only_shapes": 176,
+          "openapi_only_shapes": 5,
+          "unsupported_inventory_paths": 1,
+          "unsupported_openapi_paths": 1,
+          "parameter_mismatches": 0,
+          "duplicate_shapes": 0,
+          "duplicate_operation_ids": 0,
+          "exit_code": 1,
+          "status": "REVIEW_REQUIRED"
+        },
+        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "production_verified": false,
+        "runtime_verified": false
+      },
+      "previous_candidate": {
         "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
         "project": "AQM-V1.0",
         "task_id": "AQM01",
@@ -1408,11 +1441,11 @@
     "initial_placement": "Z1 local isolated PostgreSQL/PostGIS, Valkey and core workers together with Web/CMS/API; W1 engineering only, S3 media, Android independent recovery/native; L1 existing authority until verified cutover"
   },
   "runtime_checkpoint": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "phase": "G00",
     "status": "G00_MULTILANE_CONFIGURED_A_E_SMOKE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "AQM01 first independent isolated G01 child candidate: PR #4, 17 synthetic tests passed, 2754 initial-tree entries classified; original acceptance unchanged. Storage/A HOLD; R2 independent tests not executed due to unavailable isolation. Formal G00 remains open.",
+    "note": "BAPI01 isolated route/contract comparison candidate PR #5, synthetic 14/14, actual historical coverage REVIEW_REQUIRED. A metadata alternate-copy review only after source pressure; 4350 verified unchanged. G00 still open.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1428,7 +1461,7 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-03T00:37:00+08:00",
+      "updated_at": "2026-12-03T00:46:45+08:00",
       "confidence": "LOW",
       "reason": "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
       "stages": {
@@ -1526,11 +1559,12 @@
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
         "actual_accelerated_throughput": "NOT_VERIFIED; 8-object batch verified but source pressure stopped monitoring",
-        "full_product": true
+        "full_product": true,
+        "minimum_average_objects_per_hour_to_deadline_approx": 273
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0035.md",
-    "latest_run": "2026-12-02T23:50:58+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-03-0041.md",
+    "latest_run": "2026-12-03T00:41:16+08:00",
     "stage": "G00",
     "blockers": [
       "Published corpus recovery 4350/49535 verified; 45185 remain plus applicable private assets/full independent recovery. First post-resize 8/8 passed but source iowait 29.08% triggered monitor stop; complete monitoring and sustainable throughput not verified. Do not expand; prioritize exact independent copy/alternative authorized transfer review. Independent isolated G01 candidates may proceed.",
@@ -1718,7 +1752,32 @@
         "source_monitor_complete": false,
         "stop_actual_transfer_latency_verified": false
       },
-      "structured_evidence": "evidence/ueo/2026-12-03-0035-corpus-monitor.json"
+      "structured_evidence": "evidence/ueo/2026-12-03-0035-corpus-monitor.json",
+      "alternate_source_review": {
+        "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
+        "observed_at": "2026-12-03T00:45:00+08:00",
+        "precise_asset_site_supplement_entries": 9254,
+        "raw_audio_candidates": 0,
+        "filesystem_scan": {
+          "entries_per_host_limit": 60000,
+          "truncated": true,
+          "raw_audio_observed": 0
+        },
+        "encrypted_archives": {
+          "count": 6,
+          "bytes": 201467278,
+          "contents_not_opened": true
+        },
+        "receipt": {
+          "verified": 4350,
+          "bytes": 615361161,
+          "batches": 10,
+          "quick_check": "ok"
+        },
+        "new_objects": 0,
+        "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
+        "evidence": "evidence/ueo/2026-12-03-0041.md"
+      }
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
@@ -1748,30 +1807,75 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-02-2350.md",
+      "evidence": "evidence/ueo/2026-12-03-0041.md",
       "active_lanes": [
         "E"
       ],
+      "read_only_review_lanes": [
+        "A"
+      ],
       "isolated_candidate": {
         "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
-        "project": "AQM-V1.0",
-        "task_id": "AQM01",
-        "pr": 4,
-        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI01",
+        "pr": 5,
+        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
         "synthetic_tests": {
-          "passed": 17,
-          "total": 17
+          "passed": 14,
+          "total": 14
         },
-        "initial_source_tree_entries": 2754,
-        "named_test_candidates": 366,
-        "application_tests_executed": 0,
-        "evidence": "evidence/ueo/2026-12-02-2350.md",
-        "production_verified": false
+        "static_comparison": {
+          "inventory_handlers": 595,
+          "inventory_supported_route_entries": 594,
+          "openapi_path_items": 336,
+          "openapi_supported_operations": 423,
+          "exact_matches": 418,
+          "inventory_only_shapes": 176,
+          "openapi_only_shapes": 5,
+          "unsupported_inventory_paths": 1,
+          "unsupported_openapi_paths": 1,
+          "parameter_mismatches": 0,
+          "duplicate_shapes": 0,
+          "duplicate_operation_ids": 0,
+          "exit_code": 1,
+          "status": "REVIEW_REQUIRED"
+        },
+        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "production_verified": false,
+        "runtime_verified": false
       },
-      "storage_hold": true,
+      "storage_hold": false,
       "new_restore_objects": 0,
       "formal_phase_dispatch": false,
-      "original_completion_counts_unchanged": true
+      "original_completion_counts_unchanged": true,
+      "alternate_source_review": {
+        "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
+        "observed_at": "2026-12-03T00:45:00+08:00",
+        "precise_asset_site_supplement_entries": 9254,
+        "raw_audio_candidates": 0,
+        "filesystem_scan": {
+          "entries_per_host_limit": 60000,
+          "truncated": true,
+          "raw_audio_observed": 0
+        },
+        "encrypted_archives": {
+          "count": 6,
+          "bytes": 201467278,
+          "contents_not_opened": true
+        },
+        "receipt": {
+          "verified": 4350,
+          "bytes": 615361161,
+          "batches": 10,
+          "quick_check": "ok"
+        },
+        "new_objects": 0,
+        "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
+        "evidence": "evidence/ueo/2026-12-03-0041.md"
+      }
     },
     "s3_post_resize": {
       "schema_version": 1,
@@ -1862,6 +1966,6 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T00:35:18+08:00"
+    "last_run": "2026-12-03T00:46:45+08:00"
   }
 }
