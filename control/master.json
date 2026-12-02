@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "control_id": "UEO-V1.0",
   "title": "統一自動化工程總控",
-  "status": "G00_PREFLIGHT_IN_PROGRESS",
+  "status": "G00_MANUAL_PREFLIGHT_CONTINUATION",
   "created_on": "2026-12-01",
   "source_snapshot": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
   "source_of_truth": "registry.json",
@@ -603,12 +603,12 @@
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
-    "automation_paused": false,
-    "pause_reason": null,
+    "automation_paused": true,
+    "pause_reason": "Actual scheduler state rechecked as disabled; manual preflight continuation, no unauthorized automatic reactivation.",
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; staged approved upgrade artwork and registry-derived progress; remaining applicable G00 security, restore, writer lock, admin and deployment gates required before first G01 dispatch.",
+    "preflight": "IN_PROGRESS; live S3 image repair, Z1 official index refresh and Android QA dependency repair verified; remaining applicable CVE, private restore, first-batch dependency/lock and authorized L1 administration gates.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -623,7 +623,7 @@
         "production-release",
         "dns-cutover"
       ],
-      "state": "COORDINATOR_IMPLEMENTED_AND_ISOLATED_TESTED; WRITER_INTEGRATION_AND_LIVE_RELEASE_FENCING_NOT_VERIFIED",
+      "state": "LIVE_MANUAL_CROSS_HOST_WRITER_LEASE_FENCING_AND_LOCAL_LOCKS_VERIFIED_FOR_S3_ROLLOUT_AND_ANDROID_QA; ALL_DISPATCH_MIGRATION_AND_DNS_WRITER_INTEGRATION_NOT_YET_VERIFIED",
       "rule": "Use live atomic lease/fencing and verified owner, expiry, heartbeat; never equate public JSON with a live lock; stale lease requires proof and reconciliation; release only own lease."
     },
     "approval": "2026-12-02: user authorized target VPS updates and implementation through formal release and full acceptance subject to original gates; user personally completed W1/Z1 reset. No new reset, unverified DNS cutover, retirement, or expansion of scope authorized.",
@@ -693,7 +693,7 @@
       }
     },
     "target_vps_patch": {
-      "status": "PARTIAL_VERIFIED_OS_PACKAGES_KERNEL_SERVICE_HEALTH",
+      "status": "TARGET_OS_HEALTH_AND_KNOWN_S3_ANDROID_REPAIRS_VERIFIED_CURRENT_CVE_RECONCILIATION_PENDING",
       "scope": [
         "W1",
         "Z1",
@@ -705,12 +705,12 @@
       ],
       "criteria": "Official updates, safe restart when required, current kernel, security residual review, dependency health, access and backup read/restore validation. Stagger storage and backup hosts; no destructive cleanup.",
       "checkpoint": {
-        "W1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_ENDED_NO_PENDING_CANDIDATES",
-        "Z1": "DPKG_APT_CLEAN_PATCHED_KERNEL_STALE_SERVICES_ZERO_INDEX_REFRESH_ENDED_WITH_TIMEOUT_WARNING_REVIEW_REQUIRED",
-        "S3": "OS_HEALTH_AUTH_READ_PASS_OPENSSL_IMAGES_AND_OVERRIDES_STAGED_ROLLOUT_PENDING",
-        "Android": "INDEX_REFRESH_PASS_STALE_SERVICES_ZERO_EMULATOR_BOOT_AND_ADB_PASS",
+        "W1": "PATCHED_KERNEL_DPKG_APT_CLEAN_STALE_SYSTEM_SERVICES_ZERO",
+        "Z1": "OFFICIAL_INDEX_REFRESH_EXIT_0_CANDIDATES_ZERO_DPKG_APT_CLEAN",
+        "S3": "LIVE_PATCHED_OPENSSL_3.5.10-r0_5_OF_5_PINNED_HEALTH_MOUNTS_AND_AUTHENTICATED_ORIGIN_SHA256_RANGE_PASS",
+        "Android": "LEGACY_QA_PLAYWRIGHT_1.55.1_NPM_AUDIT_ZERO_EMULATOR_BOOT_PASS_BROWSER_RUNTIME_REVALIDATION_PENDING",
         "L1": "EXCLUDED_READONLY",
-        "evidence": "evidence/ueo/2026-12-02-1124.md"
+        "evidence": "evidence/ueo/2026-12-02-1147.md"
       },
       "grub_exception": {
         "status": "PACKAGE_CONFIGURATION_REPAIRED_BOOTLOADER_REINSTALL_DEFERRED",
@@ -921,9 +921,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_RESPONSIVE_TESTS_PASS_STORAGE_PATCH_STAGED",
+    "status": "G00_LIVE_STORAGE_AND_QA_REPAIRS_VERIFIED_REMAINING_GATES",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Responsive clipping fixed; six Chromium isolated viewport tests and dynamic polling passed. Two S3 patched images and image-only overrides validated. Live S3/L1 unchanged.",
+    "note": "S3 five live patched containers and persistent Compose pins verified; Z1 index refresh exit 0; Android legacy Playwright 1.55.1 and live npm audit 0; primary DB/encrypted backup checksums pass. Actual manual cross-host leases released. Authorized L1 admin browser context unavailable. Scheduler actually paused.",
     "local_dependency_audit": {
       "projects": 13,
       "tasks": 1280,
@@ -935,9 +935,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T11:24:00+08:00",
+      "updated_at": "2026-12-02T11:47:31+08:00",
       "confidence": "LOW",
-      "reason": "S3 OpenSSL patched images and image-only Compose overrides ready; actual gated rolling rollout, authenticated read and current CVE verification pending; W1/Z1 current CVE reconciliation, Z1 successful official index refresh evidence, Android legacy QA Playwright applicability; Applicable private asset access and independent restoration evidence; First-batch cross-project dependency and writer lock/fence integration; L1 actual-network browser and authorized administrator end-to-end, public route isolation and reversible activation",
+      "reason": "Current CVE reconciliation against post-patch runtime versions and applicable unfixable findings; S3 live OpenSSL patch and Android dependency audit verified; Applicable private asset authenticated access and independent restoration evidence reconciliation; primary DB and encrypted archive integrity rechecked; First-batch cross-project dependency and all applicable writer lock/fence integration; actual manual cross-host release and component writes verified; L1 actual-network browser and authorized administrator end-to-end, public route/API isolation and reversible activation",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1019,28 +1019,26 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1124.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1147.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
-      "S3 OpenSSL patched images and image-only Compose overrides ready; actual gated rolling rollout, authenticated read and current CVE verification pending",
-      "W1/Z1 current CVE reconciliation, Z1 successful official index refresh evidence, Android legacy QA Playwright applicability",
-      "Applicable private asset access and independent restoration evidence",
-      "First-batch cross-project dependency and writer lock/fence integration",
-      "L1 actual-network browser and authorized administrator end-to-end, public route isolation and reversible activation"
+      "Current CVE reconciliation against post-patch runtime versions and applicable unfixable findings; S3 live OpenSSL patch and Android dependency audit verified",
+      "Applicable private asset authenticated access and independent restoration evidence reconciliation; primary DB and encrypted archive integrity rechecked",
+      "First-batch cross-project dependency and all applicable writer lock/fence integration; actual manual cross-host release and component writes verified",
+      "L1 actual-network browser and authorized administrator end-to-end, public route/API isolation and reversible activation"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
-      "status": "CONDITIONAL_ON_REMAINING_G00_GATES",
+      "status": "PAUSED_REMAINING_APPLICABLE_G00_GATES",
       "confidence": "LOW",
       "remaining_conditions": [
-        "S3 OpenSSL patched images and image-only Compose overrides ready; actual gated rolling rollout, authenticated read and current CVE verification pending",
-        "W1/Z1 current CVE reconciliation, Z1 successful official index refresh evidence, Android legacy QA Playwright applicability",
-        "Applicable private asset access and independent restoration evidence",
-        "First-batch cross-project dependency and writer lock/fence integration",
-        "L1 actual-network browser and authorized administrator end-to-end, public route isolation and reversible activation"
+        "Current CVE reconciliation against post-patch runtime versions and applicable unfixable findings; S3 live OpenSSL patch and Android dependency audit verified",
+        "Applicable private asset authenticated access and independent restoration evidence reconciliation; primary DB and encrypted archive integrity rechecked",
+        "First-batch cross-project dependency and all applicable writer lock/fence integration; actual manual cross-host release and component writes verified",
+        "L1 actual-network browser and authorized administrator end-to-end, public route/API isolation and reversible activation"
       ],
-      "rule": "First dependency-ready G01 batch after applicable gates pass; no unconditional ETA."
+      "rule": "Verify applicable gates before first G01 dispatch; no automatic reactivation or fabricated ETA."
     }
   }
 }
