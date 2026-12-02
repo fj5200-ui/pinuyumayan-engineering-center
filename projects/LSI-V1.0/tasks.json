@@ -178,11 +178,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "legacy_engineering_ids": [],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact deployed source revisions and all 137 original Web/CMS entries reconciled with live manifests; native, historical and functional coverage not complete."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -201,11 +210,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "legacy_engineering_ids": [],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact deployed source revisions and all 137 original Web/CMS entries reconciled with live manifests; native, historical and functional coverage not complete."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -339,11 +357,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "legacy_engineering_ids": [],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact deployed source revisions and all 137 original Web/CMS entries reconciled with live manifests; native, historical and functional coverage not complete."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -385,11 +412,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1449.md",
+        "control/G00-LIVE-BASELINE.json"
+      ],
       "legacy_engineering_ids": [],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact deployed source revisions and all 137 original Web/CMS entries reconciled with live manifests; native, historical and functional coverage not complete."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
