@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-02T15:39:37+08:00",
+  "observed_at": "2026-12-02T15:58:15+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -53,6 +53,14 @@
         "runtime_content_checks": 3,
         "release_status": "NOT_DEPLOYED_NOT_APPROVED"
       }
+    },
+    {
+      "id": "MAINTENANCE_PROGRESS_NONROOT_BIND",
+      "status": "RESOLVED_VERIFIED_ISOLATED",
+      "resolution": "Verified the approved four-file public directory, corrected W1 public-child mode 0700 to 0755 (private parent retained), same running UID1000 API candidate observed real GitHub projection atomic replacement under read-only directory bind; Compose missing source/path fails closed.",
+      "compose": "control/upgrade-mode/compose.maintenance-progress.yml",
+      "evidence": "evidence/ueo/2026-12-02-1558.md",
+      "production_status": "NOT_DEPLOYED"
     }
   ],
   "open": [
@@ -73,8 +81,8 @@
     {
       "id": "MAINTENANCE_RUNTIME_RELEASE_CHAIN",
       "status": "OPEN_NOT_RELEASE_APPROVED",
-      "scope": "SSO corrected-test regression, executor/driver, notice and progress binding, real authorized management access and rollback",
-      "resolution_condition": "Authorized supported runtime test evidence, approval and live lease/fencing, exact production profiles and actual reversible activation. Do not retry/bypass blocked actions.",
+      "scope": "Actual corrected SSO/MFA retest, request consumer/executor/driver/recovery, applied notice and authenticated CMS API, real management access and reversible production activation",
+      "resolution_condition": "Actual authorized supported runtime and protected endpoint evidence, independent approval and live lease/fencing, applied notice publication, exact production profile and rollback. Isolated Web/CMS basic startup and dynamic progress mount already verified; do not repeat those without changed evidence or bypass blocked actions.",
       "owner": "IAM-VNext / ADM-V9 / INF-V2 / BAPI-V1.0"
     },
     {
