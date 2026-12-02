@@ -404,7 +404,8 @@
         "evidence/ueo/2026-12-02-1147.md",
         "evidence/ueo/2026-12-02-1449.md",
         "control/G00-LIVE-BASELINE.json",
-        "evidence/ueo/2026-12-02-1651.md"
+        "evidence/ueo/2026-12-02-1651.md",
+        "evidence/ueo/2026-12-02-2000.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -460,6 +461,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Five-host read-only resource snapshot; S3 pre/post I/O wait 0%, mid-batch overlap not confirmed; L1 unchanged 93% root and 47 failed units."
         }
       ],
       "release": null,
@@ -2187,12 +2193,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-2000.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "64 additional independent copies verified; cumulative 4086/49535 with full readback of current receipts and SQLite integrity. Full original backup/recovery acceptance remains pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -2319,7 +2333,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1633.md",
-        "evidence/ueo/2026-12-02-1651.md"
+        "evidence/ueo/2026-12-02-1651.md",
+        "evidence/ueo/2026-12-02-2000.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2335,6 +2350,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "64 additional independent copies verified; cumulative 4086/49535 with full readback of current receipts and SQLite integrity. Full original backup/recovery acceptance remains pending."
         }
       ],
       "release": null,
@@ -2362,7 +2382,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1633.md",
-        "evidence/ueo/2026-12-02-1651.md"
+        "evidence/ueo/2026-12-02-1651.md",
+        "evidence/ueo/2026-12-02-2000.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2378,6 +2399,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "64 additional independent copies verified; cumulative 4086/49535 with full readback of current receipts and SQLite integrity. Full original backup/recovery acceptance remains pending."
         }
       ],
       "release": null,
