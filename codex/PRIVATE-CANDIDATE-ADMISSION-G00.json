@@ -12,7 +12,7 @@
       "id": "CX-G00-005A",
       "role": "CODEX-03",
       "lane": "C",
-      "status": "READY_MANUAL_CANDIDATE",
+      "status": "STATIC_CANDIDATE_ACCEPTED_MERGED",
       "original_tasks": [
         {
           "project": "INF-V2",
@@ -29,13 +29,28 @@
         "Executable static tests using synthetic fixtures, with negative tests for shared resources, hardcoded global names, fixed port collision and external volume/network. Docker Compose config rendering only if the existing environment permits offline non-starting validation; no docker up or external connections.",
         "Actual test results, candidate source SHA, diff, limitations, original IDs and independent PR; never assert actual writer enforcement, full parent acceptance or deployment."
       ],
-      "production_authority": false
+      "production_authority": false,
+      "review": {
+        "status": "STATIC_CANDIDATE_ACCEPTED_MERGED",
+        "pr": 1,
+        "independent_static_tests": {
+          "passed": 12,
+          "total": 12
+        },
+        "independent_compose_config_cases": {
+          "passed": 2,
+          "total": 2
+        },
+        "production_verified": false,
+        "original_task_accepted": false,
+        "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-review.md"
+      }
     },
     {
       "id": "CX-G00-005B",
       "role": "CODEX-04",
       "lane": "E",
-      "status": "READY_MANUAL_CANDIDATE",
+      "status": "CHANGES_REQUIRED",
       "original_tasks": [
         {
           "project": "INF-V2",
@@ -56,7 +71,31 @@
         "Add executable offline tests for local COPY, stage-to-stage COPY, missing/held inputs, ignore rules, ARG and unrecognized constructs. Fail closed on incomplete context; no Docker image builds or service start.",
         "Provide reproducible test commands, actual exits, candidate revision, independent PR and exact limitations. No original completion count, no production or actual writer claim."
       ],
-      "production_authority": false
+      "production_authority": false,
+      "review": {
+        "status": "CHANGES_REQUIRED",
+        "pr": 2,
+        "independent_original_tests": {
+          "passed": 27,
+          "total": 27
+        },
+        "additional_semantic_cases": {
+          "passed": 0,
+          "total": 3
+        },
+        "production_verified": false,
+        "original_task_accepted": false,
+        "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-review.md"
+      },
+      "rework": {
+        "branch": "existing package branch; update existing private PR #2 only",
+        "requirements": [
+          "Separate ARG and ENV scopes; implement ENV precedence over same-name ARG, including inherited ENV and explicit --build-arg. Preserve correct stage-local and inherited ARG semantics.",
+          "Correct existing ENV precedence test and add the three independent negative cases (same stage, inherited ENV, explicit argument), plus corresponding positive cases and inherited ARG coverage. No disabling tests.",
+          "Preserve held-input detection and original required coverage; re-run offline tests, actual source static input checks and receipt. No Docker image build or service start; no original acceptance."
+        ],
+        "reference": "https://docs.docker.com/reference/dockerfile/#using-arg-variables"
+      }
     }
   ],
   "common_rules": [
