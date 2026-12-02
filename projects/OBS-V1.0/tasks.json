@@ -334,7 +334,20 @@
       "rollback_plan": null,
       "blockers": [],
       "execution_lock": null,
-      "next_task": null
+      "next_task": null,
+      "latest_isolated_candidate": {
+        "scope": "ISOLATED_G01_CHILD_ONLY",
+        "status": "CANDIDATE_PR_OPEN",
+        "pr": 9,
+        "head": "45ce84af24f850144fe1c38ae066c02ccd190ac8",
+        "tests": {
+          "passed": 13,
+          "total": 13
+        },
+        "evidence": "evidence/ueo/2026-12-03-0232.md",
+        "original_task_accepted": false,
+        "production_verified": false
+      }
     },
     {
       "id": "OBS02",
