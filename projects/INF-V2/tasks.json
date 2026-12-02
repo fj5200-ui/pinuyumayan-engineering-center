@@ -614,7 +614,8 @@
         "evidence/ueo/2026-12-02-1203.md",
         "evidence/ueo/2026-12-02-1339.md",
         "evidence/ueo/2026-12-02-1522.md",
-        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "evidence/ueo/2026-12-02-1633.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -660,6 +661,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "22 running container roles inventoried, 37 backup checksum records passed, all three workspace build content fingerprints retained under actual staging lease. Complete restore, release packaging, all applicable writer and production gates remain pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual isolated file-level restoration of 8842 retained TTS records passed; original backups unchanged, excludes obsolete projects, not full cross-host/audio/private asset restoration."
         }
       ],
       "release": null,
@@ -2291,12 +2297,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1633.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual isolated file-level restoration of 8842 retained TTS records passed; original backups unchanged, excludes obsolete projects, not full cross-host/audio/private asset restoration."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -2320,12 +2334,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1633.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual isolated file-level restoration of 8842 retained TTS records passed; original backups unchanged, excludes obsolete projects, not full cross-host/audio/private asset restoration."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
