@@ -1,0 +1,3 @@
+# AQM01 isolated inventory candidate
+
+UEO candidate child only. Original AQM01 has no local prerequisite; related modules retain their own feature and acceptance ownership. This tool classifies exact Git tree metadata only, does not run any discovered test, access live services, or read blob contents. Run `git ls-tree -rz <exact-sha> | python3 -B inventory.py --revision <exact-sha>` in an approved isolated repository. Run `python3 -B -m unittest -v test_inventory` for synthetic fixtures. Review all residual classes, reconcile source scope and exact-version test receipts before claiming a complete inventory. No automatic runner dispatch, production authority or original-task acceptance.
