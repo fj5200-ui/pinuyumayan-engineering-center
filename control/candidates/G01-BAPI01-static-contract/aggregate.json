@@ -1,0 +1,32 @@
+{
+  "ambiguous_shared_shapes": 0,
+  "duplicate_operation_ids": 0,
+  "exact_method_and_parameter_name_matches": 418,
+  "inventory_duplicate_shapes": 0,
+  "inventory_handlers": 595,
+  "inventory_only_shapes": 176,
+  "inventory_route_entries": 594,
+  "inventory_unique_shapes": 594,
+  "openapi_duplicate_shapes": 0,
+  "openapi_only_shapes": 5,
+  "openapi_operation_entries": 423,
+  "openapi_path_items": 336,
+  "openapi_unique_shapes": 423,
+  "production_verified": false,
+  "runtime_verified": false,
+  "scope": "STATIC_DECLARATION_COMPARISON_ONLY",
+  "shape_only_parameter_name_mismatches": 0,
+  "status": "REVIEW_REQUIRED",
+  "unsupported": {
+    "inventory_path": 1,
+    "openapi_path": 1
+  },
+  "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+  "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
+  "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+  "synthetic_tests": {
+    "passed": 14,
+    "total": 14
+  },
+  "source_archive_openapi_byte_equivalence": true
+}
