@@ -1086,7 +1086,7 @@
     "phase": "G00",
     "status": "G00_MULTILANE_CONFIGURED_A_E_SMOKE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Adopted five-lane single coordinator contract; actual independent A/E leases and same-scope conflict rejection verified. A single-worker restoration resumed and 64 new objects verified; total 4022 independent copies, remaining 45513. Other lanes dispatch only eligible original G00 work.",
+    "note": "A bounded 64-object batch and complete current receipt readback passed. E recorded scoped original-task evidence; no original acceptance count changed. Other lanes remain subject to actual eligibility.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1102,9 +1102,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T19:33:43+08:00",
+      "updated_at": "2026-12-02T20:05:34+08:00",
       "confidence": "LOW",
-      "reason": "Published corpus recovery 4022/49535 independently stored and hash verified; 45513 remain plus applicable private assets/full independent recovery. Source health verified, single-worker 64-object batch passed; continue bounded A lane independently of B–E.; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; independent multi-lane dispatch configured, actual overall throughput not established.",
+      "reason": "Published corpus recovery 4086/49535 independently stored and hash verified; 45449 remain plus applicable private assets/full independent recovery. Latest 64-object single-worker batch passed; source pre/post health passed, concurrent sampling overlap not confirmed. Next batch requires valid overlapping monitoring.; Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; independent multi-lane dispatch configured, actual overall throughput not established.",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1184,13 +1184,19 @@
           "remaining": "PENDING_ESTIMATE",
           "completion": "PENDING_ESTIMATE"
         }
+      },
+      "public_corpus_conditional_cadence": {
+        "remaining_objects": 45449,
+        "at_64_per_hour_batches": 711,
+        "at_128_per_hour_batches": 356,
+        "scope": "Conditional uninterrupted batch cadence only, not G00 completion forecast."
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1934-multilane.md",
-    "latest_run": "2026-12-02T09:00:00+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-02-2000.md",
+    "latest_run": "2026-12-02T20:00:08+08:00",
     "stage": "G00",
     "blockers": [
-      "Published corpus recovery 4022/49535 independently stored and hash verified; 45513 remain plus applicable private assets/full independent recovery. Source health verified, single-worker 64-object batch passed; continue bounded A lane independently of B–E.",
+      "Published corpus recovery 4086/49535 independently stored and hash verified; 45449 remain plus applicable private assets/full independent recovery. Latest 64-object single-worker batch passed; source pre/post health passed, concurrent sampling overlap not confirmed. Next batch requires valid overlapping monitoring.",
       "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
@@ -1199,7 +1205,7 @@
       "status": "G00_LIMITED_CONTINUATION_ACTIVE_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Published corpus recovery 4022/49535 independently stored and hash verified; 45513 remain plus applicable private assets/full independent recovery. Source health verified, single-worker 64-object batch passed; continue bounded A lane independently of B–E.",
+        "Published corpus recovery 4086/49535 independently stored and hash verified; 45449 remain plus applicable private assets/full independent recovery. Latest 64-object single-worker batch passed; source pre/post health passed, concurrent sampling overlap not confirmed. Next batch requires valid overlapping monitoring.",
         "Applicable first-batch task contracts and actual writer enforcement remain; initial Z1 co-located physical placement and bounded capacity, I/O and public S3 delivery baseline verified",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
@@ -1325,18 +1331,18 @@
     "corpus_crosshost_restore": {
       "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
       "total": 49535,
-      "verified": 4022,
-      "remaining": 45513,
-      "verified_bytes": 569106584,
+      "verified": 4086,
+      "remaining": 45449,
+      "verified_bytes": 576554169,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "75e65768481804877f7ebeb39369b642a5f850e4bca8b6e318ddac90a22d3cdf",
+      "receipt_sha256": "ec5ab0146e8e7ce71ca448bffeaf1fecc452ea0bfda5bb71b1aea318bf6893ef",
       "tested_r2_objects_per_second": 8.31,
       "conditional_remaining_active_transfer_minutes": null,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-02-1934-multilane.md",
-      "completed_batches": 6,
+      "evidence": "evidence/ueo/2026-12-02-2000.md",
+      "completed_batches": 7,
       "latest_long_job": "STOPPED_RECONCILED",
       "uncommitted_temp_files": 0,
       "local_locks_free": true,
@@ -1345,12 +1351,14 @@
       "next_worker_limit": 1,
       "latest_batch_verified": 64,
       "latest_batch_failed": 0,
-      "latest_single_worker_objects_per_second": 4.99219968798752,
+      "latest_single_worker_objects_per_second": 5.512489233419466,
       "source_health_http": 200,
       "source_pre_iowait_pct": [
         0,
         0
-      ]
+      ],
+      "source_during_sample": "NOT_CONFIRMED_OVERLAP",
+      "source_after_iowait_pct": 0
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
