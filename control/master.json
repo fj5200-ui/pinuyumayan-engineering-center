@@ -608,7 +608,7 @@
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei."
   },
   "gates": {
-    "preflight": "IN_PROGRESS; candidate basic frontend startup and actual same-container dynamic progress mount verified; mandatory security, restore, protected runtime and live activation gates remain.",
+    "preflight": "IN_PROGRESS; read-only recovery classifier and local observation collector verified in isolation, all required live runtime, security, restore and release gates retained.",
     "write": "DENY_BY_DEFAULT",
     "current_tasks": {
       "backup": "Pre-reset backup automation paused; do not restart.",
@@ -722,6 +722,18 @@
           "compose": "control/upgrade-mode/compose.maintenance-progress.yml",
           "compose_sha256": "5999c404cca45bc5cdd3f394c0d4f060f968f0c5336486a0c602c8b41b3b32f7",
           "evidence": "evidence/ueo/2026-12-02-1558.md"
+        },
+        "recovery_evidence": {
+          "status": "READONLY_COMPONENTS_STAGED_ISOLATED_TESTS_PASS",
+          "classifier_tests": 26,
+          "collector_tests": 10,
+          "real_proxy_observation_groups": 2,
+          "automatic_write": false,
+          "classifier_sha256": "11af5fd9a74c577fae527ecef9d96226e72790d04578ae452bcac60a0a8e3bff",
+          "collector_sha256": "5aac045ec0cabe8055731e8d37152ddee965667c7b1af65c1ce27d674679e058",
+          "actual_db_snapshot_reader": "NOT_VERIFIED",
+          "release_reconciliation": "NOT_VERIFIED",
+          "evidence": "evidence/ueo/2026-12-02-1615.md"
         }
       }
     },
@@ -979,9 +991,9 @@
   "runtime_checkpoint": {
     "date": "2026-12-02",
     "phase": "G00",
-    "status": "G00_CANDIDATE_FRONTEND_STARTUP_AND_DYNAMIC_PROGRESS_BIND_VERIFIED",
+    "status": "G00_READONLY_RECOVERY_COMPONENTS_AND_REAL_PROXY_OBSERVATION_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "Actual Web and CMS loopback startup verified. Fixed W1 public asset directory nonroot permission, tested same running API candidate validator observing real atomic progress refresh. Compose readonly directory contract and missing path rejection pass; no production activation.",
+    "note": "New read-only recovery classifier and stable local evidence collector staged, 26+10+2 groups passed including actual loopback Caddy read-only observations. Existing SSO dependency source reviewed; no new allowlist, recovery write, production release or dispatch.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -997,9 +1009,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T15:58:15+08:00",
+      "updated_at": "2026-12-02T16:14:59+08:00",
       "confidence": "LOW",
-      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests; Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; Maintenance r2 corrected SSO retest, real executor/driver/recovery, applied notice, authenticated CMS endpoint and authorized reversible L1 activation pending; isolated Web/CMS startup and live readonly progress mount verified",
+      "reason": "Actual current CVE evaluation and applicability pending; prior tool restriction preserved; Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests; Actual first-batch cross-project semantic contracts and applicable writer enforcement pending; Maintenance r2 corrected SSO retest, actual authorized DB snapshots and executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; isolated frontend startup, dynamic progress bind, and readonly recovery evidence components verified",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1081,14 +1093,14 @@
         }
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-1558.md",
+    "latest_evidence": "evidence/ueo/2026-12-02-1615.md",
     "latest_run": "2026-12-02T09:00:00+08:00",
     "stage": "G00",
     "blockers": [
       "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
       "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
       "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending",
-      "Maintenance r2 corrected SSO retest, real executor/driver/recovery, applied notice, authenticated CMS endpoint and authorized reversible L1 activation pending; isolated Web/CMS startup and live readonly progress mount verified"
+      "Maintenance r2 corrected SSO retest, actual authorized DB snapshots and executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; isolated frontend startup, dynamic progress bind, and readonly recovery evidence components verified"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
     "first_dispatch_forecast": {
@@ -1098,9 +1110,9 @@
         "Actual current CVE evaluation and applicability pending; prior tool restriction preserved",
         "Applicable private asset authorized access and full independent restore coverage pending; do not repeat verified manifests",
         "Actual first-batch cross-project semantic contracts and applicable writer enforcement pending",
-        "Maintenance r2 corrected SSO retest, real executor/driver/recovery, applied notice, authenticated CMS endpoint and authorized reversible L1 activation pending; isolated Web/CMS startup and live readonly progress mount verified"
+        "Maintenance r2 corrected SSO retest, actual authorized DB snapshots and executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; isolated frontend startup, dynamic progress bind, and readonly recovery evidence components verified"
       ],
-      "rule": "No automatic reactivation or blocked-operation bypass; no repeat of verified work without new evidence; no invented ETA."
+      "rule": "Do not repeat closed component tests without changed evidence; no blocked-operation bypass or release without actual applicable acceptance."
     },
     "source_contract_audit": {
       "source_commit": "f85f7c757a79fd4a7fa860cb1616db1d243e7a85",
