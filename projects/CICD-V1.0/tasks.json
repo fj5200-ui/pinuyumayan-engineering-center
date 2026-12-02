@@ -777,7 +777,9 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1522.md",
-        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
       ],
       "test_evidence": [],
       "commit": null,
@@ -789,6 +791,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual pinned source, three full workspace builds, unchanged lockfile and 6362 local content file fingerprints; source audit and build manifest available, not final release package or original task pass."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact original Dockerfiles and source/lockfile/r2 patch verified. Three Linux amd64 candidate images built on W1; all isolated content checks and OCI archive 27 blob SHA256 checks pass. No deployment or full original acceptance claimed."
         }
       ],
       "deployment_version": null,
@@ -1092,7 +1099,9 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1522.md",
-        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json"
+        "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
       ],
       "test_evidence": [],
       "commit": null,
@@ -1104,6 +1113,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual pinned source, three full workspace builds, unchanged lockfile and 6362 local content file fingerprints; source audit and build manifest available, not final release package or original task pass."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact original Dockerfiles and source/lockfile/r2 patch verified. Three Linux amd64 candidate images built on W1; all isolated content checks and OCI archive 27 blob SHA256 checks pass. No deployment or full original acceptance claimed."
         }
       ],
       "deployment_version": null,
