@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-02T15:39:37+08:00",
+  "status": "ACTIVE_PROBLEM_DISPOSITION",
+  "policy": "Close specific verified root causes, do not repeat closed inventory. Reopen only if source, environment or evidence changes. Original task acceptance and release gates are unchanged.",
+  "evidence": "evidence/ueo/2026-12-02-1540.md",
+  "closed": [
+    {
+      "id": "W1_CONTAINER_BUILD_ENVIRONMENT",
+      "status": "RESOLVED_VERIFIED",
+      "resolution": "Official Docker Engine 29.1.3, Buildx 0.30.1, Compose 2.40.3 installed on W1; active; package integrity pass; no public Docker TCP listener."
+    },
+    {
+      "id": "LIVE_DB_CATALOG_ACCESS",
+      "status": "RESOLVED_VERIFIED",
+      "resolution": "Existing configured local database identity and read-only mode verified for all three non-template databases; private structural catalog saved and hash checked.",
+      "catalog": {
+        "databases": 3,
+        "schemas": 6,
+        "tables": 247,
+        "views": 7,
+        "indexes": 609,
+        "sequences": 6,
+        "columns": 2421,
+        "constraints": 1554,
+        "foreign_keys": 403,
+        "triggers": 42,
+        "routines": 1957,
+        "extension_installations": 10,
+        "database_bytes": 649102361,
+        "private_catalog_sha256": "41ffebdc7b88a5f38cc7dcc190e49e4dead4e6f7e031164228ec10302adea135",
+        "catalog_scope": "Structural metadata only, no data rows or complete DDL."
+      }
+    },
+    {
+      "id": "CLEAN_BUILD_CONTEXT",
+      "status": "RESOLVED_VERIFIED",
+      "resolution": "Two env example files identified and excluded under original dockerignore; exact six build contract files and 14-file r2 patch verified."
+    },
+    {
+      "id": "MAINTENANCE_R2_CANDIDATE_IMAGE_PACKAGING",
+      "status": "RESOLVED_VERIFIED_CANDIDATE_ONLY",
+      "resolution": "All three original-Dockerfile Linux amd64 candidate images built, isolated content checks passed, OCI archive verified. Initial index/config hash mismatch corrected by verifying actual descriptor hierarchy.",
+      "archive": {
+        "bytes": 169351168,
+        "sha256": "35cc7d322206868f4abde12de29574d5df2ffc4d9285af55c29782717e2f5557",
+        "verified_oci_blobs": 27,
+        "images": {
+          "api": "sha256:b74f54a35ef59058ff55e106d22773315514b034453b172eaae34990caa43c9c",
+          "cms": "sha256:1900bec1296d223eebd64fe641d36a36d64731a3e93d3f4f5aaa4fe8486ae4c7",
+          "web": "sha256:8c5c373cc3f27852a61353d8af0d43ee1c5fbe2a1d3deaca2ea518f4233b8d2b"
+        },
+        "runtime_content_checks": 3,
+        "release_status": "NOT_DEPLOYED_NOT_APPROVED"
+      }
+    }
+  ],
+  "open": [
+    {
+      "id": "CURRENT_CVE_APPLICABILITY",
+      "status": "BLOCKED_TOOL_RESTRICTION",
+      "scope": "Actual postpatch evaluation and residual risk reconciliation",
+      "resolution_condition": "Obtain actual authorized supported security audit results for current inventory and applicability. Do not bypass blocked tool calls.",
+      "owner": "INF-V2"
+    },
+    {
+      "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
+      "status": "OPEN_SCOPE_RECONCILIATION",
+      "scope": "Only assets/restore domains lacking evidence",
+      "resolution_condition": "Actual authorized private object access and independent restoration evidence covering missing domains; no unnecessary repeat of passed manifests.",
+      "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0"
+    },
+    {
+      "id": "MAINTENANCE_RUNTIME_RELEASE_CHAIN",
+      "status": "OPEN_NOT_RELEASE_APPROVED",
+      "scope": "SSO corrected-test regression, executor/driver, notice and progress binding, real authorized management access and rollback",
+      "resolution_condition": "Authorized supported runtime test evidence, approval and live lease/fencing, exact production profiles and actual reversible activation. Do not retry/bypass blocked actions.",
+      "owner": "IAM-VNext / ADM-V9 / INF-V2 / BAPI-V1.0"
+    },
+    {
+      "id": "FIRST_BATCH_CONTRACT_AND_WRITER_INTEGRATION",
+      "status": "OPEN",
+      "scope": "Actual applicable task-level cross-project contracts, release and migration writers",
+      "resolution_condition": "Use measured catalogs/builds as shared evidence; resolve each applicable original contract and actual writer enforcement, no whole-project hard-edge invention.",
+      "owner": "INF-V2 / NSR-V1.0 / CICD-V1.0"
+    }
+  ],
+  "constraints": [
+    "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
+    "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
+  ]
+}
