@@ -320,11 +320,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1540.md",
+        "control/G00-ISSUE-DISPOSITION.json"
+      ],
       "legacy_engineering_ids": [],
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Three live L1 databases queried in read-only mode with existing configured identity. Structural catalog 247 tables, 2421 columns, 609 indexes, 403 FKs and associated metadata privately preserved and hash verified. Complete row counts, historical equivalence and full original acceptance remain pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
