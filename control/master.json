@@ -949,11 +949,31 @@
       "formal_active_scope": "G00_ONLY",
       "candidate_scope": "G00_PLUS_INDEPENDENT_G01_ISOLATED_CANDIDATES",
       "full_g01_dispatch": false,
-      "actual_candidate_jobs_started": 5,
+      "actual_candidate_jobs_started": 6,
       "original_g00_completion": false,
       "source_restore_gate": "OPEN_AFFECTED_OPERATIONS_ONLY",
       "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md",
       "latest_candidate": {
+        "project": "SDG-V1.1",
+        "task_id": "SDG01",
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "pr": 10,
+        "head": "412a632940d46867eb821a377c36bbd1917509da",
+        "base": "de3f9eb7853d06ab814955ac8f84c06daa4fafc4",
+        "tests": {
+          "passed": 12,
+          "total": 12
+        },
+        "partial_asset_categories": 5,
+        "total_asset_categories": 7,
+        "unknown_categories": [
+          "domain",
+          "external_service"
+        ],
+        "original_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0445.md"
+      },
+      "previous_candidate": {
         "project": "OBS-V1.0",
         "task_id": "OBS01",
         "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
@@ -978,29 +998,6 @@
         "runtime_verified": false,
         "formal_acceptance": false,
         "evidence": "evidence/ueo/2026-12-03-0232.md"
-      },
-      "previous_candidate": {
-        "project": "DBM-V1.0",
-        "task_id": "DBM01",
-        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
-        "pr": 8,
-        "head": "f64ae8de07514e62cd72a1dd4395f159dfc10472",
-        "base": "99ce87cd32a3b1f1767f45bc039fa9cba7636d32",
-        "tests": {
-          "passed": 15,
-          "total": 15
-        },
-        "snapshot_sha256": "41ffebdc7b88a5f38cc7dcc190e49e4dead4e6f7e031164228ec10302adea135",
-        "fk_targets_resolved": 403,
-        "fk_total": 403,
-        "structural_findings": 0,
-        "review_flags": {
-          "domain_identity_missing": 8,
-          "extension_schema_outside_capture": 3,
-          "security_definer_review": 3
-        },
-        "formal_acceptance": false,
-        "evidence": "evidence/ueo/2026-12-03-0151.md"
       },
       "latest_attempt": {
         "task_id": "CICD25",
@@ -1917,31 +1914,34 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-0416.md",
-      "observed_at": "2026-12-03T04:23:32+08:00",
+      "evidence": "evidence/ueo/2026-12-03-0445.md",
+      "observed_at": "2026-12-03T04:49:31+08:00",
       "active_lanes": [
+        "D",
         "E"
       ],
       "read_only_review_lanes": [
         "A"
       ],
-      "cicd17": {
-        "status": "PARTIAL_REPOSITORY_AND_WORKSPACE_METADATA_VERIFIED",
-        "visible_repositories": 8,
-        "public": 7,
-        "private": 1,
-        "exact_refs_checked": 3,
-        "private_application_manifests": 3,
-        "root_manifest_checked": true,
-        "original_acceptance": false
-      },
-      "cicd25": {
-        "status": "BLOCKED_TOOL_RESTRICTION",
-        "base": "9a8db729db0230e7685d46593ef0b3b920ae206b",
-        "tracked_project_paths": 302,
-        "loader_files_created": 0,
-        "tests_executed": 0,
-        "original_acceptance": false
+      "sdg01": {
+        "project": "SDG-V1.1",
+        "task_id": "SDG01",
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "pr": 10,
+        "head": "412a632940d46867eb821a377c36bbd1917509da",
+        "base": "de3f9eb7853d06ab814955ac8f84c06daa4fafc4",
+        "tests": {
+          "passed": 12,
+          "total": 12
+        },
+        "partial_asset_categories": 5,
+        "total_asset_categories": 7,
+        "unknown_categories": [
+          "domain",
+          "external_service"
+        ],
+        "original_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0445.md"
       },
       "restore": {
         "verified": 4405,
@@ -2052,7 +2052,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T04:23:32+08:00",
+    "last_run": "2026-12-03T04:49:31+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
