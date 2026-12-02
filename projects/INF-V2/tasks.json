@@ -403,7 +403,8 @@
         "evidence/ueo/2026-12-02-manual-repair.md",
         "evidence/ueo/2026-12-02-1147.md",
         "evidence/ueo/2026-12-02-1449.md",
-        "control/G00-LIVE-BASELINE.json"
+        "control/G00-LIVE-BASELINE.json",
+        "evidence/ueo/2026-12-02-1651.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -454,6 +455,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Measured all five host resources, service counts and 24h monitoring; actual provider bills, full service purposes and performance tests remain pending."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
         }
       ],
       "release": null,
@@ -615,7 +621,8 @@
         "evidence/ueo/2026-12-02-1339.md",
         "evidence/ueo/2026-12-02-1522.md",
         "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
-        "evidence/ueo/2026-12-02-1633.md"
+        "evidence/ueo/2026-12-02-1633.md",
+        "evidence/ueo/2026-12-02-1651.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -666,6 +673,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual isolated file-level restoration of 8842 retained TTS records passed; original backups unchanged, excludes obsolete projects, not full cross-host/audio/private asset restoration."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
         }
       ],
       "release": null,
@@ -915,12 +927,20 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-02-1651.md"
+      ],
       "host_scope": null,
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -2298,7 +2318,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-1633.md"
+        "evidence/ueo/2026-12-02-1633.md",
+        "evidence/ueo/2026-12-02-1651.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2309,6 +2330,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual isolated file-level restoration of 8842 retained TTS records passed; original backups unchanged, excludes obsolete projects, not full cross-host/audio/private asset restoration."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
         }
       ],
       "release": null,
@@ -2335,7 +2361,8 @@
       "implementation_verified": false,
       "production_verified": false,
       "evidence": [
-        "evidence/ueo/2026-12-02-1633.md"
+        "evidence/ueo/2026-12-02-1633.md",
+        "evidence/ueo/2026-12-02-1651.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2346,6 +2373,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Actual isolated file-level restoration of 8842 retained TTS records passed; original backups unchanged, excludes obsolete projects, not full cross-host/audio/private asset restoration."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual W1/Z1 bounded O_DIRECT baseline, full published corpus manifest transferred, 384 independent audio objects stored and SHA256 readback passed; 49151 objects and other applicable restoration remain, not full task acceptance."
         }
       ],
       "release": null,
