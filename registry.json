@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00 manual preflight: full local DAG, six primary manifests/10 SQLite and secondary checksum, 39 Z1 source version comparisons, isolated public-route fixture verified; residual CVE/restore coverage, first-batch cross contracts, L1 authorized admin activation pending. evidence/ueo/2026-12-02-1203.md",
+      "next_phase": "G00 maintenance control 9-file exact-source patch and isolated 18 test groups pass; full builds, target migration, actual approved request consumer, authorized SSO, formal mode activation and other applicable preflight gates pending. evidence/ueo/2026-12-02-1230.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
