@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T08:11:03+08:00",
+  "observed_at": "2026-12-03T09:39:46+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -501,7 +501,7 @@
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-0804.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-0928.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -678,5 +678,45 @@
     "media_digest": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
     "formal_acceptance": false,
     "evidence": "evidence/ueo/2026-12-03-0804.md"
+  },
+  "latest_android_qa": {
+    "status": "DEBUG_APK_VERIFIED_FRESH_AVD_BOOT_NOT_VERIFIED",
+    "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+    "version_name": "0.2.14",
+    "version_code": 16,
+    "min_sdk": 29,
+    "target_sdk": 36,
+    "debug_signature_v2_verified": true,
+    "abis": 4,
+    "attempts": [
+      {
+        "exit": 255,
+        "cause": "ADB_LOG_TMP_READ_ONLY"
+      },
+      {
+        "exit": 1,
+        "elapsed_seconds": 186.674,
+        "peak_memory_gib": 4,
+        "observed": "ADB daemon and emulator start, boot completion not observed; out-of-recommended-range port warning; exact cause not verified"
+      }
+    ],
+    "installed_existing_unchanged": true,
+    "existing_emulator_boot": 1,
+    "existing_emulator_api": 36,
+    "candidate_installed": false,
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-0928.md"
+  },
+  "latest_api_media_runtime": {
+    "status": "SCOPED_ISOLATED_RUNTIME_CHECKS_PASSED_NOT_DEPLOYED",
+    "tests": {
+      "passed": 7,
+      "total": 7,
+      "api_guard": 2,
+      "worker_argument_validation": 4,
+      "synthetic_audio_transcode": 1
+    },
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-0928.md"
   }
 }
