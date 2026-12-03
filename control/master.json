@@ -1112,6 +1112,33 @@
       "automation_updated": true,
       "automatic_future_reconciliation_observed": false,
       "evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
+    },
+    "maximum_throughput_dispatch": {
+      "status": "EXISTING_AUTOMATION_UPDATED_ACTUAL_MULTIPLE_JOBS_NOT_SUSTAINED_FIVE_LANES",
+      "observed_at": "2026-12-03T12:27:37+08:00",
+      "coordinator_count": 1,
+      "cadence": "existing hourly",
+      "effective_parallel_target_max": 5,
+      "conditional_sixth": true,
+      "host_workspaces": {
+        "W1": 2,
+        "Z1": 2,
+        "Android": 1
+      },
+      "per_w1_z1_job_cpu_max": 2,
+      "per_w1_z1_job_memory_mib_max": 8192,
+      "actual_overlap": {
+        "hosts": [
+          "W1",
+          "Android"
+        ],
+        "window_start": "2026-12-03T12:24:50+08:00",
+        "window_end": "2026-12-03T12:24:53+08:00",
+        "sustained_full_capacity_verified": false
+      },
+      "refill": "Refill eligible independent task slots within actual supported time and leases, without artificial work or repeated unchanged PASS.",
+      "scope": "G00 and previously admitted independent G01 candidates",
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
     }
   },
   "gates": {
@@ -1659,7 +1686,7 @@
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-1155.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md",
     "latest_run": "2026-12-03T10:58:52+08:00",
     "stage": "G00",
     "blockers": [
@@ -1963,27 +1990,100 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-1155.md",
-      "observed_at": "2026-12-03T12:02:47+08:00",
-      "previous_round": "evidence/ueo/2026-12-03-1058.md",
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md",
+      "observed_at": "2026-12-03T12:27:37+08:00",
+      "previous_round": "evidence/ueo/2026-12-03-1155.md",
+      "dispatch": {
+        "status": "EXISTING_AUTOMATION_UPDATED_ACTUAL_MULTIPLE_JOBS_NOT_SUSTAINED_FIVE_LANES",
+        "observed_at": "2026-12-03T12:27:37+08:00",
+        "coordinator_count": 1,
+        "cadence": "existing hourly",
+        "effective_parallel_target_max": 5,
+        "conditional_sixth": true,
+        "host_workspaces": {
+          "W1": 2,
+          "Z1": 2,
+          "Android": 1
+        },
+        "per_w1_z1_job_cpu_max": 2,
+        "per_w1_z1_job_memory_mib_max": 8192,
+        "actual_overlap": {
+          "hosts": [
+            "W1",
+            "Android"
+          ],
+          "window_start": "2026-12-03T12:24:50+08:00",
+          "window_end": "2026-12-03T12:24:53+08:00",
+          "sustained_full_capacity_verified": false
+        },
+        "refill": "Refill eligible independent task slots within actual supported time and leases, without artificial work or repeated unchanged PASS.",
+        "scope": "G00 and previously admitted independent G01 candidates",
+        "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+      },
+      "cx_g00_002_r4": {
+        "status": "UEO_R4_SCOPED_REGRESSION_PASS_PR_OPEN",
+        "pr": 1,
+        "base_commit": "2ab0e9b0d6ea28ff0e3c41891b430f892f092d30",
+        "candidate_commit": "ebb54a255c56dd19b6ead67b43436c6f707dfbbe",
+        "receipt_commit": "674fa7097b11513f73fdfa6bb776ee1ed5d65093",
+        "tests": {
+          "passed": 27,
+          "total": 27,
+          "elapsed_seconds": 31.345
+        },
+        "source_protection_verified": false,
+        "actual_timely_stop_verified": false,
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+      },
+      "clients": {
+        "status": "ISOLATED_HTTP_ASSETS_VERIFIED_NOT_PRODUCT_ACCEPTANCE",
+        "web": {
+          "assets_matched": 5,
+          "missing_asset_http": 200
+        },
+        "cms": {
+          "assets_matched": 5,
+          "missing_asset_http": 404
+        },
+        "isolation": "network none, nonroot, read-only, 2CPU/4GiB per container",
+        "limit": "Web missing-static response HTTP200 unresolved; no live API, SSO or production test.",
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+      },
+      "bundle": {
+        "status": "VERIFIED_TRANSPORT_BUNDLE_NOT_RELEASE_APPROVED",
+        "images": 5,
+        "blob_count": 42,
+        "archive_sha256": "7c9b2fe876f0a97b7df432daac9087e415caad4dc9504171649562dd2d85e1d0",
+        "archive_bytes": 397690880,
+        "api_variants": "Separate API alternatives; compatibility and deployment selection unverified.",
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+      },
+      "android": {
+        "status": "ISOLATED_INSTRUMENTATION_APK_BUILT_NOT_EXECUTED",
+        "started_at": "2026-12-03T12:19:36+08:00",
+        "completed_at": "2026-12-03T12:27:23+08:00",
+        "elapsed_seconds": 466.554,
+        "exit_code": 0,
+        "build_tasks": {
+          "total": 52,
+          "executed": 34,
+          "up_to_date": 18
+        },
+        "test_apk_sha256": "744a5d27d5059ed2fabc577fc57916707f31b2fc6e96db27b61b9ca492097d12",
+        "application_apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+        "application_apk_unchanged": true,
+        "formal_acceptance": false,
+        "instrumentation_execution_verified": false,
+        "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+      },
       "restore": {
         "verified": 4406,
         "total": 49535,
         "remaining": 45129,
-        "new_objects": 1,
-        "new_bytes": 24620,
-        "completed_batches": 12,
-        "quick_check": "ok",
-        "source_monitoring_complete_for_single_batch": true,
-        "actual_timely_stop_verified": false,
-        "peak_iowait_pct": 8.63,
-        "structured_evidence": "evidence/ueo/2026-12-03-1155-corpus-monitor.json"
-      },
-      "bapi_detail_review": {
-        "status": "BLOCKED_TOOL_RESTRICTION_PRIVATE_ROUTE_DETAIL_REVIEW",
-        "scope": "BAPI01 further private route-detail investigation",
-        "disposition": "Do not retry or route around the refused request; prior static aggregate remains unchanged, other admitted engineering continues.",
-        "evidence": "evidence/ueo/2026-12-03-1155.md"
+        "new_objects": 0
       },
       "formal_phase_dispatch": false,
       "original_completion_counts_unchanged": true,
@@ -2078,7 +2178,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T12:02:47+08:00",
+    "last_run": "2026-12-03T12:27:37+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
@@ -2293,6 +2393,65 @@
       "scope": "BAPI01 further private route-detail investigation",
       "disposition": "Do not retry or route around the refused request; prior static aggregate remains unchanged, other admitted engineering continues.",
       "evidence": "evidence/ueo/2026-12-03-1155.md"
+    },
+    "latest_cx_g00_002_r4": {
+      "status": "UEO_R4_SCOPED_REGRESSION_PASS_PR_OPEN",
+      "pr": 1,
+      "base_commit": "2ab0e9b0d6ea28ff0e3c41891b430f892f092d30",
+      "candidate_commit": "ebb54a255c56dd19b6ead67b43436c6f707dfbbe",
+      "receipt_commit": "674fa7097b11513f73fdfa6bb776ee1ed5d65093",
+      "tests": {
+        "passed": 27,
+        "total": 27,
+        "elapsed_seconds": 31.345
+      },
+      "source_protection_verified": false,
+      "actual_timely_stop_verified": false,
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+    },
+    "latest_client_http": {
+      "status": "ISOLATED_HTTP_ASSETS_VERIFIED_NOT_PRODUCT_ACCEPTANCE",
+      "web": {
+        "assets_matched": 5,
+        "missing_asset_http": 200
+      },
+      "cms": {
+        "assets_matched": 5,
+        "missing_asset_http": 404
+      },
+      "isolation": "network none, nonroot, read-only, 2CPU/4GiB per container",
+      "limit": "Web missing-static response HTTP200 unresolved; no live API, SSO or production test.",
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+    },
+    "latest_combined_candidate_bundle": {
+      "status": "VERIFIED_TRANSPORT_BUNDLE_NOT_RELEASE_APPROVED",
+      "images": 5,
+      "blob_count": 42,
+      "archive_sha256": "7c9b2fe876f0a97b7df432daac9087e415caad4dc9504171649562dd2d85e1d0",
+      "archive_bytes": 397690880,
+      "api_variants": "Separate API alternatives; compatibility and deployment selection unverified.",
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+    },
+    "latest_android_instrumentation": {
+      "status": "ISOLATED_INSTRUMENTATION_APK_BUILT_NOT_EXECUTED",
+      "started_at": "2026-12-03T12:19:36+08:00",
+      "completed_at": "2026-12-03T12:27:23+08:00",
+      "elapsed_seconds": 466.554,
+      "exit_code": 0,
+      "build_tasks": {
+        "total": 52,
+        "executed": 34,
+        "up_to_date": 18
+      },
+      "test_apk_sha256": "744a5d27d5059ed2fabc577fc57916707f31b2fc6e96db27b61b9ca492097d12",
+      "application_apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+      "application_apk_unchanged": true,
+      "formal_acceptance": false,
+      "instrumentation_execution_verified": false,
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
     }
   }
 }

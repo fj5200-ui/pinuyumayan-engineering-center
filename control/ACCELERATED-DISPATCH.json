@@ -52,7 +52,35 @@
     "light_parallelism": "Only independently isolated low-cost read-only/code/test work with explicit budget, no conflicting write path or host service mutation; light jobs must not become a second heavy job.",
     "aggregate_budget": "Preserve original 70% sustained CPU, 75% working memory, 70% normal disk thresholds and applicable more conservative source rules. Monitor actual pressure and cap jobs. Never infer S3 budget from W1/Z1 idle state.",
     "round_execution": "Within each allowed hourly round, start all eligible nonconflicting work, collect actual results, replenish ready queue as soon as a job exits and lease reconciles; no arbitrary one-item-per-lane quota or wait for a different lane. Prefer bounded jobs and durable receipts; use a practical round work budget up to 40 minutes when runtime/lease/tools permit; stop before unsupported execution, verify live exit/heartbeat and locks, persist actual partials. Do not create detached unmonitored jobs, overlap another coordinator, or claim unsupported async capabilities.",
-    "work_selection": "Rank by actual dependencies that unblock the most work or mandatory launch acceptance, and by availability of reusable exact-version evidence. Run eligible implementations and verification across independent original projects, not just static audits. Batch compatible original acceptance mappings around shared real artifacts and tests while preserving every criterion. Only repeat tests if needed by actual changes, newer evidence, original mandatory current/production acceptance or explicit rework. Do not repeatedly regenerate status reports."
+    "work_selection": "Rank by actual dependencies that unblock the most work or mandatory launch acceptance, and by availability of reusable exact-version evidence. Run eligible implementations and verification across independent original projects, not just static audits. Batch compatible original acceptance mappings around shared real artifacts and tests while preserving every criterion. Only repeat tests if needed by actual changes, newer evidence, original mandatory current/production acceptance or explicit rework. Do not repeatedly regenerate status reports.",
+    "latest_maximum_throughput": {
+      "status": "EXISTING_AUTOMATION_UPDATED_ACTUAL_MULTIPLE_JOBS_NOT_SUSTAINED_FIVE_LANES",
+      "observed_at": "2026-12-03T12:27:37+08:00",
+      "coordinator_count": 1,
+      "cadence": "existing hourly",
+      "effective_parallel_target_max": 5,
+      "conditional_sixth": true,
+      "host_workspaces": {
+        "W1": 2,
+        "Z1": 2,
+        "Android": 1
+      },
+      "per_w1_z1_job_cpu_max": 2,
+      "per_w1_z1_job_memory_mib_max": 8192,
+      "actual_overlap": {
+        "hosts": [
+          "W1",
+          "Android"
+        ],
+        "window_start": "2026-12-03T12:24:50+08:00",
+        "window_end": "2026-12-03T12:24:53+08:00",
+        "sustained_full_capacity_verified": false
+      },
+      "refill": "Refill eligible independent task slots within actual supported time and leases, without artificial work or repeated unchanged PASS.",
+      "scope": "G00 and previously admitted independent G01 candidates",
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+    },
+    "latest_rule": "Shared-S3 contract controls: five eligible nonconflicting jobs initially, sixth only with measured evidence, W1/Z1 two 2CPU/8GiB isolated slots; existing hourly automation; refill within actual available execution."
   },
   "scope": {
     "formal": "G00_ONLY until actual applicable mandatory phase conditions fulfilled",

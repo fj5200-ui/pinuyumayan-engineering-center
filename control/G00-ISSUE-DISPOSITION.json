@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T12:02:47+08:00",
+  "observed_at": "2026-12-03T12:27:37+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -512,7 +512,7 @@
         "evidence": "evidence/ueo/2026-12-03-0100.md"
       },
       "latest_verified_subscope": "Expired lease recovery and exact private API runtime build input gap resolved; complete writer/phase acceptance pending.",
-      "latest_evidence": "evidence/ueo/2026-12-03-0955.md",
+      "latest_evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md",
       "cx_g00_002_r3": {
         "status": "UEO_R3_REPAIRED_SCOPED_TESTS_PASSED_PR_OPEN",
         "pr": 1,
@@ -548,6 +548,22 @@
         "scope": "BAPI01 further private route-detail investigation",
         "disposition": "Do not retry or route around the refused request; prior static aggregate remains unchanged, other admitted engineering continues.",
         "evidence": "evidence/ueo/2026-12-03-1155.md"
+      },
+      "cx_g00_002_r4": {
+        "status": "UEO_R4_SCOPED_REGRESSION_PASS_PR_OPEN",
+        "pr": 1,
+        "base_commit": "2ab0e9b0d6ea28ff0e3c41891b430f892f092d30",
+        "candidate_commit": "ebb54a255c56dd19b6ead67b43436c6f707dfbbe",
+        "receipt_commit": "674fa7097b11513f73fdfa6bb776ee1ed5d65093",
+        "tests": {
+          "passed": 27,
+          "total": 27,
+          "elapsed_seconds": 31.345
+        },
+        "source_protection_verified": false,
+        "actual_timely_stop_verified": false,
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
       }
     }
   ],
@@ -555,7 +571,7 @@
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-1155.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -846,5 +862,91 @@
     "network": "none",
     "formal_acceptance": false,
     "evidence": "evidence/ueo/2026-12-03-1058.md"
+  },
+  "latest_cx_g00_002_r4": {
+    "status": "UEO_R4_SCOPED_REGRESSION_PASS_PR_OPEN",
+    "pr": 1,
+    "base_commit": "2ab0e9b0d6ea28ff0e3c41891b430f892f092d30",
+    "candidate_commit": "ebb54a255c56dd19b6ead67b43436c6f707dfbbe",
+    "receipt_commit": "674fa7097b11513f73fdfa6bb776ee1ed5d65093",
+    "tests": {
+      "passed": 27,
+      "total": 27,
+      "elapsed_seconds": 31.345
+    },
+    "source_protection_verified": false,
+    "actual_timely_stop_verified": false,
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+  },
+  "latest_client_http": {
+    "status": "ISOLATED_HTTP_ASSETS_VERIFIED_NOT_PRODUCT_ACCEPTANCE",
+    "web": {
+      "assets_matched": 5,
+      "missing_asset_http": 200
+    },
+    "cms": {
+      "assets_matched": 5,
+      "missing_asset_http": 404
+    },
+    "isolation": "network none, nonroot, read-only, 2CPU/4GiB per container",
+    "limit": "Web missing-static response HTTP200 unresolved; no live API, SSO or production test.",
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+  },
+  "latest_combined_candidate_bundle": {
+    "status": "VERIFIED_TRANSPORT_BUNDLE_NOT_RELEASE_APPROVED",
+    "images": 5,
+    "blob_count": 42,
+    "archive_sha256": "7c9b2fe876f0a97b7df432daac9087e415caad4dc9504171649562dd2d85e1d0",
+    "archive_bytes": 397690880,
+    "api_variants": "Separate API alternatives; compatibility and deployment selection unverified.",
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+  },
+  "latest_android_instrumentation": {
+    "status": "ISOLATED_INSTRUMENTATION_APK_BUILT_NOT_EXECUTED",
+    "started_at": "2026-12-03T12:19:36+08:00",
+    "completed_at": "2026-12-03T12:27:23+08:00",
+    "elapsed_seconds": 466.554,
+    "exit_code": 0,
+    "build_tasks": {
+      "total": 52,
+      "executed": 34,
+      "up_to_date": 18
+    },
+    "test_apk_sha256": "744a5d27d5059ed2fabc577fc57916707f31b2fc6e96db27b61b9ca492097d12",
+    "application_apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+    "application_apk_unchanged": true,
+    "formal_acceptance": false,
+    "instrumentation_execution_verified": false,
+    "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+  },
+  "latest_maximum_throughput_dispatch": {
+    "status": "EXISTING_AUTOMATION_UPDATED_ACTUAL_MULTIPLE_JOBS_NOT_SUSTAINED_FIVE_LANES",
+    "observed_at": "2026-12-03T12:27:37+08:00",
+    "coordinator_count": 1,
+    "cadence": "existing hourly",
+    "effective_parallel_target_max": 5,
+    "conditional_sixth": true,
+    "host_workspaces": {
+      "W1": 2,
+      "Z1": 2,
+      "Android": 1
+    },
+    "per_w1_z1_job_cpu_max": 2,
+    "per_w1_z1_job_memory_mib_max": 8192,
+    "actual_overlap": {
+      "hosts": [
+        "W1",
+        "Android"
+      ],
+      "window_start": "2026-12-03T12:24:50+08:00",
+      "window_end": "2026-12-03T12:24:53+08:00",
+      "sustained_full_capacity_verified": false
+    },
+    "refill": "Refill eligible independent task slots within actual supported time and leases, without artificial work or repeated unchanged PASS.",
+    "scope": "G00 and previously admitted independent G01 candidates",
+    "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
   }
 }

@@ -132,7 +132,34 @@
     "actual_tuning": false,
     "actual_new_replica_progress": 55,
     "reporting": "Maintain Dec 9 target; review Dec 3 actual feasibility and Dec 8 go/no-go. Report actual engineering and risk decisions, not repeated specification recitals.",
-    "latest_instruction": "User requests immediate work allocation and execution, excludes zram, and is resting. Refill actual ready nonconflicting work, no manual Codex demand; quiet reporting except actionable blockers. Keep TuneD and safe I/O evaluation. No duplicate dispatcher."
+    "latest_instruction": "User requests immediate work allocation and execution, excludes zram, and is resting. Refill actual ready nonconflicting work, no manual Codex demand; quiet reporting except actionable blockers. Keep TuneD and safe I/O evaluation. No duplicate dispatcher.",
+    "latest_maximum_throughput": {
+      "status": "EXISTING_AUTOMATION_UPDATED_ACTUAL_MULTIPLE_JOBS_NOT_SUSTAINED_FIVE_LANES",
+      "observed_at": "2026-12-03T12:27:37+08:00",
+      "coordinator_count": 1,
+      "cadence": "existing hourly",
+      "effective_parallel_target_max": 5,
+      "conditional_sixth": true,
+      "host_workspaces": {
+        "W1": 2,
+        "Z1": 2,
+        "Android": 1
+      },
+      "per_w1_z1_job_cpu_max": 2,
+      "per_w1_z1_job_memory_mib_max": 8192,
+      "actual_overlap": {
+        "hosts": [
+          "W1",
+          "Android"
+        ],
+        "window_start": "2026-12-03T12:24:50+08:00",
+        "window_end": "2026-12-03T12:24:53+08:00",
+        "sustained_full_capacity_verified": false
+      },
+      "refill": "Refill eligible independent task slots within actual supported time and leases, without artificial work or repeated unchanged PASS.",
+      "scope": "G00 and previously admitted independent G01 candidates",
+      "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
+    }
   },
   "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md"
 }
