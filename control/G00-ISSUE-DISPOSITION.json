@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T09:39:46+08:00",
+  "observed_at": "2026-12-03T09:51:24+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -501,7 +501,7 @@
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-0928.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-0943.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -680,15 +680,35 @@
     "evidence": "evidence/ueo/2026-12-03-0804.md"
   },
   "latest_android_qa": {
-    "status": "DEBUG_APK_VERIFIED_FRESH_AVD_BOOT_NOT_VERIFIED",
+    "status": "ISOLATED_FRESH_API36_BOOT_INSTALL_HASH_AND_LAUNCH_VERIFIED",
     "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
     "version_name": "0.2.14",
     "version_code": 16,
-    "min_sdk": 29,
-    "target_sdk": 36,
     "debug_signature_v2_verified": true,
-    "abis": 4,
-    "attempts": [
+    "boot_verified": true,
+    "api": 36,
+    "candidate_installed": true,
+    "installed_hash_matches": true,
+    "launch_verified": true,
+    "cold_launch_total_ms": 14919,
+    "wait_ms": 15058,
+    "elapsed_seconds": 265,
+    "cpu_seconds": 457.006,
+    "peak_memory_gib": 5.8,
+    "exit_code": 0,
+    "network": "ISOLATED_NO_EXTERNAL_NETWORK",
+    "candidate_process_exit_verified": true,
+    "original_emulator_preserved": true,
+    "formal_acceptance": false,
+    "limitations": [
+      "No complete functional device interactions or live API integration",
+      "Debug APK only; formal signing and real device tests not verified",
+      "No exact single root cause attribution of previous timeout",
+      "Single cold-start observation, not production performance baseline"
+    ],
+    "prior_evidence": "evidence/ueo/2026-12-03-0928.md",
+    "evidence": "evidence/ueo/2026-12-03-0943.md",
+    "previous_attempts": [
       {
         "exit": 255,
         "cause": "ADB_LOG_TMP_READ_ONLY"
@@ -699,13 +719,7 @@
         "peak_memory_gib": 4,
         "observed": "ADB daemon and emulator start, boot completion not observed; out-of-recommended-range port warning; exact cause not verified"
       }
-    ],
-    "installed_existing_unchanged": true,
-    "existing_emulator_boot": 1,
-    "existing_emulator_api": 36,
-    "candidate_installed": false,
-    "formal_acceptance": false,
-    "evidence": "evidence/ueo/2026-12-03-0928.md"
+    ]
   },
   "latest_api_media_runtime": {
     "status": "SCOPED_ISOLATED_RUNTIME_CHECKS_PASSED_NOT_DEPLOYED",
