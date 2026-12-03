@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T09:51:24+08:00",
+  "observed_at": "2026-12-03T10:04:16+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -494,14 +494,44 @@
         "evidence": "evidence/ueo/2026-12-03-0100.md"
       },
       "latest_verified_subscope": "Expired lease recovery and exact private API runtime build input gap resolved; complete writer/phase acceptance pending.",
-      "latest_evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
+      "latest_evidence": "evidence/ueo/2026-12-03-0955.md",
+      "cx_g00_002_r3": {
+        "status": "UEO_R3_REPAIRED_SCOPED_TESTS_PASSED_PR_OPEN",
+        "pr": 1,
+        "prior_head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+        "baseline": "f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914",
+        "candidate_commit": "84d5dd3e1a0f3f6b60702485ceb2d4273aabf511",
+        "receipt_commit": "44fed116d8d7525d8c330231e0946bc3af9e82ab",
+        "tests": {
+          "passed": 25,
+          "total": 25,
+          "previous_tests": 21,
+          "new_tests": 4,
+          "elapsed_seconds": 27.339
+        },
+        "test_artifacts": {
+          "evidence_catalog_blob": "d24572bae59e2e575da4457468373ca71ab8ac3e",
+          "test_blob": "36fe45698819f718a68c502050679b161fef7234"
+        },
+        "isolation": "nonroot; no external network; 2 CPU; 8 GiB memory limit; distinct workspace and lock",
+        "source_protection_verified": false,
+        "full_restore_verified": false,
+        "formal_acceptance": false,
+        "merged": false,
+        "implementation_origin": "UEO, not new Codex task",
+        "limitations": [
+          "Initial test launch failed mount namespace path (226); corrected workspace location without weakening isolation.",
+          "Unknown future receipt formats and repeated local-copy chains require explicit reconciliation; no full source protection or actual restore inferred."
+        ],
+        "evidence": "evidence/ueo/2026-12-03-0955.md"
+      }
     }
   ],
   "constraints": [
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-0943.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-0955.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -732,5 +762,52 @@
     },
     "formal_acceptance": false,
     "evidence": "evidence/ueo/2026-12-03-0928.md"
+  },
+  "latest_cx_g00_002_r3": {
+    "status": "UEO_R3_REPAIRED_SCOPED_TESTS_PASSED_PR_OPEN",
+    "pr": 1,
+    "prior_head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+    "baseline": "f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914",
+    "candidate_commit": "84d5dd3e1a0f3f6b60702485ceb2d4273aabf511",
+    "receipt_commit": "44fed116d8d7525d8c330231e0946bc3af9e82ab",
+    "tests": {
+      "passed": 25,
+      "total": 25,
+      "previous_tests": 21,
+      "new_tests": 4,
+      "elapsed_seconds": 27.339
+    },
+    "test_artifacts": {
+      "evidence_catalog_blob": "d24572bae59e2e575da4457468373ca71ab8ac3e",
+      "test_blob": "36fe45698819f718a68c502050679b161fef7234"
+    },
+    "isolation": "nonroot; no external network; 2 CPU; 8 GiB memory limit; distinct workspace and lock",
+    "source_protection_verified": false,
+    "full_restore_verified": false,
+    "formal_acceptance": false,
+    "merged": false,
+    "implementation_origin": "UEO, not new Codex task",
+    "limitations": [
+      "Initial test launch failed mount namespace path (226); corrected workspace location without weakening isolation.",
+      "Unknown future receipt formats and repeated local-copy chains require explicit reconciliation; no full source protection or actual restore inferred."
+    ],
+    "evidence": "evidence/ueo/2026-12-03-0955.md"
+  },
+  "latest_media_format_candidate": {
+    "status": "ISOLATED_PACKAGED_CODEC_CAPABILITY_VERIFIED_NOT_DEPLOYED",
+    "image_id": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
+    "tests": {
+      "passed": 3,
+      "total": 3,
+      "checks": [
+        "MP3 encode and codec",
+        "MP3 decode to PCM16 16kHz mono",
+        "H.264/AAC MP4 encode and full decode"
+      ]
+    },
+    "fixture": "synthetic media only",
+    "container_removed": true,
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-0955.md"
   }
 }

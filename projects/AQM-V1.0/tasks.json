@@ -183,7 +183,8 @@
         "evidence/ueo/2026-12-02-1522.md",
         "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
         "evidence/ueo/2026-12-02-2222.md",
-        "evidence/ueo/2026-12-02-2350.md"
+        "evidence/ueo/2026-12-02-2350.md",
+        "evidence/ueo/2026-12-03-0955.md"
       ],
       "test_evidence": [],
       "test_results": [
@@ -201,6 +202,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Isolated tree inventory candidate PR #4, 17/17 synthetic tests; 2754 exact initial source entries classified, 366 name-based candidates; no application tests executed, incomplete original inventory and current source reconciliation."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "CX-G00-002 R3 by UEO: 25/25 scoped regressions on trusted latest main; current local-reuse evidence and prior source monitoring separately checked. PR #1 candidate not merged; original acceptance remains pending."
         }
       ],
       "commit_sha": null,

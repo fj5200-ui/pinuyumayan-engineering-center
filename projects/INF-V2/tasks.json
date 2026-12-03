@@ -1534,7 +1534,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-1540.md",
         "control/G00-ISSUE-DISPOSITION.json",
-        "evidence/ueo/2026-12-03-0928.md"
+        "evidence/ueo/2026-12-03-0928.md",
+        "evidence/ueo/2026-12-03-0955.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -1550,6 +1551,11 @@
           "date": "2026-12-03",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Exact candidate image IDs, 7/7 isolated functional guard/codec tests, no production deployment or current CVE verification."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact prior media-worker image: 3/3 new isolated synthetic codec checks MP3 encode, PCM16 16kHz mono decode/normalization, H264/AAC MP4 encode and full decode. No production service or real media accessed; no original acceptance."
         }
       ],
       "release": null,
@@ -3554,7 +3560,8 @@
         "evidence/ueo/2026-12-02-1203.md",
         "evidence/ueo/2026-12-02-1315.md",
         "evidence/ueo/2026-12-02-2119.md",
-        "evidence/ueo/2026-12-02-2222.md"
+        "evidence/ueo/2026-12-02-2222.md",
+        "evidence/ueo/2026-12-03-0955.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -3580,6 +3587,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "Independent Codex baseline tests 53/53; latest candidate tests 44/53, 002 changes required due fixed historical report paths. 001/003 regression passed; semantic and writer review pending."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "UEO R3 repaired scoped management evidence validator and pushed exact tested candidate and receipt to original PR #1; 25/25 passed, candidate only; formal writer and all original acceptance remain pending."
         }
       ],
       "release": null,
