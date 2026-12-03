@@ -1683,13 +1683,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact candidate image IDs; 7/7 scoped runtime checks, no release or signing acceptance."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,
@@ -2259,13 +2267,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK version, digest and v2 signature verified; isolated boot not verified, AAB/release signature and full CI acceptance pending."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,
