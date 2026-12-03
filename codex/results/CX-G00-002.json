@@ -3,8 +3,8 @@
   "package_id": "CX-G00-002",
   "agent": "CODEX-04",
   "status": "CANDIDATE_REVIEW",
-  "base_commit": "1215ffd55e1672866d26fdcdd3fe39c834aecbca",
-  "candidate_commit": "b804539ae0e67a63c6bacec2565ba7c147165a79",
+  "base_commit": "f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914",
+  "candidate_commit": "84d5dd3e1a0f3f6b60702485ceb2d4273aabf511",
   "branch": "codex/cx-g00-002",
   "original_tasks": [
     {
@@ -25,37 +25,16 @@
   ],
   "tests": [
     {
-      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B -m unittest discover -s codex/work/CX-G00-002 -v",
+      "command": "python3 -B -m unittest discover -s codex/work/CX-G00-002 -v",
       "exit_code": 0,
-      "summary": "在原候選 8bc30c6266df98a0bfe6800dcce17597fc6c8678 與其原始主線基準 7e56799b2464b521cc504f5fef5c7f7d9fcc19e3 獨立重跑，原 11 項全數通過。"
-    },
-    {
-      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B -m unittest discover -s codex/work/CX-G00-002 -v",
-      "exit_code": 0,
-      "summary": "在 R2 候選 b804539ae0e67a63c6bacec2565ba7c147165a79 對最新主線執行，21 項通過。原 11 項測試內容完整保留，新增 10 項，涵蓋歷史與連續可信輪次、下一輪合成報告、分歧連結、錯版清冊／收據、計數及部分監測負向案例。"
-    },
-    {
-      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B \"$CX_G00_002_CHECKER\" --root .",
-      "exit_code": 1,
-      "summary": "在乾淨的最新主線 1215ffd55e1672866d26fdcdd3fe39c834aecbca 獨立執行，CX_G00_002_CHECKER 指向原候選的 CLI，重現 g00-audio-restore 的 evidence_link_mismatch。"
-    },
-    {
-      "command": "unshare --user --map-current-user --net -- env -i \"$(command -v python3)\" -B \"$CX_G00_002_CHECKER\" --root .",
-      "exit_code": 0,
-      "summary": "在同一個乾淨主線基準獨立執行，CX_G00_002_CHECKER 指向 R2 候選的 CLI。回傳 REVIEW_REQUIRED、8 個限定證據閘門。22:22 輪音檔 4342/49535、剩餘 45193，重疊僅 UTC epoch 1796221571–1796221573，source_protection_verified=false。"
-    },
-    {
-      "command": "python3 -B codex/validate_handoff.py --root .",
-      "exit_code": 0,
-      "summary": "STRUCTURE_VALID，核對 30 工程、2780 工項、6 個包及 3 個手動候選，錯誤 0。"
+      "summary": "UEO implementation and independent Z1 verification (not a new Codex run): exact R2 source plus R3 patch, current trusted main f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914; nonroot, no external network, 2 CPU/8 GiB, 25/25 passed in 27.339s. Original 21 tests preserved; four new tests cover local reuse, forged live monitoring, structured receipt mismatch, and prior transfer coverage. Source blobs d24572bae59e2e575da4457468373ca71ab8ac3e / 36fe45698819f718a68c502050679b161fef7234."
     }
   ],
   "limitations": [
-    "校驗使用同一可信 Git 基準中的 master、disposition 與去敏報告。未知格式、控制紀錄分歧及無法核對的版本須由 UEO 複核。",
-    "AQM01 仍待 UEO 核對完整測試資產清冊及同版本實際回歸。361 個測試及支援檔案、268 個具名測試來源及三工作區建置只涵蓋登錄的範圍。",
-    "INF-R111 的歷史結構稽核仍待 UEO 核對後續變更、原規格語意、實際首批契約及 writer 整合。",
-    "獨立音檔讀回 4342/49535，尚餘 45193。22:22 批次只有部分監測且未證實及時停止。適用私人資產和全量獨立復原、維護 SSO/正式運行與適用當前 CVE 風險證據仍待核驗。",
-    "UEO 負責與正式基準及原驗收獨立複核，並裁定原工項及 G00 狀態。"
+    "CODEX-04 is the original assigned package role; R3 changes and actual rerun were authored/performed by UEO, not claimed as a new Codex task.",
+    "Existing R2 candidate receipt and historical testing retained in Git history. Unknown or evolving structured formats fail closed; repeated local-copy chains beyond the verified current checkpoint require further explicit reconciliation.",
+    "Local verified reuse is 55 objects, cumulative 4405/49535, 45130 remaining. Prior live-source transfer had incomplete monitoring; source_protection_verified remains false.",
+    "AQM01/INF-R111 original task completion, complete applicable recovery, SSO, production writer and current applicable CVE verification remain open. No production acceptance or phase promotion."
   ],
   "production_verified": false,
   "automatic_acceptance": false
