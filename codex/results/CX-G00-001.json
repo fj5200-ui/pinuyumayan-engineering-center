@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "package_id": "CX-G00-001",
+  "agent": "CODEX-03",
+  "status": "CANDIDATE_REVIEW",
+  "base_commit": "7e56799b2464b521cc504f5fef5c7f7d9fcc19e3",
+  "candidate_commit": "135e7fc44cff650f847a226f925ede68dff28d97",
+  "branch": "codex/cx-g00-001",
+  "original_tasks": [
+    {
+      "project": "INF-V2",
+      "task_id": "INF-R111"
+    },
+    {
+      "project": "CICD-V1.0",
+      "task_id": "CICD25"
+    },
+    {
+      "project": "NSR-V1.0",
+      "task_id": "NSR89"
+    }
+  ],
+  "changed_paths": [
+    "codex/results/CX-G00-001.json",
+    "codex/work/CX-G00-001/README.md",
+    "codex/work/CX-G00-001/readiness.py",
+    "codex/work/CX-G00-001/task_graph.py",
+    "codex/work/CX-G00-001/test_readiness.py"
+  ],
+  "tests": [
+    {
+      "command": "python3 -B -m unittest discover -s codex/work/CX-G00-001 -v",
+      "exit_code": 0,
+      "summary": "18 項通過（15.449 秒）。包含原工號及來源、未知或重複節點、循環、取消項、直接與間接未驗相依、分開的契約與正式證據、階段限制、資源衝突及 CLI 唯讀重跑。"
+    },
+    {
+      "command": "python3 -B codex/work/CX-G00-001/readiness.py --root .",
+      "exit_code": 0,
+      "summary": "實際公開庫快照共 30 工程、2788 筆原工項（2780 有效、8 取消）、904 原驗收，83 筆通過結構化相依判定，0 結構錯誤。INF-R111、CICD25、NSR89 為 3 筆 G00/E 候選，0 筆獲派工授權。"
+    },
+    {
+      "command": "python3 codex/validate_handoff.py --root .",
+      "exit_code": 0,
+      "summary": "STRUCTURE_VALID，涵蓋 30 工程、2780 有效工項、6 筆交接包及 3 筆手動候選交接包。"
+    },
+    {
+      "command": "git diff --check HEAD^ HEAD",
+      "exit_code": 0,
+      "summary": "在候選程式及測試 commit 上通過空白與差異檢查。"
+    }
+  ],
+  "limitations": [
+    "候選範圍限公開管理庫的 G00/E 唯讀判定及合成資源情境。INF-R111、CICD25、NSR89 完整原要求的語義覆蓋及正式接受仍由 UEO 核定。",
+    "以結構化相依及可追溯的來源資料判定。PLAN 散列條件、跨工程介面相容性及證據內容的適用性仍需逐項核對。",
+    "本次未提供資源快照，實際資源、現場執行權與租約仍待 UEO 核對。"
+  ],
+  "production_verified": false,
+  "automatic_acceptance": false
+}
