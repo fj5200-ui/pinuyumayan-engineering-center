@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T04:49:31+08:00",
+  "observed_at": "2026-12-03T08:11:03+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -501,7 +501,7 @@
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-0445.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-0804.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -651,5 +651,32 @@
     ],
     "original_acceptance": false,
     "evidence": "evidence/ueo/2026-12-03-0445.md"
+  },
+  "latest_android_candidate": {
+    "status": "DEBUG_BUILD_AND_UNIT_TESTS_VERIFIED_NOT_INSTALLED",
+    "completed_at": "2026-12-03T08:06:06+08:00",
+    "source_files_hash_verified": 263,
+    "apk_bytes": 91574370,
+    "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+    "suites": 52,
+    "tests": 306,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "build_seconds": 467,
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-0804.md"
+  },
+  "latest_api_media_packaging": {
+    "status": "LOCAL_CANDIDATE_OCI_VERIFIED_NOT_DEPLOYED",
+    "images": 2,
+    "verified_blobs": 21,
+    "reachable_blobs": 21,
+    "archive_bytes": 309387264,
+    "archive_sha256": "b922a7bec58acacb46a7f9758f56ddbc36e5ae5246983d0809a3fa94c302b7a6",
+    "api_digest": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
+    "media_digest": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-0804.md"
   }
 }
