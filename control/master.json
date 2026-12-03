@@ -1659,7 +1659,7 @@
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-1058.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-1155.md",
     "latest_run": "2026-12-03T10:58:52+08:00",
     "stage": "G00",
     "blockers": [
@@ -1821,37 +1821,40 @@
     "corpus_crosshost_restore": {
       "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
       "total": 49535,
-      "verified": 4405,
-      "remaining": 45130,
-      "verified_bytes": 620717447,
+      "verified": 4406,
+      "remaining": 45129,
+      "verified_bytes": 620742067,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
+      "receipt_sha256": "eb941878073938fb2daf4c4a194d4e1ff3b836c0846d99858c68ff7107aecaee",
       "tested_r2_objects_per_second": 8.31,
       "conditional_remaining_active_transfer_minutes": null,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
-      "completed_batches": 11,
+      "evidence": "evidence/ueo/2026-12-03-1155.md",
+      "completed_batches": 12,
       "latest_long_job": "STOPPED_RECONCILED",
       "uncommitted_temp_files": 0,
       "local_locks_free": true,
       "source_iowait_peak_sample_pct": 65.2,
       "source_after_stop_iowait_pct": 0,
       "next_worker_limit": 1,
-      "latest_batch_verified": 55,
+      "latest_batch_verified": 1,
       "latest_batch_failed": 0,
-      "latest_single_worker_objects_per_second": 2.4242424242424243,
+      "latest_single_worker_objects_per_second": 0.8547008547008548,
       "source_health_http": 200,
       "source_pre_iowait_pct": [
-        1.52,
-        0
+        1.11,
+        0.1
       ],
-      "source_during_sample": "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY",
+      "source_during_sample": "FULL_BOUNDED_PERIODIC_WINDOW_OBSERVED_STOP_NOT_EXERCISED",
       "source_after_iowait_pct": 0,
-      "source_during_iowait_pct": null,
-      "source_during_overlap_epoch": null,
-      "next_batch_limit": 8,
+      "source_during_iowait_pct": 8.63,
+      "source_during_overlap_epoch": [
+        1796270408.3955102,
+        1796270410.969074
+      ],
+      "next_batch_limit": 1,
       "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
       "initial_max_batches": 8,
       "conditional_max_batches": 16,
@@ -1868,7 +1871,7 @@
         "source_monitor_complete": false,
         "stop_actual_transfer_latency_verified": false
       },
-      "structured_evidence": "evidence/ueo/2026-12-03-0109-local-audio-reuse.json",
+      "structured_evidence": "evidence/ueo/2026-12-03-1155-corpus-monitor.json",
       "alternate_source_review": {
         "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
         "observed_at": "2026-12-03T00:45:00+08:00",
@@ -1894,11 +1897,31 @@
         "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
         "evidence": "evidence/ueo/2026-12-03-0041.md"
       },
-      "latest_batch_method": "INDEPENDENT_LOCAL_VERIFIED_HASH_REUSE",
-      "latest_batch_source_network_reads": 0,
-      "latest_batch_elapsed_seconds": 1.228,
-      "latest_batch_source_monitoring": "NOT_APPLICABLE_LOCAL_COPY",
+      "latest_batch_method": "PINNED_SINGLE_WORKER_HTTPS_VERIFIED_RESTORE",
+      "latest_batch_source_network_reads": 1,
+      "latest_batch_elapsed_seconds": 1.17,
+      "latest_batch_source_monitoring": "FULL_BATCH_PERIODIC_COVERAGE_NO_ACTUAL_STOP_EVENT",
       "latest_source_transfer": {
+        "evidence": "evidence/ueo/2026-12-03-1155.md",
+        "structured_evidence": "evidence/ueo/2026-12-03-1155-corpus-monitor.json",
+        "verified": 1,
+        "failed": 0,
+        "elapsed_seconds": 1.17,
+        "source_during_iowait_pct": 8.63,
+        "source_during_overlap_epoch": [
+          1796270408.3955102,
+          1796270410.969074
+        ],
+        "source_monitor_complete": true,
+        "actual_timely_stop_verified": false
+      },
+      "local_reuse": {
+        "verified": 55,
+        "bytes": 5356286,
+        "remaining_duplicate_opportunities": 340,
+        "source_network_reads": 0
+      },
+      "previous_source_transfer": {
         "evidence": "evidence/ueo/2026-12-03-0035.md",
         "verified": 8,
         "failed": 0,
@@ -1910,12 +1933,7 @@
         ],
         "source_monitor_complete": false
       },
-      "local_reuse": {
-        "verified": 55,
-        "bytes": 5356286,
-        "remaining_duplicate_opportunities": 340,
-        "source_network_reads": 0
-      }
+      "previous_local_reuse_evidence": "evidence/ueo/2026-12-03-0109-local-audio-reuse.json"
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
@@ -1945,39 +1963,28 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-1058.md",
-      "observed_at": "2026-12-03T11:02:48+08:00",
-      "previous_round": "evidence/ueo/2026-12-03-0955.md",
-      "api_runtime_dependencies": {
-        "status": "ISOLATED_EXACT_API_RUNTIME_DEPENDENCY_IMPORTS_VERIFIED",
-        "image": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
-        "tests": {
-          "passed": 16,
-          "total": 16
-        },
-        "node": "24.22.1",
-        "nonroot": true,
-        "network": "none",
-        "formal_acceptance": false,
-        "evidence": "evidence/ueo/2026-12-03-1058.md"
-      },
+      "evidence": "evidence/ueo/2026-12-03-1155.md",
+      "observed_at": "2026-12-03T12:02:47+08:00",
+      "previous_round": "evidence/ueo/2026-12-03-1058.md",
       "restore": {
-        "verified": 4405,
+        "verified": 4406,
         "total": 49535,
-        "remaining": 45130,
-        "new_objects": 0,
+        "remaining": 45129,
+        "new_objects": 1,
+        "new_bytes": 24620,
+        "completed_batches": 12,
         "quick_check": "ok",
-        "completed_batches": 11,
-        "source_monitoring_verified": false
+        "source_monitoring_complete_for_single_batch": true,
+        "actual_timely_stop_verified": false,
+        "peak_iowait_pct": 8.63,
+        "structured_evidence": "evidence/ueo/2026-12-03-1155-corpus-monitor.json"
       },
-      "host_failed_units": {
-        "W1": 0,
-        "Z1": 0,
-        "S3": 0,
-        "Android": 2,
-        "L1": 47
+      "bapi_detail_review": {
+        "status": "BLOCKED_TOOL_RESTRICTION_PRIVATE_ROUTE_DETAIL_REVIEW",
+        "scope": "BAPI01 further private route-detail investigation",
+        "disposition": "Do not retry or route around the refused request; prior static aggregate remains unchanged, other admitted engineering continues.",
+        "evidence": "evidence/ueo/2026-12-03-1155.md"
       },
-      "android_failed_units_note": "two prior isolated QA attempts exited; MainPID 0; not evidence of live emulator failure",
       "formal_phase_dispatch": false,
       "original_completion_counts_unchanged": true,
       "parallel_full_capacity_verified": false
@@ -2071,7 +2078,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T10:04:16+08:00",
+    "last_run": "2026-12-03T12:02:47+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
@@ -2280,6 +2287,12 @@
       "container_removed": true,
       "formal_acceptance": false,
       "evidence": "evidence/ueo/2026-12-03-0955.md"
+    },
+    "latest_bapi_detail_review": {
+      "status": "BLOCKED_TOOL_RESTRICTION_PRIVATE_ROUTE_DETAIL_REVIEW",
+      "scope": "BAPI01 further private route-detail investigation",
+      "disposition": "Do not retry or route around the refused request; prior static aggregate remains unchanged, other admitted engineering continues.",
+      "evidence": "evidence/ueo/2026-12-03-1155.md"
     }
   }
 }

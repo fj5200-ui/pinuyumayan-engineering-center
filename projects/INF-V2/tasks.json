@@ -2220,7 +2220,8 @@
       "evidence": [
         "evidence/ueo/2026-12-02-2000.md",
         "evidence/ueo/2026-12-02-2119.md",
-        "evidence/ueo/2026-12-02-2222.md"
+        "evidence/ueo/2026-12-02-2222.md",
+        "evidence/ueo/2026-12-03-1155.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2241,6 +2242,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "128 new verified independent copies; cumulative 4342/49535, remaining 45193. Full independent backup scope pending; monitoring partially overlapped and stopped early."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "One new pinned public audio object independently restored and independently reread, 24620 bytes; 4406/49535, SQLite quick_check OK, 12 receipts. Full one-second periodic monitoring covers this bounded batch, peak iowait 8.63%, healthy, no actual stop event. Complete recovery and sustained safe throughput remain open."
         }
       ],
       "release": null,
@@ -2372,7 +2378,8 @@
         "evidence/ueo/2026-12-02-1651.md",
         "evidence/ueo/2026-12-02-2000.md",
         "evidence/ueo/2026-12-02-2119.md",
-        "evidence/ueo/2026-12-02-2222.md"
+        "evidence/ueo/2026-12-02-2222.md",
+        "evidence/ueo/2026-12-03-1155.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -2403,6 +2410,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "4342 current copies independently reread; all lengths/SHA256 and SQLite integrity pass. 614593284 bytes; 9 batches. Full scope and safe continuous source observation pending."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "One new pinned public audio object independently restored and independently reread, 24620 bytes; 4406/49535, SQLite quick_check OK, 12 receipts. Full one-second periodic monitoring covers this bounded batch, peak iowait 8.63%, healthy, no actual stop event. Complete recovery and sustained safe throughput remain open."
         }
       ],
       "release": null,
