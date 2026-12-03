@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "status": "PARTIAL_RESTORE_VERIFIED_BOUNDED_FULL_WINDOW_OBSERVED_STOP_NOT_EXERCISED",
+  "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
+  "restore_program_sha256": "07c96e89be513f0878cd730a89a51df2cb8e825ebe1d872748ec1c3e3ee0a49d",
+  "receipt_sha256_before": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
+  "receipt_sha256": "eb941878073938fb2daf4c4a194d4e1ff3b836c0846d99858c68ff7107aecaee",
+  "total": 49535,
+  "verified": 4406,
+  "remaining": 45129,
+  "verified_bytes": 620742067,
+  "total_bytes": 6876853593,
+  "completed_batches": 12,
+  "batch": {
+    "started_epoch": 1796270408.3955102,
+    "completed_epoch": 1796270410.969074,
+    "receipt_started_epoch": 1796270409,
+    "receipt_completed_epoch": 1796270410,
+    "verified": 1,
+    "failed": 0,
+    "bytes": 24620,
+    "elapsed_seconds": 1.17,
+    "worker_count": 1,
+    "timeout_seconds": 15,
+    "kill_grace_seconds": 2,
+    "exit_code": 0
+  },
+  "monitor": {
+    "ready_epoch": 1796270357.031,
+    "completed_epoch": 1796270427.29,
+    "exit_code": 0,
+    "pre_samples": [
+      1.11,
+      0.1
+    ],
+    "peak_iowait_pct": 8.63,
+    "whole_window_peak_iowait_pct": 10.15,
+    "overlap_epoch": [
+      1796270408.3955102,
+      1796270410.969074
+    ],
+    "coverage_complete": true,
+    "coverage_kind": "PERIODIC_ONE_SECOND_SAMPLES_BEFORE_DURING_AFTER_WRAPPER_WINDOW",
+    "actual_timely_stop_verified": false,
+    "stop_triggered": false,
+    "all_recorded_health_checks_passed": true,
+    "pressure_stop_threshold_pct": 20,
+    "samples": [
+      {
+        "kind": "pre",
+        "start": 1796270346.937,
+        "end": 1796270351.948,
+        "iowait": 1.11,
+        "health": true
+      },
+      {
+        "kind": "pre",
+        "start": 1796270352.028,
+        "end": 1796270357.029,
+        "iowait": 0.1,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270357.031,
+        "end": 1796270358.033,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270358.037,
+        "end": 1796270359.038,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270359.041,
+        "end": 1796270360.042,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270360.044,
+        "end": 1796270361.045,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270361.047,
+        "end": 1796270362.048,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270362.053,
+        "end": 1796270363.054,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270363.057,
+        "end": 1796270364.058,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270364.06,
+        "end": 1796270365.061,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270365.063,
+        "end": 1796270366.063,
+        "iowait": 10.15,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270366.067,
+        "end": 1796270367.068,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270367.07,
+        "end": 1796270368.07,
+        "iowait": 0.5,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270368.073,
+        "end": 1796270369.074,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270369.077,
+        "end": 1796270370.078,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270370.081,
+        "end": 1796270371.082,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270371.085,
+        "end": 1796270372.086,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270372.089,
+        "end": 1796270373.09,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270373.092,
+        "end": 1796270374.093,
+        "iowait": 1.51,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270374.096,
+        "end": 1796270375.097,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270375.101,
+        "end": 1796270376.102,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270376.104,
+        "end": 1796270377.104,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270377.107,
+        "end": 1796270378.108,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270378.111,
+        "end": 1796270379.112,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270379.114,
+        "end": 1796270380.115,
+        "iowait": 0.5,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270380.117,
+        "end": 1796270381.118,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270381.122,
+        "end": 1796270382.122,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270382.129,
+        "end": 1796270383.129,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270383.131,
+        "end": 1796270384.132,
+        "iowait": 0.5,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270384.135,
+        "end": 1796270385.136,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270385.139,
+        "end": 1796270386.14,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270386.143,
+        "end": 1796270387.143,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270387.146,
+        "end": 1796270388.147,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270388.15,
+        "end": 1796270389.151,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270389.154,
+        "end": 1796270390.154,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270390.158,
+        "end": 1796270391.158,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270391.162,
+        "end": 1796270392.162,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270392.164,
+        "end": 1796270393.165,
+        "iowait": 3.57,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270393.168,
+        "end": 1796270394.168,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270394.171,
+        "end": 1796270395.172,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270395.176,
+        "end": 1796270396.176,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270396.179,
+        "end": 1796270397.179,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270397.183,
+        "end": 1796270398.184,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270398.186,
+        "end": 1796270399.187,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270399.189,
+        "end": 1796270400.19,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270400.194,
+        "end": 1796270401.195,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270401.198,
+        "end": 1796270402.198,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270402.203,
+        "end": 1796270403.204,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270403.207,
+        "end": 1796270404.208,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270404.211,
+        "end": 1796270405.212,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270405.215,
+        "end": 1796270406.216,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270406.218,
+        "end": 1796270407.219,
+        "iowait": 0.5,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270407.222,
+        "end": 1796270408.222,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270408.225,
+        "end": 1796270409.225,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270409.227,
+        "end": 1796270410.228,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270410.231,
+        "end": 1796270411.231,
+        "iowait": 8.63,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270411.235,
+        "end": 1796270412.235,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270412.239,
+        "end": 1796270413.24,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270413.243,
+        "end": 1796270414.244,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270414.247,
+        "end": 1796270415.248,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270415.25,
+        "end": 1796270416.251,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270416.254,
+        "end": 1796270417.254,
+        "iowait": 5.05,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270417.257,
+        "end": 1796270418.257,
+        "iowait": 0.5,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270418.26,
+        "end": 1796270419.261,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270419.263,
+        "end": 1796270420.264,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270420.266,
+        "end": 1796270421.266,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270421.269,
+        "end": 1796270422.27,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270422.273,
+        "end": 1796270423.274,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270423.276,
+        "end": 1796270424.277,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270424.28,
+        "end": 1796270425.28,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270425.283,
+        "end": 1796270426.284,
+        "iowait": 0,
+        "health": true
+      },
+      {
+        "kind": "during",
+        "start": 1796270426.286,
+        "end": 1796270427.287,
+        "iowait": 0,
+        "health": true
+      }
+    ]
+  },
+  "destination": {
+    "sqlite_quick_check": "ok",
+    "new_object_independent_readback_verified": 1,
+    "prior_receipts_retained": 4405,
+    "temporary_files": 0,
+    "local_lock_free": true
+  },
+  "production_verified": false,
+  "full_restore_verified": false,
+  "limitations": [
+    "One object and no real pressure-stop event; no sustained throughput or actual timely-stop proof.",
+    "Cross-tool dispatch delay approximately 22 seconds from sampled status to destination wrapper start; no batch or worker increase. Source monitored periodic intervals; not continuous microsecond telemetry.",
+    "No entire corpus reread in this round; previous verified receipts retained."
+  ]
+}

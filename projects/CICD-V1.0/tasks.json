@@ -1603,13 +1603,21 @@
       "status": "PENDING",
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-1058.md"
+      ],
       "test_evidence": [],
       "commit": null,
       "commit_sha": null,
       "branch": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact API candidate image, all 16 direct runtime dependency dynamic imports passed in isolated nonroot read-only no-network container. No full dependency lock/SBOM/CVE, application integration or formal acceptance."
+        }
+      ],
       "deployment_version": null,
       "release": null,
       "rollback": null,

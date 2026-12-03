@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T09:51:24+08:00",
+  "observed_at": "2026-12-03T12:02:47+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -148,38 +148,41 @@
     {
       "id": "PRIVATE_ASSET_INDEPENDENT_RESTORE",
       "status": "OPEN_SCOPE_RECONCILIATION",
-      "scope": "45130 remaining published corpus objects plus applicable private assets/full independent recovery; 4405 independent audio copies and 8842 TTS records verified",
+      "scope": "45129 remaining published corpus objects plus applicable private assets/full independent recovery; 4406 independent audio copies and 8842 TTS records verified",
       "resolution_condition": "Resume pinned receipt-based corpus backup without redownloading verified objects; obtain actual remaining applicable private asset/full independent restore evidence. Do not treat public manifest as restored bytes.",
       "owner": "INF-V2 / LSI-V1.0 / DBM-V1.0",
       "audio_restore": {
         "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
         "total": 49535,
-        "verified": 4405,
-        "remaining": 45130,
-        "verified_bytes": 620717447,
-        "receipt_sha256": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
+        "verified": 4406,
+        "remaining": 45129,
+        "verified_bytes": 620742067,
+        "receipt_sha256": "eb941878073938fb2daf4c4a194d4e1ff3b836c0846d99858c68ff7107aecaee",
         "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
-        "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
+        "evidence": "evidence/ueo/2026-12-03-1155.md",
         "next_worker_limit": 1,
         "source_iowait_peak_sample_pct": 65.2,
         "source_after_stop_iowait_pct": 0,
         "uncommitted_temp_files": 0,
         "local_locks_free": true,
-        "completed_batches": 11,
-        "latest_batch_verified": 55,
+        "completed_batches": 12,
+        "latest_batch_verified": 1,
         "latest_batch_failed": 0,
         "source_health_http": 200,
         "source_pre_iowait_pct": [
-          1.52,
-          0
+          1.11,
+          0.1
         ],
         "source_after_iowait_pct": 0,
-        "source_during_sample": "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY",
+        "source_during_sample": "FULL_BOUNDED_PERIODIC_WINDOW_OBSERVED_STOP_NOT_EXERCISED",
         "failed": 0,
-        "source_during_iowait_pct": null,
-        "source_during_overlap_epoch": null,
-        "next_batch_limit": 8,
-        "latest_single_worker_objects_per_second": 2.4242424242424243,
+        "source_during_iowait_pct": 8.63,
+        "source_during_overlap_epoch": [
+          1796270408.3955102,
+          1796270410.969074
+        ],
+        "next_batch_limit": 1,
+        "latest_single_worker_objects_per_second": 0.8547008547008548,
         "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
         "initial_max_batches": 8,
         "conditional_max_batches": 16,
@@ -194,12 +197,32 @@
           "source_monitor_complete": false,
           "stop_actual_transfer_latency_verified": false
         },
-        "structured_evidence": "evidence/ueo/2026-12-03-0109-local-audio-reuse.json",
-        "latest_batch_method": "INDEPENDENT_LOCAL_VERIFIED_HASH_REUSE",
-        "latest_batch_source_network_reads": 0,
-        "latest_batch_elapsed_seconds": 1.228,
-        "latest_batch_source_monitoring": "NOT_APPLICABLE_LOCAL_COPY",
+        "structured_evidence": "evidence/ueo/2026-12-03-1155-corpus-monitor.json",
+        "latest_batch_method": "PINNED_SINGLE_WORKER_HTTPS_VERIFIED_RESTORE",
+        "latest_batch_source_network_reads": 1,
+        "latest_batch_elapsed_seconds": 1.17,
+        "latest_batch_source_monitoring": "FULL_BATCH_PERIODIC_COVERAGE_NO_ACTUAL_STOP_EVENT",
         "latest_source_transfer": {
+          "evidence": "evidence/ueo/2026-12-03-1155.md",
+          "structured_evidence": "evidence/ueo/2026-12-03-1155-corpus-monitor.json",
+          "verified": 1,
+          "failed": 0,
+          "elapsed_seconds": 1.17,
+          "source_during_iowait_pct": 8.63,
+          "source_during_overlap_epoch": [
+            1796270408.3955102,
+            1796270410.969074
+          ],
+          "source_monitor_complete": true,
+          "actual_timely_stop_verified": false
+        },
+        "local_reuse": {
+          "verified": 55,
+          "bytes": 5356286,
+          "remaining_duplicate_opportunities": 340,
+          "source_network_reads": 0
+        },
+        "previous_source_transfer": {
           "evidence": "evidence/ueo/2026-12-03-0035.md",
           "verified": 8,
           "failed": 0,
@@ -211,12 +234,7 @@
           ],
           "source_monitor_complete": false
         },
-        "local_reuse": {
-          "verified": 55,
-          "bytes": 5356286,
-          "remaining_duplicate_opportunities": 340,
-          "source_network_reads": 0
-        }
+        "previous_local_reuse_evidence": "evidence/ueo/2026-12-03-0109-local-audio-reuse.json"
       },
       "gate_scope": {
         "contract": "control/G00-G01-RESTORE-OVERLAP.json",
@@ -494,14 +512,50 @@
         "evidence": "evidence/ueo/2026-12-03-0100.md"
       },
       "latest_verified_subscope": "Expired lease recovery and exact private API runtime build input gap resolved; complete writer/phase acceptance pending.",
-      "latest_evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
+      "latest_evidence": "evidence/ueo/2026-12-03-0955.md",
+      "cx_g00_002_r3": {
+        "status": "UEO_R3_REPAIRED_SCOPED_TESTS_PASSED_PR_OPEN",
+        "pr": 1,
+        "prior_head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+        "baseline": "f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914",
+        "candidate_commit": "84d5dd3e1a0f3f6b60702485ceb2d4273aabf511",
+        "receipt_commit": "44fed116d8d7525d8c330231e0946bc3af9e82ab",
+        "tests": {
+          "passed": 25,
+          "total": 25,
+          "previous_tests": 21,
+          "new_tests": 4,
+          "elapsed_seconds": 27.339
+        },
+        "test_artifacts": {
+          "evidence_catalog_blob": "d24572bae59e2e575da4457468373ca71ab8ac3e",
+          "test_blob": "36fe45698819f718a68c502050679b161fef7234"
+        },
+        "isolation": "nonroot; no external network; 2 CPU; 8 GiB memory limit; distinct workspace and lock",
+        "source_protection_verified": false,
+        "full_restore_verified": false,
+        "formal_acceptance": false,
+        "merged": false,
+        "implementation_origin": "UEO, not new Codex task",
+        "limitations": [
+          "Initial test launch failed mount namespace path (226); corrected workspace location without weakening isolation.",
+          "Unknown future receipt formats and repeated local-copy chains require explicit reconciliation; no full source protection or actual restore inferred."
+        ],
+        "evidence": "evidence/ueo/2026-12-03-0955.md"
+      },
+      "latest_bapi_detail_review": {
+        "status": "BLOCKED_TOOL_RESTRICTION_PRIVATE_ROUTE_DETAIL_REVIEW",
+        "scope": "BAPI01 further private route-detail investigation",
+        "disposition": "Do not retry or route around the refused request; prior static aggregate remains unchanged, other admitted engineering continues.",
+        "evidence": "evidence/ueo/2026-12-03-1155.md"
+      }
     }
   ],
   "constraints": [
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-0943.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-1155.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -732,5 +786,65 @@
     },
     "formal_acceptance": false,
     "evidence": "evidence/ueo/2026-12-03-0928.md"
+  },
+  "latest_cx_g00_002_r3": {
+    "status": "UEO_R3_REPAIRED_SCOPED_TESTS_PASSED_PR_OPEN",
+    "pr": 1,
+    "prior_head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+    "baseline": "f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914",
+    "candidate_commit": "84d5dd3e1a0f3f6b60702485ceb2d4273aabf511",
+    "receipt_commit": "44fed116d8d7525d8c330231e0946bc3af9e82ab",
+    "tests": {
+      "passed": 25,
+      "total": 25,
+      "previous_tests": 21,
+      "new_tests": 4,
+      "elapsed_seconds": 27.339
+    },
+    "test_artifacts": {
+      "evidence_catalog_blob": "d24572bae59e2e575da4457468373ca71ab8ac3e",
+      "test_blob": "36fe45698819f718a68c502050679b161fef7234"
+    },
+    "isolation": "nonroot; no external network; 2 CPU; 8 GiB memory limit; distinct workspace and lock",
+    "source_protection_verified": false,
+    "full_restore_verified": false,
+    "formal_acceptance": false,
+    "merged": false,
+    "implementation_origin": "UEO, not new Codex task",
+    "limitations": [
+      "Initial test launch failed mount namespace path (226); corrected workspace location without weakening isolation.",
+      "Unknown future receipt formats and repeated local-copy chains require explicit reconciliation; no full source protection or actual restore inferred."
+    ],
+    "evidence": "evidence/ueo/2026-12-03-0955.md"
+  },
+  "latest_media_format_candidate": {
+    "status": "ISOLATED_PACKAGED_CODEC_CAPABILITY_VERIFIED_NOT_DEPLOYED",
+    "image_id": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
+    "tests": {
+      "passed": 3,
+      "total": 3,
+      "checks": [
+        "MP3 encode and codec",
+        "MP3 decode to PCM16 16kHz mono",
+        "H.264/AAC MP4 encode and full decode"
+      ]
+    },
+    "fixture": "synthetic media only",
+    "container_removed": true,
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-0955.md"
+  },
+  "latest_api_runtime_dependency_imports": {
+    "status": "ISOLATED_EXACT_API_RUNTIME_DEPENDENCY_IMPORTS_VERIFIED",
+    "image": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
+    "tests": {
+      "passed": 16,
+      "total": 16
+    },
+    "node": "24.22.1",
+    "nonroot": true,
+    "network": "none",
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-1058.md"
   }
 }

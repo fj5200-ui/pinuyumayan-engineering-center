@@ -414,5 +414,34 @@ class EvidenceCheckerTest(unittest.TestCase):
         self.assert_audio_missing("monitoring_scope_mismatch")
 
 
+    def test_bounded_source_window_is_not_actual_stop_proof(self):
+        self.select_baseline("2ab0e9b0d6ea28ff0e3c41891b430f892f092d30")
+        code, report = self.run_checker()
+        self.assertEqual(code, 0, report)
+        r=self.gate(report,AUDIO_GATE)["observations"]
+        self.assertEqual(r["verified_objects"],4406)
+        self.assertEqual(r["latest_batch_source_network_reads"],1)
+        self.assertFalse(r["source_protection_verified"])
+        self.assertFalse(r["actual_timely_stop_verified"])
+
+    def test_bounded_source_rejects_gap_and_fake_stop(self):
+        for case in ("gap","stop","health","receipt"):
+            with self.subTest(case=case):
+                self.select_baseline("2ab0e9b0d6ea28ff0e3c41891b430f892f092d30")
+                path=self.root/"evidence/ueo/2026-12-03-1155-corpus-monitor.json"
+                d=json.loads(path.read_text())
+                if case=="gap":
+                    del d["monitor"]["samples"][20]
+                elif case=="stop":
+                    d["monitor"]["actual_timely_stop_verified"]=True
+                elif case=="health":
+                    d["monitor"]["samples"][15]["health"]=False
+                else:
+                    d["receipt_sha256_before"]="0"*64
+                write_json(path,d)
+                self.commit_trusted_fixture()
+                self.assert_audio_missing("receipt_version_mismatch" if case=="receipt" else "monitoring_scope_mismatch")
+
+
 if __name__ == "__main__":
     unittest.main()
