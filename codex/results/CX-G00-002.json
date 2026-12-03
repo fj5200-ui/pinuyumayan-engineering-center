@@ -3,8 +3,8 @@
   "package_id": "CX-G00-002",
   "agent": "CODEX-04",
   "status": "CANDIDATE_REVIEW",
-  "base_commit": "f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914",
-  "candidate_commit": "84d5dd3e1a0f3f6b60702485ceb2d4273aabf511",
+  "base_commit": "2ab0e9b0d6ea28ff0e3c41891b430f892f092d30",
+  "candidate_commit": "ebb54a255c56dd19b6ead67b43436c6f707dfbbe",
   "branch": "codex/cx-g00-002",
   "original_tasks": [
     {
@@ -27,14 +27,13 @@
     {
       "command": "python3 -B -m unittest discover -s codex/work/CX-G00-002 -v",
       "exit_code": 0,
-      "summary": "UEO implementation and independent Z1 verification (not a new Codex run): exact R2 source plus R3 patch, current trusted main f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914; nonroot, no external network, 2 CPU/8 GiB, 25/25 passed in 27.339s. Original 21 tests preserved; four new tests cover local reuse, forged live monitoring, structured receipt mismatch, and prior transfer coverage. Source blobs d24572bae59e2e575da4457468373ca71ab8ac3e / 36fe45698819f718a68c502050679b161fef7234."
+      "summary": "UEO R4 on Z1, trusted main 2ab0e9b0d6ea28ff0e3c41891b430f892f092d30, nonroot/private network/2CPU/8GiB; 27/27 PASS in 31.345s. Prior 25 preserved; two additional test methods cover bounded monitoring plus gap, fake stop, unhealthy sample and receipt-chain mutations."
     }
   ],
   "limitations": [
-    "CODEX-04 is the original assigned package role; R3 changes and actual rerun were authored/performed by UEO, not claimed as a new Codex task.",
-    "Existing R2 candidate receipt and historical testing retained in Git history. Unknown or evolving structured formats fail closed; repeated local-copy chains beyond the verified current checkpoint require further explicit reconciliation.",
-    "Local verified reuse is 55 objects, cumulative 4405/49535, 45130 remaining. Prior live-source transfer had incomplete monitoring; source_protection_verified remains false.",
-    "AQM01/INF-R111 original task completion, complete applicable recovery, SSO, production writer and current applicable CVE verification remain open. No production acceptance or phase promotion."
+    "R4 authored by UEO; CODEX-04 remains original assigned package role, not new Codex execution.",
+    "This candidate validates the current bounded transfer's periodic observation and preceding local reuse receipt chain, not future arbitrary formats, continuous telemetry, sustained throughput, or actual timely-stop proof.",
+    "4406/49535 independently verified; 45129 remain; source_protection_verified=false; formal G00, AQM01 and INF-R111 acceptance remains open. No production changes."
   ],
   "production_verified": false,
   "automatic_acceptance": false
