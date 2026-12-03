@@ -1556,7 +1556,7 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-03T09:39:46+08:00",
+      "updated_at": "2026-12-03T11:02:48+08:00",
       "confidence": "LOW",
       "reason": "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.; First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker built and archive verified; operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001 semantic review pending; 003 structural candidate merged, runtime contracts remain.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; Android debug build and 306 unit tests verified, installation and real API integration remain. Latest round: 7 scoped API/media runtime checks passed; fresh Android AVD boot not verified, no candidate installation. Existing emulator preserved.",
       "stages": {
@@ -1653,14 +1653,14 @@
         "contract": "control/ACCELERATED-DISPATCH.json",
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
-        "actual_accelerated_throughput": "7 isolated runtime checks passed; Android fresh AVD did not reach verified boot, prior 306 unit tests retained; no sustained full acceptance or source transfer throughput.",
+        "actual_accelerated_throughput": "Exact API image 16/16 runtime direct imports; prior Android boot/install/launch and R3 25/25 retained; no formal completion increment or sustained restore throughput.",
         "full_product": true,
         "minimum_average_objects_per_hour_to_deadline_approx": 275,
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0943.md",
-    "latest_run": "2026-12-03T09:28:59+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-03-1058.md",
+    "latest_run": "2026-12-03T10:58:52+08:00",
     "stage": "G00",
     "blockers": [
       "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.",
@@ -1945,68 +1945,39 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-0955.md",
-      "observed_at": "2026-12-03T10:04:16+08:00",
-      "previous_round": "evidence/ueo/2026-12-03-0943.md",
-      "cx_g00_002_r3": {
-        "status": "UEO_R3_REPAIRED_SCOPED_TESTS_PASSED_PR_OPEN",
-        "pr": 1,
-        "prior_head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
-        "baseline": "f6ea69d357e6d01fdd3209f41f8cefb8e1e8d914",
-        "candidate_commit": "84d5dd3e1a0f3f6b60702485ceb2d4273aabf511",
-        "receipt_commit": "44fed116d8d7525d8c330231e0946bc3af9e82ab",
+      "evidence": "evidence/ueo/2026-12-03-1058.md",
+      "observed_at": "2026-12-03T11:02:48+08:00",
+      "previous_round": "evidence/ueo/2026-12-03-0955.md",
+      "api_runtime_dependencies": {
+        "status": "ISOLATED_EXACT_API_RUNTIME_DEPENDENCY_IMPORTS_VERIFIED",
+        "image": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
         "tests": {
-          "passed": 25,
-          "total": 25,
-          "previous_tests": 21,
-          "new_tests": 4,
-          "elapsed_seconds": 27.339
+          "passed": 16,
+          "total": 16
         },
-        "test_artifacts": {
-          "evidence_catalog_blob": "d24572bae59e2e575da4457468373ca71ab8ac3e",
-          "test_blob": "36fe45698819f718a68c502050679b161fef7234"
-        },
-        "isolation": "nonroot; no external network; 2 CPU; 8 GiB memory limit; distinct workspace and lock",
-        "source_protection_verified": false,
-        "full_restore_verified": false,
+        "node": "24.22.1",
+        "nonroot": true,
+        "network": "none",
         "formal_acceptance": false,
-        "merged": false,
-        "implementation_origin": "UEO, not new Codex task",
-        "limitations": [
-          "Initial test launch failed mount namespace path (226); corrected workspace location without weakening isolation.",
-          "Unknown future receipt formats and repeated local-copy chains require explicit reconciliation; no full source protection or actual restore inferred."
-        ],
-        "evidence": "evidence/ueo/2026-12-03-0955.md"
-      },
-      "media_format": {
-        "status": "ISOLATED_PACKAGED_CODEC_CAPABILITY_VERIFIED_NOT_DEPLOYED",
-        "image_id": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
-        "tests": {
-          "passed": 3,
-          "total": 3,
-          "checks": [
-            "MP3 encode and codec",
-            "MP3 decode to PCM16 16kHz mono",
-            "H.264/AAC MP4 encode and full decode"
-          ]
-        },
-        "fixture": "synthetic media only",
-        "container_removed": true,
-        "formal_acceptance": false,
-        "evidence": "evidence/ueo/2026-12-03-0955.md"
+        "evidence": "evidence/ueo/2026-12-03-1058.md"
       },
       "restore": {
         "verified": 4405,
         "total": 49535,
         "remaining": 45130,
-        "completed_batches": 11,
         "new_objects": 0,
-        "receipt_sha256": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
         "quick_check": "ok",
-        "source_health_http": 200,
-        "source_health_capacity_valid": true,
+        "completed_batches": 11,
         "source_monitoring_verified": false
       },
+      "host_failed_units": {
+        "W1": 0,
+        "Z1": 0,
+        "S3": 0,
+        "Android": 2,
+        "L1": 47
+      },
+      "android_failed_units_note": "two prior isolated QA attempts exited; MainPID 0; not evidence of live emulator failure",
       "formal_phase_dispatch": false,
       "original_completion_counts_unchanged": true,
       "parallel_full_capacity_verified": false
