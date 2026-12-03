@@ -1556,9 +1556,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-03T07:31:00+08:00",
+      "updated_at": "2026-12-03T08:11:03+08:00",
       "confidence": "LOW",
-      "reason": "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.; First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker and operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001/003 semantic review pending.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.; First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker built and archive verified; operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001 semantic review pending; 003 structural candidate merged, runtime contracts remain.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; Android debug build and 306 unit tests verified, installation and real API integration remain.",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1653,18 +1653,18 @@
         "contract": "control/ACCELERATED-DISPATCH.json",
         "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
         "actual_launch_estimate": "PENDING_ESTIMATE",
-        "actual_accelerated_throughput": "Actual API runtime image build and lease recovery verified; sustained multi-lane and audio throughput not yet proven",
+        "actual_accelerated_throughput": "API and media-worker actual candidate builds, local OCI archive verified, Android debug APK and 306 unit tests verified; sustained product acceptance and source transfer throughput not proven",
         "full_product": true,
         "minimum_average_objects_per_hour_to_deadline_approx": 275,
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-0804.md",
     "latest_run": "2026-12-03T02:32:58+08:00",
     "stage": "G00",
     "blockers": [
       "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.",
-      "First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker and operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001/003 semantic review pending.",
+      "First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker built and archive verified; operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001 semantic review pending; 003 structural candidate merged, runtime contracts remain.",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
@@ -1673,7 +1673,7 @@
       "confidence": "LOW",
       "remaining_conditions": [
         "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.",
-        "First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker and operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001/003 semantic review pending.",
+        "First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker built and archive verified; operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001 semantic review pending; 003 structural candidate merged, runtime contracts remain.",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
       "rule": "See control/G00-G01-RESTORE-OVERLAP.json; full restoration remains required for affected operations, not independent isolated candidate tasks. Preserve original dependencies and actual gates; no stage completion claim."
@@ -1945,37 +1945,45 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md",
-      "observed_at": "2026-12-03T07:31:00+08:00",
-      "active_lanes": [
-        "C",
-        "E"
-      ],
-      "actual_expired_lease_recovery": 3,
-      "api_source_supplement": {
-        "private_pr_merged": true,
-        "source_files": 2,
-        "offline_tests_passed": 6,
-        "offline_tests_total": 6,
-        "static_targets_passed": 2,
-        "api_runtime_image_build": "PASS",
-        "build_seconds": 58,
-        "media_worker_image": "NOT_BUILT",
-        "production_verified": false
+      "evidence": "evidence/ueo/2026-12-03-0804.md",
+      "observed_at": "2026-12-03T08:11:03+08:00",
+      "coordinator_recovery": "EXPIRED_RECONCILED",
+      "android": {
+        "status": "DEBUG_BUILD_AND_UNIT_TESTS_VERIFIED_NOT_INSTALLED",
+        "completed_at": "2026-12-03T08:06:06+08:00",
+        "source_files_hash_verified": 263,
+        "apk_bytes": 91574370,
+        "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+        "suites": 52,
+        "tests": 306,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "build_seconds": 467,
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0804.md"
       },
-      "management_r2": {
-        "passed": 12,
-        "total": 21,
-        "status": "CHANGES_REQUIRED"
+      "api_media_packaging": {
+        "status": "LOCAL_CANDIDATE_OCI_VERIFIED_NOT_DEPLOYED",
+        "images": 2,
+        "verified_blobs": 21,
+        "reachable_blobs": 21,
+        "archive_bytes": 309387264,
+        "archive_sha256": "b922a7bec58acacb46a7f9758f56ddbc36e5ae5246983d0809a3fa94c302b7a6",
+        "api_digest": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
+        "media_digest": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0804.md"
       },
+      "formal_phase_dispatch": false,
+      "original_completion_counts_unchanged": true,
       "restore": {
         "verified": 4405,
         "total": 49535,
         "remaining": 45130,
-        "new_objects": 0
-      },
-      "formal_phase_dispatch": false,
-      "original_completion_counts_unchanged": true
+        "new_objects": 0,
+        "measurement": "PREVIOUS_PERSISTED_NOT_REMEASURED"
+      }
     },
     "s3_post_resize": {
       "schema_version": 1,
@@ -2066,7 +2074,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T07:31:00+08:00",
+    "last_run": "2026-12-03T08:11:03+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
@@ -2147,6 +2155,33 @@
         "zram_excluded": true,
         "evidence": "evidence/ueo/2026-12-03-0232.md"
       }
+    },
+    "latest_android_candidate": {
+      "status": "DEBUG_BUILD_AND_UNIT_TESTS_VERIFIED_NOT_INSTALLED",
+      "completed_at": "2026-12-03T08:06:06+08:00",
+      "source_files_hash_verified": 263,
+      "apk_bytes": 91574370,
+      "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+      "suites": 52,
+      "tests": 306,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "build_seconds": 467,
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-0804.md"
+    },
+    "latest_api_media_packaging": {
+      "status": "LOCAL_CANDIDATE_OCI_VERIFIED_NOT_DEPLOYED",
+      "images": 2,
+      "verified_blobs": 21,
+      "reachable_blobs": 21,
+      "archive_bytes": 309387264,
+      "archive_sha256": "b922a7bec58acacb46a7f9758f56ddbc36e5ae5246983d0809a3fa94c302b7a6",
+      "api_digest": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
+      "media_digest": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-0804.md"
     }
   }
 }
