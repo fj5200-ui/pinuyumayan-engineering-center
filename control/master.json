@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "control_id": "UEO-V1.0",
   "title": "統一自動化工程總控",
-  "status": "G00_LIMITED_CONTINUATION_ACTIVE",
+  "status": "RETIRED_BY_USER",
   "created_on": "2026-12-01",
   "source_snapshot": "3d1c3969673357382e1bac59f1f478b66cfb0ebc",
   "source_of_truth": "registry.json",
@@ -591,23 +591,23 @@
     }
   ],
   "scheduling": {
-    "policy": "ONE_HOURLY_ORCHESTRATOR_AFTER_EXPLICIT_AUTHORIZATION",
+    "policy": "RETIRED_NO_DISPATCH",
     "schedule_created": true,
-    "execute_authorized": true,
-    "production_deploy_authorized": true,
+    "execute_authorized": false,
+    "production_deploy_authorized": false,
     "reset_authorized": false,
     "dns_cutover_authorized": false,
     "group_order": "Proposed milestone coordination; not whole-project hard dependencies or replacement of original batches.",
     "dependency_resolution": "Normalize depends_on/dependencies, cross_project_dependencies, separate dependency files and PLAN requirements; preserve original fields; distinguish contract readiness, task completion, production verification and coordination edges. Resolve missing nodes/cycles with evidence before dispatch.",
-    "dispatch": "Single hourly coordinator; control/SHARED-S3-CUTOVER-PARALLEL-WORK.json latest scoped cutover and bounded parallel admission; G00 plus admitted independent G01 candidate work. Keep actual dependencies and safe task-level dispatch, refill ready queues.",
+    "dispatch": "No unified engineering dispatch. Historical work orders are not active.",
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
-    "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
-    "automation_paused": false,
-    "pause_reason": "Formal full-stage dispatch remains paused; independent G01 isolated candidate implementation may proceed under explicit per-task scope. G00 preservation continues.",
+    "stop_when": "Retired; do not resume or create a replacement central orchestrator.",
+    "automation_paused": true,
+    "pause_reason": "User retired unified engineering management on 2026-12-03; independent VPS projects now own development and deployment.",
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei.",
     "latest_user_reporting_instruction": "2026-12-03: 好了就開始分配工作執行 我要休息了；zram排除。立即依最新多工作區及共用S3契約分配就緒施工；靜默續作，僅必要人工決策/真阻塞通知。",
-    "active_scope": "G00_ONLY",
+    "active_scope": "NONE",
     "general_dispatch_paused": true,
     "reporting_mode": "G00_CLOSURE_OR_ACTIONABLE_HARD_BLOCKER_ONLY",
     "latest_scope_record": {
@@ -621,7 +621,7 @@
       "no_parallel_orchestrator": true,
       "stop_condition": "Actual all applicable G00 gates passed, or only non-executable hard blockers remain; no blocked-operation bypass, no unconditional G01 dispatch."
     },
-    "dispatch_mode": "SINGLE_COORDINATOR_MULTI_LANE",
+    "dispatch_mode": "RETIRED",
     "multilane_contract": "control/G00-MULTILANE-DISPATCH.json",
     "initial_max_concurrent_lane_jobs": 5,
     "latest_multilane_scope": {
@@ -2453,5 +2453,12 @@
       "instrumentation_execution_verified": false,
       "evidence": "evidence/ueo/2026-12-03-1211-max-throughput.md"
     }
+  },
+  "retirement": {
+    "effective_date": "2026-12-03",
+    "reason": "User retired prior engineering plans, identifiers, gates, queues and unified automation. Historical project records and valid evidence are preserved.",
+    "automation_status": "PAUSED_VERIFIED",
+    "active_work_orders": false,
+    "development_model": "Independent VPS projects; general manager coordinates integration and operations only."
   }
 }
