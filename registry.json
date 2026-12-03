@@ -1192,7 +1192,18 @@
         "Android指定模擬器VPS真實建置及必要真機；iOS全量規格保留並分列NOT_VERIFIED/BLOCKED",
         "技術/數值為建議、原始碼/基線/官方發布規範待查驗；驗收證據及發布回滾、備份、相容與互斥鎖",
         "幕後AI、不存金鑰、不新增未核准服務/獨立排程、不擅自重置VPS/切DNS/發布；登錄僅規格"
-      ]
+      ],
+      "latest_partial_evidence": {
+        "scope": "ANDROID_ISOLATED_DEVICE_CANDIDATE",
+        "tasks": [
+          "APP01",
+          "APP02",
+          "APP10",
+          "APP116"
+        ],
+        "evidence": "evidence/ueo/2026-12-03-0943.md",
+        "formal_acceptance": false
+      }
     },
     {
       "id": "LSI-V1.0",
