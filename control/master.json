@@ -1659,7 +1659,7 @@
         "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-03-0928.md",
+    "latest_evidence": "evidence/ueo/2026-12-03-0943.md",
     "latest_run": "2026-12-03T09:28:59+08:00",
     "stage": "G00",
     "blockers": [
@@ -1945,18 +1945,38 @@
       }
     ],
     "latest_round": {
-      "evidence": "evidence/ueo/2026-12-03-0928.md",
-      "observed_at": "2026-12-03T09:39:46+08:00",
+      "evidence": "evidence/ueo/2026-12-03-0943.md",
+      "observed_at": "2026-12-03T09:51:24+08:00",
       "android_qa": {
-        "status": "DEBUG_APK_VERIFIED_FRESH_AVD_BOOT_NOT_VERIFIED",
+        "status": "ISOLATED_FRESH_API36_BOOT_INSTALL_HASH_AND_LAUNCH_VERIFIED",
         "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
         "version_name": "0.2.14",
         "version_code": 16,
-        "min_sdk": 29,
-        "target_sdk": 36,
         "debug_signature_v2_verified": true,
-        "abis": 4,
-        "attempts": [
+        "boot_verified": true,
+        "api": 36,
+        "candidate_installed": true,
+        "installed_hash_matches": true,
+        "launch_verified": true,
+        "cold_launch_total_ms": 14919,
+        "wait_ms": 15058,
+        "elapsed_seconds": 265,
+        "cpu_seconds": 457.006,
+        "peak_memory_gib": 5.8,
+        "exit_code": 0,
+        "network": "ISOLATED_NO_EXTERNAL_NETWORK",
+        "candidate_process_exit_verified": true,
+        "original_emulator_preserved": true,
+        "formal_acceptance": false,
+        "limitations": [
+          "No complete functional device interactions or live API integration",
+          "Debug APK only; formal signing and real device tests not verified",
+          "No exact single root cause attribution of previous timeout",
+          "Single cold-start observation, not production performance baseline"
+        ],
+        "prior_evidence": "evidence/ueo/2026-12-03-0928.md",
+        "evidence": "evidence/ueo/2026-12-03-0943.md",
+        "previous_attempts": [
           {
             "exit": 255,
             "cause": "ADB_LOG_TMP_READ_ONLY"
@@ -1967,35 +1987,18 @@
             "peak_memory_gib": 4,
             "observed": "ADB daemon and emulator start, boot completion not observed; out-of-recommended-range port warning; exact cause not verified"
           }
-        ],
-        "installed_existing_unchanged": true,
-        "existing_emulator_boot": 1,
-        "existing_emulator_api": 36,
-        "candidate_installed": false,
-        "formal_acceptance": false,
-        "evidence": "evidence/ueo/2026-12-03-0928.md"
+        ]
       },
-      "api_media_runtime": {
-        "status": "SCOPED_ISOLATED_RUNTIME_CHECKS_PASSED_NOT_DEPLOYED",
-        "tests": {
-          "passed": 7,
-          "total": 7,
-          "api_guard": 2,
-          "worker_argument_validation": 4,
-          "synthetic_audio_transcode": 1
-        },
-        "formal_acceptance": false,
-        "evidence": "evidence/ueo/2026-12-03-0928.md"
-      },
-      "formal_phase_dispatch": false,
-      "original_completion_counts_unchanged": true,
       "restore": {
         "verified": 4405,
         "total": 49535,
         "remaining": 45130,
         "new_objects": 0,
         "measurement": "CURRENT_RECEIPT_SQLITE_AND_HASH_VERIFIED"
-      }
+      },
+      "formal_phase_dispatch": false,
+      "original_completion_counts_unchanged": true,
+      "parallel_full_capacity_verified": false
     },
     "s3_post_resize": {
       "schema_version": 1,
@@ -2086,7 +2089,7 @@
       },
       "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
     },
-    "last_run": "2026-12-03T09:39:46+08:00",
+    "last_run": "2026-12-03T09:51:24+08:00",
     "s3_io_review": {
       "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
       "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
@@ -2196,15 +2199,35 @@
       "evidence": "evidence/ueo/2026-12-03-0804.md"
     },
     "latest_android_qa": {
-      "status": "DEBUG_APK_VERIFIED_FRESH_AVD_BOOT_NOT_VERIFIED",
+      "status": "ISOLATED_FRESH_API36_BOOT_INSTALL_HASH_AND_LAUNCH_VERIFIED",
       "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
       "version_name": "0.2.14",
       "version_code": 16,
-      "min_sdk": 29,
-      "target_sdk": 36,
       "debug_signature_v2_verified": true,
-      "abis": 4,
-      "attempts": [
+      "boot_verified": true,
+      "api": 36,
+      "candidate_installed": true,
+      "installed_hash_matches": true,
+      "launch_verified": true,
+      "cold_launch_total_ms": 14919,
+      "wait_ms": 15058,
+      "elapsed_seconds": 265,
+      "cpu_seconds": 457.006,
+      "peak_memory_gib": 5.8,
+      "exit_code": 0,
+      "network": "ISOLATED_NO_EXTERNAL_NETWORK",
+      "candidate_process_exit_verified": true,
+      "original_emulator_preserved": true,
+      "formal_acceptance": false,
+      "limitations": [
+        "No complete functional device interactions or live API integration",
+        "Debug APK only; formal signing and real device tests not verified",
+        "No exact single root cause attribution of previous timeout",
+        "Single cold-start observation, not production performance baseline"
+      ],
+      "prior_evidence": "evidence/ueo/2026-12-03-0928.md",
+      "evidence": "evidence/ueo/2026-12-03-0943.md",
+      "previous_attempts": [
         {
           "exit": 255,
           "cause": "ADB_LOG_TMP_READ_ONLY"
@@ -2215,13 +2238,7 @@
           "peak_memory_gib": 4,
           "observed": "ADB daemon and emulator start, boot completion not observed; out-of-recommended-range port warning; exact cause not verified"
         }
-      ],
-      "installed_existing_unchanged": true,
-      "existing_emulator_boot": 1,
-      "existing_emulator_api": 36,
-      "candidate_installed": false,
-      "formal_acceptance": false,
-      "evidence": "evidence/ueo/2026-12-03-0928.md"
+      ]
     },
     "latest_api_media_runtime": {
       "status": "SCOPED_ISOLATED_RUNTIME_CHECKS_PASSED_NOT_DEPLOYED",
