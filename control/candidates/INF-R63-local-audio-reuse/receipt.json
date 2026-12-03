@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "CANDIDATE_REVIEW_REQUIRED",
+  "original_tasks": [
+    "INF-R63",
+    "INF-R65",
+    "INF-R68"
+  ],
+  "tests": {
+    "passed": 15,
+    "total": 15,
+    "environment": "W1 bounded systemd scope; nonroot; synthetic temporary fixture",
+    "cpu_max": 2,
+    "memory_max_bytes": 8589934592
+  },
+  "source_sha256": "05c4051115eb6245afc72574486efe15939998c77ce0663995f537de62842fec",
+  "test_sha256": "178fedaa958bac0adbe0653b4e6f3b444c7e62664495d43a8d9b2b36c328c927",
+  "production_applied": false,
+  "original_task_accepted": false,
+  "limitations": [
+    "No production application of this candidate; earlier 55 local copies were executed by a separate verified bounded script.",
+    "Independent review of crash/reconciliation, existing WAL and safe path assumptions required before live use.",
+    "No additional network restore throughput or source monitoring evidence."
+  ]
+}
