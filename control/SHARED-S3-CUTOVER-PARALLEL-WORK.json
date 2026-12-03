@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "id": "UEO-SHARED-S3-CUTOVER-PARALLEL-WORK-V1",
+  "status": "ADOPTED_RISK_BASED_SEQUENCING_AND_PARALLEL_ADMISSION",
+  "target": "2026-12-09T23:00:00+08:00",
+  "confidence": "LOW_NOT_VERIFIED_FORECAST",
+  "user_instruction": "Evaluate Dec 9 cutover while audio recovery continues; parallelize underutilized VPS; user explicitly requests flexibility of project rules and evaluates TuneD/zram.",
+  "cutover": {
+    "strategy": "Z1 application cutover reuses authoritative existing S3; keep source objects and identity unchanged, no unnecessary bulk media migration. Distinguish release readiness, independent public audio replication, and final project closure.",
+    "sequencing_change": "Explicitly revise user-defined scheduling policy: unfinished additional independent copy of the existing unchanged published audio corpus is not by itself a universal application-development or application-cutover blocker. It remains OPEN and is an explicit residual risk. An alternative proven independent copy is preferred, but is not the sole path for evaluating a scoped application-only cutover. This is not a full-restore PASS or permission to ignore real data-loss risk.",
+    "conditional_cutover": "At actual Dec 8 go/no-go, identify precise production media references and source availability/integrity, URL and authorization compatibility, unchanged object identity, DB and mutable/private data complete applicable independent recovery and consistency, old/new single-writer transition, working data and traffic rollback, SSO, security, full required product and launch functionality. Preserve S3 and L1 and necessary backups; protect against destructive media writes/cleanup, including during rollback. If the audio copy is still incomplete, quantify missing objects and credible source failure consequences, record risk, obtain specific user go/no-go acceptance of this limited exception before DNS switch. Do not present partial replica as disaster recovery, do not skip any applicable recovery needed for an operation actually changing or risking data. If essential recovery/rollback or source integrity is not proven, no-go.",
+    "original_contract_reconciliation": "FINT14/107/108/109, LSI21/77, INF-R63/65/68, DBM08/70 and original gate checks remain individually traceable. Evaluate separating the public unchanged audio replica from app-only switch with documented user decision; keep actual required backup/restoration outcomes and unfinished task statuses truthful, no fake FINT14 PASS. No blanket waiver of database/private/other required assets, data integrity, production security, writer and rollback conditions. If needed for machine scheduling use a named, user-approved scoped release exception, not a falsified task dependency or completed flag.",
+    "post_cutover": "Continue audio independent replica until all 49,535 pinned objects are independently verified. Production responsiveness has priority; do not retire L1 or destroy source/backup before applicable retention, recovery and user approval. User performs separately authorized Cloudflare DNS action. No actual deployment or DNS change authorized by this record.",
+    "current": {
+      "verified": 4405,
+      "total": 49535,
+      "remaining": 45130,
+      "source_peak_iowait_pct": 29.08,
+      "full_monitoring_verified": false,
+      "alternate_complete_independent_copy_verified": false,
+      "source_evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md"
+    }
+  },
+  "parallel": {
+    "coordinator": "Existing single UEO",
+    "initial_global_jobs": 5,
+    "conditional_max_global_jobs": 6,
+    "hosts": {
+      "W1": {
+        "slots": 2,
+        "per_job_cpu_vcpu": 2,
+        "per_job_memory_mib": 8192,
+        "aggregate_cpu_vcpu": 4,
+        "aggregate_memory_mib": 16384,
+        "examples": [
+          "source/build/QA",
+          "independent contract and validation"
+        ]
+      },
+      "Z1": {
+        "slots": 2,
+        "per_job_cpu_vcpu": 2,
+        "per_job_memory_mib": 8192,
+        "aggregate_cpu_vcpu": 4,
+        "aggregate_memory_mib": 16384,
+        "examples": [
+          "isolated foundation prerequisites",
+          "independent API/schema/architecture work"
+        ]
+      },
+      "Android": {
+        "additional_heavy_jobs": 1,
+        "rule": "Serialize recovery and conflicting builds; optional light isolated work only with measured emulator and disk headroom"
+      },
+      "S3": {
+        "workers": 1,
+        "latest_batch_limit": 8,
+        "rule": "Keep measured source protection. Do not use S3 as build host."
+      }
+    },
+    "condition": "Initial budgets are proposed conservative caps, not sustained performance proof. Effective per-job caps, independent working directories, source identity, real per-resource/workspace locks and parent writer ownership must be verified before second heavy job; otherwise one heavy plus safe independent light work. No concurrent mutation of shared runtime or live DB. Keep measured CPU/memory/disk/IO latency ceilings; replenish eligible jobs within a round. A blocked task does not stop unrelated work; never bypass a refused operation. No second coordinator or unauthorized full-stage dispatch.",
+    "observed_at": "2026-12-03T00:48:44+08:00",
+    "w1_available_mib": 45968,
+    "z1_available_mib": 46292,
+    "w1_load1m": 0.01,
+    "z1_load1m": 0,
+    "actual_parallel_trial": "TWO_CGROUP_SLOTS_ON_EACH_W1_Z1_LIGHTWEIGHT_FIXTURE_PASS_NOT_FULL_LOAD",
+    "verified_slot_fixture": {
+      "W1": {
+        "passed": 2,
+        "total": 2,
+        "overlap_seconds": 6.021
+      },
+      "Z1": {
+        "passed": 2,
+        "total": 2,
+        "overlap_seconds": 6.02
+      },
+      "per_job_cpu_max": 2,
+      "per_job_ram_bytes": 8589934592,
+      "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md"
+    }
+  },
+  "io_review": {
+    "observed_at": "2026-12-03T00:52:37+08:00",
+    "s3": {
+      "os": "Ubuntu 24.04.5 LTS",
+      "kernel": "6.8.0-151-generic",
+      "vcpu": 2,
+      "ram_mib": 7941,
+      "available_mib": 7069,
+      "swap_used_bytes": 0,
+      "virtual_disk": "4T QEMU HARDDISK",
+      "rotational_flag": 1,
+      "active_scheduler": "mq-deadline",
+      "available_schedulers": [
+        "none",
+        "mq-deadline"
+      ],
+      "read_ahead_kib": 128,
+      "nr_requests": 256,
+      "vm_swappiness": 40,
+      "dirty_background_bytes": 33554432,
+      "dirty_bytes": 134217728,
+      "vfs_cache_pressure": 100,
+      "application_audio_cache_max_bytes": 25165824,
+      "cpu_psi_some_avg10": 17.49,
+      "memory_psi_some_avg10": 0,
+      "io_psi_some_avg10": 0
+    },
+    "tools": {
+      "tuned": {
+        "upstream": "https://github.com/redhat-performance/tuned",
+        "apt_candidate": "2.21.0-1ubuntu2",
+        "installed": false,
+        "decision": "Prioritize evaluation of reversible minimal custom virtual-guest-derived tuning, review installed-version profile before applying; do not apply broad throughput profile blindly or overwrite existing explicit dirty-byte constraints."
+      },
+      "zram": {
+        "upstream": "https://github.com/systemd/zram-generator",
+        "apt_candidate": "1.1.2-3",
+        "installed": false,
+        "decision": "EXCLUDED_BY_USER_DO_NOT_INSTALL_CONFIGURE_TEST_OR_REINTRODUCE",
+        "status": "EXCLUDED",
+        "excluded": true
+      }
+    },
+    "evaluation": "First capture bounded real delivery latency, IOPS/read await/queue, CPU steal, PSI, health, actual verified object/hour under safe source monitoring. Do not treat isolated iowait spike alone as proof of disk hardware limit. Test reversible one-variable read-ahead/scheduler candidates and existing safe rate controls only in supported authorized conditions. Review cache sizing (24MiB app limit), OS page cache, existing SeaweedFS backup/index/volume transfer compatibility; one-pass unique reads may not benefit from larger LRU. Prefer existing valid independent archive or supported consistent backup with fewer random reads; no raw live-volume copy, no destructive cache dropping, no unbounded fio or production service outage. Need real A/B evidence before deploying live tuning; no package installed or changed by this assessment."
+  },
+  "execution": {
+    "formal_scope": "G00_ONLY + admitted independent isolated G01 child work",
+    "actual_cutover": false,
+    "actual_tuning": false,
+    "actual_new_replica_progress": 55,
+    "reporting": "Maintain Dec 9 target; review Dec 3 actual feasibility and Dec 8 go/no-go. Report actual engineering and risk decisions, not repeated specification recitals.",
+    "latest_instruction": "User requests immediate work allocation and execution, excludes zram, and is resting. Refill actual ready nonconflicting work, no manual Codex demand; quiet reporting except actionable blockers. Keep TuneD and safe I/O evaluation. No duplicate dispatcher."
+  },
+  "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md"
+}

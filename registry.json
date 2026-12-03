@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00 five-lane dispatch; 4342/49535 independent audio copies verified, 45193 remain; continuous source monitoring pending; management 002 rework, original writer/maintenance/restore gates remain. evidence/ueo/2026-12-02-2222.md",
+      "next_phase": "G00: API and media-worker candidate images built and OCI archive verified; Android debug build and 306 unit tests verified. Actual runtime/maintenance/writer/security/recovery gates remain. evidence/ueo/2026-12-03-0804.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
@@ -1192,7 +1192,18 @@
         "Android指定模擬器VPS真實建置及必要真機；iOS全量規格保留並分列NOT_VERIFIED/BLOCKED",
         "技術/數值為建議、原始碼/基線/官方發布規範待查驗；驗收證據及發布回滾、備份、相容與互斥鎖",
         "幕後AI、不存金鑰、不新增未核准服務/獨立排程、不擅自重置VPS/切DNS/發布；登錄僅規格"
-      ]
+      ],
+      "latest_partial_evidence": {
+        "scope": "ANDROID_ISOLATED_DEVICE_CANDIDATE",
+        "tasks": [
+          "APP01",
+          "APP02",
+          "APP10",
+          "APP116"
+        ],
+        "evidence": "evidence/ueo/2026-12-03-0943.md",
+        "formal_acceptance": false
+      }
     },
     {
       "id": "LSI-V1.0",
@@ -1493,7 +1504,40 @@
         "所有九站與NAD原文依共用索引核對適用性；不新建重複UI或服務",
         "效能數字為原建議，按實際環境與NSR/DBM契約校準，不把示意當實測；Android實測，iOS既定缺環境獨立NOT_VERIFIED",
         "所有正式發布前確認明確授權、可還原備份、相容性、部署鎖、演練與回滾，正式環境完整複驗；不可只用測試環境冒稱完成"
-      ]
+      ],
+      "latest_isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI01",
+        "pr": 5,
+        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
+        "synthetic_tests": {
+          "passed": 14,
+          "total": 14
+        },
+        "static_comparison": {
+          "inventory_handlers": 595,
+          "inventory_supported_route_entries": 594,
+          "openapi_path_items": 336,
+          "openapi_supported_operations": 423,
+          "exact_matches": 418,
+          "inventory_only_shapes": 176,
+          "openapi_only_shapes": 5,
+          "unsupported_inventory_paths": 1,
+          "unsupported_openapi_paths": 1,
+          "parameter_mismatches": 0,
+          "duplicate_shapes": 0,
+          "duplicate_operation_ids": 0,
+          "exit_code": 1,
+          "status": "REVIEW_REQUIRED"
+        },
+        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "production_verified": false,
+        "runtime_verified": false
+      }
     },
     {
       "id": "SDG-V1.1",
@@ -1579,7 +1623,7 @@
       "cancelled_tasks_file": "projects/SDG-V1.1/cancelled-tasks.json",
       "user_instructions": "projects/SDG-V1.1/USER-INSTRUCTIONS.md",
       "artifact_map": "projects/SDG-V1.1/artifact-map.json",
-      "next_phase": "B01 SDG01–08；同步安全基線、威脅模型、供應鏈檢查、效能與備份前置",
+      "next_phase": "SDG01 isolated sanitized asset coverage candidate PR #10, 12/12 synthetic tests, 5/7 partial categories. Original inventory, dataflow, risk mapping and public service purpose acceptance remain open. evidence/ueo/2026-12-03-0445.md",
       "execution_authorized": false,
       "deployment_authorized": false,
       "platform_exceptions": [
@@ -1705,7 +1749,23 @@
         "所有數值為建議待基線；CWV RUM p75與合成分列，WCAG含人工；Android實測、iOS暫緩分列。",
         "不重新啟用取消字幕或SDG41–48，不擅重置／切DNS／干擾現行備份與OIDC輪替；正式部署須授權、互斥鎖、可還原備份、完整複驗及回滾。",
         "非MVP、展示版、部分通過；目前只登錄80/80規劃，實際施工、正式驗收皆0；不另建排程。"
-      ]
+      ],
+      "latest_isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "AQM-V1.0",
+        "task_id": "AQM01",
+        "pr": 4,
+        "head": "8a7b9a01bb96b8d9fb3eb3ecf1bd8aa70bbd6717",
+        "synthetic_tests": {
+          "passed": 17,
+          "total": 17
+        },
+        "initial_source_tree_entries": 2754,
+        "named_test_candidates": 366,
+        "application_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md",
+        "production_verified": false
+      }
     },
     {
       "id": "CICD-V1.0",
@@ -1766,7 +1826,7 @@
       "execution_state": "projects/CICD-V1.0/execution-state.json",
       "user_instructions": "projects/CICD-V1.0/USER-INSTRUCTIONS.md",
       "artifact_map": "projects/CICD-V1.0/artifact-map.json",
-      "next_phase": "B01 CICD17–32；先 CICD17、25，安全與發布保護、備份、品質契約、效能基線同步前置",
+      "next_phase": "CICD17 current repository/workspace metadata partial evidence; CICD25 isolated child operation BLOCKED_TOOL_RESTRICTION, no executed loader or test. Continue other eligible independent work. evidence/ueo/2026-12-03-0416.md",
       "execution_authorized": false,
       "deployment_authorized": false,
       "platform_exceptions": [
@@ -1982,7 +2042,20 @@
         "12項整併對象保留；先依賴盤點、資料遷移、功能等效驗證、回滾與正式複驗，再核准退役。不得直接刪除仍被引用的監控。退役前正式複驗可作子里程碑，不記最終PASS，退役後再全量驗收。",
         "原14階段與160工號不變；安全、無障礙、效能、整併盤點及備份自前期開始。故障注入、壓力測試與破壞性還原優先隔離環境；正式只執行已授權、風險可控且可回滾的測試。",
         "單一總控、最新registry、完整PLAN及真實依賴；核對現有工作與鎖、授權、備份、版本、回滾，禁止重複施工。正式發布後全量複驗，iOS缺環境獨立NOT_VERIFIED，Android真實驗收；公開repo不得存秘密或私人日誌。登錄不新增實作、部署、重置、退役、DNS或排程授權。"
-      ]
+      ],
+      "latest_isolated_candidate": {
+        "scope": "ISOLATED_G01_CHILD_ONLY",
+        "status": "CANDIDATE_PR_OPEN",
+        "pr": 9,
+        "head": "45ce84af24f850144fe1c38ae066c02ccd190ac8",
+        "tests": {
+          "passed": 13,
+          "total": 13
+        },
+        "evidence": "evidence/ueo/2026-12-03-0232.md",
+        "original_task_accepted": false,
+        "production_verified": false
+      }
     },
     {
       "id": "FINT-V1.0",

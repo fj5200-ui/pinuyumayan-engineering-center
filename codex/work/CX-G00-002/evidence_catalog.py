@@ -216,6 +216,109 @@ def audio_monitoring(report, restore, legacy):
     return observations
 
 
+def local_reuse_observations(read_json, read_text, path, report, restore, master_restore):
+    # A local verified copy has no source transfer or live source coverage.
+    # Cross-check the two trusted checkpoints and their structured receipts.
+    state = "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY"
+    method = "INDEPENDENT_LOCAL_VERIFIED_HASH_REUSE"
+    for key in ("structured_evidence", "latest_batch_method", "latest_batch_source_network_reads",
+                "latest_batch_elapsed_seconds", "latest_batch_source_monitoring",
+                "source_protection_verified", "local_reuse", "latest_source_transfer"):
+        require(type(restore[key]) is type(master_restore[key]) and restore[key] == master_restore[key],
+                "monitoring_scope_mismatch")
+    require(restore["latest_batch_method"] == method
+            and count(restore, "latest_batch_source_network_reads") == 0
+            and restore["latest_batch_source_monitoring"] == "NOT_APPLICABLE_LOCAL_COPY"
+            and restore["source_protection_verified"] is False
+            and restore["source_during_sample"] == state
+            and restore["source_during_overlap_epoch"] is None
+            and restore["source_during_iowait_pct"] is None, "monitoring_scope_mismatch")
+    rid = audio_round(path)
+    narrative(report.split("\n", 1)[0], f"{rid['date']} {rid['hour']}:{rid['minute']}")
+    structured = restore["structured_evidence"]
+    require(isinstance(structured, str)
+            and re.fullmatch(r"evidence/ueo/[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{4}-local-audio-reuse\.json", structured)
+            and structured.startswith(f"evidence/ueo/{rid['date']}-{rid['hour']}{rid['minute']}-"),
+            "invalid_evidence_path")
+    entry = read_json(structured)
+    require(entry["schema_version"] == 1 and entry["method"] == method
+            and count(entry, "source_network_reads") == 0
+            and entry["source_monitoring"] == "NOT_APPLICABLE_TO_LOCAL_COPY; previous live-source protection remains unverified",
+            "monitoring_scope_mismatch")
+    n = count(entry, "new_verified", 1)
+    previous = count(entry, "previous_verified", 1)
+    batch_bytes = count(entry, "batch_bytes", 1)
+    elapsed = entry["batch_elapsed_seconds"]
+    require(type(elapsed) in (int, float) and 0 < elapsed == restore["latest_batch_elapsed_seconds"]
+            and n == count(restore, "latest_batch_verified", 1)
+            and previous + n == count(entry, "verified", 1)
+            and all(count(entry, k, 1) == count(restore, k, 1)
+                    for k in ("total", "verified", "remaining", "verified_bytes", "completed_batches"))
+            and entry["manifest_sha256"] == restore["manifest_sha256"]
+            and entry["receipt_sha256_after"] == restore["receipt_sha256"]
+            and version(entry["receipt_sha256_before"], 64) != entry["receipt_sha256_after"]
+            and count(entry, "failed") == 0
+            and count(entry, "all_new_objects_readback", 1) == n
+            and entry["source_and_destination_hash_verified"] is True
+            and entry["destination_distinct_files"] is True
+            and entry["sqlite_quick_check"] == "ok"
+            and entry["existing_source_files_changed"] is False
+            and entry["production_verified"] is False
+            and entry["full_restore_verified"] is False, "restore_scope_mismatch")
+    reuse = restore["local_reuse"]
+    require(count(reuse, "verified", 1) == n and count(reuse, "bytes", 1) == batch_bytes
+            and count(reuse, "source_network_reads") == 0
+            and count(reuse, "remaining_duplicate_opportunities") ==
+            count(entry["remaining_duplicate_opportunities"], "after_one_fetch_per_hash_and_size"),
+            "checkpoint_mismatch")
+    readback = audio_line(report, r"新收據SHA256 ")
+    require(match_once(r"新收據SHA256 ([a-f0-9]{64})(?![0-9A-Za-z])",
+                       readback, "receipt_version_mismatch") == restore["receipt_sha256"],
+            "receipt_version_mismatch")
+    narrative(readback, f"{n}/{n}、0失敗", f"{batch_bytes} bytes", f"{elapsed}秒",
+              "來源網路讀取0", "不冒稱實際來源監測",
+              f"收據{entry['verified']}/{entry['total']}、{entry['verified_bytes']} bytes、餘{entry['remaining']}、{entry['completed_batches']}批",
+              "quick_check=ok", structured, f"僅新增{n}筆驗證", f"既有{previous}筆全量讀回證據沿用")
+    # The preceding actual transfer is not the current batch: retain its own
+    # structured monitoring result and check the original receipt relationship.
+    prior = restore["latest_source_transfer"]
+    prior_path = prior["evidence"]
+    prior_id = audio_round(prior_path)
+    prior_report = read_text(prior_path)
+    prior_structured = match_once(
+        r"精確監測紀錄見 (evidence/ueo/[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{4}-corpus-monitor\.json)",
+        prior_report, "monitoring_scope_mismatch")
+    require(prior_structured.startswith(f"evidence/ueo/{prior_id['date']}-{prior_id['hour']}{prior_id['minute']}-")
+            and prior_path != path, "invalid_evidence_path")
+    earlier = read_json(prior_structured)
+    batch, monitor = earlier["batch"], earlier["monitor"]
+    start, end = batch["started_epoch"], batch["completed_epoch"]
+    overlap = monitor["overlap_epoch"]
+    require(isinstance(overlap, list) and len(overlap) == 2
+            and all(type(x) in (int, float) for x in overlap)
+            and start <= overlap[0] < overlap[1] <= end
+            and overlap[1]-overlap[0] < end-start
+            and monitor["coverage_complete"] is False
+            and monitor["actual_timely_stop_verified"] is False
+            and prior["source_monitor_complete"] is False
+            and prior["source_during_overlap_epoch"] == overlap
+            and type(prior["source_during_iowait_pct"]) in (int, float)
+            and 0 <= prior["source_during_iowait_pct"] == monitor["peak_iowait_pct"] <= 100
+            and count(prior, "verified", 1) == count(batch, "verified", 1)
+            and count(prior, "failed") == count(batch, "failed") == 0
+            and prior["elapsed_seconds"] == batch["elapsed_seconds"]
+            and earlier["manifest_sha256"] == entry["manifest_sha256"]
+            and earlier["receipt_sha256"] == entry["receipt_sha256_before"]
+            and count(earlier, "verified", 1) == previous
+            and count(earlier, "verified_bytes", 1) + batch_bytes == entry["verified_bytes"],
+            "monitoring_scope_mismatch")
+    narrative(prior_report, earlier["receipt_sha256"], "未實現全程監測/及時停止", "不列來源保護全驗收")
+    return {"source_during_sample": state, "source_during_overlap_epoch": None,
+            "source_protection_verified": False, "latest_batch_method": method,
+            "latest_batch_source_network_reads": 0, "latest_source_transfer": prior,
+            "structured_evidence": structured}
+
+
 def audio_restore(read_json, read_text, path, report, _management_revision):
     item, master_restore, ledger, manifest_report = audio_checkpoint(read_json)
     restore = item["audio_restore"]
@@ -228,7 +331,7 @@ def audio_restore(read_json, read_text, path, report, _management_revision):
         require((key in restore) == (key in master_restore) and restore.get(key) == master_restore.get(key),
                 "monitoring_scope_mismatch")
     for recorded in (restore, master_restore):
-        if "source_during_overlap_epoch" in recorded:
+        if "source_during_overlap_epoch" in recorded and recorded.get("source_during_sample") != "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY":
             interval = recorded["source_during_overlap_epoch"]
             require(isinstance(interval, list) and all(type(value) is int for value in interval),
                     "monitoring_scope_mismatch")
@@ -259,6 +362,13 @@ def audio_restore(read_json, read_text, path, report, _management_revision):
                                    manifest_line, "manifest_version_mismatch")
     require(recorded_manifest == manifest, "manifest_version_mismatch")
     narrative(manifest_line, f"{total}唯一asset、{total_bytes} bytes", "清冊存在不等於音檔已還原")
+
+    if restore.get("source_during_sample") == "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY":
+        return manifest, {
+            "manifest_entries": total, "verified_objects": verified, "remaining_objects": remaining,
+            "verified_bytes": verified_bytes, "completed_batches": batches, "receipt_sha256": receipt,
+            **local_reuse_observations(read_json, read_text, path, report, restore, master_restore),
+        }
 
     round_id = audio_round(path)
     narrative(report.split("\n", 1)[0], f"# G00｜{round_id['date']}", f"{round_id['hour']}:{round_id['minute']}")

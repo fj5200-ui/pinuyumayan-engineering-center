@@ -1,0 +1,2123 @@
+{
+  "original_task": {
+    "project": "OAPI-V1.0",
+    "task_id": "OAPI06"
+  },
+  "sources": [
+    "projects/OAPI-V1.0/PLAN.md",
+    "projects/OAPI-V1.0/tasks.json",
+    "projects/OAPI-V1.0/ACCEPTANCE.md",
+    "projects/OAPI-V1.0/acceptance.json",
+    "projects/OAPI-V1.0/dependencies.json",
+    "projects/OAPI-V1.0/references.json",
+    "projects/OAPI-V1.0/STATUS.md",
+    "projects/OAPI-V1.0/specifications.json",
+    "projects/OAPI-V1.0/execution-state.json",
+    "projects/OAPI-V1.0/USER-INSTRUCTIONS.md",
+    "projects/NSR-V1.0/PLAN.md",
+    "projects/NSR-V1.0/tasks.json",
+    "projects/NSR-V1.0/ACCEPTANCE.md",
+    "projects/BAPI-V1.0/PLAN.md",
+    "projects/BAPI-V1.0/tasks.json",
+    "projects/BAPI-V1.0/ACCEPTANCE.md",
+    "registry.json",
+    "MASTER-CONTROL.md",
+    "control/master.json",
+    "control/G00-SOURCE-CONTRACT-AUDIT.json",
+    "control/G00-LIVE-BASELINE.json",
+    "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+    "evidence/ueo/2026-12-02-1706.md",
+    "control/G00-ISSUE-DISPOSITION.json",
+    "control/OAPI-RETIREMENT-MILESTONES.json",
+    "evidence/ueo/2026-12-02-1633.md",
+    "projects/FINT-V1.0/extensions/OAPI-V1.0.md"
+  ],
+  "requirements": [
+    {
+      "text": "核對 NSR25–32、BAPI01–96 及相關工程，重用原工號和證據",
+      "sources": [
+        "projects/OAPI-V1.0/PLAN.md",
+        "projects/OAPI-V1.0/tasks.json",
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "依完整 PLAN.md、ACCEPTANCE.md 與適用散列閘門核對實際測試；去敏證據及正式複驗，禁止以提交或示意替代。",
+      "sources": [
+        "projects/OAPI-V1.0/PLAN.md",
+        "projects/OAPI-V1.0/tasks.json",
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-AC01 API 文件覆蓋率｜100% 核准上架端點。由實際公開、授權路由清冊與公開/合作/受保護契約逐項比對；內部文件不得洩露。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json",
+        "projects/OAPI-V1.0/PLAN.md"
+      ]
+    },
+    {
+      "text": "OAPI-AC02 API 契約測試｜100% 通過。實際請求、回應、錯誤、分頁、格式、版本、SDK相容與breaking-change CI檢查；負向測試亦須通過。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json",
+        "projects/OAPI-V1.0/PLAN.md"
+      ]
+    },
+    {
+      "text": "OAPI-AC03 權限隔離測試｜100% 通過。匿名/Partner/Member/Admin/Internal、物件/欄位、資料下載、文件、Webhook、快取及升級模式負向測試。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json",
+        "projects/OAPI-V1.0/PLAN.md"
+      ]
+    },
+    {
+      "text": "OAPI-AC12 重複服務｜完成整合清理。與NSR/BAPI及其他原責任工程逐項對照，單一責任、等效遷移、引用與回滾驗證、必要核准、替代正式複驗後才退役，再全量回歸。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json",
+        "projects/OAPI-V1.0/PLAN.md"
+      ]
+    },
+    {
+      "text": "OAPI-GATE01 全站正式產品非 MVP/展示/骨架，96項適用必要實作及正式驗收，禁止部分通過。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE02 共用BAPI Gateway/業務服務/API Client/IAM/OBS/媒體/搜尋等，保留既有原工號證據；無第二資料庫、第二登入或重複閘道。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE03 24條公開路由依實際既有路由核定；活動、消息、日曆、搜尋及公開狀態同樣需逐項通過，無漏項。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE04 OpenAPI 3.2.1工具鏈相容實測或經驗證3.1.2備選，JSON/YAML自動生成，分離公開、合作、會員、管理、內部存取面及文件。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE05 開發者中心12頁、CMS 6管理入口及所有設定真實連動；原視覺、深淺色、響應式、多語、無障礙、骨架屏、局部回饋、圖表動態及Reduced Motion。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE06 全部四SDK及互動Playground、範例、授權、隔離和異常；iOS例外分列；不冒稱全部平台已實測。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE07 資料集JSON/CSV/GeoJSON、授權白名單、版本及下載異動，依既有業務授權不復活SDG41–48；受限文化、私有資料、未授權音檔不得外流。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE08 免費優先，不建付費機制；初始五級配額依壓測校準，併發、查詢複雜度、批量下載、頻寬及高成本資源限制；PAI的MT/TTS/STT及外部AI Gateway不公開。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE09 Webhook授權、簽章、防重放、SSR​F防護、有界重試、死信；清除私有網路與敏感資料外洩風險。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE10 REBUILD V2 Z1正式、W1開發、S3物件、Android/備份；資料庫/快取/Worker落點待核定；無新增主機；L1過渡只保留授權管理及必要依賴，不開放公開API，不修補/重啟。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE11 共用 Cloudflare 及正式服務存取控制，驗證維護模式不能藉API、文件、SDK、資料下載或快取繞過；不擅切DNS。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE12 安全、授權白名單、限流、測試、監控及效能自首批前置；不等後期才保護公開資料。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE13 公開repo僅存去敏證據；禁止Key、憑證、會員資料、私人紀錄與敏感操作秘密。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI-GATE14 原13項與全部散列閘門均必須保留；逐項正式測試、版本、缺陷及證據；總控暫停與既有授權、G00未解閘門不變。",
+      "sources": [
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "OAPI06 為原 G1 架構與契約批次的 P0 項目，正式先完成 OAPI01 實際路由、使用端、正式版本、公開狀態及責任清冊。OAPI01 沿用 BAPI01 靜態清冊及 LSI 已部署版本來源。依原逐號 DAG 保留 OAPI07、OAPI43、OAPI89 等後續對本工項的相依。",
+      "sources": [
+        "projects/OAPI-V1.0/tasks.json",
+        "projects/OAPI-V1.0/dependencies.json",
+        "control/G00-LIVE-BASELINE.json"
+      ]
+    },
+    {
+      "text": "逐項核對 NSR25–32、BAPI01–96 的原任務與驗收，以及 dependencies.json 全部相關契約。兩個範圍是核對責任與重用證據的上游範圍。保留 OAPI01 的本地硬前置，共享候選依可見契約和獨立複驗確認，協調關係不構成整工程完成的硬相依。",
+      "sources": [
+        "projects/OAPI-V1.0/PLAN.md",
+        "projects/OAPI-V1.0/tasks.json",
+        "projects/OAPI-V1.0/dependencies.json",
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/tasks.json",
+        "projects/NSR-V1.0/ACCEPTANCE.md",
+        "projects/BAPI-V1.0/PLAN.md",
+        "projects/BAPI-V1.0/tasks.json",
+        "projects/BAPI-V1.0/ACCEPTANCE.md",
+        "control/G00-SOURCE-CONTRACT-AUDIT.json",
+        "control/master.json"
+      ]
+    },
+    {
+      "text": "BAPI 負責共享後端及既有契約，OAPI 負責對外開放、開發者平台、授權與營運。公開、合作、會員、管理和內部存取面分離。先核對安全、欄位白名單、限流、測試、監控及效能基線，再按原批次協作；原 G1–G6 與 UEO G00–G07 為各自的階段編號。",
+      "sources": [
+        "projects/OAPI-V1.0/PLAN.md",
+        "projects/OAPI-V1.0/STATUS.md",
+        "projects/OAPI-V1.0/dependencies.json",
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/execution-state.json"
+      ]
+    },
+    {
+      "text": "沿用既有 Cloudflare、BAPI Gateway、共用業務服務及資料來源。REBUILD V2 以 Z1 承接正式 Web/CMS/API/Gateway 與開發者中心，W1 承接工程、CI/CD 及隔離測試，S3 承接授權資料集與媒體，Android/備份承接原生測試與獨立還原。總控另有經隔離預算核對的 Z1 PostgreSQL/PostGIS、Valkey 與既有有界核心 Worker 初始目標，實際工作負載、持久化、復原、隔離和正式落點仍待核驗。L1 維持過渡限制及模式控制，正式核准前不得進行部署、退役或 DNS 變更。",
+      "sources": [
+        "projects/OAPI-V1.0/PLAN.md",
+        "MASTER-CONTROL.md",
+        "control/master.json",
+        "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+        "evidence/ueo/2026-12-02-1706.md"
+      ]
+    },
+    {
+      "text": "OAPI89 原狀盤點、等效遷移與引用、回滾準備可先於退役。實際退役需替代正式複驗、獨立核准、原保留與備份復原要求、真實鎖和回滾，退役後再完整回歸。OAPI96 的發布後、退役前證據子里程碑不算原工號完成，後期退役不額外阻擋本次 G00。",
+      "sources": [
+        "projects/OAPI-V1.0/PLAN.md",
+        "projects/OAPI-V1.0/ACCEPTANCE.md",
+        "projects/OAPI-V1.0/dependencies.json",
+        "control/OAPI-RETIREMENT-MILESTONES.json",
+        "evidence/ueo/2026-12-02-1633.md",
+        "control/G00-ISSUE-DISPOSITION.json"
+      ]
+    },
+    {
+      "text": "保留官方 OpenAPI 規格及 NestJS 文件產生參考、RFC 9700、RFC 9457、OWASP API Security 指引與既有共享索引。官方版本引用不證明私有專案框架、實際產生器、驗證器或 SDK 的版本相容性。",
+      "sources": [
+        "projects/OAPI-V1.0/PLAN.md",
+        "projects/OAPI-V1.0/specifications.json",
+        "projects/OAPI-V1.0/references.json",
+        "projects/OAPI-V1.0/STATUS.md"
+      ]
+    }
+  ],
+  "audit_scope": {
+    "NSR-V1.0": [
+      "NSR25",
+      "NSR26",
+      "NSR27",
+      "NSR28",
+      "NSR29",
+      "NSR30",
+      "NSR31",
+      "NSR32"
+    ],
+    "BAPI-V1.0": [
+      "BAPI01",
+      "BAPI02",
+      "BAPI03",
+      "BAPI04",
+      "BAPI05",
+      "BAPI06",
+      "BAPI07",
+      "BAPI08",
+      "BAPI09",
+      "BAPI10",
+      "BAPI11",
+      "BAPI12",
+      "BAPI13",
+      "BAPI14",
+      "BAPI15",
+      "BAPI16",
+      "BAPI17",
+      "BAPI18",
+      "BAPI19",
+      "BAPI20",
+      "BAPI21",
+      "BAPI22",
+      "BAPI23",
+      "BAPI24",
+      "BAPI25",
+      "BAPI26",
+      "BAPI27",
+      "BAPI28",
+      "BAPI29",
+      "BAPI30",
+      "BAPI31",
+      "BAPI32",
+      "BAPI33",
+      "BAPI34",
+      "BAPI35",
+      "BAPI36",
+      "BAPI37",
+      "BAPI38",
+      "BAPI39",
+      "BAPI40",
+      "BAPI41",
+      "BAPI42",
+      "BAPI43",
+      "BAPI44",
+      "BAPI45",
+      "BAPI46",
+      "BAPI47",
+      "BAPI48",
+      "BAPI49",
+      "BAPI50",
+      "BAPI51",
+      "BAPI52",
+      "BAPI53",
+      "BAPI54",
+      "BAPI55",
+      "BAPI56",
+      "BAPI57",
+      "BAPI58",
+      "BAPI59",
+      "BAPI60",
+      "BAPI61",
+      "BAPI62",
+      "BAPI63",
+      "BAPI64",
+      "BAPI65",
+      "BAPI66",
+      "BAPI67",
+      "BAPI68",
+      "BAPI69",
+      "BAPI70",
+      "BAPI71",
+      "BAPI72",
+      "BAPI73",
+      "BAPI74",
+      "BAPI75",
+      "BAPI76",
+      "BAPI77",
+      "BAPI78",
+      "BAPI79",
+      "BAPI80",
+      "BAPI81",
+      "BAPI82",
+      "BAPI83",
+      "BAPI84",
+      "BAPI85",
+      "BAPI86",
+      "BAPI87",
+      "BAPI88",
+      "BAPI89",
+      "BAPI90",
+      "BAPI91",
+      "BAPI92",
+      "BAPI93",
+      "BAPI94",
+      "BAPI95",
+      "BAPI96"
+    ]
+  },
+  "related_contracts": [
+    {
+      "project_id": "NSR-V1.0",
+      "contract": "基礎架構/網路/API合同、NSR25–32",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "BAPI-V1.0",
+      "contract": "統一Gateway、契約、回應、分頁、SDK、限流及共用後端；OAPI專屬開放與開發者體驗",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "DBM-V1.0",
+      "contract": "資料契約、索引及遷移",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "IAM-VNext",
+      "contract": "SSO/OIDC/RBAC/授權",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "DSU-V1.0",
+      "contract": "設計系統",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "SCF-V1.0",
+      "contract": "共用UI及API Client",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "ADM-V9",
+      "contract": "既有CMS",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "CII-V2",
+      "contract": "共用搜尋與資料關聯",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "CE-R-V1.0",
+      "contract": "文化/歷史/祭儀/服飾/歌謠/故事業務授權",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "TMAP-V1.0",
+      "contract": "部落與圖資",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "LL-V8.0",
+      "contract": "四方言與音檔",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "AV-V6.0",
+      "contract": "授權影音",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "EV-V7.0",
+      "contract": "活動日曆",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "NEWS-V1.0",
+      "contract": "消息",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "SSU-V1.0",
+      "contract": "開發者支援與狀態",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "ESI-V1",
+      "contract": "Cloudflare與外部服務",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "INF-V2",
+      "contract": "核定四主機角色及物理配置",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "SDG-V1.1",
+      "contract": "安全治理及取消項保留",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "OBS-V1.0",
+      "contract": "共用監控與SLO",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "AQM-V1.0",
+      "contract": "契約與安全測試",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "CICD-V1.0",
+      "contract": "CI/CD、部署及回滾",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "APP-V1.0",
+      "contract": "原生SDK與真實Android驗證",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "PAI-V1.0",
+      "contract": "MT/TTS/STT幕後不公開",
+      "readiness": "NOT_VERIFIED"
+    },
+    {
+      "project_id": "FINT-V1.0",
+      "contract": "最終獨立複驗",
+      "readiness": "NOT_VERIFIED"
+    }
+  ],
+  "shared_owner_candidates": [
+    {
+      "id": "OAPI01",
+      "depends_on": [],
+      "shared_owner_candidates": [
+        "BAPI01",
+        "LSI-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI03",
+      "depends_on": [
+        "OAPI01",
+        "OAPI02"
+      ],
+      "shared_owner_candidates": [
+        "BAPI13",
+        "BAPI14"
+      ]
+    },
+    {
+      "id": "OAPI04",
+      "depends_on": [
+        "OAPI01",
+        "OAPI02"
+      ],
+      "shared_owner_candidates": [
+        "BAPI04"
+      ]
+    },
+    {
+      "id": "OAPI05",
+      "depends_on": [
+        "OAPI01",
+        "OAPI02"
+      ],
+      "shared_owner_candidates": [
+        "BAPI-V1.0",
+        "CII-V2"
+      ]
+    },
+    {
+      "id": "OAPI07",
+      "depends_on": [
+        "OAPI03",
+        "OAPI06"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15"
+      ]
+    },
+    {
+      "id": "OAPI08",
+      "depends_on": [
+        "OAPI05",
+        "OAPI07"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15",
+        "BAPI16",
+        "BAPI18"
+      ]
+    },
+    {
+      "id": "OAPI09",
+      "depends_on": [
+        "OAPI02",
+        "OAPI07",
+        "OAPI08"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15"
+      ]
+    },
+    {
+      "id": "OAPI10",
+      "depends_on": [
+        "OAPI08"
+      ],
+      "shared_owner_candidates": [
+        "BAPI17"
+      ]
+    },
+    {
+      "id": "OAPI11",
+      "depends_on": [
+        "OAPI07",
+        "OAPI08",
+        "OAPI09",
+        "OAPI10"
+      ],
+      "shared_owner_candidates": [
+        "BAPI15"
+      ]
+    },
+    {
+      "id": "OAPI12",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI24"
+      ]
+    },
+    {
+      "id": "OAPI49",
+      "depends_on": [
+        "OAPI43",
+        "OAPI45"
+      ],
+      "shared_owner_candidates": [
+        "IAM-VNext",
+        "SDG-V1.1"
+      ]
+    },
+    {
+      "id": "OAPI53",
+      "depends_on": [
+        "OAPI43",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": [
+        "IAM-VNext"
+      ]
+    },
+    {
+      "id": "OAPI55",
+      "depends_on": [
+        "OAPI04",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": [
+        "BAPI54"
+      ]
+    },
+    {
+      "id": "OAPI56",
+      "depends_on": [
+        "OAPI50",
+        "OAPI51",
+        "OAPI55"
+      ],
+      "shared_owner_candidates": [
+        "BAPI54"
+      ]
+    },
+    {
+      "id": "OAPI67",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23"
+      ]
+    },
+    {
+      "id": "OAPI68",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23"
+      ]
+    },
+    {
+      "id": "OAPI69",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23",
+        "APP-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI70",
+      "depends_on": [
+        "OAPI11"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23",
+        "APP-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI73",
+      "depends_on": [
+        "OAPI05",
+        "OAPI08",
+        "OAPI51"
+      ],
+      "shared_owner_candidates": [
+        "BAPI44"
+      ]
+    },
+    {
+      "id": "OAPI79",
+      "depends_on": [
+        "OAPI04",
+        "OAPI51",
+        "OAPI54"
+      ],
+      "shared_owner_candidates": [
+        "BAPI65",
+        "OBS-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI82",
+      "depends_on": [
+        "OAPI04",
+        "OAPI59"
+      ],
+      "shared_owner_candidates": [
+        "OBS-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI85",
+      "depends_on": [
+        "OAPI67",
+        "OAPI69",
+        "OAPI70"
+      ],
+      "shared_owner_candidates": [
+        "BAPI23"
+      ]
+    },
+    {
+      "id": "OAPI88",
+      "depends_on": [
+        "OAPI82"
+      ],
+      "shared_owner_candidates": [
+        "OBS-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI91",
+      "depends_on": [
+        "OAPI12",
+        "OAPI72",
+        "OAPI78",
+        "OAPI84",
+        "OAPI90"
+      ],
+      "shared_owner_candidates": [
+        "BAPI24",
+        "AQM-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI94",
+      "depends_on": [
+        "OAPI91",
+        "OAPI92",
+        "OAPI93"
+      ],
+      "shared_owner_candidates": [
+        "BAPI95",
+        "CICD-V1.0"
+      ]
+    },
+    {
+      "id": "OAPI95",
+      "depends_on": [
+        "OAPI94"
+      ],
+      "shared_owner_candidates": [
+        "CICD-V1.0"
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "interface": "oapi-existing-api-inventory-prerequisite",
+      "description": "OAPI01 的既有 API 清冊是 OAPI06 原本的本地硬前置。OAPI01 整合 BAPI01/LSI 的原責任證據並分類路由與用戶端。",
+      "provider": {
+        "project": "OAPI-V1.0",
+        "task_id": "OAPI01"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "task_completion",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI06 本地 depends_on 指向 OAPI01。"
+        },
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "BAPI01 原版本已登錄控制器及靜態 route/method 對，LSI 提供版本和編譯入口線索；OAPI01 可重用其靜態範圍，尚無正式 HTTP、分類、完整用戶端與權限證據。"
+        }
+      ],
+      "pending": [
+        "UEO 核驗 OAPI01 的實際路由、用戶端、正式版本、公開狀態和責任清冊，確認原硬前置完成。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-gateway-alignment",
+      "description": "NSR25 核對重建架構的路由、身分、權限、限流及請求識別；BAPI04 提供共用 Gateway，OAPI04 負責整合重用。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR25"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR25 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        },
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI04 定義共用 Gateway；OAPI04 引用與實測仍待核對。"
+        }
+      ],
+      "pending": [
+        "核驗真實 Gateway 路由、身分、權限、限流、請求識別及維護模式邊界，核對共用實作及原工號。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-contract-alignment",
+      "description": "NSR26 核對 OpenAPI 文件、型別與請求/回應驗證，沿用 BAPI15 的共用規格與 BAPI18 的驗證；OAPI 只衍生核准開放面。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR26"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR26 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        },
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI15/18 宣告契約與資料驗證範圍。"
+        }
+      ],
+      "pending": [
+        "核對原文件、實際契約與前台/CMS/App 產物，以及實際正負向驗證。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-version-alignment",
+      "description": "NSR27 保留舊版 App 和既有客戶端相容性，核對 BAPI13/14、BAPI23/24 的路由命名、版本與契約回歸。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR27"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR27 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        },
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI13/14/23/24 提供規劃依據，未提供正式回歸結果。"
+        }
+      ],
+      "pending": [
+        "查驗正式版本、舊版 App 和各既有用戶端的原版本相容及棄用條件。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-error-alignment",
+      "description": "NSR28 涵蓋錯誤代碼、使用者文案、追蹤編號及重試策略；BAPI17 定義共用錯誤契約，OAPI10 重用 RFC 9457。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR28"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR28 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        }
+      ],
+      "pending": [
+        "驗證實際錯誤封裝、用戶端顯示和追蹤，確認重試決策適用介面且不洩漏內部例外。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-data-access-alignment",
+      "description": "NSR29 涵蓋 Repository、交易和查詢規範，沿用 BAPI06 的應用資料存取層與 DBM 資料結構責任；OAPI 透過共用業務服務取用。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR29"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR29 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        },
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI06 是應用資料存取層的原工號。"
+        }
+      ],
+      "pending": [
+        "核對實際 Repository、交易邊界、查詢與物理資料契約，確認 OAPI 沿用共用業務服務。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-business-rule-alignment",
+      "description": "NSR30 對齊發布、收藏、分類、搜尋與權限判斷，核對 BAPI 業務服務及原 IAM/CII 等工程邊界；OAPI05 重用共用業務規則。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR30"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR30 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        },
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI25–36 提供各領域共用服務規劃；既有應用行為需實測。"
+        }
+      ],
+      "pending": [
+        "以實際用戶端、服務及負向權限測試核對規則唯一責任及相同行為。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-feature-maintenance-alignment",
+      "description": "NSR31 對齊 Feature Flags、功能啟停、維護狀態及依賴檢查；OAPI 使用既有維護模式與經核准的管理入口。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR31"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR31 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        },
+        {
+          "path": "control/master.json",
+          "scope": "總控保存 L1 過渡模式、核准限制與待實測事項。"
+        }
+      ],
+      "pending": [
+        "UEO 核驗實際旗標介面與責任，確認公開 API、文件、SDK、下載及快取遵守既有維護控制。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-event-alignment",
+      "description": "NSR32 對齊 Domain Events、Transactional Outbox、去重及可靠傳遞；BAPI44/45 定義共用事件與 Outbox，OAPI73 以 BAPI44 為共享候選。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR32"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR32 為現有架構重建原工號，規劃、原相依與驗收仍待實際證據。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR25–32 是 OAPI06 必須核對的原關聯範圍，跨工程就緒未驗。"
+        },
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI44/45/47 提供事件、Outbox 及 Webhook 規劃，未升格為已驗介面。"
+        }
+      ],
+      "pending": [
+        "核驗實際事件契約與 Outbox、傳遞、去重、Webhook 權限和交付證據。"
+      ]
+    },
+    {
+      "interface": "oapi-nsr-infrastructure-contract",
+      "description": "NSR 提供基礎架構、網路和 API 重建契約，涵蓋 NSR25–32 的已登錄架構責任。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "NSR 的跨工程契約存在且原 readiness 為 NOT_VERIFIED。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "可讀取初始拓撲及少量配置中觀察到的依賴，實際運行及網路矩陣待驗。"
+        }
+      ],
+      "pending": [
+        "UEO 確認實際網路、共同 API 及部署前責任，保留 NSR25–32 各項原相依和驗收。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-gateway-integration",
+      "description": "BAPI 共用 Gateway 提供路由、認證、限流與請求追蹤，供 OAPI 整合；OAPI 維持既有維護模式。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI04"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI04"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI04 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "核驗單一 Gateway、實際路由、追蹤、用戶端分類、限流和正常/維護狀態存取邊界。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-route-naming",
+      "description": "BAPI 提供共同路徑、資源和方法命名，OAPI 逐項對齊候選、現有路由及核准分類。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI13"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI03"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI13 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "核對實際路徑、動詞、版本、Scope、授權、資料欄位和相容性。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-route-versioning",
+      "description": "BAPI 提供共用版本相容、棄用和退役條件，OAPI 沿用 /api/v1/ 規劃並對照現況。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI14"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI03"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI14 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "驗證客戶端依賴、既有介面、版本、棄用及具核准/複驗的退役條件。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-openapi-source-contract",
+      "description": "BAPI 提供 OpenAPI Request/Response/Schema/Security 的共用來源，OAPI 負責核准開放/合作等面向的文件與開發者體驗。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI15"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI07"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI08"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI09"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI11"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI15 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/references.json",
+          "scope": "公開 OpenAPI 版本索引與 NestJS 文件生成能力已列入參考；未驗本案工具鏈。"
+        }
+      ],
+      "pending": [
+        "以實際框架、驗證器、文件產生/渲染和 SDK 測試 3.2.1；如需採用 3.1.2 則保留經測證據，驗證 JSON/YAML 與各存取面的分離。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-response-format",
+      "description": "BAPI 提供共用資料、分頁及 Metadata 格式，OAPI 重用受控公開回應。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI16"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI08"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI16 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "驗證實際回應結構、空集合、Metadata 與跨版本行為。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-validation",
+      "description": "BAPI 提供型別、格式、長度、範圍與業務驗證；OAPI 文件映射適用輸入、輸出和負向規則。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI18"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI08"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI18 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "核對實際 schema、合法與非法輸入、欄位暴露及各等級驗證行為。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-problem-details",
+      "description": "BAPI 的 RFC 9457 Problem Details、錯誤分類與追蹤編號供 OAPI 重用；公開錯誤避免揭露內部例外。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI17"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI10"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI17 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "核對實際錯誤、追蹤、各客戶端相容性及內部資訊分離。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-pagination",
+      "description": "BAPI 提供 Cursor 和必要的頁碼分頁規範；OAPI 以共用契約核對公開分頁。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI19"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI19 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "驗證具體資源的分頁、穩定排序與客戶端支援。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-sdk-source-contract",
+      "description": "BAPI 提供 Web/CMS/Android/iOS 共用 API 契約，OAPI 依契約生成及維護 TypeScript、Python、Kotlin、Swift SDK 和共用 Client 整合。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI23"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI67"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI68"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI69"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI70"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI85"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI23 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "UEO 核驗生成、建置、實際契約與客戶端串接，Android 真實測試，iOS 缺環境時以 NOT_VERIFIED 保留補驗。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-contract-regression",
+      "description": "BAPI 提供 breaking change 和相容回歸契約；OAPI 重用適用正負測試及 CI 閘門。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI24"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI12"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI91"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI24 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "核驗實際請求、回應、錯誤、分頁、格式、版本、SDK 與 CI 閘門，正式驗收依 OAPI-AC02。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-rate-limiting",
+      "description": "BAPI 提供共用請求限流，OAPI 負責開發者配額、公開與合作規則及初始值校準。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI54"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI55"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI56"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI54 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "驗證實際分層限流、資源限制、快取及授權組合，保留壓測校準與維護隔離。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-event-contract",
+      "description": "BAPI 提供共用事件名稱、版本、來源與格式；OAPI 定義開放事件及使用者可見訂閱。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI44"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI73"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI44 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "核驗實際事件資料、授權、資料最小化、去重、可靠交付和變更相容性。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-cache-consistency",
+      "description": "BAPI 提供共用快取失效、版本與發布同步；OAPI 沿用並按授權、語別、版本隔離。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI65"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI79"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI65 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "核驗快取隔離、及時撤銷、發布失效、維護模式及實際效能。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-release-alignment",
+      "description": "BAPI 正式部署及回滾是 OAPI 後期 CI/CD 的共享候選，保留實際鎖、備份復原、獨立核准與回退。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI95"
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI94"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI95 原規劃為共用後端/介面依據，待核對正式實作。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "OAPI 共享候選及 BAPI 跨工程契約 readiness 尚未驗證。"
+        }
+      ],
+      "pending": [
+        "適用後期由 UEO 核對部署及回滾證據與協作關係，現階段不主張放行。"
+      ]
+    },
+    {
+      "interface": "oapi-bapi-shared-domain-contract",
+      "description": "BAPI 的共享後端承接領域服務。OAPI05 透過同一業務服務取用並建立其開放授權和開發者體驗。",
+      "provider": {
+        "project": "BAPI-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI05"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/BAPI-V1.0/PLAN.md",
+          "scope": "BAPI25–36 為業務服務原責任索引。"
+        },
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "BAPI 的共享後端跨工程契約仍為 NOT_VERIFIED，OAPI05 共享候選為 BAPI/CII。"
+        }
+      ],
+      "pending": [
+        "核對各業務服務的真實介面、業務授權、資料責任與既有使用端，避免另外建立文化資料庫或第二套共用服務。"
+      ]
+    },
+    {
+      "interface": "oapi-data-schema-index-migration",
+      "description": "資料契約、索引及遷移",
+      "provider": {
+        "project": "DBM-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「資料契約、索引及遷移」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核對適用 schema、索引、遷移、實際資料用法及獨立復原；OAPI 透過共用業務服務，不直接建立第二資料庫。"
+      ]
+    },
+    {
+      "interface": "oapi-identity-and-authorization",
+      "description": "SSO/OIDC/RBAC/授權",
+      "provider": {
+        "project": "IAM-VNext",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「SSO/OIDC/RBAC/授權」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗實際 SSO/OIDC、RBAC、必要 ABAC/Scope、應用與服務身分及其匿名/合作/會員/管理/內部隔離。"
+      ]
+    },
+    {
+      "interface": "oapi-design-system",
+      "description": "設計系統",
+      "provider": {
+        "project": "DSU-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「設計系統」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "查驗適用設計系統版本與開發者中心的多語、深淺色、無障礙及互動需求。"
+      ]
+    },
+    {
+      "interface": "oapi-shared-ui-api-client",
+      "description": "共用UI及API Client",
+      "provider": {
+        "project": "SCF-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「共用UI及API Client」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗共用 UI/API Client 的來源、實際接入清單及網站/CMS/App 契約相容性。"
+      ]
+    },
+    {
+      "interface": "oapi-cms-integration",
+      "description": "既有CMS",
+      "provider": {
+        "project": "ADM-V9",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「既有CMS」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗既有 CMS 管理入口、單一登入、權限、各配置真實連動與稽核。"
+      ]
+    },
+    {
+      "interface": "oapi-search-and-relationships",
+      "description": "共用搜尋與資料關聯",
+      "provider": {
+        "project": "CII-V2",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「共用搜尋與資料關聯」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗真實搜尋/關聯介面、索引、不同存取面的資料邊界與連結回歸。"
+      ]
+    },
+    {
+      "interface": "oapi-cultural-data-rights",
+      "description": "文化/歷史/祭儀/服飾/歌謠/故事業務授權",
+      "provider": {
+        "project": "CE-R-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「文化/歷史/祭儀/服飾/歌謠/故事業務授權」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核對業務授權、來源、文化敏感性、公開欄位和適用族別/語別、日期與引用。"
+      ]
+    },
+    {
+      "interface": "oapi-tribal-geospatial-data",
+      "description": "部落與圖資",
+      "provider": {
+        "project": "TMAP-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「部落與圖資」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗部落、圖資及適用 GeoJSON 的來源、授權、欄位白名單與實際契約。"
+      ]
+    },
+    {
+      "interface": "oapi-language-content-and-audio",
+      "description": "四方言與音檔",
+      "provider": {
+        "project": "LL-V8.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「四方言與音檔」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗四方言與詞句資料、原始與合成音檔來源、授權公開欄位及適用下載邊界。"
+      ]
+    },
+    {
+      "interface": "oapi-licensed-media",
+      "description": "授權影音",
+      "provider": {
+        "project": "AV-V6.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「授權影音」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗現行媒體權限、來源、播放和可下載資料契約，保留既有物件及媒體責任。"
+      ]
+    },
+    {
+      "interface": "oapi-events-calendar",
+      "description": "活動日曆",
+      "provider": {
+        "project": "EV-V7.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「活動日曆」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗活動/日曆實際介面、時區、欄位及公開核准。"
+      ]
+    },
+    {
+      "interface": "oapi-news",
+      "description": "消息",
+      "provider": {
+        "project": "NEWS-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「消息」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗消息來源、發布狀態、適用欄位、授權及實際契約。"
+      ]
+    },
+    {
+      "interface": "oapi-developer-support-status",
+      "description": "開發者支援與狀態",
+      "provider": {
+        "project": "SSU-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「開發者支援與狀態」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗既有支援和服務狀態的對接責任、實際介面、身分及公開範圍。"
+      ]
+    },
+    {
+      "interface": "oapi-cloudflare-and-external-services",
+      "description": "Cloudflare與外部服務",
+      "provider": {
+        "project": "ESI-V1",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「Cloudflare與外部服務」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗既有 Cloudflare、外部服務與公開 ingress 的責任，以及維護模式下各適用存取面。"
+      ]
+    },
+    {
+      "interface": "oapi-approved-target-topology",
+      "description": "核定四主機角色及物理配置",
+      "provider": {
+        "project": "INF-V2",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「核定四主機角色及物理配置」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "Z1 初始 PostgreSQL/PostGIS、Valkey 與既有核心 Worker 配置/預算已核對；實際工作負載、持久化、復原及正式部署仍待核驗。"
+        }
+      ],
+      "pending": [
+        "核驗實際工作負載、網路和隔離、復原、writer 約束，確認初始拓撲的實機適用性。"
+      ]
+    },
+    {
+      "interface": "oapi-security-governance",
+      "description": "安全治理及取消項保留",
+      "provider": {
+        "project": "SDG-V1.1",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「安全治理及取消項保留」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗適用安全措施與原取消項，保留 SDG41–48 取消狀態和文化/隱私授權邊界。"
+      ]
+    },
+    {
+      "interface": "oapi-observability-and-slo",
+      "description": "共用監控與SLO",
+      "provider": {
+        "project": "OBS-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「共用監控與SLO」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗實際共享指標、追蹤、監控窗口、有效請求和觀測證據，樣本與期間不足保留未驗。"
+      ]
+    },
+    {
+      "interface": "oapi-contract-and-security-testing",
+      "description": "契約與安全測試",
+      "provider": {
+        "project": "AQM-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「契約與安全測試」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗實際適用正負向、契約、相容性、權限與安全測試的可追溯結果。"
+      ]
+    },
+    {
+      "interface": "oapi-release-and-rollback-pipeline",
+      "description": "CI/CD、部署及回滾",
+      "provider": {
+        "project": "CICD-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「CI/CD、部署及回滾」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗 CI 契約/安全、不可變產物及適用實際鎖；部署與回滾由 UEO 按原階段核准複驗。"
+      ]
+    },
+    {
+      "interface": "oapi-native-sdk-and-android-verification",
+      "description": "原生SDK與真實Android驗證",
+      "provider": {
+        "project": "APP-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「原生SDK與真實Android驗證」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "核驗原生 SDK、Android 真實功能及各平台證據分列；Swift/iOS 缺環境保留待驗。"
+      ]
+    },
+    {
+      "interface": "oapi-internal-ai-boundary",
+      "description": "MT/TTS/STT幕後不公開",
+      "provider": {
+        "project": "PAI-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「MT/TTS/STT幕後不公開」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        }
+      ],
+      "pending": [
+        "UEO 核驗公開契約與實際路由邊界，維持 MT/TTS/STT 及外部 AI Gateway 幕後。"
+      ]
+    },
+    {
+      "interface": "oapi-independent-reverification",
+      "description": "最終獨立複驗。OAPI06 記錄日後需交接 FINT 的正式證據，OAPI96 適用原正式複驗。",
+      "provider": {
+        "project": "FINT-V1.0",
+        "task_id": null
+      },
+      "consumers": [
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI96"
+        }
+      ],
+      "dependency_kind": "production_verification",
+      "evidence": [
+        {
+          "path": "projects/OAPI-V1.0/dependencies.json",
+          "scope": "原跨工程契約為「最終獨立複驗」，原 readiness 為 NOT_VERIFIED。未指定可據以判定整工程就緒的任務。"
+        },
+        {
+          "path": "projects/FINT-V1.0/extensions/OAPI-V1.0.md",
+          "scope": "FINT01 保存 OAPI 原工號和正式獨立複驗契約，未證明任何正式複驗。"
+        }
+      ],
+      "pending": [
+        "適用後期以原 96 工號、13 原驗收、附加閘門及正式證據逐項獨立複驗。"
+      ]
+    }
+  ],
+  "unknowns": [
+    "本公開來源未提供完整私有程式碼、活動分支、路由及 API 逐項清冊、實際 runtime 呼叫圖或正式對外路由/權限決策。OAPI01 及 OAPI06 原任務狀態與證據維持原登錄。",
+    "NSR25–32 與 BAPI01–96 的原工號及 24 個相關契約可追溯；各項實際相容性、實作責任的邊界、證據適用性、引用遷移與退役條件待 UEO 以原要求核驗。未有明證的相關工程任務使用 null。",
+    "OAS 3.2.1/3.1.2 的公開規格來源已登錄，本案後端框架版本、工具鏈相容性、各文件存取面、實際 SDK 建置、Web/CMS/App 串接與正式權限仍待驗。",
+    "初始 Z1 資料庫、Valkey 和有界 Worker 為未部署的目標。實際配置/網路、Workload、資料持久化、跨故障域復原、writer 互斥和正式放行仍待 UEO 驗證。",
+    "公開欄位、資料使用授權、實際各類存取面、公開路由、部署鎖、維護模式、長期效能和後期正式複驗均待適用的實際證據。"
+  ]
+}

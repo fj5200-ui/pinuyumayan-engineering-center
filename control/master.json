@@ -599,14 +599,14 @@
     "dns_cutover_authorized": false,
     "group_order": "Proposed milestone coordination; not whole-project hard dependencies or replacement of original batches.",
     "dependency_resolution": "Normalize depends_on/dependencies, cross_project_dependencies, separate dependency files and PLAN requirements; preserve original fields; distinguish contract readiness, task completion, production verification and coordination edges. Resolve missing nodes/cycles with evidence before dispatch.",
-    "dispatch": "Single hourly coordinator runs A–E. Continue formal G00 and explicitly admit independent isolated G01 candidate child work after actual task/contract/isolation/lock/resource checks per control/G00-G01-RESTORE-OVERLAP.json. No formal G01 full dispatch, live change or stage closure. Multiple monitored <=64 object batches per round if safety verified.",
+    "dispatch": "Single hourly coordinator; control/SHARED-S3-CUTOVER-PARALLEL-WORK.json latest scoped cutover and bounded parallel admission; G00 plus admitted independent G01 candidate work. Keep actual dependencies and safe task-level dispatch, refill ready queues.",
     "identity": "project_id + original_task_id; never renumber; reuse single owner for shared capability; dependent projects retest.",
     "retry_limit_proposed": 2,
     "stop_when": "all applicable mandatory engineering and production gates passed, approved platform exceptions explicitly separated, evidence and handoff complete; disable schedule when verified complete",
     "automation_paused": false,
     "pause_reason": "Formal full-stage dispatch remains paused; independent G01 isolated candidate implementation may proceed under explicit per-task scope. G00 preservation continues.",
     "resume_record": "2026-12-02 11:01 user directed engineering continuation; existing hourly automation resumed, verified next run 12:00 Asia/Taipei.",
-    "latest_user_reporting_instruction": "2026-12-02: 繼續完成所有G00項目再回報; consolidate reports until actual G00 closure or an actionable hard blocker prevents all feasible work. No unconditional G01+ dispatch.",
+    "latest_user_reporting_instruction": "2026-12-03: 好了就開始分配工作執行 我要休息了；zram排除。立即依最新多工作區及共用S3契約分配就緒施工；靜默續作，僅必要人工決策/真阻塞通知。",
     "active_scope": "G00_ONLY",
     "general_dispatch_paused": true,
     "reporting_mode": "G00_CLOSURE_OR_ACTIONABLE_HARD_BLOCKER_ONLY",
@@ -623,7 +623,7 @@
     },
     "dispatch_mode": "SINGLE_COORDINATOR_MULTI_LANE",
     "multilane_contract": "control/G00-MULTILANE-DISPATCH.json",
-    "initial_max_concurrent_lane_jobs": 3,
+    "initial_max_concurrent_lane_jobs": 5,
     "latest_multilane_scope": {
       "instruction": "改為多線",
       "scope": "G00_ONLY",
@@ -783,11 +783,27 @@
       },
       "user_reported_private_cloud_baseline_runs": 1,
       "private_held_build_inputs": {
-        "status": "ORIGINALS_LOCATED_HASH_VERIFIED_REVIEW_PENDING",
+        "status": "EXACT_ORIGINALS_IMPORTED_MERGED_RUNTIME_IMAGE_BUILT",
         "count": 2,
-        "source_imported": false,
-        "actual_image_build_verified": false,
-        "evidence": "evidence/ueo/2026-12-02-codex-private-candidate-r2-review.md"
+        "source_imported": true,
+        "actual_image_build_verified": true,
+        "evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md",
+        "private_candidate_pr": 5,
+        "private_candidate_merged": true,
+        "original_manifest_preserved": true,
+        "remaining_held_entries": 386,
+        "manifest_tests": {
+          "passed": 6,
+          "total": 6
+        },
+        "static_target_checks": {
+          "passed": 2,
+          "total": 2
+        },
+        "actual_image_scope": "API_RUNTIME_ONLY",
+        "media_worker_image_verified": false,
+        "operational_runtime_verified": false,
+        "production_verified": false
       },
       "management_candidate_reviews": {
         "baseline": "708a11601e9f38fb591817419726125108c40bdb",
@@ -796,8 +812,9 @@
           "total": 53
         },
         "current_tests": {
-          "passed": 44,
-          "total": 53
+          "passed": 54,
+          "total": 63,
+          "scope": "Individual independently tested package baselines; not a single common latest-main run"
         },
         "reviews": [
           {
@@ -818,19 +835,22 @@
           {
             "package": "CX-G00-002",
             "pr": 1,
-            "head": "8bc30c6266df98a0bfe6800dcce17597fc6c8678",
-            "status": "CHANGES_REQUIRED_CURRENT_BASELINE_REGRESSION",
+            "head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+            "status": "CHANGES_REQUIRED_R3_LOCAL_REUSE_EVIDENCE_FORMAT",
             "base_tests": {
               "passed": 11,
               "total": 11
             },
             "current_tests": {
-              "passed": 2,
-              "total": 11
+              "passed": 12,
+              "total": 21
             },
-            "current_cli_exit": 1,
-            "root_cause": "g00-audio-restore evidence_link_mismatch: fixed prior report allowlist rejects evolving trusted checkpoint",
-            "review_channel": "COMMENT; GitHub own-PR formal request changes unsupported"
+            "current_cli_exit": null,
+            "root_cause": "Latest local verified hash reuse evidence produces monitoring_scope_mismatch; 9 cascading test failures. No full source monitoring claim.",
+            "review_channel": "COMMENT; GitHub own-PR formal request changes unsupported",
+            "revision": "R2",
+            "current_baseline": "8e1f0b43446c8e390f30610981a4726b7d1bff56",
+            "evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
           },
           {
             "package": "CX-G00-003",
@@ -852,7 +872,8 @@
         ],
         "accepted_original_tasks": 0,
         "merged": 0,
-        "evidence": "evidence/ueo/2026-12-02-2222.md"
+        "evidence": "evidence/ueo/2026-12-02-2222.md",
+        "latest_independent_review": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
       },
       "private_regression_inventory": {
         "status": "USER_REPORTED_PARTIAL_REGRESSION_STATIC_ROOT_CAUSES_VERIFIED",
@@ -927,6 +948,20 @@
           }
         ],
         "latest_evidence": "evidence/ueo/2026-12-02-private-cloud-regression-review.md"
+      },
+      "latest_002_r2_review": {
+        "status": "ISOLATION_NOT_AVAILABLE_TEST_NOT_EXECUTED",
+        "head": "4818c3e9209b05544be99d38d0fa254a6ecd2ffc",
+        "candidate_base": "844b6fe679810b9ea6104a106df6e14be765107f",
+        "independent_tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-02-2350.md"
+      },
+      "latest_001_semantic_review": {
+        "status": "CHANGES_REQUIRED_OR_SCOPE_CLARIFICATION",
+        "pr": 3,
+        "head": "bd847f8fb87fc68353738aee734b748052fcfd1e",
+        "review": "Old resource policy and fixed package; unknown resource admission and current shared-S3/isolated-G01 policy require explicit reconciliation; no new execution.",
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
       }
     },
     "isolated_g01_candidate_scope": {
@@ -935,10 +970,148 @@
       "formal_active_scope": "G00_ONLY",
       "candidate_scope": "G00_PLUS_INDEPENDENT_G01_ISOLATED_CANDIDATES",
       "full_g01_dispatch": false,
-      "actual_candidate_jobs_started": 0,
+      "actual_candidate_jobs_started": 6,
       "original_g00_completion": false,
       "source_restore_gate": "OPEN_AFFECTED_OPERATIONS_ONLY",
-      "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md"
+      "evidence": "evidence/ueo/2026-12-02-2305-restore-gate-overlap.md",
+      "latest_candidate": {
+        "project": "SDG-V1.1",
+        "task_id": "SDG01",
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "pr": 10,
+        "head": "412a632940d46867eb821a377c36bbd1917509da",
+        "base": "de3f9eb7853d06ab814955ac8f84c06daa4fafc4",
+        "tests": {
+          "passed": 12,
+          "total": 12
+        },
+        "partial_asset_categories": 5,
+        "total_asset_categories": 7,
+        "unknown_categories": [
+          "domain",
+          "external_service"
+        ],
+        "original_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0445.md"
+      },
+      "previous_candidate": {
+        "project": "OBS-V1.0",
+        "task_id": "OBS01",
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "pr": 9,
+        "head": "45ce84af24f850144fe1c38ae066c02ccd190ac8",
+        "base": "ac6be2614f0c60a7a94852a90234e942b28555fc",
+        "tests": {
+          "passed": 13,
+          "total": 13
+        },
+        "target_roles": 11,
+        "observed_legacy_roles": 9,
+        "mapped_families": 7,
+        "unmapped_families": 5,
+        "unmapped": [
+          "object-storage",
+          "ai-gateway",
+          "language",
+          "search",
+          "social"
+        ],
+        "runtime_verified": false,
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0232.md"
+      },
+      "latest_attempt": {
+        "task_id": "CICD25",
+        "project": "CICD-V1.0",
+        "status": "BLOCKED_TOOL_RESTRICTION",
+        "tests_executed": 0,
+        "evidence": "evidence/ueo/2026-12-03-0416.md"
+      },
+      "latest_partial_inventory": {
+        "task_id": "CICD17",
+        "project": "CICD-V1.0",
+        "status": "PARTIAL_EVIDENCE",
+        "evidence": "evidence/ueo/2026-12-03-0416.md"
+      }
+    },
+    "conditional_max_concurrent_lane_jobs": 6,
+    "accelerated_dispatch": {
+      "status": "ADOPTED",
+      "contract": "control/ACCELERATED-DISPATCH.json",
+      "initial_max_parallel": 5,
+      "conditional_max_parallel": 6,
+      "same_round_queue_refill": true,
+      "target": "2026-12-09T23:00:00+08:00",
+      "actual_acceleration_verified": false,
+      "evidence": "evidence/ueo/2026-12-02-2321-dispatch-acceleration.md",
+      "host_slot_policy": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
+      "slot_isolation_verified": true,
+      "latest_evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md"
+    },
+    "storage_upgrade_hold": {
+      "status": "HOLD_PENDING_USER_CONFIRMATION_AND_POST_UPGRADE_VERIFICATION",
+      "source": "2026-12-02 23:30 instruction",
+      "scope": "S3 and A dependent restore, maintenance, mutation, load testing",
+      "evidence": "evidence/ueo/2026-12-02-2350.md"
+    },
+    "s3_upgrade_hold": {
+      "status": "RELEASED_CONDITIONAL_SAFE_RESUME",
+      "contract": "control/S3-POST-RESIZE-20261203.json",
+      "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
+    },
+    "shared_s3_cutover": {
+      "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
+      "status": "SCOPED_SEQUENCING_ADOPTED_GO_NO_GO_PENDING",
+      "target": "2026-12-09T23:00:00+08:00",
+      "actual_cutover": false,
+      "audio_replica_continues": true,
+      "residual_risk_review_required": true,
+      "source_reused": true,
+      "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md"
+    },
+    "immediate_manual_dispatch": {
+      "status": "FOUR_HOST_BOUNDED_WORK_COMPLETED",
+      "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
+      "actual_new_audio": 55,
+      "independent_candidate_reviews": [
+        {
+          "task": "AQM01",
+          "pr": 4,
+          "tests_passed": 17,
+          "tests_total": 17,
+          "original_task_accepted": false
+        },
+        {
+          "task": "NSR01",
+          "pr": 6,
+          "tests_passed": 14,
+          "tests_total": 14,
+          "original_task_accepted": false
+        }
+      ],
+      "no_new_formal_completion": true,
+      "local_reuse_tool": {
+        "status": "DRAFT_CANDIDATE_OPEN",
+        "pr": 7,
+        "head": "8b299af969b0fa023124be0516b1d87cc7a83bc0",
+        "tests": {
+          "passed": 15,
+          "total": 15
+        },
+        "actual_production_application": false,
+        "original_task_accepted": false,
+        "evidence": "evidence/ueo/2026-12-03-0115-local-reuse-candidate.md"
+      }
+    },
+    "expired_lease_recovery": {
+      "status": "ACTUAL_RECONCILIATION_VERIFIED_AUTOMATION_UPDATED",
+      "reconciled_count": 3,
+      "old_worker_check": "Four target hosts no affected jobs, process or local locks",
+      "fresh_coordinator_acquire_verified": true,
+      "lock_program_changed": false,
+      "automation_updated": true,
+      "automatic_future_reconciliation_observed": false,
+      "evidence": "evidence/ueo/2026-12-03-0730-dispatch-recovery.md"
     }
   },
   "gates": {
@@ -1363,11 +1536,11 @@
     "initial_placement": "Z1 local isolated PostgreSQL/PostGIS, Valkey and core workers together with Web/CMS/API; W1 engineering only, S3 media, Android independent recovery/native; L1 existing authority until verified cutover"
   },
   "runtime_checkpoint": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "phase": "G00",
     "status": "G00_MULTILANE_CONFIGURED_A_E_SMOKE_VERIFIED",
     "evidence": "evidence/ueo/2026-12-02-0900.md",
-    "note": "A added 128 verified objects; partial source sample overlap, monitor stopped on conservative rise and batch already completed on observation. E independent baseline 53/53, current 44/53; CX-G00-002 changes required. No original acceptance changed.",
+    "note": "7 scoped runtime checks passed; fresh isolated Android AVD boot not verified, existing emulator unchanged; corpus count unchanged; no formal acceptance.",
     "local_dependency_audit": {
       "projects": 30,
       "tasks": 2780,
@@ -1383,9 +1556,9 @@
     "forecast": {
       "timezone": "Asia/Taipei",
       "status": "PENDING_ESTIMATE",
-      "updated_at": "2026-12-02T23:05:00+08:00",
+      "updated_at": "2026-12-03T09:39:46+08:00",
       "confidence": "LOW",
-      "reason": "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.; First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending",
+      "reason": "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.; First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker built and archive verified; operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001 semantic review pending; 003 structural candidate merged, runtime contracts remain.; Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending; Android debug build and 306 unit tests verified, installation and real API integration remain. Latest round: 7 scoped API/media runtime checks passed; fresh Android AVD boot not verified, no candidate installation. Existing emulator preserved.",
       "stages": {
         "G00": {
           "status": "IN_PROGRESS",
@@ -1395,7 +1568,7 @@
           "change_from_previous": "NO_NUMERIC_BASELINE"
         },
         "G01": {
-          "status": "PENDING",
+          "status": "ISOLATED_CANDIDATES_ONLY_FORMAL_NOT_DISPATCHED",
           "total": "PENDING_ESTIMATE",
           "remaining": "PENDING_ESTIMATE",
           "completion": "PENDING_ESTIMATE",
@@ -1467,19 +1640,31 @@
         }
       },
       "public_corpus_conditional_cadence": {
-        "remaining_objects": 45193,
-        "at_64_per_hour_batches": 707,
+        "remaining_objects": 45130,
+        "at_8_per_hour_batches": 5642,
         "at_8x64_per_hour_rounds": 89,
         "at_16x64_per_hour_rounds": 45,
-        "scope": "Conditional uninterrupted cadence only; throughput escalation requires complete safe monitored batches and actual health, not a promise."
+        "scope": "Only hypothetical cadence; latest pressure trigger does not authorize increased batch sizes or demonstrate sustained throughput."
+      },
+      "operating_target": {
+        "deadline": "2026-12-09T23:00:00+08:00",
+        "status": "HIGH_RISK_SHARED_S3_CONDITIONAL_CUTOVER_REVIEW",
+        "confidence": "LOW",
+        "contract": "control/ACCELERATED-DISPATCH.json",
+        "first_day_checkpoint": "2026-12-03T23:00:00+08:00",
+        "actual_launch_estimate": "PENDING_ESTIMATE",
+        "actual_accelerated_throughput": "7 isolated runtime checks passed; Android fresh AVD did not reach verified boot, prior 306 unit tests retained; no sustained full acceptance or source transfer throughput.",
+        "full_product": true,
+        "minimum_average_objects_per_hour_to_deadline_approx": 275,
+        "cutover_scope": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json"
       }
     },
-    "latest_evidence": "evidence/ueo/2026-12-02-2222.md",
-    "latest_run": "2026-12-02T22:23:29+08:00",
+    "latest_evidence": "evidence/ueo/2026-12-03-0943.md",
+    "latest_run": "2026-12-03T09:28:59+08:00",
     "stage": "G00",
     "blockers": [
-      "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.",
-      "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
+      "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.",
+      "First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker built and archive verified; operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001 semantic review pending; 003 structural candidate merged, runtime contracts remain.",
       "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
     ],
     "supplemental_check": "2026-12-02T08:19:11+08:00",
@@ -1487,8 +1672,8 @@
       "status": "G00_OPEN_G01_INDEPENDENT_ISOLATED_CANDIDATE_SCOPE_ADMITTED_FORMAL_G01_NOT_DISPATCHED",
       "confidence": "LOW",
       "remaining_conditions": [
-        "Published corpus recovery 4342/49535 verified, 45193 remain plus private assets/full independent recovery. Restore open for affected operations; independently isolated G01 candidate work conditionally admitted. Bounded repeated single-worker batches require complete source monitoring and prompt stop.",
-        "First-batch contracts and actual writer enforcement remain; initial Z1 bounded baseline verified. Management Codex 001/003 independent regressions passed, semantic review pending; 002 current regression failed and rework review recorded.",
+        "Published corpus recovery 4405/49535 verified; 45130 remain plus applicable private assets/full independent recovery. 55 local hash-matching copies verified without S3 reads. Earlier live-source pressure and incomplete monitoring remain; 340 further duplicate opportunities conditional on obtaining source copies. Shared-S3 app cutover scoped risk review and independent candidate work remain.",
+        "First-batch actual writer integration and maintenance/runtime acceptance remain. Three expired leases safely recovered and automation corrected. Two private original API build inputs imported; actual API runtime image built; media-worker built and archive verified; operational runtime pending. Management 002 R2 latest Z1 regression 12/21 due local-reuse evidence schema; R3 review recorded; 001 semantic review pending; 003 structural candidate merged, runtime contracts remain.",
         "Maintenance r2 corrected SSO retest, native snapshot reader runtime installation (tool blocked), approved connection binding, actual executor/driver/write reconciliation, applied notice, protected CMS endpoint and authorized reversible L1 activation pending"
       ],
       "rule": "See control/G00-G01-RESTORE-OVERLAP.json; full restoration remains required for affected operations, not independent isolated candidate tasks. Preserve original dependencies and actual gates; no stage completion claim."
@@ -1576,7 +1761,30 @@
       "routines": 1957,
       "extension_installations": 10,
       "private_catalog_sha256": "41ffebdc7b88a5f38cc7dcc190e49e4dead4e6f7e031164228ec10302adea135",
-      "full_original_db_acceptance": "NOT_VERIFIED"
+      "full_original_db_acceptance": "NOT_VERIFIED",
+      "latest_offline_candidate": {
+        "project": "DBM-V1.0",
+        "task_id": "DBM01",
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "pr": 8,
+        "head": "f64ae8de07514e62cd72a1dd4395f159dfc10472",
+        "base": "99ce87cd32a3b1f1767f45bc039fa9cba7636d32",
+        "tests": {
+          "passed": 15,
+          "total": 15
+        },
+        "snapshot_sha256": "41ffebdc7b88a5f38cc7dcc190e49e4dead4e6f7e031164228ec10302adea135",
+        "fk_targets_resolved": 403,
+        "fk_total": 403,
+        "structural_findings": 0,
+        "review_flags": {
+          "domain_identity_missing": 8,
+          "extension_schema_outside_capture": 3,
+          "security_definer_review": 3
+        },
+        "formal_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0151.md"
+      }
     },
     "candidate_packaging": {
       "status": "VERIFIED_LOCAL_OCI_ARCHIVE_NOT_DEPLOYED",
@@ -1613,44 +1821,101 @@
     "corpus_crosshost_restore": {
       "status": "PARTIAL_VERIFIED_SINGLE_WORKER_RESUMED",
       "total": 49535,
-      "verified": 4342,
-      "remaining": 45193,
-      "verified_bytes": 614593284,
+      "verified": 4405,
+      "remaining": 45130,
+      "verified_bytes": 620717447,
       "total_bytes": 6876853593,
       "failed": 0,
       "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
-      "receipt_sha256": "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
+      "receipt_sha256": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
       "tested_r2_objects_per_second": 8.31,
       "conditional_remaining_active_transfer_minutes": null,
       "confidence": "LOW",
-      "evidence": "evidence/ueo/2026-12-02-2222.md",
-      "completed_batches": 9,
+      "evidence": "evidence/ueo/2026-12-03-0109-immediate-dispatch.md",
+      "completed_batches": 11,
       "latest_long_job": "STOPPED_RECONCILED",
       "uncommitted_temp_files": 0,
       "local_locks_free": true,
       "source_iowait_peak_sample_pct": 65.2,
-      "source_after_stop_iowait_pct": 0.2,
+      "source_after_stop_iowait_pct": 0,
       "next_worker_limit": 1,
-      "latest_batch_verified": 128,
+      "latest_batch_verified": 55,
       "latest_batch_failed": 0,
-      "latest_single_worker_objects_per_second": 7.790626902008521,
+      "latest_single_worker_objects_per_second": 2.4242424242424243,
       "source_health_http": 200,
       "source_pre_iowait_pct": [
-        0.2,
+        1.52,
         0
       ],
-      "source_during_sample": "PARTIAL_OVERLAP_MONITOR_STOPPED_ON_RISE_BATCH_ALREADY_FINISHED_WHEN_OBSERVED",
-      "source_after_iowait_pct": 0.2,
-      "source_during_iowait_pct": 20.28,
-      "source_during_overlap_epoch": [
-        1796221571,
-        1796221573
-      ],
-      "next_batch_limit": 64,
+      "source_during_sample": "NO_SOURCE_TRANSFER_LOCAL_VERIFIED_COPY",
+      "source_after_iowait_pct": 0,
+      "source_during_iowait_pct": null,
+      "source_during_overlap_epoch": null,
+      "next_batch_limit": 8,
       "per_round_policy": "control/G00-G01-RESTORE-OVERLAP.json",
       "initial_max_batches": 8,
       "conditional_max_batches": 16,
-      "round_wall_budget_minutes": 12
+      "round_wall_budget_minutes": 12,
+      "post_resize_contract": "control/S3-POST-RESIZE-20261203.json",
+      "post_resize_throughput": "SHORT_BATCH_8_VERIFIED_PRESSURE_TRIGGER_MONITOR_PARTIAL_NOT_SUSTAINED",
+      "upgrade_hold": "RELEASED_BY_USER_CONFIRMATION_AND_BASELINE_VERIFICATION",
+      "source_protection_verified": false,
+      "post_resize_sample": {
+        "batch_objects": 8,
+        "elapsed_seconds": 3.3,
+        "bytes": 767877,
+        "source_peak_iowait_pct": 29.08,
+        "source_monitor_complete": false,
+        "stop_actual_transfer_latency_verified": false
+      },
+      "structured_evidence": "evidence/ueo/2026-12-03-0109-local-audio-reuse.json",
+      "alternate_source_review": {
+        "status": "BOUNDED_EXISTING_COPY_METADATA_REVIEW_NO_VERIFIED_ALTERNATE_CORPUS",
+        "observed_at": "2026-12-03T00:45:00+08:00",
+        "precise_asset_site_supplement_entries": 9254,
+        "raw_audio_candidates": 0,
+        "filesystem_scan": {
+          "entries_per_host_limit": 60000,
+          "truncated": true,
+          "raw_audio_observed": 0
+        },
+        "encrypted_archives": {
+          "count": 6,
+          "bytes": 201467278,
+          "contents_not_opened": true
+        },
+        "receipt": {
+          "verified": 4350,
+          "bytes": 615361161,
+          "batches": 10,
+          "quick_check": "ok"
+        },
+        "new_objects": 0,
+        "limit": "Only existing Android backup directory metadata; no independent hash-matching audio copy established, not proof none exists. Filesystem sample incomplete; next review inventory/manifest metadata before any new source transfer. No decrypt or source write.",
+        "evidence": "evidence/ueo/2026-12-03-0041.md"
+      },
+      "latest_batch_method": "INDEPENDENT_LOCAL_VERIFIED_HASH_REUSE",
+      "latest_batch_source_network_reads": 0,
+      "latest_batch_elapsed_seconds": 1.228,
+      "latest_batch_source_monitoring": "NOT_APPLICABLE_LOCAL_COPY",
+      "latest_source_transfer": {
+        "evidence": "evidence/ueo/2026-12-03-0035.md",
+        "verified": 8,
+        "failed": 0,
+        "elapsed_seconds": 3.3,
+        "source_during_iowait_pct": 29.08,
+        "source_during_overlap_epoch": [
+          1796229319,
+          1796229320.742
+        ],
+        "source_monitor_complete": false
+      },
+      "local_reuse": {
+        "verified": 55,
+        "bytes": 5356286,
+        "remaining_duplicate_opportunities": 340,
+        "source_network_reads": 0
+      }
     },
     "target_disk_baseline": {
       "status": "BOUNDED_DIRECT_IO_VERIFIED_NOT_FULL_WORKLOAD",
@@ -1678,6 +1943,314 @@
         "contract": "control/CVE-GATE-SCOPE.json",
         "rule": "The blocked independent OpenSCAP invocation and stale CVE dataset are an unresolved evidence limitation, not by themselves a global hard blocker of isolated non-production development. Keep actual known applicable material risks as affected-operation blockers. Complete current applicability, remediation and supported verification before the affected production release/exposure or privileged high-risk operation. Never mark the unexecuted scan or unverified residual risk PASS. No alternative execution to evade a tool restriction."
       }
-    ]
+    ],
+    "latest_round": {
+      "evidence": "evidence/ueo/2026-12-03-0943.md",
+      "observed_at": "2026-12-03T09:51:24+08:00",
+      "android_qa": {
+        "status": "ISOLATED_FRESH_API36_BOOT_INSTALL_HASH_AND_LAUNCH_VERIFIED",
+        "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+        "version_name": "0.2.14",
+        "version_code": 16,
+        "debug_signature_v2_verified": true,
+        "boot_verified": true,
+        "api": 36,
+        "candidate_installed": true,
+        "installed_hash_matches": true,
+        "launch_verified": true,
+        "cold_launch_total_ms": 14919,
+        "wait_ms": 15058,
+        "elapsed_seconds": 265,
+        "cpu_seconds": 457.006,
+        "peak_memory_gib": 5.8,
+        "exit_code": 0,
+        "network": "ISOLATED_NO_EXTERNAL_NETWORK",
+        "candidate_process_exit_verified": true,
+        "original_emulator_preserved": true,
+        "formal_acceptance": false,
+        "limitations": [
+          "No complete functional device interactions or live API integration",
+          "Debug APK only; formal signing and real device tests not verified",
+          "No exact single root cause attribution of previous timeout",
+          "Single cold-start observation, not production performance baseline"
+        ],
+        "prior_evidence": "evidence/ueo/2026-12-03-0928.md",
+        "evidence": "evidence/ueo/2026-12-03-0943.md",
+        "previous_attempts": [
+          {
+            "exit": 255,
+            "cause": "ADB_LOG_TMP_READ_ONLY"
+          },
+          {
+            "exit": 1,
+            "elapsed_seconds": 186.674,
+            "peak_memory_gib": 4,
+            "observed": "ADB daemon and emulator start, boot completion not observed; out-of-recommended-range port warning; exact cause not verified"
+          }
+        ]
+      },
+      "restore": {
+        "verified": 4405,
+        "total": 49535,
+        "remaining": 45130,
+        "new_objects": 0,
+        "measurement": "CURRENT_RECEIPT_SQLITE_AND_HASH_VERIFIED"
+      },
+      "formal_phase_dispatch": false,
+      "original_completion_counts_unchanged": true,
+      "parallel_full_capacity_verified": false
+    },
+    "s3_post_resize": {
+      "schema_version": 1,
+      "status": "POST_RESIZE_READONLY_BASELINE_VERIFIED_CONDITIONAL_RESTORE_RESUMPTION",
+      "observed_at": "2026-12-03T00:24:31+08:00",
+      "user_confirmation": "已完成升級；更正方案為2cpu、4切片",
+      "expected": {
+        "vcpu": 2,
+        "provider_slices": 4,
+        "ram_gb": 8
+      },
+      "previous": {
+        "vcpu": 1,
+        "ram_mib": 1967,
+        "virtual_disk": "1000G"
+      },
+      "actual": {
+        "vcpu": 2,
+        "cpu_online": "0-1",
+        "cpu_present": "0-1",
+        "cpu_possible": "0-1",
+        "hypervisor": "KVM",
+        "ram_mib": 7941,
+        "available_ram_mib": 7081,
+        "virtual_disk": "4T",
+        "root_fs_bytes": 4301417631744,
+        "root_used_bytes": 83523231744,
+        "root_available_bytes": 4032360144896,
+        "root_usage_pct": 3,
+        "root_device": "/dev/sda4",
+        "root_fstype": "ext4",
+        "containers_running": 5,
+        "containers_reported_healthy": 4,
+        "failed_units": 0,
+        "cache_health_ok": true,
+        "post_boot_idle_iowait_samples_pct": [
+          1,
+          0,
+          1
+        ]
+      },
+      "cpu_discrepancy": "RESOLVED_BY_USER_PLAN_CORRECTION_NOT_HOST_CHANGE",
+      "readback": {
+        "status": "SAMPLED_PUBLIC_DELIVERY_PASS_NOT_FULL_RESTORE",
+        "https_tls_verified": true,
+        "verified_objects": 3,
+        "verified_bytes": 750939,
+        "samples": [
+          {
+            "ext": ".wav",
+            "bytes": 261676,
+            "elapsed_seconds": 0.942
+          },
+          {
+            "ext": ".mp3",
+            "bytes": 259244,
+            "elapsed_seconds": 0.34
+          },
+          {
+            "ext": ".m4a",
+            "bytes": 230019,
+            "elapsed_seconds": 0.372
+          }
+        ]
+      },
+      "receipt": {
+        "verified": 4342,
+        "remaining": 45193,
+        "total": 49535,
+        "verified_bytes": 614593284,
+        "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
+        "receipt_sha256": "de9db174448b9e387ee400cd9e4adbb2863ad2c0bd0a3f1977a5933bd8d3664e",
+        "restore_program_sha256": "07c96e89be513f0878cd730a89a51df2cb8e825ebe1d872748ec1c3e3ee0a49d",
+        "sqlite_quick_check": "ok",
+        "local_lock_free": true,
+        "counts_unchanged": true
+      },
+      "resume": {
+        "upgrade_hold_released": true,
+        "status": "READY_FOR_NEXT_AUTHORIZED_MONITORED_BATCH_NOT_STARTED",
+        "policy": "control/G00-G01-RESTORE-OVERLAP.json",
+        "workers": 1,
+        "initial_batch_max": 64,
+        "first_full_monitoring_required": true,
+        "initial_max_batches_per_round": 8,
+        "conditional_max_batches_per_round": 16,
+        "rule": "Fresh lease, actual source health, two 5s iowait samples below 20%, continuous overlap and timely stop capability required. Stop on existing conservative rise, >=35% iowait, HTTP 429/503, source health or monitoring gap; reconcile actual process exit, lock and durable receipts. No expansion on capacity alone. Public readback samples are not sustained transfer evidence. Preserve all private/full restore/release gates."
+      },
+      "evidence": "evidence/ueo/2026-12-03-0025-s3-resize.md"
+    },
+    "last_run": "2026-12-03T09:51:24+08:00",
+    "s3_io_review": {
+      "status": "READ_ONLY_BASELINE_VERIFIED_TUNING_EVALUATION_PENDING",
+      "contract": "control/SHARED-S3-CUTOVER-PARALLEL-WORK.json",
+      "evidence": "evidence/ueo/2026-12-03-0053-cutover-io-review.md",
+      "tuned_installed": false,
+      "zram_installed": false,
+      "zram_status": "EXCLUDED_BY_USER",
+      "tuned_status": "EXACT_PACKAGE_REVIEWED_NO_INSTALL_PROFILE_CONFLICT_REVIEW_REQUIRED",
+      "latest_idle_observation": {
+        "status": "READ_ONLY_IDLE_BASELINE_NO_LOAD_COMPARISON",
+        "observed_at": "2026-12-03T01:01:34+08:00",
+        "samples": [
+          {
+            "seconds": 5.002,
+            "iowait_pct": 0,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.001,
+            "write_iops": 0.4
+          },
+          {
+            "seconds": 5.001,
+            "iowait_pct": 0.91,
+            "steal_pct": 0,
+            "read_iops": 0,
+            "read_await_ms": null,
+            "avg_queue": 0.063,
+            "write_iops": 8.2
+          }
+        ],
+        "health_before": true,
+        "health_after": true,
+        "cpu_psi_some_avg10": 8.17,
+        "io_psi_some_avg10": 0.72,
+        "memory_psi_some_avg10": 0,
+        "restore_receipt": {
+          "verified": 4350,
+          "batches": 10,
+          "quick_check": "ok",
+          "new_objects": 0
+        },
+        "existing_swap_mib": 1023,
+        "swap_used_mib": 0,
+        "tuned_changed": false,
+        "zram_excluded": true,
+        "limitation": "No observed disk reads in either interval; cannot infer read await or sustained transfer capacity. Last real batch pressure/monitor gap remains; do not expand or start without verified monitor/stop capability.",
+        "evidence": "evidence/ueo/2026-12-03-0100.md"
+      },
+      "tuned_preflight": {
+        "status": "SIMULATION_ONLY",
+        "new_packages": 5,
+        "upgrades": 0,
+        "removals": 0,
+        "not_upgraded": 2,
+        "health_http": 200,
+        "zram_excluded": true
+      },
+      "tuned_package_review": {
+        "status": "EXACT_PACKAGE_STATIC_PROFILE_REVIEW_ONLY",
+        "version": "2.21.0-1ubuntu2",
+        "package_sha256": "7a8a6728196dfcc9392d76fd5a7e377f6f455e11d67d7963d36c6af0d16cafe8",
+        "package_inspected_on": "Z1",
+        "throughput_profile": {
+          "dirty_ratio": 40,
+          "dirty_background_ratio": 10,
+          "readahead_kib": 4096,
+          "governor": "performance"
+        },
+        "virtual_guest": {
+          "inherits": "throughput-performance",
+          "dirty_ratio": 30
+        },
+        "postinst_service_enable_start": true,
+        "pre_remove_service_stop": true,
+        "s3_installed": false,
+        "s3_parameters_changed": false,
+        "zram_excluded": true,
+        "evidence": "evidence/ueo/2026-12-03-0232.md"
+      }
+    },
+    "latest_android_candidate": {
+      "status": "DEBUG_BUILD_AND_UNIT_TESTS_VERIFIED_NOT_INSTALLED",
+      "completed_at": "2026-12-03T08:06:06+08:00",
+      "source_files_hash_verified": 263,
+      "apk_bytes": 91574370,
+      "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+      "suites": 52,
+      "tests": 306,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "build_seconds": 467,
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-0804.md"
+    },
+    "latest_api_media_packaging": {
+      "status": "LOCAL_CANDIDATE_OCI_VERIFIED_NOT_DEPLOYED",
+      "images": 2,
+      "verified_blobs": 21,
+      "reachable_blobs": 21,
+      "archive_bytes": 309387264,
+      "archive_sha256": "b922a7bec58acacb46a7f9758f56ddbc36e5ae5246983d0809a3fa94c302b7a6",
+      "api_digest": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
+      "media_digest": "sha256:222bbcd6779076158cc4d6d2811eccbd97ad2c072233aac32e59712c66a5f37d",
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-0804.md"
+    },
+    "latest_android_qa": {
+      "status": "ISOLATED_FRESH_API36_BOOT_INSTALL_HASH_AND_LAUNCH_VERIFIED",
+      "apk_sha256": "946d492690f78452eda81185728fc4de6b9688228968d65d9cc81680412af574",
+      "version_name": "0.2.14",
+      "version_code": 16,
+      "debug_signature_v2_verified": true,
+      "boot_verified": true,
+      "api": 36,
+      "candidate_installed": true,
+      "installed_hash_matches": true,
+      "launch_verified": true,
+      "cold_launch_total_ms": 14919,
+      "wait_ms": 15058,
+      "elapsed_seconds": 265,
+      "cpu_seconds": 457.006,
+      "peak_memory_gib": 5.8,
+      "exit_code": 0,
+      "network": "ISOLATED_NO_EXTERNAL_NETWORK",
+      "candidate_process_exit_verified": true,
+      "original_emulator_preserved": true,
+      "formal_acceptance": false,
+      "limitations": [
+        "No complete functional device interactions or live API integration",
+        "Debug APK only; formal signing and real device tests not verified",
+        "No exact single root cause attribution of previous timeout",
+        "Single cold-start observation, not production performance baseline"
+      ],
+      "prior_evidence": "evidence/ueo/2026-12-03-0928.md",
+      "evidence": "evidence/ueo/2026-12-03-0943.md",
+      "previous_attempts": [
+        {
+          "exit": 255,
+          "cause": "ADB_LOG_TMP_READ_ONLY"
+        },
+        {
+          "exit": 1,
+          "elapsed_seconds": 186.674,
+          "peak_memory_gib": 4,
+          "observed": "ADB daemon and emulator start, boot completion not observed; out-of-recommended-range port warning; exact cause not verified"
+        }
+      ]
+    },
+    "latest_api_media_runtime": {
+      "status": "SCOPED_ISOLATED_RUNTIME_CHECKS_PASSED_NOT_DEPLOYED",
+      "tests": {
+        "passed": 7,
+        "total": 7,
+        "api_guard": 2,
+        "worker_argument_validation": 4,
+        "synthetic_audio_transcode": 1
+      },
+      "formal_acceptance": false,
+      "evidence": "evidence/ueo/2026-12-03-0928.md"
+    }
   }
 }

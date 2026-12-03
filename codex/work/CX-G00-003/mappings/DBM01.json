@@ -1,0 +1,154 @@
+{
+  "original_task": {
+    "project": "DBM-V1.0",
+    "task_id": "DBM01"
+  },
+  "sources": [
+    "projects/DBM-V1.0/PLAN.md",
+    "projects/DBM-V1.0/tasks.json",
+    "projects/DBM-V1.0/ACCEPTANCE.md",
+    "projects/DBM-V1.0/acceptance.json",
+    "projects/DBM-V1.0/requirements.json",
+    "projects/DBM-V1.0/dependencies.json",
+    "projects/DBM-V1.0/references.json"
+  ],
+  "requirements": [
+    {
+      "text": "DBM01 全資料庫盤點（B01、P0）。原驗收：盤點所有資料庫、資料表、欄位、索引、觸發器、函式及擴充套件；依 PLAN.md 全部適用原規格、ACCEPTANCE.md、acceptance.json 與真實可追溯證據逐項驗收。",
+      "sources": [
+        "projects/DBM-V1.0/PLAN.md",
+        "projects/DBM-V1.0/tasks.json",
+        "projects/DBM-V1.0/ACCEPTANCE.md",
+        "projects/DBM-V1.0/acceptance.json"
+      ]
+    },
+    {
+      "text": "DBM01 的原本地 depends_on 為空。首批盤點與備份驗證協同 LSI 及 INF，保留備份、安全、效能和版本治理前置。NSR 領域服務與資料庫架構交付仍待核定。",
+      "sources": [
+        "projects/DBM-V1.0/PLAN.md",
+        "projects/DBM-V1.0/tasks.json",
+        "projects/DBM-V1.0/dependencies.json"
+      ]
+    },
+    {
+      "text": "保留跨端單一正式資料來源與領域資料所有權：PostgreSQL 供核心持久資料，PostGIS 供空間查詢，S3 供大型媒體，快取及搜尋索引可重建。Web、CMS 與原生 App 經共用 API 與領域存取契約，資料保全涵蓋正式功能、文化、個資、權限、媒體授權及保存政策。公開紀錄限去敏規格和證據。",
+      "sources": [
+        "projects/DBM-V1.0/PLAN.md",
+        "projects/DBM-V1.0/requirements.json",
+        "projects/DBM-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "保留原十五節、逐號驗收、14 項原驗收、6 項效能目標、9 項備份復原要求及適用閘門。結構盤點證據只覆蓋已查證範圍，資料對帳與遷移完整性、安全、獨立備份還原、切換、回滾和正式複驗依原條件保留待驗。引用原共用設計參照，PostgreSQL 技術文件仍須依實際版本核對。",
+      "sources": [
+        "projects/DBM-V1.0/PLAN.md",
+        "projects/DBM-V1.0/ACCEPTANCE.md",
+        "projects/DBM-V1.0/acceptance.json",
+        "projects/DBM-V1.0/references.json"
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "interface": "legacy-database-inventory",
+      "description": "DBM01 提供原 DB migration 與正式 PostgreSQL 結構盤點證據供 NSR、BAPI、LSI 引用。公開部分限版本、去敏統計、證據範圍及原收據引用。",
+      "provider": {"project": "DBM-V1.0", "task_id": "DBM01"},
+      "consumers": [
+        {"project": "NSR-V1.0", "task_id": null},
+        {"project": "BAPI-V1.0", "task_id": null},
+        {"project": "LSI-V1.0", "task_id": null}
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "明列 DBM01 共用證據責任及 NSR、BAPI、LSI 消費方。原正式 migration 檔 129 個，PostgreSQL 17.12 為既有實測版本。初始預設本機角色失敗其後已另有收據解決。"
+        },
+        {
+          "path": "control/G00-ISSUE-DISPOSITION.json",
+          "scope": "LIVE_DB_CATALOG_ACCESS 確認 3 個非 template 資料庫的唯讀結構清冊。6 個 schema、247 表、2421 欄、609 索引、42 個非內部觸發器、1957 routines、10 個擴充安裝紀錄等是去敏結構摘要。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1540.md",
+          "scope": "UEO 既有唯讀結構中繼資料與私有清冊雜湊核對。範圍有別於業務資料、完整 DDL、權限、實際資料用途、相容性或獨立還原。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1624.md",
+          "scope": "既有隔離 PG17.12 與 Caddy 聯合唯讀觀測 11 組實測。正式安裝、角色綁定、運行與恢復寫入未在此證據範圍。"
+        }
+      ],
+      "pending": [
+        "由 UEO 以合法私有清冊與實際版本逐項核對完整 DBM01 範圍，並核對結構、資料用途、相容性與適用獨立還原證據。",
+        "依總控原限制另行核驗正式讀取器安裝與正式角色綁定。"
+      ]
+    },
+    {
+      "interface": "legacy-data-source-inventory-evidence",
+      "description": "LSI 提供正式資料來源及既有功能清冊，供 DBM01 對照現行來源範圍。個別 LSI 工號對 DBM01 的完成必要性依 UEO 核定。",
+      "provider": {"project": "LSI-V1.0", "task_id": null},
+      "consumers": [{"project": "DBM-V1.0", "task_id": "DBM01"}],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/DBM-V1.0/PLAN.md",
+          "scope": "第十三節指定 LSI 負責正式資料來源及既有功能清冊。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1449.md",
+          "scope": "現行部署版本和來源盤點提供局部交叉核對的依據。現有證據涵蓋所記錄的版本及樣本。"
+        }
+      ],
+      "pending": [
+        "由 UEO 完成來源與現行功能、領域服務及資料庫用途的對照。"
+      ]
+    },
+    {
+      "interface": "database-infrastructure-and-recovery-coordination",
+      "description": "INF 提供資料庫主機、儲存、監控及備份協調，DBM01 盤點使用這些證據與限制。初始 Z1 拓撲涵蓋本地 PostgreSQL/PostGIS 及核心服務，S3 維持物件儲存，Android 維持獨立復原，L1 仍為過渡期正式來源。",
+      "provider": {"project": "INF-V2", "task_id": null},
+      "consumers": [{"project": "DBM-V1.0", "task_id": "DBM01"}],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/DBM-V1.0/PLAN.md",
+          "scope": "第十三節記載基礎設施責任，原驗收與補充閘門另要求可獨立還原及授權。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "初始資源分配、既有配置觀測、單一權威及故障域約束的總控決策。Z1 仍為待驗目標。"
+        },
+        {
+          "path": "control/G00-ISSUE-DISPOSITION.json",
+          "scope": "PRIVATE_ASSET_INDEPENDENT_RESTORE 仍待完整獨立還原和覆蓋對帳。"
+        }
+      ],
+      "pending": [
+        "UEO 核驗實際資料庫、媒體與私有資產的獨立還原、備份/WAL、核准的 RPO/RTO 及適用的工作負載。"
+      ]
+    },
+    {
+      "interface": "dbm-design-approval-input",
+      "description": "DBM 設計與遷移須取得 NSR 實際核定的領域服務與資料庫架構契約。NSR01 的初始邏輯架構可供 DBM01 首批唯讀盤點核對，後續設計仍待工程層契約核定。",
+      "provider": {"project": "NSR-V1.0", "task_id": null},
+      "consumers": [{"project": "DBM-V1.0", "task_id": null}],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/DBM-V1.0/dependencies.json",
+          "scope": "architecture_dependency 原文列 NSR 領域服務與資料庫架構契約為已登錄待驗。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "INF/NSR 共管的初始物理配置及持久化、快取和工作佇列權責邊界。完整領域與資料存取契約仍待核定。"
+        }
+      ],
+      "pending": [
+        "UEO 核定領域所有權、資料庫結構及存取界面後，再以實際資料量、程式版本及受授權環境驗證。"
+      ]
+    }
+  ],
+  "unknowns": [
+    "公開庫未提供完整私有資料庫物件清單、DDL、函式本體、權限、真實資料筆數及物件使用圖。",
+    "真實資料庫版本相容性、領域資料所有權對照及完整獨立還原結果待 UEO 核驗。"
+  ]
+}

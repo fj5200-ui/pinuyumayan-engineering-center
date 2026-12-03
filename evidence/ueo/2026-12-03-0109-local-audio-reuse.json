@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "method": "INDEPENDENT_LOCAL_VERIFIED_HASH_REUSE",
+  "source_network_reads": 0,
+  "source_monitoring": "NOT_APPLICABLE_TO_LOCAL_COPY; previous live-source protection remains unverified",
+  "manifest_sha256": "9d2411bf1d97ac82d9cfb20d94a7105352d00dbef3fca41a6b59608141feeb20",
+  "receipt_sha256_before": "6c52020bd1e49f02ae1297fb43a556f78a5a150b6f65963576dbb78dd7e5228b",
+  "receipt_sha256_after": "c6ea0ff1c739e6d78abed4a79e47c57ccc5464347e1205621ff3ea99db59f4f3",
+  "total": 49535,
+  "previous_verified": 4350,
+  "new_verified": 55,
+  "verified": 4405,
+  "remaining": 45130,
+  "verified_bytes": 620717447,
+  "batch_bytes": 5356286,
+  "batch_elapsed_seconds": 1.228,
+  "format_counts": {
+    ".mp3": 55
+  },
+  "completed_batches": 11,
+  "failed": 0,
+  "all_new_objects_readback": 55,
+  "source_and_destination_hash_verified": true,
+  "destination_distinct_files": true,
+  "sqlite_quick_check": "ok",
+  "existing_source_files_changed": false,
+  "remaining_duplicate_opportunities": {
+    "after_one_fetch_per_hash_and_size": 340,
+    "remaining_unique_hash_size_pairs": 44790
+  },
+  "production_verified": false,
+  "full_restore_verified": false
+}

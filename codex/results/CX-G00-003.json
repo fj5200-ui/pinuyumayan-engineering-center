@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "package_id": "CX-G00-003",
+  "agent": "CODEX-01",
+  "status": "CANDIDATE_REVIEW",
+  "base_commit": "7e56799b2464b521cc504f5fef5c7f7d9fcc19e3",
+  "candidate_commit": "977d6ba191659e20fbf0eca9574d2f88d62ab0df",
+  "branch": "codex/cx-g00-003",
+  "original_tasks": [
+    {
+      "project": "INF-V2",
+      "task_id": "INF-R03"
+    },
+    {
+      "project": "NSR-V1.0",
+      "task_id": "NSR01"
+    },
+    {
+      "project": "DBM-V1.0",
+      "task_id": "DBM01"
+    },
+    {
+      "project": "BAPI-V1.0",
+      "task_id": "BAPI01"
+    },
+    {
+      "project": "OAPI-V1.0",
+      "task_id": "OAPI06"
+    }
+  ],
+  "changed_paths": [
+    "codex/results/CX-G00-003.json",
+    "codex/work/CX-G00-003/README.md",
+    "codex/work/CX-G00-003/mappings/BAPI01.json",
+    "codex/work/CX-G00-003/mappings/DBM01.json",
+    "codex/work/CX-G00-003/mappings/INF-R03.json",
+    "codex/work/CX-G00-003/mappings/NSR01.json",
+    "codex/work/CX-G00-003/mappings/OAPI06.json",
+    "codex/work/CX-G00-003/test_validate_map.py",
+    "codex/work/CX-G00-003/validate_map.py"
+  ],
+  "tests": [
+    {
+      "command": "python3 codex/validate_handoff.py --root .",
+      "exit_code": 0,
+      "summary": "STRUCTURE_VALID。30 工程、2780 個原工項、6 個交接包、3 個人工候選，0 筆結構錯誤。"
+    },
+    {
+      "command": "python3 codex/work/CX-G00-003/validate_map.py --root .",
+      "exit_code": 0,
+      "summary": "STRUCTURE_VALID。5 個原工號、69 筆責任映射。保留 6 條 L1 配置相依、11 項 Z1 初始角色及 OAPI06 的 104 個查核工號與 24 筆原跨工程契約。"
+    },
+    {
+      "command": "python3 -B -m unittest discover -s codex/work/CX-G00-003 -v",
+      "exit_code": 0,
+      "summary": "24 項全部通過，涵蓋有效公開映射、無效或取消工號、來源越界、重複責任、相依類型錯置、證據與待驗欄位缺失、拓撲及原 OAPI 參照變造。"
+    }
+  ],
+  "limitations": [
+    "本包的證據來自公開管理庫的原規格、初始配置決議及歷史去敏觀測。各介面的證據範圍與待驗條件見責任映射，語義仍由 UEO 覆核。",
+    "實際私有原始碼、完整資料庫及 API 清冊、權限與客戶端呼叫、正式相容性、完整獨立復原及寫入者互斥皆待 UEO 依原階段、授權和閘門驗證。"
+  ],
+  "production_verified": false,
+  "automatic_acceptance": false
+}

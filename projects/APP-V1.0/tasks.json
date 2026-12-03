@@ -217,11 +217,25 @@
         "Android": "PENDING",
         "iOS": "NOT_VERIFIED"
       },
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md",
+        "evidence/ueo/2026-12-03-0943.md"
+      ],
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK and signature verified; fresh isolated AVD boot not verified after two bounded attempts. Existing emulator app preserved; no candidate install/launch or formal phase admission."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Actual source-package and effective APK permission inventory; original client/historical scope and full dependency reconciliation pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -249,11 +263,19 @@
         "Android": "PENDING",
         "iOS": "NOT_VERIFIED"
       },
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0943.md"
+      ],
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "One fresh isolated API36 cold launch: TotalTime 14919ms, WaitTime 15058ms. Not controlled full performance baseline; no screenshots or real device acceptance."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -512,11 +534,25 @@
         "Android": "PENDING",
         "iOS": "NOT_VERIFIED"
       },
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md",
+        "evidence/ueo/2026-12-03-0943.md"
+      ],
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK and signature verified; fresh isolated AVD boot not verified after two bounded attempts. Existing emulator app preserved; no candidate install/launch or formal phase admission."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Dedicated nonroot isolated AVD, actual scoped resource lease, exclusive local lock, bounded 2 CPU/6GiB, verified exit and isolation. Production writer and full contract not verified."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -4067,11 +4103,25 @@
         "Android": "PENDING",
         "iOS": "NOT_APPLICABLE"
       },
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md",
+        "evidence/ueo/2026-12-03-0943.md"
+      ],
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK and signature verified; fresh isolated AVD boot not verified after two bounded attempts. Existing emulator app preserved; no candidate install/launch or formal phase admission."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK installed in new isolated API36 emulator, installed SHA matched, MainActivity cold launch and resumed activity verified; exit0. Full interaction, actual API, release signing and real-device acceptance pending."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],

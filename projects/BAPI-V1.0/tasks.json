@@ -179,7 +179,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1449.md",
-        "control/G00-LIVE-BASELINE.json"
+        "control/G00-LIVE-BASELINE.json",
+        "evidence/ueo/2026-12-03-0041.md"
       ],
       "test_evidence": [],
       "commit": null,
@@ -191,6 +192,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "595/595 static registered API route-method declarations from exact original deployed revision; live behavior, client usage and permission contracts not verified; G01 not dispatched."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "PR #5 independent static comparison candidate; synthetic 14/14 passed. Exact original version: 418 matching, 176 inventory-only, 5 OpenAPI-only supported shapes, 1 unsupported path each. Actual comparison REVIEW_REQUIRED; runtime/client/authorization/full original acceptance not verified."
         }
       ],
       "deployment_version": null,
@@ -199,7 +205,40 @@
       "rollback_plan": null,
       "blockers": [],
       "execution_lock": null,
-      "next_task": null
+      "next_task": null,
+      "latest_isolated_candidate": {
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "project": "BAPI-V1.0",
+        "task_id": "BAPI01",
+        "pr": 5,
+        "head": "4444f4e7bdd07f9e1c1ba50e3183b6141c1b8720",
+        "source_revision": "7800c285f16c8de4633de32360ceb9b84ac5f5cf",
+        "inventory_sha256": "d17c5780a9a704c8fade7bde0da0f0f8406e6dadee78630401cb44c6a1f23dac",
+        "openapi_sha256": "bedc4dbf4a9452cfd668df634be9dbda965e9126a2dccc3229ba7c9b1a3d4e77",
+        "synthetic_tests": {
+          "passed": 14,
+          "total": 14
+        },
+        "static_comparison": {
+          "inventory_handlers": 595,
+          "inventory_supported_route_entries": 594,
+          "openapi_path_items": 336,
+          "openapi_supported_operations": 423,
+          "exact_matches": 418,
+          "inventory_only_shapes": 176,
+          "openapi_only_shapes": 5,
+          "unsupported_inventory_paths": 1,
+          "unsupported_openapi_paths": 1,
+          "parameter_mismatches": 0,
+          "duplicate_shapes": 0,
+          "duplicate_operation_ids": 0,
+          "exit_code": 1,
+          "status": "REVIEW_REQUIRED"
+        },
+        "evidence": "evidence/ueo/2026-12-03-0041.md",
+        "production_verified": false,
+        "runtime_verified": false
+      }
     },
     {
       "id": "BAPI02",

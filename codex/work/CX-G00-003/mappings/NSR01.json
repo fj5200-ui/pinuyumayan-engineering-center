@@ -1,0 +1,779 @@
+{
+  "original_task": {
+    "project": "NSR-V1.0",
+    "task_id": "NSR01"
+  },
+  "sources": [
+    "projects/NSR-V1.0/PLAN.md",
+    "projects/NSR-V1.0/tasks.json",
+    "projects/NSR-V1.0/ACCEPTANCE.md",
+    "projects/NSR-V1.0/acceptance.json",
+    "projects/NSR-V1.0/STATUS.md",
+    "projects/NSR-V1.0/specifications.json",
+    "projects/NSR-V1.0/references.json",
+    "projects/NSR-V1.0/references/bob.today_元件指令大全 (1).md",
+    "projects/NSR-V1.0/references/去除AI感指令(1).md",
+    "projects/DSU-V1.0/bob-catalog-index.json",
+    "registry.json",
+    "MASTER-CONTROL.md",
+    "ORCHESTRATOR.md",
+    "codex/QUEUE.json",
+    "control/master.json",
+    "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+    "control/G00-LIVE-BASELINE.json",
+    "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+    "evidence/ueo/2026-12-02-1540.md",
+    "control/G00-SOURCE-CONTRACT-AUDIT.json",
+    "control/G00-ISSUE-DISPOSITION.json",
+    "control/G00-MULTILANE-DISPATCH.json"
+  ],
+  "requirements": [
+    {
+      "text": "建立完整前端、後端、資料、服務、基礎設施及外部整合架構圖；依完整 PLAN.md 對應類別、全部相關原規格、ACCEPTANCE.md、其他工程單一責任與實際可追溯證據判定。",
+      "sources": [
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/tasks.json",
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "NSR01 為 B01、原第 1 階段、P0 架構前置，任務 depends_on 為空；原 related_engineering 的 NSR、INF、LSI 依其契約及實證協作。保留階段 0 的既有備份、獨立復原、重置授權與鎖，階段 1 建立功能、資料及技術繼承矩陣。相關工程以實際契約供給、共用證據及單一責任平行協作。",
+      "sources": [
+        "projects/NSR-V1.0/tasks.json",
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/STATUS.md",
+        "ORCHESTRATOR.md",
+        "control/master.json"
+      ]
+    },
+    {
+      "text": "PLAN 第 2 節原邏輯架構應含 Web、CMS、Android、iOS 客戶端，Cloudflare 邊緣，統一 API Gateway，文化探索、部落地圖、影音典藏、族語學習、活動消息、最新消息、會員認證、社群系統、私人訊息、通知中心、內容整合、服務支援等業務模組，SSO/權限、內容關聯、搜尋/推薦、媒體、事件/任務、即時、外部服務、快取/同步等共用服務，PostgreSQL/PostGIS、Redis 相容快取、S3、搜尋索引資料層，以及監控、日誌、稽核、備份、CI/CD、GitHub 工程總控等橫向治理。",
+      "sources": [
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "PLAN 第 3、4 節保留模組化核心、獨立背景工作、統一閘道建議，清楚劃分領域模組及其 Presentation、Application、Domain、Infrastructure 層。所有模組具明確責任、相依及對外介面，禁止循環依賴、跨模組直接修改資料、任意引用內部實作及頁面重建共用業務邏輯。實際框架/版本及部署粒度依舊源碼、安全、相容、遷移成本、壓測和 ADR 核定。",
+      "sources": [
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/tasks.json",
+        "projects/NSR-V1.0/ACCEPTANCE.md",
+        "projects/NSR-V1.0/acceptance.json",
+        "projects/NSR-V1.0/specifications.json"
+      ]
+    },
+    {
+      "text": "原 19 工程各保留完整原需求、證據與實作所有權。NSR 提供跨工程架構規範與整合驗收，保留 DSU 主題/tokens、SCF App Shell/路由/狀態、HP CMS 策展及快取、CE-R 內容/媒體/關聯、TMAP PostGIS、AV 媒體/播放器、LL 語料/方言/音訊、EV 日曆/事件/排程、NEWS 文章/索引/發布、IAM SSO/Session/權限、SOC 社群事件/媒體、NPM 即時/派送/同步、CII 搜尋/推薦/關聯、SSU 工單/異常/狀態、ADM 管理/稽核、ESI Gateway/供應商、INF 主機/網路/監控、APP API/跨裝置同步及 LSI 繼承與遷移映射等角色。",
+      "sources": [
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/ACCEPTANCE.md",
+        "projects/NSR-V1.0/specifications.json",
+        "registry.json",
+        "ORCHESTRATOR.md"
+      ]
+    },
+    {
+      "text": "保留完整兩原附件、共享九站定位索引及規格清單；檢視實際適用性、保留全部 NAD01–28 驗收，設計系統及共用狀態由原責任工程統一治理，適用性、文化授權與 UI 實測由原規格驗收。",
+      "sources": [
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/ACCEPTANCE.md",
+        "projects/NSR-V1.0/references.json",
+        "projects/NSR-V1.0/specifications.json",
+        "projects/DSU-V1.0/bob-catalog-index.json",
+        "projects/NSR-V1.0/references/bob.today_元件指令大全 (1).md",
+        "projects/NSR-V1.0/references/去除AI感指令(1).md"
+      ]
+    },
+    {
+      "text": "保留歷史 PLAN 第 9 節 W1 應用、Z1 資料/運算的提案。最新總控採 REBUILD V2 並核對初始 G01 位置為 Z1 核心應用/本機隔離資料服務及有限 Worker，W1 僅工程、S3 媒體、Android 原生及獨立備援、L1 現行正式過渡。保留原四台目標、五台過渡、單點故障與非 HA 驗證、實際持久化/工作負載/回復閘門。",
+      "sources": [
+        "projects/NSR-V1.0/PLAN.md",
+        "MASTER-CONTROL.md",
+        "control/master.json",
+        "control/G00-INITIAL-PHYSICAL-PLACEMENT.json"
+      ]
+    },
+    {
+      "text": "正式切換、備份與回復維持原第 11–14 節、七組機器可讀閘門、13 資產類、單一寫入、完整與增量資料校驗、一致水位、可執行資料回滾、全量複驗、穩定觀察及獨立退役授權。已取消字幕及未授權 FB 長駐抓取不恢復，Android 真正驗收與 iOS 暫緩分列。",
+      "sources": [
+        "projects/NSR-V1.0/PLAN.md",
+        "projects/NSR-V1.0/STATUS.md",
+        "projects/NSR-V1.0/ACCEPTANCE.md",
+        "projects/NSR-V1.0/acceptance.json",
+        "control/master.json"
+      ]
+    },
+    {
+      "text": "96 項工程全部具備實作與驗收證據",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "前 19 項工程需求完整繼承",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "模組責任及資料契約正確",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "共用服務無未處理的重複實作",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "所有 API 與操作流程正常",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "Design Tokens 與設計系統全量整合",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "bob.today 1,028 項規格完成適用性分類",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "NAD01–NAD28 全量驗收",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "深淺色、多語及響應式驗收",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "降低動效、鍵盤操作及 WCAG 2.2 AA 驗收",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "舊資料完整遷移並比對校驗結果",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "SSO、權限矩陣及金鑰輪替正常",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "私有資料未被公開快取或搜尋索引收錄",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "測試資料未進入正式環境",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "資安掃描與備份還原測試完成",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "Web 核心效能及 API 壓力測試完成",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "資料庫與主機效能達到核准門檻",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "服務健康檢查及告警正常",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "背景任務及外部服務容錯正常",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "災難復原及回滾演練通過",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式版本與 Git 提交紀錄一致",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式環境所有核心路由及角色複驗",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "Android 實際建置及測試完成",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "iOS 實際驗證範圍與阻塞項目分開記錄",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "工程總控、發布與退役紀錄完整",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "核心架構：所有模組具備明確責任、依賴關係與對外介面；不得由個別頁面自行實作共用業務邏輯。模組化核心＋獨立 Worker＋統一閘道為建議，實際框架、版本與拓撲先盤點、ADR、壓測；不強制一服務一容器。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "視覺／動效：依完整原附件和 PLAN.md 選用規格；1,028 項逐一分類（採用／替代／不適用／禁止使用），NAD01–28 全量驗收；共用 token、圖示、深淺色、多語、圖片權利、CMS 版面、6項動效時間、降低動效、觸覺、離屏停止、骨架、狀態、WCAG 2.2 AA。不得堆砌特效或為分數移除功能。3D 只於經核准且有真實素材與必要情境按需載入。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "API／資料：版本相容、OpenAPI、業務規則、交易、Outbox 冪等去重、發布事件快取與索引及關聯更新；內容關聯支援多對多；分類、版本、草稿、審核、排程、封存、垃圾桶、永久刪除；13 類資產、映射、筆數、校驗、外鍵、媒體及權限一致性。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "身分與資訊安全：SSO 統一登入、OIDC 既有輪替相容、權限矩陣後端執行、TOTP 敏感操作重新驗證授權一小時非 OTP 有效期、未配置 SMTP 停驗證而非假驗證；私密內容不公開快取或索引，文化限制先過濾，個資匯出與刪除。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "推薦與媒體：原5權重 35/25/15/15/10 為建議非實測，先公開與權限過濾、可關閉/重設、避免單一部落壟斷，四方言與中文／羅馬拼音／別名、播放器統一核心及逐句變體、媒體來源授權、S3及私有存取。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "外部服務：免費優先、付費預設停用、幕後AI、Provider Adapter、授權/成本/額度檢查、重試/退避/熔斷/降級、SMTP 輪替不得規避條款或未授權付費；背景持久佇列、失敗佇列、通知偏好、WS/SSE 續傳。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "操作：PLAN 第五節 14 狀態全部驗證；四種互動示意只供規格，實際以真資料；競態、離線、回滾、衝突、逾時、權限、維護、部分失敗均要真實回饋。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "效能：以下 13 項原目標均需基線及校準，RUM p75 樣本足夠與合成分列；API P95 固定負載、資料規模、環境；SLO 以月度觀測，RPO/RTO 演練；不得以隱藏或停用必要功能達標。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 --- ---",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 LCP ≤ 2.5 秒",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 INP ≤ 200 ms",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 CLS ≤ 0.1",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 一般快取型 API P95 200 ms 以內",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 一般資料查詢 API P95 500 ms 以內",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 全站搜尋 API P95 500 ms 以內",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 一般互動視覺回饋 100 ms 以內",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 主機正常磁碟使用率 70% 以下",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 主機磁碟警告門檻 75%",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 主機磁碟重大警告 85%",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 核心服務可用率 SLO 每月 99.9%",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 資料庫備份 RPO 15 分鐘以內",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "建議指標 核心服務復原 RTO 2 小時以內",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "維運：真實監控四指標、四資源與六服務示意，未知、離線、待接入、失敗分開；單一觀測中心；健康檢查、優雅停止、結構化日誌、稽核、告警、備份加密與獨立還原。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "冗餘：第七節30候選逐項實查，功能等價、所有引用遷移、回歸、正式複驗後才退役；保留有意義的功能變體；測試資料隔離，禁止先刪。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "正式遷移：第十一節0–9原階段、第十二節13資產；備份/獨立還原/明確重置授權、L1 正式維持、S3/模擬器不重置、隔離鎖、演練、預發布、增量同步、單一寫入權責、校驗、正式切換須有授權及回滾，新寫入回存不是只切DNS，正式複驗、穩定觀察、獨立退役授權。原 19 工程及歷史已核准需求不得減項；取消需求不恢復。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    },
+    {
+      "text": "25條人工勾選不等於工程驗收；96項逐項實證；Android/iOS 分開。禁止 MVP、展示、部分通過或已提交冒充正式完成。",
+      "sources": [
+        "projects/NSR-V1.0/ACCEPTANCE.md"
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "interface": "nsr01-client-and-entrypoint-architecture",
+      "description": "NSR 提供 Web/CMS/Android/iOS、Cloudflare 入口、統一 API Gateway、版本化 REST/OpenAPI 和依情境採用 WS/SSE 的架構邊界。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01"
+      },
+      "consumers": [
+        {
+          "project": "SCF-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "ADM-V9",
+          "task_id": null
+        },
+        {
+          "project": "APP-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        },
+        {
+          "project": "OAPI-V1.0",
+          "task_id": "OAPI06"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/PLAN.md",
+          "scope": "第 2、3、4、8 節的原邏輯圖、建議選型、模組責任、介面與 19 個原工程協作關係。"
+        },
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "部分 L1 Web/CMS 正式入口與靜態 API 宣告摘要。"
+        },
+        {
+          "path": "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+          "scope": "既有 Web/CMS/API 工作區建置，相容性、HTTP 請求及真實授權另驗。"
+        }
+      ],
+      "pending": [
+        "核對 Web、CMS、Android、iOS 四類客戶端入口（iOS 依原例外記錄）；版本、合約驗證、角色授權、即時失敗條件與原生相容待驗。",
+        "應用精確版本、介面實作及執行證據由 UEO 在有合法來源的環境核驗。"
+      ]
+    },
+    {
+      "interface": "nsr01-domain-service-boundaries",
+      "description": "NSR 提供模組化領域邊界、公開介面及共用服務分工。共用 SSO/權限、事件、內容關聯、搜尋、推薦及播放器等依既有責任工程整合。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01"
+      },
+      "consumers": [
+        {
+          "project": "CE-R-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "TMAP-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "AV-V6.0",
+          "task_id": null
+        },
+        {
+          "project": "LL-V8.0",
+          "task_id": null
+        },
+        {
+          "project": "EV-V7.0",
+          "task_id": null
+        },
+        {
+          "project": "NEWS-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "HP-V8.0",
+          "task_id": null
+        },
+        {
+          "project": "IAM-VNext",
+          "task_id": null
+        },
+        {
+          "project": "SOC-VNext",
+          "task_id": null
+        },
+        {
+          "project": "NPM-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "CII-V2",
+          "task_id": null
+        },
+        {
+          "project": "SSU-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "ADM-V9",
+          "task_id": null
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/PLAN.md",
+          "scope": "第 2、3、4、8 節的原邏輯圖、建議選型、模組責任、介面與 19 個原工程協作關係。"
+        },
+        {
+          "path": "projects/NSR-V1.0/ACCEPTANCE.md",
+          "scope": "核心架構須具明確責任、依賴與外部介面，保留所有原驗收。"
+        },
+        {
+          "path": "control/G00-BUILD-AND-DEPENDENCY-BASELINE.json",
+          "scope": "靜態檔案圖與部分依賴證據；尚有非字面呼叫、其他別名及套件之間雙向引用未核定。"
+        }
+      ],
+      "pending": [
+        "由各既有工程核對功能繼承、重複實作、跨模組資料寫入、公開介面與循環依賴，建立 ADR。",
+        "應用精確版本、介面實作及執行證據由 UEO 在有合法來源的環境核驗。"
+      ]
+    },
+    {
+      "interface": "nsr01-database-and-event-architecture",
+      "description": "NSR 提供領域服務與資料庫的共用架構規範；DBM 擔任資料/遷移責任，BAPI 擔任消費資料的服務/API 責任。涵蓋 PostgreSQL/PostGIS、S3、相容快取、搜尋索引、版本化資料與領域事件及 Transactional Outbox。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01"
+      },
+      "consumers": [
+        {
+          "project": "DBM-V1.0",
+          "task_id": "DBM01"
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        },
+        {
+          "project": "LSI-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "CII-V2",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/PLAN.md",
+          "scope": "第 2、4、8 節資料層、事件/多對多關聯及責任。"
+        },
+        {
+          "path": "evidence/ueo/2026-12-02-1540.md",
+          "scope": "UEO 對三個正式非樣板資料庫完成局部合法唯讀結構盤點並保留去敏摘要，不涵蓋業務資料、ACL 或相容性。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "引用配置分類、初始角色位置與配額，狀態為初始 G01 目標，尚未部署。"
+        }
+      ],
+      "pending": [
+        "核對正式 Schema、資料量與用途、契約與權限、Repository/交易界線、事件一致、去重、長期持久性/回復；以核准驗證結果補足私有差異。"
+      ]
+    },
+    {
+      "interface": "nsr01-provider-adapter-and-workers",
+      "description": "NSR 提供外部 Gateway、Provider Adapter、非同步和即時架構規範；ESI 依其原責任管理供應商，BAPI 對接服務，INF 提供底層資源。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01"
+      },
+      "consumers": [
+        {
+          "project": "ESI-V1",
+          "task_id": null
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        },
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R03"
+        },
+        {
+          "project": "NPM-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "contract_readiness",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/PLAN.md",
+          "scope": "第 4 節第 8 類要求權限、額度、成本、健康、逾時、重試、退避、熔斷、降級與持久化工作，免費優先、付費預設停用。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "引用配置分類、初始角色位置與配額，狀態為初始 G01 目標，尚未部署。"
+        }
+      ],
+      "pending": [
+        "對實際供應商授權/健康及額度、外部服務失效、重試語意、工作優先級/資源、事件續傳與通知偏好取得原適用證據。"
+      ]
+    },
+    {
+      "interface": "nsr01-design-framework-coordination",
+      "description": "NSR 與 DSU、SCF 共用設計/tokens、路由、CMS 渲染、互動狀態、多語及無障礙架構，各原工程保留原元件和功能責任。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01"
+      },
+      "consumers": [
+        {
+          "project": "DSU-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "SCF-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "ADM-V9",
+          "task_id": null
+        },
+        {
+          "project": "APP-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/PLAN.md",
+          "scope": "第 5、6、8、11 節共用狀態、九站、設計系統和框架安排。"
+        },
+        {
+          "path": "projects/NSR-V1.0/references.json",
+          "scope": "兩原附件有 SHA-256、blob 與大小紀錄，共享索引用來定位。"
+        }
+      ],
+      "pending": [
+        "九站 1028 項逐一核定適用性、NAD01–28、深淺色、多語、降低動效、無障礙及角色流實測。"
+      ]
+    },
+    {
+      "interface": "nsr01-infrastructure-and-legacy-coordination",
+      "description": "INF 的實體拓撲/復原、LSI 的既有系統盤點/科技與功能繼承，與 NSR 的架構責任協同。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01"
+      },
+      "consumers": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R03"
+        },
+        {
+          "project": "LSI-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "SDG-V1.1",
+          "task_id": null
+        },
+        {
+          "project": "OBS-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "CICD-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "coordination",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/tasks.json",
+          "scope": "NSR01 明列 NSR/INF/LSI 相關工程而沒有原硬工號前置。"
+        },
+        {
+          "path": "control/G00-LIVE-BASELINE.json",
+          "scope": "去敏 INF 主機與 LSI 精確已部署版本的部分交接。"
+        },
+        {
+          "path": "control/G00-INITIAL-PHYSICAL-PLACEMENT.json",
+          "scope": "引用配置分類、初始角色位置與配額，狀態為初始 G01 目標，尚未部署。"
+        },
+        {
+          "path": "control/G00-SOURCE-CONTRACT-AUDIT.json",
+          "scope": "來源與依賴引用結構稽核，工程語意或實際介面仍需核定。"
+        }
+      ],
+      "pending": [
+        "功能/資料/技術繼承矩陣、正式完整服務清冊、現存原件或其合法介面、實際防護和正式拓撲由 UEO 核驗。"
+      ]
+    },
+    {
+      "interface": "nsr01-production-architecture-acceptance",
+      "description": "以原完整架構、服務、資料、授權、觀測和發布證據驗證實際版本、核心路由與角色、備份、切流與回滾。",
+      "provider": {
+        "project": "NSR-V1.0",
+        "task_id": "NSR01"
+      },
+      "consumers": [
+        {
+          "project": "INF-V2",
+          "task_id": "INF-R03"
+        },
+        {
+          "project": "DBM-V1.0",
+          "task_id": "DBM01"
+        },
+        {
+          "project": "BAPI-V1.0",
+          "task_id": "BAPI01"
+        },
+        {
+          "project": "APP-V1.0",
+          "task_id": null
+        },
+        {
+          "project": "CICD-V1.0",
+          "task_id": null
+        }
+      ],
+      "dependency_kind": "production_verification",
+      "evidence": [
+        {
+          "path": "projects/NSR-V1.0/acceptance.json",
+          "scope": "25 條原驗收逐條機器索引與 7 組正式閘門，狀態依原檔。"
+        },
+        {
+          "path": "control/G00-ISSUE-DISPOSITION.json",
+          "scope": "首批實際 writer、SSO/維護鏈、獨立復原、安全證據仍開放。"
+        },
+        {
+          "path": "control/G00-MULTILANE-DISPATCH.json",
+          "scope": "G00 僅目標前置與契約校對，原 G01 和正式工作需總控核定。"
+        }
+      ],
+      "pending": [
+        "UEO 需比對正式版本與候選、角色/資料相容、獨立還原、實際資源與部署鎖、單一寫入、正式壓測、授權切換及回滾，完整驗收後才可核定。"
+      ]
+    }
+  ],
+  "unknowns": [
+    "正式應用原始碼、版本、實際完整執行路由和實作介面、模組實際所有權、私有依賴與 runtime 流量不可由管理庫推定。",
+    "靜態掃描尚有非字面/別名參照，以及 interface-ui 與 interface-motion 套件的雙向參照待審，不能引用無檔案循環作為所有執行時依賴均已核定。",
+    "iOS 既定暫緩建置及實機，Android/舊版相容、最終架構部署、資料權限與遷移、正式端到端流程、鎖與故障回復保留 UEO 待驗。"
+  ]
+}

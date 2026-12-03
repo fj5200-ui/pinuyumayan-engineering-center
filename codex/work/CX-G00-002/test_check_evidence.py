@@ -372,5 +372,47 @@ class EvidenceCheckerTest(unittest.TestCase):
         self.assert_audio_missing("monitoring_scope_mismatch")
 
 
+    def test_local_reuse_preserves_prior_source_transfer_evidence(self):
+        self.select_baseline("8e1f0b43446c8e390f30610981a4726b7d1bff56")
+        code, report = self.run_checker()
+        self.assertEqual(code, 0, report)
+        row = self.gate(report, AUDIO_GATE)["observations"]
+        self.assertEqual(row["verified_objects"], 4405)
+        self.assertEqual(row["latest_batch_source_network_reads"], 0)
+        self.assertIs(row["source_protection_verified"], False)
+        self.assertIsNone(row["source_during_overlap_epoch"])
+        self.assertEqual(row["latest_source_transfer"]["verified"], 8)
+        self.assertFalse(row["latest_source_transfer"]["source_monitor_complete"])
+
+    def test_local_reuse_cannot_forge_live_monitoring(self):
+        self.select_baseline("8e1f0b43446c8e390f30610981a4726b7d1bff56")
+        for fields in ({"source_protection_verified": True},
+                       {"source_during_overlap_epoch": [1, 2]},
+                       {"latest_batch_source_network_reads": 1}):
+            with self.subTest(fields=fields):
+                self.select_baseline("8e1f0b43446c8e390f30610981a4726b7d1bff56")
+                self.update_audio_checkpoints(**fields)
+                self.commit_trusted_fixture()
+                self.assert_audio_missing("monitoring_scope_mismatch")
+
+    def test_local_reuse_structured_receipt_must_match(self):
+        self.select_baseline("8e1f0b43446c8e390f30610981a4726b7d1bff56")
+        path = self.root / "evidence/ueo/2026-12-03-0109-local-audio-reuse.json"
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        doc["receipt_sha256_after"] = "0" * 64
+        write_json(path, doc)
+        self.commit_trusted_fixture()
+        self.assert_audio_missing("restore_scope_mismatch")
+
+    def test_previous_source_transfer_cannot_be_upgraded_by_local_copy(self):
+        self.select_baseline("8e1f0b43446c8e390f30610981a4726b7d1bff56")
+        path = self.root / "evidence/ueo/2026-12-03-0035-corpus-monitor.json"
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        doc["monitor"]["coverage_complete"] = True
+        write_json(path, doc)
+        self.commit_trusted_fixture()
+        self.assert_audio_missing("monitoring_scope_mismatch")
+
+
 if __name__ == "__main__":
     unittest.main()

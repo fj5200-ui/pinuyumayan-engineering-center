@@ -1533,7 +1533,8 @@
       "production_verified": false,
       "evidence": [
         "evidence/ueo/2026-12-02-1540.md",
-        "control/G00-ISSUE-DISPOSITION.json"
+        "control/G00-ISSUE-DISPOSITION.json",
+        "evidence/ueo/2026-12-03-0928.md"
       ],
       "host_scope": null,
       "execution_lock": null,
@@ -1544,6 +1545,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL_EVIDENCE",
           "summary": "W1 official Docker Engine/Buildx/Compose installed and verified, no Docker TCP API listener. Existing local DB structural catalog access verified for 3 DBs. Three original-Dockerfile maintenance candidates built and OCI archive verified. Full original environment and release acceptance pending."
+        },
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact candidate image IDs, 7/7 isolated functional guard/codec tests, no production deployment or current CVE verification."
         }
       ],
       "release": null,

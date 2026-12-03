@@ -183,8 +183,12 @@
       "executable": true,
       "implementation_verified": false,
       "production_verified": false,
-      "evidence": [],
-      "test_evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0445.md"
+      ],
+      "test_evidence": [
+        "evidence/ueo/2026-12-03-0445.md"
+      ],
       "commit": null,
       "commit_sha": null,
       "branch": null,
@@ -196,7 +200,27 @@
       "rollback_plan": null,
       "blockers": [],
       "execution_lock": null,
-      "next_task": null
+      "next_task": null,
+      "candidate_evidence": {
+        "project": "SDG-V1.1",
+        "task_id": "SDG01",
+        "status": "ISOLATED_CANDIDATE_PR_OPEN_NOT_ORIGINAL_ACCEPTANCE",
+        "pr": 10,
+        "head": "412a632940d46867eb821a377c36bbd1917509da",
+        "base": "de3f9eb7853d06ab814955ac8f84c06daa4fafc4",
+        "tests": {
+          "passed": 12,
+          "total": 12
+        },
+        "partial_asset_categories": 5,
+        "total_asset_categories": 7,
+        "unknown_categories": [
+          "domain",
+          "external_service"
+        ],
+        "original_acceptance": false,
+        "evidence": "evidence/ueo/2026-12-03-0445.md"
+      }
     },
     {
       "id": "SDG02",
