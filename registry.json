@@ -1094,7 +1094,7 @@
       "reference_manifest": "projects/INF-V2/references.json",
       "catalog_index": "projects/DSU-V1.0/bob-catalog-index.json",
       "catalog_index_usage": "SHARED_LOCATOR_ONLY; INF applicability separately verified; both uploaded original files matched existing SHA-256, blob SHA and bytes",
-      "next_phase": "G00: three expired leases recovered, scheduler corrected; exact two API source files merged and actual API runtime image build verified. Audio 4405/49535, media-worker/runtime/actual writer/maintenance gates remain. evidence/ueo/2026-12-03-0730-dispatch-recovery.md",
+      "next_phase": "G00: API and media-worker candidate images built and OCI archive verified; Android debug build and 306 unit tests verified. Actual runtime/maintenance/writer/security/recovery gates remain. evidence/ueo/2026-12-03-0804.md",
       "execution_authorized": true,
       "deployment_authorized": true,
       "platform_exceptions": [
