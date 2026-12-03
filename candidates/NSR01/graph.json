@@ -1,0 +1,278 @@
+{
+  "status": "CANDIDATE_REVIEW_REQUIRED",
+  "original_task": "NSR01",
+  "formal_acceptance": false,
+  "runtime_verified": false,
+  "source_cutover_verified": false,
+  "nodes": [
+    {
+      "id": "api",
+      "label": "api",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "av-updater",
+      "label": "av-updater",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "cms",
+      "label": "cms",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "mail-worker",
+      "label": "mail-worker",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "media-worker",
+      "label": "media-worker",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "observability-agent",
+      "label": "observability-agent",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "postgres",
+      "label": "postgres",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "push-worker",
+      "label": "push-worker",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "reverse-proxy",
+      "label": "reverse-proxy",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "valkey",
+      "label": "valkey",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "web",
+      "label": "web",
+      "host": "Z1",
+      "status": "INITIAL_TARGET_NOT_DEPLOYED"
+    },
+    {
+      "id": "clients",
+      "label": "Web / Android / iOS (iOS test deferred)",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "edge",
+      "label": "Cloudflare / DNS (switch separately authorized)",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "gateway",
+      "label": "Unified API routing, SSO, RBAC, limits and versions",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "domains",
+      "label": "Culture, map, media, language, events, news, member, social, support",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "core",
+      "label": "Identity, content relations, search, recommendation, events, queues, realtime, cache",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "providers",
+      "label": "Provider gateway: AI, SMTP, OTP, TTS, translation, map, push",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "external",
+      "label": "Approved external providers (no new paid use)",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "storage",
+      "label": "Existing authoritative S3 media; unchanged identities",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "recovery",
+      "label": "Android / independent recovery; incomplete public audio replica",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "engineering",
+      "label": "W1 development / CI / QA only",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "transition",
+      "label": "L1 remains live until separate go/no-go",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "search",
+      "label": "Search index; physical implementation to be verified",
+      "status": "LOGICAL_CONTRACT_NOT_RUNTIME_VERIFIED"
+    }
+  ],
+  "edges": [
+    {
+      "from": "web",
+      "to": "api",
+      "kind": "HISTORICAL_CONFIGURED_REFERENCE_NOT_RUNTIME"
+    },
+    {
+      "from": "cms",
+      "to": "api",
+      "kind": "HISTORICAL_CONFIGURED_REFERENCE_NOT_RUNTIME"
+    },
+    {
+      "from": "api",
+      "to": "postgres",
+      "kind": "HISTORICAL_CONFIGURED_REFERENCE_NOT_RUNTIME"
+    },
+    {
+      "from": "media-worker",
+      "to": "postgres",
+      "kind": "HISTORICAL_CONFIGURED_REFERENCE_NOT_RUNTIME"
+    },
+    {
+      "from": "mail-worker",
+      "to": "postgres",
+      "kind": "HISTORICAL_CONFIGURED_REFERENCE_NOT_RUNTIME"
+    },
+    {
+      "from": "push-worker",
+      "to": "postgres",
+      "kind": "HISTORICAL_CONFIGURED_REFERENCE_NOT_RUNTIME"
+    },
+    {
+      "from": "clients",
+      "to": "edge",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "edge",
+      "to": "reverse-proxy",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "reverse-proxy",
+      "to": "web",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "reverse-proxy",
+      "to": "cms",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "reverse-proxy",
+      "to": "gateway",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "gateway",
+      "to": "api",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "api",
+      "to": "domains",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "domains",
+      "to": "core",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "core",
+      "to": "postgres",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "core",
+      "to": "valkey",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "core",
+      "to": "search",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "core",
+      "to": "storage",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "core",
+      "to": "providers",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "providers",
+      "to": "external",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "media-worker",
+      "to": "storage",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "mail-worker",
+      "to": "providers",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "push-worker",
+      "to": "providers",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "storage",
+      "to": "recovery",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    },
+    {
+      "from": "postgres",
+      "to": "recovery",
+      "kind": "PROPOSED_LOGICAL_RELATION_NOT_NETWORK_OR_WRITER_AUTHORIZATION"
+    }
+  ],
+  "initial_cpu_quota_sum": 7.5,
+  "initial_memory_mib": 9632,
+  "replica_snapshot": {
+    "verified": 4350,
+    "total": 49535,
+    "remaining": 45185,
+    "source": "shared-S3 contract snapshot, not a fresh receipt"
+  },
+  "open": [
+    "actual runtime and security boundaries",
+    "actual provider and search implementation",
+    "complete old feature inheritance",
+    "independent mutable/private recovery",
+    "writer and rollback",
+    "SSO and full formal acceptance"
+  ]
+}

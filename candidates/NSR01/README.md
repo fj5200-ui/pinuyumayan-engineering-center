@@ -1,0 +1,3 @@
+# NSR01 candidate
+
+Run `python3 candidates/NSR01/architecture.py control/G00-INITIAL-PHYSICAL-PLACEMENT.json control/SHARED-S3-CUTOVER-PARALLEL-WORK.json --mermaid` from repository root. The output distinguishes historical configured references (solid) and proposed logical relations (dotted). No deployment, connection, credentials, live writer or permission test is performed. The graph is based on the pinned public placement and shared-S3 policy; private application package manifests were checked for Web/CMS/API workspace presence separately without publishing private content. Formal NSR01 and original gates remain open. The complete 96-task original plan is unchanged.
