@@ -217,11 +217,19 @@
         "Android": "PENDING",
         "iOS": "NOT_VERIFIED"
       },
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md"
+      ],
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK and signature verified; fresh isolated AVD boot not verified after two bounded attempts. Existing emulator app preserved; no candidate install/launch or formal phase admission."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -512,11 +520,19 @@
         "Android": "PENDING",
         "iOS": "NOT_VERIFIED"
       },
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md"
+      ],
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK and signature verified; fresh isolated AVD boot not verified after two bounded attempts. Existing emulator app preserved; no candidate install/launch or formal phase admission."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
@@ -4067,11 +4083,19 @@
         "Android": "PENDING",
         "iOS": "NOT_APPLICABLE"
       },
-      "evidence": [],
+      "evidence": [
+        "evidence/ueo/2026-12-03-0928.md"
+      ],
       "execution_lock": null,
       "commit": null,
       "backup_evidence": [],
-      "test_results": [],
+      "test_results": [
+        {
+          "date": "2026-12-03",
+          "status": "PARTIAL_EVIDENCE",
+          "summary": "Exact debug APK and signature verified; fresh isolated AVD boot not verified after two bounded attempts. Existing emulator app preserved; no candidate install/launch or formal phase admission."
+        }
+      ],
       "release": null,
       "rollback": null,
       "blockers": [],
