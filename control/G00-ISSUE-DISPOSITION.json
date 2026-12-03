@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-03T10:04:16+08:00",
+  "observed_at": "2026-12-03T11:02:48+08:00",
   "status": "ACTIVE_PROBLEM_DISPOSITION",
   "policy": "Close specific verified root causes, do not repeat closed inventory. Scope unresolved limitations to affected tasks and stages; original task acceptance and mandatory release gates unchanged. Independent scanner failure alone is not a blanket isolated-development dispatch blocker.",
   "evidence": "evidence/ueo/2026-12-02-1540.md",
@@ -531,7 +531,7 @@
     "No formal deployment, DNS change, L1 OS change, scheduler reactivation, G01 dispatch or inflated original completion count.",
     "Separate candidate packaging from release acceptance, code structural catalog from full DBM acceptance."
   ],
-  "latest_evidence": "evidence/ueo/2026-12-03-0955.md",
+  "latest_evidence": "evidence/ueo/2026-12-03-1058.md",
   "latest_dbm01_candidate": {
     "project": "DBM-V1.0",
     "task_id": "DBM01",
@@ -809,5 +809,18 @@
     "container_removed": true,
     "formal_acceptance": false,
     "evidence": "evidence/ueo/2026-12-03-0955.md"
+  },
+  "latest_api_runtime_dependency_imports": {
+    "status": "ISOLATED_EXACT_API_RUNTIME_DEPENDENCY_IMPORTS_VERIFIED",
+    "image": "sha256:a0758eb7b47221441a139e15c898dcc7b1481364942f7333f86ab57fe132d1a2",
+    "tests": {
+      "passed": 16,
+      "total": 16
+    },
+    "node": "24.22.1",
+    "nonroot": true,
+    "network": "none",
+    "formal_acceptance": false,
+    "evidence": "evidence/ueo/2026-12-03-1058.md"
   }
 }
